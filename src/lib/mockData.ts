@@ -137,7 +137,7 @@ export const module = [
     ordine: 3,
     badge: 'Game Builder',
     nivel: 'Builder',
-    descriere: '10 lecții cu jocuri mai mari: o pădure fermecată, o cursă în sistemul solar, o invazie de clone, o trusă de prim ajutor, Formula 1, capsula timpului și salvarea planetei. Înveți clone, liste, cronometru, sunet și scor. La final: jocul „Zidul magic” și o galerie cu jocurile tale.',
+    descriere: '10 lecții cu jocuri mai mari: o pădure fermecată, o cursă în sistemul solar, o invazie de clone, o trusă de prim ajutor, Formula 1, capsula timpului, un joc de cald și rece și salvarea planetei. Înveți clone, liste, cronometru, sunet și scor. La final: jocul „Zidul magic” și o galerie cu jocurile tale.',
   },
   {
     id: 'm19',
@@ -146,7 +146,7 @@ export const module = [
     ordine: 4,
     badge: 'Scratch Creator',
     nivel: 'Creator',
-    descriere: '9 jocuri independente, fiecare cu start, final și restart, și o galerie la final. Jocurile au mai multe personaje care vorbesc între ele prin mesaje: un cavaler și o cheie, o comoară de pirați, curățenie pe orbită, asteroizi, apărarea unui castel și altele. Combini variabile, clone, liste și blocuri proprii cu intrări. La final: prezentare și insigna Scratch Creator.',
+    descriere: '9 jocuri independente, fiecare cu start, final și restart, și o galerie la final. Jocurile au mai multe personaje care vorbesc între ele prin mesaje: un cavaler și o cheie, o comoară de pirați, curățenie pe orbită, un Tetris cu zidar, o fermă de legume, o cafenea a pisicilor, un duel de tancuri pentru doi jucători și o fabrică de monștri. Combini variabile, clone, liste și blocuri proprii cu intrări. În lecția 9 îți faci propriul joc, de la idee la publicare. La final: prezentare și insigna Scratch Creator.',
   },
   {
     id: 'm28',
@@ -164,7 +164,7 @@ export const module = [
     ordine: 6,
     badge: 'Cube Crafter',
     nivel: 'Crafter',
-    descriere: '10 lecții, un singur joc: o lume de cuburi. Pas cu pas adaugi mișcarea pe grilă, spargerea și punerea blocurilor, inventarul, două zone, o creatură periculoasă, crafting, o misiune și un meniu. La final îți prezinți lumea și primești insigna Cube Crafter.',
+    descriere: '10 lecții, un singur joc: o lume de cuburi. Pas cu pas construiești harta și mișcarea pe grilă, spargerea și punerea blocurilor, rucsacul, două lumi cu portal, creaturile care vin noaptea, crafting la masa de lucru, misiuni cu câștig și timp, un meniu cu ghid. La final adaugi sunete și un record, îți prezinți lumea și primești insigna Cube Crafter.',
   },
   // micro:bit — c8: 2 module blocuri (8+) · c10: 2 module Python (10+)
   { id: 'm21', curs_id: 'c8', nume: 'Modul 1 — MakeCode (blocuri)', ordine: 1, badge: 'micro:bit Starter', descriere: '10 lecții cu un mic proiect în fiecare: trimiți programe pe placă, desenezi pe LED-uri, folosești butoanele, variabilele, deciziile, buclele și senzorii. La final: o insignă inteligentă care adună proiectele din lecțiile trecute.' },
