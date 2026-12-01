@@ -12,13 +12,13 @@ const NARATIE_FILES: Record<number, string> = {
   1: 'L1-Cavalerul-si-Cheia.naratie.txt',
   2: 'L2-Comoara-Piratului.naratie.txt',
   3: 'L3-Curatenie-pe-orbita.naratie.txt',
-  4: 'L4-Animatie-muzica.naratie.txt',
-  5: 'L5-Labirint.naratie.txt',
-  6: 'L6-Proiect-liber.naratie.txt',
-  7: 'L7-Bug-polish-publicare.naratie.txt',
-  8: 'L8-Felicitare.naratie.txt',
-  9: 'L9-Prezentare-showcase.naratie.txt',
-  10: 'L10-Portofoliu-creator.naratie.txt',
+  4: 'L4-Zidarul-si-furtuna.naratie.txt',
+  5: 'L5-Ferma-de-legume.naratie.txt',
+  6: 'L6-Cafeneaua-pisicilor.naratie.txt',
+  7: 'L7-Duelul-tancurilor.naratie.txt',
+  8: 'L8-Fabrica-de-monstri.naratie.txt',
+  9: 'L9-Jocul-meu.naratie.txt',
+  10: 'L10-Galeria-Scratch-Creator.naratie.txt',
 }
 
 const PROFILE = 'scratch-m4-naratie-v1'

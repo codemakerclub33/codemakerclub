@@ -43,7 +43,7 @@ Un quiz e ca un joc cu nivele: treci de Runda 1, apoi vine Runda 2, mai grea. Ai
 | Capitol | Ce reluăm azi |
 |---------|---------------|
 | <span style="color:#5CB1D1;font-weight:700">Detectare</span> | `întreabă ( ) și așteaptă`, `răspuns` |
-| <span style="color:#FF8C1A;font-weight:700">Variabile</span> | `setează … la`, `schimbă … cu` |
+| <span style="color:#FF8C1A;font-weight:700">Variabile</span> | `setează … la`, `modifică … cu` |
 | <span style="color:#FFAB19;font-weight:700">Control</span> | `dacă … atunci … altfel`, `așteaptă`, `la infinit`, `repetă până când`, `stop [totul]` |
 | <span style="color:#9966FF;font-weight:700">Aspect</span> | `spune … pentru … secunde`, `arată`, `ascunde`, `setează mărimea la`, `schimbă decorul la`, `anulează efectele grafice` |
 | <span style="color:#E6A800;font-weight:700">Evenimente</span> | `când se dă click pe` steagul verde, `când primesc`, `difuzează` |
@@ -66,7 +66,7 @@ Un quiz e ca un joc cu nivele: treci de Runda 1, apoi vine Runda 2, mai grea. Ai
 ### 2) Scorul pe scenă
 1. `scor` e o variabilă făcută **pentru toate personajele** și bifată, ca să se vadă pe scenă
 2. La steag, `setează scor la 0`, ca să nu pornești cu scorul de la jocul trecut
-3. La fiecare răspuns corect, `schimbă scor cu 1`. La răspuns greșit, scorul **nu** se schimbă
+3. La fiecare răspuns corect, `modifică scor cu 1`. La răspuns greșit, scorul **nu** se schimbă
 4. La final, spui scorul cu <span style="color:#59C059;font-weight:700">alătură</span>: `alătură (Ai curățat ) (alătură (scor) ( din 6 sateliți!))`
 
 **Încearcă tu — scorul (3–4 min)**  
@@ -99,7 +99,7 @@ Un quiz e ca un joc cu nivele: treci de Runda 1, apoi vine Runda 2, mai grea. Ai
 ---
 
 ## Greșeli frecvente
-1. **Scorul crește și la greșit** — `schimbă scor cu 1` trebuie să fie doar în `atunci`, nu după `dacă … altfel`.  
+1. **Scorul crește și la greșit** — `modifică scor cu 1` trebuie să fie doar în `atunci`, nu după `dacă … altfel`.  
 2. **Un răspuns corect e socotit greșit** — în `verifică` compari cu `corect` (parametrul), nu cu un număr fix. Verifică și că ai scris numai cifra, fără spațiu.  
 3. **Blocul `verifică` nu se vede în listă** — l-ai făcut în alt personaj. Fiecare personaj are blocurile lui.  
 4. **Runda 2 pare ușoară** — întrebările trebuie să fie mai grele decât în Runda 1.  
@@ -151,7 +151,7 @@ Cei rapizi: Complet, apoi Bonus.
 
 <span style="color:#FF6680;font-weight:700">definește verifică (corect)</span>  
 <span style="color:#FFAB19;font-weight:700">dacă</span> <span style="color:#59C059;font-weight:700">&lt;</span><span style="color:#5CB1D1;font-weight:700">(răspuns)</span> <span style="color:#59C059;font-weight:700">=</span> <span style="color:#FF6680;font-weight:700">(corect)</span> <span style="color:#59C059;font-weight:700">&gt;</span> <span style="color:#FFAB19;font-weight:700">atunci</span>  
-&nbsp;&nbsp;&nbsp;&nbsp;→ <span style="color:#FF8C1A;font-weight:700">schimbă scor cu</span> `1`  
+&nbsp;&nbsp;&nbsp;&nbsp;→ <span style="color:#FF8C1A;font-weight:700">modifică scor cu</span> `1`  
 &nbsp;&nbsp;&nbsp;&nbsp;→ <span style="color:#CF63CF;font-weight:700">pornește sunetul</span>  
 &nbsp;&nbsp;&nbsp;&nbsp;→ <span style="color:#E6A800;font-weight:700">difuzează</span> `prins`  
 &nbsp;&nbsp;&nbsp;&nbsp;→ <span style="color:#9966FF;font-weight:700">spune</span> `Corect! Satelit prins!` <span style="color:#9966FF;font-weight:700">pentru</span> `1` secundă  
@@ -277,7 +277,7 @@ la steag → `schimbă decorul la Cabina` → `anulează efectele` → `oprește
 când primesc runda_2 → `schimbă decorul la Orbită`
 
 **Robot** *(2 scripturi: blocul și quiz-ul)*  
-definește verifică (corect) → `dacă răspuns = corect` `atunci` `schimbă scor` + `pornește sunetul` + `difuzează prins` + `spune` `altfel` `difuzează scăpat` + `spune`  
+definește verifică (corect) → `dacă răspuns = corect` `atunci` `modifică scor` + `pornește sunetul` + `difuzează prins` + `spune` `altfel` `difuzează scăpat` + `spune`  
 la steag → `setează scor` → `mărimea` → `mergi la x: y:` → `arată` → `spune` → (`întreabă` → `verifică`) × 3 → `difuzează runda_2` → `spune` → (`întreabă` → `verifică`) × 3 → `spune alătură … (scor) …`
 
 **Satelit** *(3 scripturi)*  

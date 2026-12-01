@@ -53,20 +53,20 @@
 
 ## Modul 4 — Proiecte · badge: Scratch Creator
 
-Lecții full: `lectii/scratch/modul4/` · proiectul tău: L1 start → L6 final → L7 polish
+Lecții full: `lectii/scratch/modul4/` · 9 jocuri independente (L1–L9), fiecare cu start, final și restart · L10 galerie și insignă
 
 | # | Titlu | Focus (~2h) |
 |---|--------|-------------|
-| 1 | Start: motorul proiectului tău | Fir greu L1→L6→L7 |
-| 2 | Proiect greu: Poveste cu alegeri | 3 scene, 2 alegeri, 2 finaluri |
-| 3 | Proiect greu: Quiz pe runde | 5+ întrebări, 2 runde |
-| 4 | Proiect greu: Clip pe acte | 2 acte + input |
-| 5 | Proiect greu: Labirint 2 nivele | L1+L2, vieți sau timer |
-| 6 | Proiect liber — final greu | Nivele (≥2) sau multiplayer local |
-| 7 | Bug hunt greu + polish + publicare | ≥3 bug-uri + polish Creator |
-| 8 | Proiect greu: Felicitare pe scene | 2+ scene, 2 interacțiuni |
-| 9 | Challenge greu + prezentare | Upgrade feature + showcase |
-| 10 | Portofoliu Creator | Harta M4 + copie favorit + feedback (+ poartă M5) |
+| 1 | Cavalerul și Cheia | Vieți, 2 nivele, bloc propriu cu 2 intrări |
+| 2 | Comoara Piratului | Poveste cu alegeri, listă `rucsac` |
+| 3 | Curățenie pe orbită | Quiz pe runde, bloc cu intrare, asteroizi |
+| 4 | Zidarul și furtuna | Tetris: listă-grilă, Stilou, rând plin |
+| 5 | Ferma de legume | Clone cu variabilă privată, corb |
+| 6 | Cafeneaua pisicilor | Liste, clone cu 3 variabile private, stoc |
+| 7 | Duelul tancurilor | 2 jucători, clone cu proprietar |
+| 8 | Fabrica de monștri | Memorie: compari două liste |
+| 9 | Jocul meu: de la idee la publicare | Joc propriu, schelet, test coleg |
+| 10 | Completare + prezentare: Galeria Scratch Creator | Recap Modul 4, insigna Scratch Creator |
 
 ## Modul 5 — Mecanici de joc · badge: Maestru de jocuri
 
