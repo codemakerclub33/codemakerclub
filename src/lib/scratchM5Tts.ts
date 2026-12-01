@@ -10,15 +10,15 @@ import { speechJsonResponse, type ScratchM1SpeechResult } from '@/lib/scratchM1T
 
 const NARATIE_FILES: Record<number, string> = {
   1: 'L1-Gravitatie-saritura.naratie.txt',
-  2: 'L2-Scrolling-harti.naratie.txt',
-  3: 'L3-Inamici-AI.naratie.txt',
-  4: 'L4-Liste-inventar.naratie.txt',
-  5: 'L5-Blocuri-proprii.naratie.txt',
-  6: 'L6-Magazin.naratie.txt',
-  7: 'L7-Platformer-arhitectura.naratie.txt',
-  8: 'L8-Inamici-clone.naratie.txt',
-  9: 'L9-Joc-complet.naratie.txt',
-  10: 'L10-Polish-prezentare.naratie.txt',
+  2: 'L2-Lumea-mai-mare-decat-ecranul.naratie.txt',
+  3: 'L3-Gardienii-castelului.naratie.txt',
+  4: 'L4-Nivele-checkpoint.naratie.txt',
+  5: 'L5-Dragonul-de-la-capat.naratie.txt',
+  6: 'L6-Magazin-upgrade-uri.naratie.txt',
+  7: 'L7-Proiect-schita-schelet.naratie.txt',
+  8: 'L8-Proiect-inamici-nivele.naratie.txt',
+  9: 'L9-Proiect-joc-complet.naratie.txt',
+  10: 'L10-Proiect-finisari-prezentare.naratie.txt',
 }
 
 const PROFILE = 'scratch-m5-naratie-v1'

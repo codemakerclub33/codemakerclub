@@ -7,16 +7,16 @@
 
 | # | Fișier | Titlu / proiect |
 |---|--------|-----------------|
-| 1 | [L1-Gravitatie-saritura.md](./L1-Gravitatie-saritura.md) | Gravitație și săritură |
-| 2 | [L2-Scrolling-harti.md](./L2-Scrolling-harti.md) | Derulare / hărți extinse |
-| 3 | [L3-Inamici-AI.md](./L3-Inamici-AI.md) | Inamici: patrulare și detecție |
-| 4 | [L4-Liste-inventar.md](./L4-Liste-inventar.md) | Liste și inventar |
-| 5 | [L5-Blocuri-proprii.md](./L5-Blocuri-proprii.md) | Blocuri proprii (My Blocks) |
-| 6 | [L6-Magazin.md](./L6-Magazin.md) | Magazin cu monede |
-| 7 | [L7-Platformer-arhitectura.md](./L7-Platformer-arhitectura.md) | Proiect mare — organizare |
-| 8 | [L8-Inamici-clone.md](./L8-Inamici-clone.md) | Proiect mare — inamici & clone |
-| 9 | [L9-Joc-complet.md](./L9-Joc-complet.md) | Proiect mare — joc complet |
-| 10 | [L10-Polish-prezentare.md](./L10-Polish-prezentare.md) | Finisări + prezentare + insignă |
+| 1 | [L1-Gravitatie-saritura.md](./L1-Gravitatie-saritura.md) | Gravitație și săritură („Sărituri pe platforme”) |
+| 2 | [L2-Lumea-mai-mare-decat-ecranul.md](./L2-Lumea-mai-mare-decat-ecranul.md) | Lumea mai mare decât ecranul („Expediția”) |
+| 3 | [L3-Gardienii-castelului.md](./L3-Gardienii-castelului.md) | Gardienii castelului |
+| 4 | [L4-Nivele-checkpoint.md](./L4-Nivele-checkpoint.md) | Nivele și checkpoint („Drumul prin lavă”) |
+| 5 | [L5-Dragonul-de-la-capat.md](./L5-Dragonul-de-la-capat.md) | Dragonul de la capăt |
+| 6 | [L6-Magazin-upgrade-uri.md](./L6-Magazin-upgrade-uri.md) | Magazin și upgrade-uri („Colectorul de monede”) |
+| 7 | [L7-Proiect-schita-schelet.md](./L7-Proiect-schita-schelet.md) | Proiectul mare: schița și scheletul |
+| 8 | [L8-Proiect-inamici-nivele.md](./L8-Proiect-inamici-nivele.md) | Proiectul mare: inamici și nivele |
+| 9 | [L9-Proiect-joc-complet.md](./L9-Proiect-joc-complet.md) | Proiectul mare: joc complet |
+| 10 | [L10-Proiect-finisari-prezentare.md](./L10-Proiect-finisari-prezentare.md) | Finisări + prezentare: Maestru de jocuri |
 
 **Flux**  
 - **Block 1 (L1–L3):** fizică & lume — fișiere `Prenume_Nume_M5_L1` … `L3`  
@@ -32,25 +32,25 @@
 
 | Idee | Unde |
 |------|------|
-| `viteza_y`, gravitație, sol / platformă | L1 |
-| `camera_x` / derulare — lumea opus eroului | L2 |
-| Patrulare între limite / pe margine | L3 |
-| Listă: adaugă · șterge · `conține?` | L4 |
-| Blocuri proprii + (Complet) fără reîmprospătare | L5 |
-| Magazin: `monede ≥ preț` → cumpără | L6 |
-| Design + schelet Minim (regula min 50) | L7 |
-| Clone / inamici pe proiectul mare | L8 |
-| Meniu, Win / Sfârșitul jocului, nivele | L9 |
-| Finisări A–F + prezentare + **Maestru de jocuri** | L10 |
+| `viteza_y`, gravitație, platforme din liste | L1 |
+| `camera_x`, scroll, parallax | L2 |
+| Patrulare, urmărire, clone cu variabile private | L3 |
+| Nivele din liste, bloc `încarcă (n)`, checkpoint | L4 |
+| Boss cu faze, bloc cu intrare | L5 |
+| Magazin din liste, prețuri care cresc, `cumpără (nr)` | L6 |
+| Foaie de design + schelet, mesajul `start` | L7 |
+| 3 nivele din liste, inamici din clone, vieți și imunitate | L8 |
+| Cristale, meniu, `încheie (r)`, medalii | L9 |
+| Sunete, record, prezentare + **Maestru de jocuri** | L10 |
 
 ### Pod spre Modulul 6
 
 | În M5 | În M6 (Lume de cuburi) |
 |-------|-------------------------|
-| Liste / inventar (L4) | Inventar lemn / piatră (M6 L4) |
-| Blocuri proprii (L5) | Snap grilă 32 (poți în My Block) |
+| Liste / date (L4, L6) | Inventar lemn / piatră (M6 L4) |
+| Blocuri proprii (L4–L9) | Snap grilă 32 (poți în My Block) |
 | Magazin / tranzacții (L6) | Crafting 2→1 (M6 L7) |
-| Inamici & detecție (L3) | Creatură / mob peșteră (M6 L6) |
+| Inamici & clone (L3, L8) | Creatură / mob peșteră (M6 L6) |
 
 **Nu facem:** multiplayer online, fizică complicată, AI complicat, 3D.
 

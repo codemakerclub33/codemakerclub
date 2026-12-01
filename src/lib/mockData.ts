@@ -616,15 +616,15 @@ export const lectii = [
   // Scratch Modul 5 — Mecanici de joc
   ...genLectii('m28', [
     'Gravitație și săritură',
-    'Scroll / hărți extinse',
-    'Inamici: patrulare și detecție',
-    'Liste și inventar',
-    'Blocuri proprii (My Blocks)',
-    'Magazin cu monede',
-    'Proiect mare — arhitectură și design',
-    'Proiect mare — inamici, clone, coliziuni',
-    'Proiect mare — joc complet',
-    'Polish + prezentare + insignă Maestru de jocuri',
+    'Lumea mai mare decât ecranul',
+    'Gardienii castelului',
+    'Nivele și checkpoint',
+    'Dragonul de la capăt',
+    'Magazin și upgrade-uri',
+    'Proiectul mare: schița și scheletul',
+    'Proiectul mare: inamici și nivele',
+    'Proiectul mare: joc complet',
+    'Finisări + prezentare: Maestru de jocuri',
   ]),
   // Scratch Modul 6 — Lume de cuburi (începe cu punte de recap)
   ...genLectii('m20', [

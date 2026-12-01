@@ -74,16 +74,16 @@ Lecții: `lectii/scratch/modul5/` · L1–L6 antrenamente · L7–L10 **același
 
 | # | Titlu | Focus (~2h) |
 |---|--------|-------------|
-| 1 | Gravitație și săritură | `viteza_y`, sol, platforme |
-| 2 | Scroll / hărți | Lume > ecran |
-| 3 | Inamici AI simplu | Patrulare + detecție |
-| 4 | Liste și inventar | adaugă / conține? / șterge |
-| 5 | Blocuri proprii | My Blocks + parametri |
-| 6 | Magazin | Monede + upgrade-uri |
-| 7 | Proiect mare — arhitectură | Design + bază platformer/RPG |
-| 8 | Proiect mare — inamici/clone | Dificultate + colectabile |
-| 9 | Proiect mare — joc complet | Meniu, final, restart |
-| 10 | Polish + prezentare | Insignă Maestru de jocuri |
+| 1 | Gravitație și săritură | `viteza_y`, sol, platforme din liste |
+| 2 | Lumea mai mare decât ecranul | `camera_x`, scroll, parallax |
+| 3 | Gardienii castelului | Patrulare, urmărire, clone cu variabile private |
+| 4 | Nivele și checkpoint | Nivele din liste, bloc `încarcă (n)` |
+| 5 | Dragonul de la capăt | Fazele unui boss, bloc cu intrare |
+| 6 | Magazin și upgrade-uri | Magazin din liste, prețuri care cresc |
+| 7 | Proiectul mare: schița și scheletul | Foaie de design, schelet platformer |
+| 8 | Proiectul mare: inamici și nivele | 3 nivele din liste, inamici din clone, vieți |
+| 9 | Proiectul mare: joc complet | Cristale, meniu, final, medalii |
+| 10 | Finisări + prezentare: Maestru de jocuri | Sunete, record, prezentare, insignă |
 
 ## Modul 6 — Lume de cuburi (stil Minecraft) · badge: Cube Crafter
 
