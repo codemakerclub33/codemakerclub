@@ -9,16 +9,16 @@ import { SCRATCH_M6_LESSON_COUNT } from '@/lib/scratchM6'
 import { speechJsonResponse, type ScratchM1SpeechResult } from '@/lib/scratchM1Tts'
 
 const NARATIE_FILES: Record<number, string> = {
-  1: 'L1-Grila-erou.naratie.txt',
-  2: 'L2-Sparge-blocuri.naratie.txt',
-  3: 'L3-Pune-blocuri.naratie.txt',
-  4: 'L4-Inventar.naratie.txt',
-  5: 'L5-Doua-zone.naratie.txt',
-  6: 'L6-Creatura-pericol.naratie.txt',
-  7: 'L7-Crafting.naratie.txt',
-  8: 'L8-Misiune.naratie.txt',
-  9: 'L9-Meniu-instructiuni.naratie.txt',
-  10: 'L10-Showcase-badge.naratie.txt',
+  1: 'L1-Pamant-sub-picioare.naratie.txt',
+  2: 'L2-Spargem-piatra.naratie.txt',
+  3: 'L3-Construim-adapost.naratie.txt',
+  4: 'L4-Rucsacul-exploratorului.naratie.txt',
+  5: 'L5-Doua-lumi.naratie.txt',
+  6: 'L6-Noaptea-vin-creaturile.naratie.txt',
+  7: 'L7-Masa-de-lucru.naratie.txt',
+  8: 'L8-Misiunea-exploratorului.naratie.txt',
+  9: 'L9-Meniu-ajutor-restart.naratie.txt',
+  10: 'L10-Finisari-prezentare-Cube-Crafter.naratie.txt',
 }
 
 const PROFILE = 'scratch-m6-naratie-v1'

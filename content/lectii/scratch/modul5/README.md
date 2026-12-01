@@ -47,10 +47,10 @@
 
 | În M5 | În M6 (Lume de cuburi) |
 |-------|-------------------------|
-| Liste / date (L4, L6) | Inventar lemn / piatră (M6 L4) |
+| Liste / date (L4, L6) | Rucsac în listă (M6 L4) |
 | Blocuri proprii (L4–L9) | Snap grilă 32 (poți în My Block) |
-| Magazin / tranzacții (L6) | Crafting 2→1 (M6 L7) |
-| Inamici & clone (L3, L8) | Creatură / mob peșteră (M6 L6) |
+| Magazin / tranzacții (L6) | Rețete din liste, crafting (M6 L7) |
+| Inamici & clone (L3, L8) | Creaturi din clone, noaptea (M6 L6) |
 
 **Nu facem:** multiplayer online, fizică complicată, AI complicat, 3D.
 

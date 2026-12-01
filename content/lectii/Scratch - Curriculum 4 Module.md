@@ -92,16 +92,16 @@ Inspirat din Minecraft — nume/mecanici **CKP**, fără 3D / online / lume infi
 
 | # | Titlu | Focus (~2h) |
 |---|--------|-------------|
-| 1 | Punte M5 + grilă | Pași 32, recap M5 |
-| 2 | Sparge blocuri | Rază + resurse |
-| 3 | Pune blocuri | Snap 32 + tasta E |
-| 4 | Inventar | UI resurse pe scenă |
-| 5 | Două zone | Biomi / adâncime |
-| 6 | Creatură / pericol | HP + mob/lavă |
-| 7 | Crafting | Rețetă 2→1 |
-| 8 | Misiune | Condiție de victorie |
-| 9 | Meniu + instrucțiuni | Start, controale, reset |
-| 10 | Showcase + badge | Cube Crafter |
+| 1 | Pământ sub picioare | Hartă din listă + erou pe grilă |
+| 2 | Spargem piatra | Rază, lovituri, resurse |
+| 3 | Construim un adăpost | Snap la grilă + tasta E |
+| 4 | Rucsacul exploratorului | Inventar în listă, capacitate |
+| 5 | Două lumi | Pădure + peșteră, portal |
+| 6 | Noaptea vin creaturile | Clone, urmărire, viață |
+| 7 | Masa de lucru | Rețete din liste |
+| 8 | Misiunea exploratorului | Misiuni din date, victorie, timp |
+| 9 | Meniu, ajutor și restart | Stare, Start, ghid |
+| 10 | Finisări + prezentare: Cube Crafter | Sunete, record, insignă |
 
 ---
 

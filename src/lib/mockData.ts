@@ -628,16 +628,16 @@ export const lectii = [
   ]),
   // Scratch Modul 6 — Lume de cuburi (începe cu punte de recap)
   ...genLectii('m20', [
-    'Punte M5 + mișcare pe grilă',
-    'Sparge blocuri (minat)',
-    'Pune blocuri (construcție)',
-    'Inventar (resurse pe scenă)',
-    'Două zone / biomi',
-    'Creatură / pericol + HP',
-    'Crafting simplu (2→1)',
-    'Misiune / obiectiv de victorie',
-    'Meniu Start + instrucțiuni',
-    'Polish + prezentare + insignă Cube Crafter',
+    'Pământ sub picioare',
+    'Spargem piatra',
+    'Construim un adăpost',
+    'Rucsacul exploratorului',
+    'Două lumi',
+    'Noaptea vin creaturile',
+    'Masa de lucru',
+    'Misiunea exploratorului',
+    'Meniu, ajutor și restart',
+    'Finisări + prezentare: Cube Crafter',
   ]),
   // micro:bit Modul 1 — blocuri
   ...genLectii('m21', [
