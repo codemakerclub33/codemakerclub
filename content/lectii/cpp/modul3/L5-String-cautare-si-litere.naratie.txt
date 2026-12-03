@@ -1,23 +1,29 @@
-Lecția cinci din Modulul trei. String: căutare și litere.
+Lecția cinci din Modulul trei. Oglinda cuvintelor. Același text, citit din două părți.
 
-Astăzi deschizi un text și te uiți în el literă cu literă: numeri vocale, transformi literele mici în mari, cauți un cuvânt, înlocuiești caractere și afli ce literă apare cel mai des. Așa lucrează un editor de text când apeși Control F. Fișierul tău este Prenume, linie jos, Nume, linie jos, M trei, L cinci.
+Astăzi compari un cuvânt cu el însuși, de la capete spre mijloc. Dacă toate perechile se potrivesc, cuvântul se citește la fel și invers. Se numește oglindă. Capac este o oglindă. Masa nu este. Fișierul tău este Prenume, linie jos, Nume, linie jos, M trei, L cinci. Este un fișier nou. Numărătorul din lecția patru rămâne salvat.
 
-Obiectivul. Minim: un program care numără vocalele dintr-un text. Complet: minim, plus transformarea în litere mari, căutarea unui cuvânt cu find și un raport de statistici.
+Ce facem azi. La final iei două poziții din același string: una de la început, una de la sfârșit. Le apropii până la mijloc. Funcția returnează da sau nu. O literă și textul gol sunt oglinzi. Literele mari și mici nu se confundă. Nu sărim peste spații și nu transformăm literele. Ce este în text, aia comparăm.
 
-Primul pas. Caracterele sunt numere. Fiecare caracter are un cod. A mare are șaizeci și cinci, a mic are nouăzeci și șapte, iar cifra zero are patruzeci și opt. Din biblioteca cctype ai funcții care te ajută: is alpha spune dacă e literă, is digit dacă e cifră, is space dacă e spațiu, is upper și is lower pentru litere mari și mici. To upper și to lower schimbă o literă în mare sau în mică.
+Instrucțiuni noi azi. Litera de pe poziția i și litera de pe poziția lungime minus unu minus i formează o pereche. La poziția zero, perechea este prima cu ultima. Bucla merge cât i este mai mic decât jumătate din lungime. La numere întregi, cinci împărțit la doi dă doi. Litera din mijloc nu se verifică. Return fals iese la prima pereche diferită. Return adevărat vine după buclă, dacă toate s-au potrivit.
 
-Al doilea pas. Transformarea textului. Ca să faci tot textul cu litere mari, parcurgi literele și pui înapoi în text rezultatul lui to upper. Atenție: dacă doar apelezi funcția, fără să salvezi rezultatul, nu se schimbă nimic. Poți pune cu majusculă și prima literă a fiecărui cuvânt.
+Exemplul unu. Prima pereche. Capac are cinci litere. Prima și ultima sunt ambele c. O singură pereche nu ajunge. Încearcă tu: prima și ultima din cojoc, din masa și din ana.
 
-Al treilea pas. Numărări. Pentru vocale ai nevoie de un contor și de o funcție mică, este vocală. Înainte să compari, transformi litera în literă mică, ca să prinzi și vocalele mari. Numeri la fel consoane, cifre și spații, sau de câte ori apare o anumită literă.
+Exemplul doi. Toate perechile. Pentru capac, bucla arată poziția zero, c și c, apoi poziția unu, a și a. Mijlocul, p, nu intră. Perechea lui zero este patru. Perechea lui unu este trei. Formula este lungime minus unu minus i. Încearcă tu: cojoc, masa și abba. Spune câte perechi apar la abba.
 
-Al patrulea pas. Find și înlocuire. Cu find cauți o bucată de text și primești poziția sau valoarea npos, dacă nu o găsești. Compari cu string două puncte npos, nu cu minus unu. Poți găsi toate aparițiile, dacă reiei căutarea de la poziția următoare. Poți înlocui caractere. Dacă find nu găsește deși textul există, transformă ambele texte în litere mici.
+Exemplul trei. Funcția răspunde da sau nu. Este oglindă se oprește la prima pereche diferită și returnează fals. Dacă bucla se termină, returnează adevărat. Capac dă unu. Masa dă zero. La masa, m și a nu se potrivesc, deci restul literelor nu se mai uită. Încearcă tu: cojoc, ana și abc. Pune rezultatul într-un dacă și afișează da sau nu. La abca spune la ce pereche se oprește.
 
-Al cincilea pas. Frecvența literelor. Folosești un vector cu douăzeci și șase de contoare, câte unul pentru fiecare literă. Scazi a mic din literă și obții poziția în vector. Cu aceeași idee afli litera cea mai frecventă și verifici anagramele, adică două cuvinte cu aceleași litere. Mai ai palindromul serios, care ignoră spațiile și literele mari. Acestea sunt provocări opționale.
+Exemplul patru. O literă și textul gol. La o literă, jumătatea din lungime este zero. Bucla nu pornește. Nu există pereche de comparat, deci este oglindă. La textul gol se întâmplă la fel. Funcția nu citește prima literă înainte să știe că există litere. Încearcă tu: z, două b-uri și un text din două spații. Spune de ce aa intră o dată în buclă, iar a niciodată.
 
-Al șaselea pas. Proiectul Statistica textului.
+Exemplul cinci. Literele mari contează. Ana mic este oglindă. Ana cu A mare nu este, pentru că A și a nu sunt același caracter. Spațiul contează. a, spațiu, a are perechea a cu a, iar spațiul din mijloc rămâne necomparat. a, b, spațiu, a nu este oglindă, pentru că b și spațiul nu se potrivesc. Încearcă tu: Ana, anA, a spațiu a și ab spațiu a.
 
-Greșeli frecvente. După to upper apare un număr în loc de literă, pentru că funcția întoarce un cod. Vocalele mari nu sunt numărate. Frecvența dă rezultate ciudate, pentru că litera nu e literă mică. Ai apelat to upper fără să salvezi rezultatul. Se citește doar primul cuvânt, pentru că ai folosit c-in.
+Exemplul șase. Oglinda cuvintelor. Getline citește cuvântul. Dacă funcția returnează adevărat, main scrie este oglindă. Altfel scrie nu este oglindă. Capac trece. Masa nu trece. Dacă tastezi mai multe cuvinte, și spațiile trebuie să se oglindească. Pentru proiect, un singur cuvânt este de ajuns. Încearcă tu: capac, cojoc, masa și a, apoi Ana și Enter fără text.
 
-Tema. Scrii funcții pentru numărarea vocalelor și a consoanelor. Afișezi un cuvânt cu litere despărțite prin liniuțe. Scrii o funcție care păstrează doar literele și cifrele. Salvezi ca Tema, linie jos, M trei, L cinci.
+De făcut azi. Oglinda cuvintelor. Minim: funcția este oglindă compară perechile și returnează da sau nu. Main citește un cuvânt și afișează mesajul. Complet: se oprește la prima pereche diferită. O literă și textul gol sunt oglinzi. Ana nu este oglindă.
 
-Recapitulare. Caracterele au coduri. Find întoarce poziția sau npos. Succes!
+Bonus, trei stele. Cuvântul scris invers. Doar dacă ai terminat varianta completă. Lucrezi în același fișier. Adaugi funcția invers, care construiește un text nou, de la ultima literă spre prima, și îl returnează. Lipecști fiecare literă la sfârșitul textului nou. Nu afișa din interior. Inversul lui masa este asam. Inversul lui capac este tot capac. Pentru textul gol, inversul este tot gol. Funcția este oglindă rămâne neschimbată.
+
+Greșeli frecvente. Compari litera cu ea însăși, nu cu perechea. Bucla trece de mijloc. Ceri prima literă dintr-un text gol. Crezi că A și a sunt la fel. Ultima poziție o iei drept lungime, nu lungime minus unu. Return fals stă după buclă și strică și cuvintele bune. Inversul pornește de la lungime, nu de la ultima poziție. Ai afișare în buclă și mesajul apare de mai multe ori.
+
+Tema. Refaci exemplele din lecție. Găsești încă două cuvinte oglindă, de cel puțin patru litere. Afișezi perechile dintr-un cuvânt care nu este oglindă și marchezi prima pereche diferită. Salvezi ca Tema, linie jos, M trei, L cinci. Găsești în lecție și exemple pentru acasă.
+
+Recapitulare. O oglindă se citește la fel din ambele capete. Perechea poziției i este lungime minus unu minus i. Verifici doar până la jumătate. La prima pereche diferită returnezi fals. Dacă bucla se termină, returnezi adevărat. O literă și textul gol sunt oglinzi. A și a nu se potrivesc. Succes!

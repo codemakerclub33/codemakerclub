@@ -1,21 +1,29 @@
-Lecția trei din Modulul patru. Structuri: date grupate.
+Lecția trei din Modulul patru. Agenda de contacte. Struct: mai multe date cu un singur nume.
 
-Un elev nu are doar un nume, ci și o clasă, o notă și o vârstă. Astăzi înveți să ții toate aceste date împreună, într-o singură cutie cu mai multe sertare, numită structură. Fișierul tău este Prenume, linie jos, Nume, linie jos, M patru, L trei.
+O sarcină era un singur text. Un contact are două lucruri care stau împreună: numele și telefonul. Azi le pui într-un struct și completezi o fișă. Fișierul programului este Prenume, linie jos, Nume, linie jos, M patru, L trei. Este un fișier nou. Lista de făcut din lecția doi rămâne salvată.
 
-Obiectivul. Minim: o structură cu trei câmpuri, citită de la tastatură și afișată cu o funcție. Complet: minim, plus funcții care modifică structura, un tablou de structuri și proiectul Fișa elevului.
+Ce facem azi. La final întrebi numele și telefonul unui prieten, le păstrezi într-un Contact și le afișezi. Numele poate avea spații. Telefonul este tot un text, ca să rămână cum l-ai scris. Nu facem încă o listă de contacte. Azi există una sau două variabile de tip Contact.
 
-Primul pas. Prima structură. Scrii cuvântul struct, apoi numele, de exemplu Elev, și între acolade câmpurile, fiecare cu tipul ei. După acoladă pui punct și virgulă, iar fără el apar erori ciudate. Apoi creezi variabile de acest tip, ca la int, și accesezi câmpurile cu punct: numele variabilei, punct, numele câmpului. Poți da valori cu acolade, de exemplu nume, vârstă și notă, și poți copia o structură în alta. Câmpurile pot avea și valori implicite.
+Instrucțiuni noi azi. Struct Contact are două câmpuri, nume și telefon. După acoladă stă punct și virgulă. Contact c este o variabilă de tipul acesta. Punctul alege câmpul: c, punct, nume primește textul. Telefonul este string, nu int. Funcția arata primește o copie a fișei. Nu poți afișa toată fișa dintr-o dată. Afișezi numele și telefonul, fiecare pe rândul lui.
 
-Al doilea pas. Citire, afișare și funcții. Citești o structură câmp cu câmp. Scrii o funcție care afișează un elev. Dacă funcția doar citește structura, o primești cu const și ampersand. Dacă o modifici, o primești cu ampersand, altfel lucrezi pe o copie și în main nu se schimbă nimic. O funcție poate și să întoarcă o structură.
+Exemplul unu. O fișă. Contact este tipul. C este fișa. Numele și telefonul stau împreună. Fără punct și virgulă după struct, programul nu compilează. Încearcă tu: schimbă numele, schimbă telefonul, șterge punctul și virgula și pune-o la loc.
 
-Al treilea pas. Structuri în structuri și tablouri. O structură poate conține altă structură, de exemplu o dată calendaristică în fișa elevului. Poți face un tablou de structuri, un fel de catalog. Atenție: două structuri nu se compară cu egal egal. Compari câmp cu câmp.
+Exemplul doi. Schimbăm un câmp. Numele rămâne. Telefonul este înlocuit. Câmpurile sunt legate de aceeași fișă, dar se schimbă separat. Încearcă tu: schimbă doar numele, afișează telefonul înainte și după, și pune în nume un text cu trei cuvinte.
 
-Al patrulea pas. Alte structuri. Un produs de magazin, o dată calendaristică, funcții în interiorul structurii. Scrii o structură într-un fișier și o citești înapoi, pe un format stabilit.
+Exemplul trei. Funcția care arată fișa. Arata primește o copie. După apel, numele din main este tot acolo. Tipul Contact este scris înaintea funcției. Încearcă tu: încă un apel, un rând în plus în funcție și o schimbare de telefon după apel.
 
-Al cincilea pas. Proiectul. Fișa elevului, cu citire, afișare și salvare.
+Exemplul patru. Doi prieteni, două variabile. Același tip, două fișe. Telefonul primei nu este telefonul celei de-a doua. Încă nu avem o listă. Fiecare prieten are variabila lui. Încearcă tu: a treia variabilă, schimbă telefonul unuia și arată fișele în altă ordine.
 
-Greșeli frecvente. Ai uitat punct și virgulă după acolada structurii. Ai scris numele structurii în loc de numele variabilei, de exemplu Elev punct nume, în loc de ana punct nume. Funcția nu schimbă elevul din main, pentru că lipsește ampersandul. Ai încercat să modifici o structură primită cu const. Ai comparat două structuri cu egal egal.
+Exemplul cinci. Numele cu spații. Getline ia numele întreg și telefonul. Citirea care se oprește la spațiu ar lăsa al doilea cuvânt pentru telefon. Telefonul este text, deci zero din față rămâne. Încearcă tu: un nume cu trei cuvinte, un telefon și un enter gol la nume.
 
-Tema. Faci o structură Telefon cu marcă, preț și memorie, citești trei telefoane și afișezi cel mai ieftin și pe cel cu memoria cea mai mare. Faci o structură pentru numere complexe, cu funcții de adunare și înmulțire. Salvezi ca Tema, linie jos, M patru, L trei.
+Exemplul șase. Agenda de contacte. Citești un contact și îl arăți prin arata. Întrebările stau în main. Funcția nu întreabă nimic. Fișa afișată este chiar contactul citit. Încearcă tu: nume cu spațiu, cuvântul de deasupra fișei și încă o dată doar telefonul.
 
-Recapitulare. Struct grupează date. Câmpurile se accesează cu punct. Pentru modificare folosești ampersand. Succes!
+De făcut azi. Agenda de contacte. Minim: struct Contact cu nume și telefon, o variabilă completată în cod și ambele câmpuri afișate. Complet: numele și telefonul citite cu getline, afișate de funcția arata.
+
+Bonus, trei stele. Încă un prieten. Doar dacă ai terminat varianta completă. Lucrezi în același fișier, cu același struct. După primul contact, citești al doilea într-o altă variabilă și chemi arata pentru amândoi. Nu folosești vector. Cele două fișe au nume și telefoane diferite. Schimbarea telefonului din a doua nu îl schimbă pe cel din prima.
+
+Greșeli frecvente. Eroare la struct, pentru că lipsește punctul și virgula. Eroare când afișezi toată fișa dintr-o dată. În nume a rămas un singur cuvânt. Zero din telefon a dispărut, pentru că telefonul a fost int. Funcția nu știe Contact, pentru că tipul este scris prea jos. Al doilea prieten a primit telefonul primului. Te aștepți ca arata să golească fișa din main, dar funcția primește o copie.
+
+Tema. Refaci exemplele. Faci trei contacte, fiecare cu variabila lui, și le arăți. Schimbi telefonul celui de-al doilea și arăți din nou doar fișa lui. Salvezi ca Tema, linie jos, M patru, L trei. Găsești în lecție și exemple pentru acasă.
+
+Recapitulare. Struct Contact grupează numele și telefonul. După tip stă punct și virgulă. Câmpurile se aleg cu punctul. Telefonul este text. Getline citește numele întreg. Arata primește o copie și o afișează. Doi prieteni înseamnă două variabile de același tip. Succes!

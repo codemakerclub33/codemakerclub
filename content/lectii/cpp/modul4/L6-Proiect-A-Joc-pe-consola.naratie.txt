@@ -1,19 +1,29 @@
-Lecția șase din Modulul patru. Proiect A: joc pe consolă.
+Lecția șase din Modulul patru. Animalul virtual. Foame, joacă și somn.
 
-Astăzi construiești un joc adevărat, în consolă, din funcții mici, pe care le poți testa pe rând. Ai două jocuri de ales: Ghici numărul și X și zero. Fișierul tău este Prenume, linie jos, Nume, linie jos, M patru, L șase.
+Animalul are un nume, o foame și o energie. Meniul rămâne deschis, ca la bibliotecă. Fiecare alegere îi schimbă starea și îți dă fișa înapoi. Fișierul programului este Prenume, linie jos, Nume, linie jos, M patru, L șase. Este un fișier nou. Meniul bibliotecii din lecția cinci rămâne salvat.
 
-Obiectivul. Minim: Ghici numărul cu limită de încercări și mesajele „prea mic” și „prea mare”. Complet: ambele jocuri funcționale, cu meniu și scor, fiecare cu citire sigură a datelor.
+Ce facem azi. La final îi pui numele, apoi alegi: îl hrănești, te joci cu el, îl culci sau îi vezi starea. Foamea scade când mănâncă și crește când se joacă. Energia scade la joacă și crește la somn. Ambele rămân între zero și zece. Funcția primește o copie, o modifică și o dă înapoi cu return. În main pui rezultatul înapoi în fișă, cu egal. Fără egal, fișa din main rămâne cea veche.
 
-Primul pas. Cum planifici un joc. Înainte de cod scrii pe foaie ce are jocul: ce date ține minte, ce reguli are și ce funcții îl alcătuiesc. Apoi construiești pe bucăți și testezi fiecare bucată.
+Instrucțiuni noi azi. Struct Animal are nume, foame și energie. După acoladă stă punct și virgulă. Hraneste primește o copie și returnează fișa. Joaca, la fel. Culca, la fel. Dacă foamea trece de zece, o oprești la zece. La fel energia. Dacă energia este zero, joaca se oprește și dă fișa înapoi neschimbată. La început foamea este patru și energia este șase. Zero înseamnă sătul sau fără energie. Zece este maximul.
 
-Al doilea pas. Ghici numărul. Pornești de la o versiune simplă, cu număr fix. Apoi numărul secret devine aleator, cu srand o singură dată și rand într-un interval. Adaugi limita de încercări, apoi scorul, care scade cu fiecare încercare. Adaugi niveluri de dificultate, cu intervale diferite. Poți salva un clasament cu cele mai bune cinci scoruri într-un fișier. La final pui totul împreună.
+Exemplul unu. Fișa. Animal este tipul. Variabila este fișa. Numele Pufi, foamea patru, energia șase. Nu poți afișa toată fișa dintr-o dată. Afișezi câmpurile. Încearcă tu: schimbă numele, pune foamea pe unu și energia pe zece, apoi pune la loc punctul și virgula.
 
-Al treilea pas. X și zero. Reprezinți tabla într-un vector, cu nouă poziții. Faci o funcție care o afișează, una care verifică cine a câștigat, una care citește o mutare validă și una care decide remiza. Jocul pentru doi jucători merge pe rând. Provocare opțională: calculatorul ca adversar, cu o strategie simplă, care întâi caută să câștige, apoi să blocheze.
+Exemplul doi. A mâncat, dacă pui rezultatul înapoi. De la patru, foamea ajunge la doi. Energia rămâne șase. Mesajul spune că a mâncat. Fără egal, foamea din main rămâne patru. Dacă pornești de la zero, mesajul spune că nu mai poate mânca. Încearcă tu: încă o masă până la zero, scoate egalul și pornește de la foamea zero.
 
-Un sfat bun: joacă jocul tău, cu atenție. Așa găsești greșelile.
+Exemplul trei. Joacă și somn. Joaca scade energia cu unu și crește foamea cu unu. Somnul crește energia cu doi și nu se atinge de foame. De la patru și șase, după joacă sunt cinci și cinci. După somn, foamea rămâne cinci și energia ajunge la șapte. Încearcă tu: două somnuri, două jocuri și ordinea inversă.
 
-Greșeli frecvente. Numărul secret este mereu același, pentru că lipsește srand sau ai pus srand în buclă. Numărul iese din interval, de exemplu zero sau o sută unu, pentru că formula e greșită. Jocul ia mutarea nouă ca poziție în vector, dar vectorul începe de la zero: ai uitat să scazi unu. Tabla arată mutări fantomă. Se declară remiză, deși cineva a câștigat, pentru că ai verificat remiza înaintea câștigătorului. Calculatorul nu blochează niciodată.
+Exemplul patru. Prea obosit. Energia este zero și foamea este trei. Joaca afișează mesajul și se oprește. Numerele rămân trei și zero. Somnul merge și când energia este zero. Mâncarea nu se uită la energie. Încearcă tu: energia unu, două jocuri, apoi somn de la zero.
 
-Tema. Termini jocul ales și, jucând jocul, găsești cel puțin o greșeală, o corectezi și notezi ce ai descoperit. Scrii și celălalt joc, dacă nu ai terminat. Alegi unul dintre exercițiile B-E. Te gândești la proiectul de la lecția următoare. Salvezi ca Tema, linie jos, M patru, L șase.
+Exemplul cinci. Nu trece de zero și de zece. Foamea unu, la masă, ajunge la zero, nu la un număr negativ. Energia nouă, la somn, rămâne zece, nu unsprezece. Încă o masă de la zero spune că nu mai poate mânca. Încă un somn de la zece rămâne zece. Joaca de la foamea zece nu trece peste zece.
 
-Recapitulare. Planifici, construiești pe bucăți, testezi. Succes!
+Exemplul șase. Animalul virtual. Citești numele. Enter fără nume îl lasă pe Pufi. Meniul are hraneste, joaca, culca, stare și ieșire. La Kiki, o masă și apoi starea: foamea doi, energia șase. Numele apare în mesaje. Literele la meniu cer un număr și bucla continuă. Încearcă tu: masă, joacă și stare, enter fără nume și litere la meniu.
+
+De făcut azi. Animalul virtual. Minim: structura cu nume, foame și energie. Hraneste returnează fișa, iar main o pune înapoi cu egal. Complet: și joaca, culca și meniul. Numele este citit. Foamea și energia rămân între zero și zece.
+
+Bonus, trei stele. Starea rămâne în fișier. Doar dacă ai terminat varianta completă. Lucrezi în același program, pe același animal. La ieșire scrii foamea și energia în fișier. La pornire, dacă fișierul există, citești cele două numere și nu mai pornești de la patru și șase. Numele se citește în continuare de la tastatură. Modelul scrie doi și șapte și le citește înapoi. Fără fișier ar fi rămas patru și șase.
+
+Greșeli frecvente. Foamea rămâne patru, pentru că ai uitat egalul. Foamea este negativă, pentru că ai scăzut sub zero. Energia trece de zece. Se joacă și fără energie. Meniul se blochează pe litere. A doua pornire uită starea, pentru că nu ai scris fișierul. Fișierul există, dar tot pornești de la patru și șase, pentru că nu l-ai citit înainte de meniu.
+
+Tema. Refaci exemplele. Îl hrănești de trei ori și te uiți la foame. Salvezi starea, închizi programul și îl pornești din nou. Salvezi ca Tema, linie jos, M patru, L șase. Găsești în lecție și exemple pentru acasă.
+
+Recapitulare. Animal ține numele, foamea și energia. Funcția returnează fișa nouă, iar main o primește cu egal. Hrana scade foamea cu doi. Joaca mută energia în jos și foamea în sus. Somnul urcă energia cu doi. Numerele stau între zero și zece. La energia zero nu se mai joacă. La foamea zero nu mai mănâncă. Bonusul scrie cele două numere în fișier și le citește la pornire. Succes!

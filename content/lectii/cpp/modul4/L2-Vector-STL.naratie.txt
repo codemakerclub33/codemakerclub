@@ -1,23 +1,29 @@
-Lecția doi din Modulul patru. Vector din S-T-L: lista care crește singură.
+Lecția doi din Modulul patru. Lista de făcut. Vector, lista care crește singură.
 
-În Modulul doi ai lucrat cu vectori la care alegeai dimensiunea dinainte. Dacă primeai mai multe date, nu mai aveai loc. Astăzi cunoști varianta modernă, din biblioteca standard: vector. Este o listă care crește singură când adaugi elemente, își cunoaște lungimea și se dă ușor funcțiilor. Fișierul tău este Prenume, linie jos, Nume, linie jos, M patru, L doi.
+În Modulul doi, o listă avea lungimea aleasă de la început. Azi lista de sarcini crește când adaugi una și știe singură câte are. Fișierul programului este Prenume, linie jos, Nume, linie jos, M patru, L doi. Este un fișier nou. Jurnalul din lecția unu rămâne salvat.
 
-Obiectivul. Minim: push back, size și parcurgerea unui vector cu for. Complet: minim, plus funcții care primesc vectorul prin referință și proiectul Lista de note, cu meniu și salvare în fișier.
+Ce facem azi. La final citești sarcini până scrii cuvântul gata, le ții într-un vector de string și le afișezi numerotate. Push back adaugă la sfârșit. Size spune câte sunt. Prima sarcină stă pe poziția zero. Nu sortăm și nu salvăm încă în fișier. Azi lista trăiește cât rulează programul.
 
-Primul pas. Primul vector. Scrii include vector, apoi vector, între semnele mai mic și mai mare tipul, apoi numele. Fără tip primești o eroare. Cu push back adaugi la sfârșit, iar cu size afli câte elemente are. Poți da valori de la început și poți parcurge vectorul cu un for obișnuit sau cu for pe elemente.
+Instrucțiuni noi azi. Include vector aduce vector. Vector de string, cu numele sarcini, este o listă goală de texte. Lungimea ei este zero. Push back pune un text la sfârșit și lista crește cu unu. Size spune câte elemente sunt. Îl transformi în int când îl compari la buclă. Paranteza dreaptă zero este primul element. Ultimul este size minus unu. Pop back șterge ultimul element, doar dacă lista nu este goală. Vector de string înseamnă listă de texte. Pentru numere ai scrie vector de int.
 
-Al doilea pas. Un număr necunoscut de valori. Citești note până la zero și le pui în vector, fără să știi dinainte câte sunt. Citești la fel un fișier întreg într-un vector. Atenție: pozițiile valide sunt de la zero până la size minus unu. În afara lor, programul dă valori ciudate.
+Exemplul unu. Trei sarcini. Lista pornește goală. Trei push back adaugă fa tema, citește și adună jucăriile. Bucla merge de la zero până la size minus unu și le afișează. Nu ai scris dinainte că vor fi trei. Încearcă tu: mai adaugă ieși afară, afișează lungimea și schimbă a doua sarcină.
 
-Al treilea pas. Ștergere și inserare. Pop back șterge ultimul element. Front și back dau primul și ultimul. Clear golește vectorul. Erase șterge un element de pe o poziție, iar insert inserează. Dacă ștergi într-o buclă, atenție să nu sari peste elemente.
+Exemplul doi. Prima și ultima. Size este trei. Pozițiile sunt zero, unu și doi. Prima este fa tema. Ultima este adună jucăriile. Poziția trei nu există. Pe o listă goală nu citești poziția zero. Încearcă tu: sarcina din mijloc, scoate al treilea push back și fă o listă cu o singură sarcină.
 
-Al patrulea pas. Alte tipuri. Poți avea vector de string sau de double. Cu biblioteca algorithm sortezi, inversezi și găsești minimul și maximul.
+Exemplul trei. Funcția care arată lista. Pe ecran numerotarea începe de la unu. În listă, prima sarcină rămâne pe poziția zero. Funcția primește o copie. Lista din main rămâne cu lungimea doi. Încearcă tu: două apeluri, a treia sarcină după primul apel și o listă goală.
 
-Al cincilea pas. Vectorul în funcții. Dacă funcția doar citește vectorul, îl primești cu const și ampersand, ca să nu faci o copie. Dacă îl modifici, folosești ampersand fără const. O funcție poate și să întoarcă un vector, de exemplu cu numerele filtrate.
+Exemplul patru. Până scrii gata. Bucla citește cu getline. Gata oprește și nu intră în listă. Un enter gol este sărit. Getline ia toată propoziția. Citirea care se oprește la spațiu ar păstra doar primul cuvânt. La fa tema, citește și gata, lungimea este doi. Încearcă tu: trei sarcini, un enter gol și gata din prima.
 
-Al șaselea pas. Salvarea. Salvezi vectorul într-un fișier și îl încarci înapoi. Tiparul este: încarci la pornire, salvezi la ieșire. Așa programul își amintește datele. Proiectul este Lista de note.
+Exemplul cinci. Scoatem ultima sarcină. Două push back, apoi pop back. Rămâne fa tema și lungimea unu. Dacă lista este goală, pop back nu are ce șterge. Încearcă tu: încă un pop back până la lungimea zero, un if în jurul lui și trei sarcini din care scoți doar ultima.
 
-Greșeli frecvente. Lipsește biblioteca vector. Ai scris vector fără tip. Ai ieșit din vector. Ai folosit primul element pe un vector gol: verifică cu empty. Funcția modifică vectorul, dar în main nu se vede, pentru că lipsește ampersandul.
+Exemplul șase. Lista de făcut. Citești până la gata, sari peste rândurile goale și arăți lista numerotată prin funcția arata. Citește o pagină rămâne o singură sarcină, cu spațiul din mijloc. Încearcă tu: trei sarcini, una cu două cuvinte și oprirea din prima, când sub cuvântul listă nu apare niciun rând.
 
-Tema. Citești n numere și afișezi suma, media, minimul, maximul și câte numere sunt peste medie. Citești numere până la zero și le afișezi invers și sortate. Salvezi ca Tema, linie jos, M patru, L doi.
+De făcut azi. Lista de făcut. Minim: un vector de string, trei push back și afișarea fiecărei sarcini. Complet: citire cu getline până la gata, rândurile goale sărite, lista numerotată de la unu.
 
-Recapitulare. Vectorul crește singur. Pozițiile merg de la zero la size minus unu. Succes!
+Bonus, trei stele. Șterge ultima. Doar dacă ai terminat varianta completă. Lucrezi în același fișier, pe aceeași listă. După afișare, dacă există cel puțin o sarcină, pop back scoate ultima și arăți lista încă o dată. Celelalte rămân, numerotate din nou de la unu. Dacă ai oprit din prima cu gata, pop back nu este chemat.
+
+Greșeli frecvente. Programul nu știe vector, pentru că lipsește biblioteca. În listă a rămas un singur cuvânt, pentru că citirea s-a oprit la spațiu. Gata apare ca sarcină, pentru că ai adăugat-o înainte de verificare. Poziția trei la o listă de trei, pentru că pozițiile sunt zero, unu și doi. Eroare la poziția zero, pentru că lista este goală. Pop back pe lista goală. Numerotarea de la zero pe ecran, pentru că ai afișat chiar poziția, nu poziția plus unu.
+
+Tema. Refaci exemplele. Faci o listă cu patru sarcini, scoți ultima și arăți ce a rămas. Numeri câte sarcini au mai mult de cinci litere. Salvezi ca Tema, linie jos, M patru, L doi. Găsești în lecție și exemple pentru acasă.
+
+Recapitulare. Vector de string este o listă de texte care pornește goală. Push back adaugă la sfârșit. Size spune câte sunt. Prima poziție este zero. Ultima este size minus unu. Getline citește toată sarcina. Gata oprește. Rândul gol se sare. Pe ecran numeri de la unu. Pop back șterge ultima sarcină, doar dacă lista nu este goală. Succes!

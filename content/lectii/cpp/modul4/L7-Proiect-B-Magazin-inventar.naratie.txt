@@ -1,21 +1,31 @@
-Lecția șapte din Modulul patru. Proiect B: magazin și inventar.
+Lecția șapte din Modulul patru. X și zero. Doi jucători, o tablă de nouă căsuțe.
 
-Astăzi construiești aplicația unui mic magazin: ții evidența produselor, le cauți, le vinzi și afli rapoarte. Este genul de program pe care îl folosesc magazinele adevărate. Fișierul tău este Prenume, linie jos, Nume, linie jos, M patru, L șapte.
+Tabla are nouă locuri, numerotate de la unu la nouă. Un jucător pune X, celălalt pune cifra zero. Câștigă cine face trei semne la rând. Fișierul programului este Prenume, linie jos, Nume, linie jos, M patru, L șapte. Este un fișier nou. Animalul din lecția șase rămâne salvat.
 
-Obiectivul. Minim: adaugi, afișezi și cauți produse și salvezi inventarul în fișier. Complet: minim, plus vânzare cu bon, ștergere, rapoarte, sortare și proiectul Magazinul meu.
+Ce facem azi. La final jucați pe rând, pe aceeași tablă, până câștigă cineva sau nu mai este loc. Tabla este un string de nouă caractere. La început sunt cifrele de la unu la nouă. Când pui un semn, cifra dispare și apare X sau zero. Zero din joc este cifra zero, nu litera o.
 
-Primul pas. Produsul și fișierul. Un produs este o structură, cu id, nume, preț și stoc. Afișezi produsele ca un tabel, cu coloane aliniate. Numele cu spații se citesc cu getline, pe un format ales de tine, de exemplu câte o valoare pe linie. Fiecare produs are un id unic, ales automat, ca să nu existe două produse la fel.
+Instrucțiuni noi azi. Stringul pornește cu cifrele de la unu la nouă. Poziția unu este indicele zero. Ca să pui X, scrii în poz minus unu. Căsuța este ocupată dacă acolo stă X sau cifra zero. Funcția trei este adevărată când trei poziții au același semn. După o mutare bună, jucătorul se schimbă: de la X la zero, sau de la zero la X.
 
-Al doilea pas. Căutare, validare, modificare. Cauți după id sau după o parte din nume, fără să conteze literele mari și mici. Validezi un produs: numele nu e gol, prețul e pozitiv, stocul nu e negativ. Modifici prețul și stocul unui produs.
+Căsuțele, de la stânga la dreapta și de sus în jos, sunt unu, doi, trei, apoi patru, cinci, șase, apoi șapte, opt, nouă. În string stau pe indicii zero până la opt.
 
-Al treilea pas. Vânzare, alerte, rapoarte. La vânzare scazi stocul, dar doar dacă ai destule bucăți. Poți vinde mai multe produse pe un bon și afișa totalul. Faci o alertă când stocul e mic și rapoarte: valoarea totală a stocului, cel mai scump produs, produsele epuizate.
+Exemplul unu. Tabla cu cifre. Arata primește o copie și afișează trei rânduri. Tabla din main rămâne neschimbată. Încearcă tu: încă un apel, o liniuță între căsuțe și spune ce stă pe indicele zero.
 
-Al patrulea pas. Sortare, ștergere, istoric și copie. Sortezi produsele în trei feluri, de exemplu după nume, după preț și după stoc. Ștergi un produs după ce ai cerut confirmare. Provocări opționale: istoricul vânzărilor și o copie de siguranță a inventarului.
+Exemplul doi. X în mijloc. Căsuța cinci este pe indicele patru. Cifra cinci dispare. În locul ei este X. Încearcă tu: X în căsuța unu, X în căsuța nouă și zero lângă un X.
 
-Al cincilea pas. Proiectul Magazinul meu, cu meniu și salvare în fișier. Ții un steag, care îți spune dacă ai modificări nesalvate.
+Exemplul trei. Locul nu este bun. Căsuța cinci are deja X. Al doilea semn este refuzat: loc ocupat. Un număr mai mic decât unu sau mai mare decât nouă nu este pe tablă. Încearcă tu: poziția zero, poziția zece și poziția trei, unde mesajul spune că ai pus.
 
-Greșeli frecvente. Numele cu spații se citesc doar până la primul spațiu. Produsele se încarcă deplasate, cu numele în locul prețului, pentru că ai amestecat formatul de citire. Două produse au același id. Căutarea nu găsește pix când numele este Pix albastru. Stocul devine negativ. Bonul arată alt preț decât cel din inventar.
+Exemplul patru. Rândul trece la celălalt. Prima mutare este X în căsuța unu. Apoi jucătorul devine zero și intră în mijloc. Schimbi jucătorul doar după o mutare reușită, nu și după un loc ocupat. Încearcă tu: al treilea semn în căsuța nouă, ordinea inversă și spune de ce locul ocupat nu schimbă jucătorul.
 
-Tema. Termini exercițiile A, B și unul dintre C, D sau E. Testezi aplicația cu date greșite: litere în loc de numere, nume gol, prețuri negative, id inexistent, ștergere cu „nu”. Notezi într-un comentariu ce ai verificat. Adaugi un câmp nou la produs. Salvezi ca Tema, linie jos, M patru, L șapte.
+Exemplul cinci. Trei la rând. Funcția trei compară trei indici. Castig verifică trei rânduri, trei coloane și două diagonale. Primul șir are X pe rândul de sus și iese adevărat. Al doilea are zero pe rândul din mijloc și iese adevărat. Al treilea are X, zero, X și iese fals. Încearcă tu: o coloană, o diagonală și trei X care nu sunt în linie.
 
-Recapitulare. Un program bun se testează cu date greșite, nu doar cu date bune. Succes!
+Exemplul șase. X și zero, proiectul orei. Jucătorii aleg o căsuță pe rând. După fiecare mutare bună, tabla se arată din nou. Dacă X ia căsuțele unu, doi și trei, jocul se oprește și spune că X a câștigat. O căsuță ocupată sau un număr în afara tablei nu crește numărul de mutări și nu schimbă jucătorul. La nouă mutări bune, fără câștig, tabla este plină. Literele în loc de număr cer din nou un număr. Încearcă tu: câștigă zero pe rândul din mijloc, alege de două ori aceeași căsuță și scrie litere.
+
+De făcut azi. X și zero. Minim: tabla cu cifre, funcția arata și o mutare care înlocuiește o cifră cu X. Complet: doi jucători pe rând, locurile ocupate refuzate și oprire când castig este adevărat.
+
+Bonus, trei stele. Remiza. Doar dacă ai terminat varianta completă. Lucrezi în același fișier, pe aceeași tablă. Când mutările bune sunt nouă și nimeni nu a câștigat, scrii Remiza. Dacă ultima mutare face trei în linie, mesajul de câștig rămâne. El este verificat înainte de remiză. Castig nu se schimbă. Mutările respinse nu cresc numărul de mutări. Modelul are o tablă plină, fără trei la rând, și scrie Remiza.
+
+Greșeli frecvente. Căsuța cinci schimbă alt loc, pentru că ai uitat minus unu. Al doilea semn acoperă primul. Același jucător mută de două ori. Trei X pe coloană nu câștigă, pentru că verifici doar un rând. Ai scris litera o în loc de cifra zero. Jocul nu se oprește când tabla este plină. Literele blochează citirea.
+
+Tema. Refaci exemplele. Câștigi pe diagonală, cu X. Umpli tabla fără trei la rând și faci să apară Remiza. Salvezi ca Tema, linie jos, M patru, L șapte. Găsești în lecție și exemple pentru acasă.
+
+Recapitulare. Tabla pornește cu cifrele de la unu la nouă. Căsuța aleasă stă la poz minus unu. X și zero se pun pe rând. Locul ocupat și numărul din afara tablei nu schimbă jucătorul. Trei verifică trei poziții. Castig verifică opt linii. La câștig, jocul se oprește. Bonusul scrie Remiza când tabla este plină și nimeni nu are trei în linie. Succes!

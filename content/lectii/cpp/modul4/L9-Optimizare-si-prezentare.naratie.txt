@@ -1,23 +1,29 @@
-Lecția nouă din Modulul patru. Optimizare, cod curat și pregătirea prezentării.
+Lecția nouă din Modulul patru. Biblioteca salvată. Raftul rămâne într-un fișier.
 
-Astăzi înveți să faci un program mai clar, mai sigur și, acolo unde contează, mai rapid. Apoi îți pregătești proiectul pentru prezentarea de la final. Fișierul tău este Prenume, linie jos, Nume, linie jos, M patru, L nouă.
+Agenda ține prieteni. Biblioteca ține cărți: titlu și autor, fiecare pe rândul lui. Închizi programul, îl pornești din nou, iar cărțile sunt tot pe raft. Fișierul programului este Prenume, linie jos, Nume, linie jos, M patru, L nouă. Este un fișier nou. Agenda din lecția opt rămâne salvată.
 
-Obiectivul. Minim: un program refactorizat în funcții cu nume clare, plus un set de teste. Complet: minim, plus proiectul tău preferat curățat, cu antet și comentarii, un mod de demonstrație și un plan pentru prezentare.
+Ce facem azi. La final încarci raftul de pe disc, adaugi cărți până scrii gata și salvezi lista întreagă. Titlul poate avea mai multe cuvinte. Amintiri din copilărie rămâne o singură carte, nu trei. Dacă fișierul lipsește, pornești cu raftul gol și mesajul Raft nou. Nu punem meniul cu cifre din lecția cinci. Azi scrii un titlu, apoi un autor, iar gata închide raftul.
 
-Primul pas. Ce înseamnă cod bun. Un cod bun face ce trebuie, se citește ușor și se poate schimba fără frică.
+Instrucțiuni noi azi. Struct Carte are titlu și autor. După acoladă stă punct și virgulă. Vector de Carte pornește gol. În fișier, o carte ocupă două rânduri: titlul, apoi autorul. Dacă fișierul nu se deschide, spui Raft nou și raftul rămâne gol. La salvare rescrii tot raftul, după ce l-ai încărcat. Închizi scrierea înainte de o citire nouă. Fișierul apare în folderul din care rulezi programul.
 
-Al doilea pas. Refactorizare. Refactorizarea înseamnă că păstrezi exact aceeași funcționalitate, dar scrii codul mai clar. Pornești de la un program încâlcit. Alegi nume care spun ceva. Înlocuiești numerele scrise direct în cod cu constante. Împarți codul în funcții mici, fiecare cu un singur scop. Elimini repetițiile. Reduci nivelurile de if, ieșind mai devreme din funcție. Simplifici expresiile logice. Atenție: după curățare, programul trebuie să facă exact același lucru.
+Exemplul unu. O carte pe disc. Amintiri și Ion Creangă se scriu pe două rânduri, se închide fișierul, apoi se citesc înapoi. Pe ecran apare titlul, o liniuță și autorul. În fișier stau pe rânduri separate. Încearcă tu: deschide fișierul, schimbă autorul și mută închiderea după citire.
 
-Al treilea pas. Optimizare. Înainte să accelerezi ceva, măsori. Cu biblioteca chrono măsori cât durează o operație. Compari căutarea liniară cu cea binară și vezi diferența. Nu repeți calcule costisitoare. Provocare opțională: frecvențe cu un vector de numărare, în loc de două bucle imbricate. Regula: nu optimiza înainte să măsori.
+Exemplul doi. Două cărți, patru rânduri. Bucla citește titlul, apoi autorul, apoi trece la cartea următoare. Patru rânduri înseamnă două cărți: Amintiri de Ion Creangă și Basme de Petre Ispirescu. Dacă după un titlu nu mai este autor, te oprești. Încearcă tu: adaugă Poezii de Mihai Eminescu, șterge ultimul autor din scriere și spune câte cărți sunt în șase rânduri.
 
-Al patrulea pas. Teste automate. Scrii un mic cadru de teste: pentru fiecare funcție verifici câteva cazuri, inclusiv cazurile limită. Poți testa citirea și fără tastatură, cu istringstream. Testele nu înlocuiesc gândirea, dar te protejează când schimbi codul.
+Exemplul trei. Raftul din memorie, apoi fișierul. Push back copiază fișa înainte să schimbi variabila. Dacă schimbi titlul și abia apoi pui o singură fișă, pe raft intră doar Basme. Prima carte stă la poziția zero. Ieșirea arată doi, apoi Amintiri și Ion Creangă. A doua carte este în fișier. Încearcă tu: afișează și a doua carte, adaugă a treia și schimbă titlul după push back.
 
-Al cincilea pas. Comentarii și demo. Comentariile bune explică de ce, nu ce se vede deja. Adaugi un mod demo, cu date de exemplu, ca să prezinți fără să scrii totul de mână.
+Exemplul patru. Încă nu există raft. Dosarul lipsește, deci fișierul nu se deschide. Mesajul este Raft nou. Nu este o eroare de compilare. Încearcă tu: schimbă calea spre raft după primul exemplu, spune ce vezi când fișierul există și pune aceeași verificare și la scriere.
 
-Al șaselea pas. Prezentarea. Pregătești o demonstrație de trei minute: ce face programul, rularea, o bucată de cod și ce ai învățat.
+Exemplul cinci. Titlul cu spații rămâne o carte. Amintiri din copilărie este un singur titlu. Autorul este Ion Creangă, pe rândul următor. În fișier sunt două rânduri, nu patru. Citirea unui rând întreg ia toate cuvintele. Citirea până la spațiu ar lăsa în titlu doar Amintiri, iar din ar ajunge în autor. Încearcă tu: numără rândurile, lungește titlul și spune ce s-ar întâmpla cu autorul.
 
-Greșeli frecvente. Programul curățat se comportă altfel. Ai o funcție de optzeci de linii, imposibil de testat. Comentariile spun ce se vede deja. Optimizezi înainte să măsori. Testele trec, dar programul are un bug. Ai lăsat cod comentat peste tot.
+Exemplul șase. Biblioteca salvată. Dacă fișierul lipsește, vezi Raft nou. Apoi întreabă titlul și autorul până scrii gata. Gata nu intră pe raft. Un rând gol la titlu este sărit și nu cere autorul. La final salvează și afișează câte cărți sunt. Cu Amintiri și Basme, numărul este doi. În fișier stau patru rânduri. La a doua pornire nu mai apare Raft nou. Dacă scrii imediat gata, vezi cărțile vechi și tot doi. Scrierea se face după încărcare, altfel cărțile vechi dispar. Încearcă tu: două cărți, repornește, apoi doar gata, apoi un titlu cu mai multe cuvinte.
 
-Tema. Termini exercițiile A, B și C pentru proiectul tău preferat. Repeți demonstrația cu cronometrul. Rogi un coleg sau un părinte să îți folosească programul fără explicații și remediezi cel puțin două lucruri. Salvezi ca Tema, linie jos, M patru, L nouă.
+De făcut azi. Biblioteca salvată. Minim: structura cu titlu și autor, o carte scrisă pe două rânduri și citită înapoi. Complet: vector de cărți, încărcare la pornire, cărți noi până la gata, apoi tot raftul scris din nou. Fără fișier vezi Raft nou. A doua pornire arată cărțile vechi înainte să întrebe titlul.
 
-Recapitulare. Clar, testat, măsurat. Succes!
+Bonus, trei stele. Scoate o carte. Doar dacă ai terminat varianta completă. Lucrezi în același program, pe același raft. Întrebi ce titlu se șterge. Faci o listă nouă și copiezi doar cărțile cu alt titlu. Apoi salvezi lista nouă. Titlul trebuie să fie identic. Basme cu literă mică nu o scoate pe Basme. Modelul pornește cu Amintiri și Basme. După ce ștergi Basme, rămâne Amintiri, Ion Creangă. Celelalte cărți rămân în aceeași ordine. Un titlu care nu este pe raft lasă lista neschimbată.
+
+Greșeli frecvente. La a doua pornire Amintiri a dispărut, pentru că ai scris fișierul fără să încarci raftul vechi. Autorul a devenit din, pentru că titlul s-a oprit la spațiu. Ultimul autor nu apare, pentru că scrierea nu a fost închisă. Vezi Raft nou deși fișierul există, pentru că numele din cod nu este același. Programul nu știe vector, pentru că lipsește biblioteca. Toate cărțile au ultimul autor, pentru că ai copiat fișa prea târziu. Basme rămâne după ștergere, pentru că litera de la început era alta. Raftul gol oprește programul, pentru că ai cerut prima carte când nu există niciuna.
+
+Tema. Refaci exemplele. Salvezi trei cărți, închizi programul și îl pornești din nou. Scoți una după titlu și deschizi fișierul. Salvezi ca Tema, linie jos, M patru, L nouă. Găsești în lecție și exemple pentru acasă.
+
+Recapitulare. O carte ocupă două rânduri: titlu, apoi autor. Vector de Carte ține raftul în memorie. La pornire citești fișierul. Dacă nu se deschide, raftul este nou. Gata oprește adăugarea și nu intră pe raft. Salvezi lista întreagă după ce ai încărcat-o. Ca să scoți o carte, copiezi în altă listă doar titlurile diferite, apoi salvezi lista aceea. Succes!

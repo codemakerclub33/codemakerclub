@@ -1,21 +1,29 @@
-Lecția patru din Modulul patru. Vector de structuri: catalogul.
+Lecția patru din Modulul patru. Biblioteca. Mai multe fișe într-un vector.
 
-Astăzi combini două lucruri pe care le știi: vectorul și structura. Un vector de structuri este ca un catalog: fiecare element este un elev cu nume, vârstă și notă. Fișierul tău este Prenume, linie jos, Nume, linie jos, M patru, L patru.
+Un contact era o fișă. O carte este și ea o fișă: titlu și autor. Raftul ține mai multe cărți într-un vector. Fișierul programului este Prenume, linie jos, Nume, linie jos, M patru, L patru. Este un fișier nou. Agenda din lecția trei rămâne salvată.
 
-Obiectivul. Minim: adaugi elevi într-un vector de elevi, îi afișezi și cauți un elev după nume. Complet: minim, plus ștergere, modificare, sortare și proiectul Catalogul clasei, cu salvare în fișier.
+Ce facem azi. La final citești cărți până scrii cuvântul gata și le afișezi numerotate. Fiecare element are titlu și autor. Nu facem meniu și nu salvăm raftul pe disc. Azi lista trăiește cât rulează programul.
 
-Primul pas. Adăugare și afișare. Declari un vector, între semnele mai mic și mai mare punând numele structurii. Cu push back adaugi elevi. Parcurgi catalogul cu un for obișnuit sau cu for pe elemente. Poți citi elevii de la tastatură, într-o buclă.
+Instrucțiuni noi azi. Struct Carte are titlu și autor. După acoladă stă punct și virgulă. Vector de Carte, cu numele carti, este raftul gol. Push back copiază o fișă la sfârșit. Poziția alege cartea. Punctul alege câmpul: titlul sau autorul. Întâi cartea, apoi câmpul.
 
-Al doilea pas. Citire din fișier și căutare. Încarci catalogul dintr-un fișier, citind elev după elev. Cauți un elev după nume și afișezi nota lui. Dacă nu ai găsit elevul, nu folosești poziția, pentru că ar fi o poziție în afara vectorului. Afli și cel mai bun elev sau toți elevii care îndeplinesc o condiție.
+Exemplul unu. O singură carte. Carte este tipul. Variabila este fișa. Titlul Amintiri și autorul Ion Creangă stau împreună. Încă nu există raft. Încearcă tu: schimbă titlul, schimbă autorul și pune-le pe același rând.
 
-Al treilea pas. Modificare, ștergere și filtrare. Modifici nota unui elev găsit. Ștergi un elev cu erase. Adaugi un elev doar dacă nu există deja. Filtrezi într-un vector nou elevii care respectă o regulă. Dacă vrei ca o funcție să schimbe catalogul, trebuie să primești catalogul cu ampersand.
+Exemplul doi. Trei cărți pe raft. Aceeași variabilă este refolosită. Push back copiază fișa înainte să o schimbi. Trei adăugări dau lungimea trei. Pe ecran vezi Amintiri, Basme și Poezii, fiecare cu autorul ei. Încearcă tu: lungimea, încă o carte și autorul primei.
 
-Al patrulea pas. Sortare. Sortezi cu sort din biblioteca algorithm, dar pentru structuri îi dai o funcție de comparare, care spune după ce câmp se ordonează. Poți sorta descrescător după notă, alfabetic după nume sau după vârstă. Pentru Top trei iei primele trei elemente după sortare.
+Exemplul trei. Raftul numerotat. Pe ecran prima carte are numărul unu. În vector stă pe poziția zero. Funcția arata primește o copie. După apel, raftul din main are tot două cărți. Încearcă tu: două apeluri, a treia carte între ele și un raft gol.
 
-Al cincilea pas. Salvare și proiect. Salvezi lista într-un fișier, faci statistici pe catalog și construiești mini-proiectul Catalogul clasei, cu meniu.
+Exemplul patru. Citim o carte. Getline ia titlul întreg și autorul întreg. Citirea care se oprește la spațiu ar rupe titlul. Încearcă tu: un titlu cu trei cuvinte, un autor cu două nume și un enter gol la titlu.
 
-Greșeli frecvente. Ai scris numele vectorului cu punct nume. Ai folosit poziția după o căutare eșuată. Catalogul nu se modifică dintr-o funcție, pentru că ai uitat ampersandul. Sort dă erori lungi, pentru că funcția de comparare e greșită. Sortarea nu respectă ordinea dorită, pentru că ai întors semnul comparației.
+Exemplul cinci. Până scrii gata. Gata oprește bucla și nu devine titlu. Un enter gol sare peste carte și nu întreabă autorul. Cartea intră în raft abia după ce are și autor. La două cărți, lungimea este doi. Încearcă tu: trei cărți, un enter gol și gata din prima.
 
-Tema. Termini exercițiile A, B și C. Faci o structură Produs cu nume, preț și stoc, citești produse dintr-un fișier, le afișezi sortate după preț și afișezi pe cele cu stocul zero. Salvezi ca Tema, linie jos, M patru, L patru.
+Exemplul șase. Biblioteca. Citești cărțile și le arăți numerotate. Titlul cu spații rămâne un singur titlu. Autorul stă lângă cartea lui. Încearcă tu: trei cărți, un titlu cu două cuvinte și oprirea din prima, când sub cuvântul raft nu apare nicio carte.
 
-Recapitulare. Vectorul de structuri este un catalog. Pentru sortare dai o funcție de comparare. Succes!
+De făcut azi. Biblioteca. Minim: struct Carte cu titlu și autor, un vector, trei cărți puse cu push back și afișate. Complet: citire cu getline până la gata, titlul gol sărit, raftul numerotat de la unu.
+
+Bonus, trei stele. Cartea împrumutată. Doar dacă ai terminat varianta completă. Lucrezi în același fișier, pe același raft. În struct mai adaugi un câmp bool, imprumutata. La fiecare carte nouă îl pui pe fals. Dacă raftul nu este gol, prima carte devine adevărată. La afișare, ea scrie imprumutata, iar celelalte scriu pe raft. Titlul și autorul rămân neschimbate.
+
+Greșeli frecvente. Eroare la struct, pentru că lipsește punctul și virgula. Autorul sare la cartea următoare, pentru că citirea s-a oprit la spațiu. Gata apare ca titlu. Poziția trei la trei cărți. Eroare la prima poziție, pentru că raftul este gol. Toate cărțile au ultimul autor, pentru că ai uitat push back înainte să schimbi fișa. Câmpul imprumutata nu compilează, pentru că nu este în struct.
+
+Tema. Refaci exemplele. Pui patru cărți pe raft și afișezi doar autorii. Marchezi ultima carte ca împrumutată, nu prima. Salvezi ca Tema, linie jos, M patru, L patru. Găsești în lecție și exemple pentru acasă.
+
+Recapitulare. Carte are titlu și autor. Vector de Carte este raftul. Push back copiază o fișă în el. Poziția alege cartea, punctul alege câmpul. Getline citește titlul întreg. Gata oprește. Titlul gol se sare. Pe ecran numeri de la unu. În vector, prima carte este pe zero. Bonusul adaugă imprumutata și o pune pe prima carte. Succes!

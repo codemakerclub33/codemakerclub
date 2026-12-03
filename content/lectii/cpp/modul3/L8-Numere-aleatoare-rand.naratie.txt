@@ -1,23 +1,29 @@
-Lecția opt din Modulul trei. Numere aleatoare cu rand.
+Lecția opt din Modulul trei. Zaruri virtuale. Numere la întâmplare, de la unu la șase.
 
-Astăzi faci programele imprevizibile: un zar virtual, o monedă care se învârte, un număr secret de ghicit, o parolă generată la întâmplare. Fără numere aleatoare nu există jocuri interesante. Fișierul tău este Prenume, linie jos, Nume, linie jos, M trei, L opt.
+Astăzi calculatorul alege un număr pe care nu îl scrii tu. Rand dă un număr mare, la întâmplare. Cu restul împărțirii îl aduci pe un zar, de la unu la șase. La final arunci două zaruri și afli suma. Fișierul tău este Prenume, linie jos, Nume, linie jos, M trei, L opt. Este un fișier nou. Verificatorul din lecția șapte rămâne salvat.
 
-Obiectivul. Minim: un zar virtual care dă numere între unu și șase, diferite la fiecare rulare. Complet: minim, plus jocul de ghicit numărul secret și duelul de zaruri.
+Ce facem azi. La final pornești generatorul o singură dată, cu srand și time, și scrii o funcție zar care returnează un număr de la unu la șase. Arunci două zaruri, afișezi fețele și suma. Fiecare rulare poate da alte numere. Asta este corect. Nu ghicim un număr secret și nu amestecăm liste. Azi zarul trebuie doar să stea între unu și șase, iar pornirea să nu se repete în buclă.
 
-Primul pas. Rand și srand. Funcția rand, din biblioteca cstdlib, dă un număr întreg mare, ales la întâmplare. Dar fără altceva, dă aceleași numere la fiecare rulare. Ca să difere, scrii la începutul lui main, o singură dată, srand de time de zero, cu biblioteca ctime. Atenție: srand se apelează o singură dată, nu în buclă și nu în funcție.
+Instrucțiuni noi azi. Include cstdlib aduce rand și srand. Include ctime aduce time, ca să pornești generatorul din ora curentă. Srand cu time se cheamă o singură dată, la începutul lui main, înainte de orice rand. Restul împărțirii la șase dă de la zero la cinci. Plus unu îl aduce de la unu la șase. Rand nu este cu adevărat la întâmplare. Este un șir calculat. Fără srand, șirul pornește din același loc la fiecare rulare. Cu srand, pornește din secunda curentă.
 
-Al doilea pas. Numere într-un interval. Zarul este rand procent șase, plus unu. Moneda este rand procent doi. Formula generală pentru un interval de la a la b este a plus rand procent, între paranteze, b minus a plus unu. Poți pune formula într-o funcție, numită de exemplu între, și o folosești oricând.
+Exemplul unu. Același șir, de fiecare dată. Trei chemări rand, fără srand. Rulează de două ori. Numerele sunt mari și la fel. Nu ai un zar. Ai începutul unui șir fix. Încearcă tu: compară cele două rulări, mai adaugă un rand și spune de ce numerele nu sunt între unu și șase.
 
-Al treilea pas. Statistici și alegeri. Arunci zarul de multe ori și numeri câte ori iese fiecare față, ca să vezi dacă e corect. Poți genera numere zecimale între zero și unu, litere și cuvinte la întâmplare, sau alegi un element dintr-un vector cu v de rand procent n.
+Exemplul doi. O pornire, la început. Srand stă o singură dată, înainte de afișări. Prima rulare dă trei numere. După o secundă, a doua rulare dă altele. Dacă pui srand în buclă, în aceeași secundă time nu se schimbă și poți primi același număr de mai multe ori. Încearcă tu: două rulări cu pauză, mută srand în buclă și apoi pune-l la loc.
 
-Al patrulea pas. Ghicește numărul. Calculatorul alege un număr secret, iar tu ghicești, primind indicii „mai mare” sau „mai mic”. Mai înveți să amesteci un vector, cu algoritmul Fisher și Yates, și să generezi un PIN de patru cifre.
+Exemplul trei. Un zar. Funcția zar returnează restul la șase, plus unu. Main pornește generatorul și aruncă de opt ori. La tine lista poate fi alta. Toate numerele sunt între unu și șase. Niciun zero și niciun șapte. Srand este în main, nu în zar. Încearcă tu: trei rulări, schimbă opt în douăzeci și șterge plus unu ca să vezi ce număr nou poate apărea.
 
-Al cincilea pas. Proiecte. Piatră, foarfecă, hârtie, estimarea lui pi cu numere aleatoare și mini-proiectul Duelul de zaruri.
+Exemplul patru. De la a la b. Funcția intre adună pe a cu restul împărțirii la câte valori sunt în interval. De la a la b sunt b minus a plus unu valori. Intre unu și șase este un zar. Intre zece și doisprezece dă zece, unsprezece sau doisprezece. A trebuie să fie mai mic sau egal cu b. Încearcă tu: cinci zaruri, un număr între unu și doi, ca o monedă, și spune de ce intre de la șase la unu nu are sens.
 
-Un sfat bun: rezultatele diferă la fiecare rulare, așa că verifici regulile, adică intervalele, nu valorile exacte.
+Exemplul cinci. Două zaruri și suma. Două apeluri pot da fețe diferite. Suma cea mai mică este doi. Cea mai mare este doisprezece. Dacă arunci o dată și copiezi variabila, ai un singur zar afișat de două ori. Încearcă tu: cinci rulări, diferența dintre cel mai mare și cel mai mic, apoi trei zaruri adunate.
 
-Greșeli frecvente. Aceleași numere la fiecare rulare, pentru că lipsește srand. Același număr de mai multe ori la rând, pentru că ai pus srand în buclă. Lipsește una dintre biblioteci, cstdlib sau ctime. Zarul dă zero sau șapte, pentru că intervalul e greșit. Rand procent zero oprește programul, pentru că împarți la zero.
+Exemplul șase. Zaruri virtuale. Utilizatorul spune de câte ori se aruncă perechea. La fiecare aruncare vezi cele două fețe și suma. Fețele de la tine vor fi altele. Verifici regula, nu lista: fiecare față este între unu și șase, iar suma este chiar adunarea lor. Încearcă tu: zece aruncări, caută o dublă și rulează din nou după o secundă.
 
-Tema. Faci un zar de joc de rol, pe care îl alege utilizatorul, de exemplu cu patru, șase sau douăzeci de fețe. Generezi zece note aleatoare între unu și zece și afli media, minimul, maximul și câte note sunt de zece. Salvezi ca Tema, linie jos, M trei, L opt.
+De făcut azi. Zaruri virtuale. Minim: srand o singură dată, în main. Funcția zar returnează un număr de la unu la șase. Programul aruncă două zaruri și le afișează. Complet: și suma, și un for care aruncă de n ori, cu n citit de la tastatură.
 
-Recapitulare. Srand o singură dată, la început. Zarul este rand procent șase plus unu. Succes!
+Bonus, trei stele. Până la dublă. Doar dacă ai terminat varianta completă. Lucrezi în același fișier. După cele n aruncări, zarurile continuă până când cele două fețe sunt egale. Numără câte aruncări i-au trebuit. Folosești do while: arunci o dată, apoi repeți cât timp fețele diferă. Afișezi fiecare pereche, inclusiv dubla. Srand nu se mută în buclă și nu se cheamă din zar.
+
+Greșeli frecvente. Aceeași listă la fiecare rulare, pentru că lipsește srand. Aceeași față de mai multe ori, pentru că srand este în buclă sau în zar. Apare zero sau șapte, pentru că ai uitat plus unu sau ai împărțit la șapte. Ambele zaruri sunt mereu egale, pentru că ai aruncat o singură dată. Primul capăt al intervalului este mai mare decât al doilea. Lipsește ctime sau cstdlib. Suma nu folosește fețele afișate.
+
+Tema. Refaci exemplele din lecție. Arunci un zar de treizeci de ori și numeri câți de șase au ieșit. Arunci două zaruri până suma este șapte și numeri încercările. Salvezi ca Tema, linie jos, M trei, L opt. Găsești în lecție și exemple pentru acasă.
+
+Recapitulare. Rand dă un număr mare dintr-un șir. Fără srand, șirul reîncepe la fel. Srand se cheamă o singură dată, în main. Un zar este restul la șase, plus unu. Două zaruri înseamnă două apeluri. Suma lor este între doi și doisprezece. La numerele astea verifici regula, nu o listă fixă. Succes!

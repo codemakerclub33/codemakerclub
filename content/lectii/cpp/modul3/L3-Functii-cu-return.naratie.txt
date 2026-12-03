@@ -1,23 +1,29 @@
-Lecția trei din Modulul trei. Funcții care returnează valori.
+Lecția trei din Modulul trei. Factorialul. Funcții cu return.
 
-Până acum funcțiile tale afișau ceva. Astăzi înveți funcții care calculează un răspuns și îl trimit înapoi, cu return, ca să folosești răspunsul mai departe: într-o variabilă, într-o condiție sau în alt calcul. Fișierul tău este Prenume, linie jos, Nume, linie jos, M trei, L trei.
+Până acum funcțiile afișau un mesaj. Astăzi calculează un răspuns și îl trimit înapoi, cu return. Poți pune răspunsul într-o variabilă, îl poți compara sau îl poți folosi într-un alt calcul. La final afli factorialul unui număr. Fișierul tău este Prenume, linie jos, Nume, linie jos, M trei, L trei. Este un fișier nou. Tabla din lecția doi rămâne salvată.
 
-Obiectivul. Minim: funcțiile maxim cu doi parametri și este par. Complet: minim, plus factorial, o funcție pe un vector și un calculator cu meniu, construit din funcții.
+Ce facem azi. La final scrii o funcție cu tipul int sau bool, în loc de void, trimiți rezultatul cu return, îl salvezi într-o variabilă și calculezi factorialul: produsul numerelor de la unu până la n. O funcție care doar afișează își pierde rezultatul pe ecran. Return îl aduce înapoi la locul apelului. Dublul lui cinci se comportă ca numărul zece.
 
-Primul pas. Tipul funcției. În locul lui void scrii tipul răspunsului: int pentru un număr întreg, double pentru zecimale, bool pentru da sau nu, string pentru text, long long pentru numere foarte mari. Cu return trimiți valoarea la locul apelului și, în același timp, oprești funcția. Orice drum prin funcție trebuie să se termine cu return.
+Instrucțiuni noi azi. Int înaintea funcției spune că ea dă înapoi un număr întreg. Return trimite valoarea și oprește funcția. Poți salva apelul într-o variabilă sau îl poți pune direct în afișare. Bool dă înapoi adevărat sau fals. Return din main, cu zero, închide programul. Într-o funcție void, return fără valoare doar o oprește.
 
-Al doilea pas. Folosirea valorii. Un apel de funcție se comportă ca o valoare. Îl poți pune într-o variabilă, într-un calcul, într-un if sau în c-out. Dacă îl scrii singur, fără să faci ceva cu rezultat, valoarea se pierde.
+Exemplul unu. Funcția dă un număr înapoi. Dublu primește x și returnează x înmulțit cu doi. Dublul lui cinci este zece. Dublul lui douăzeci și unu este patruzeci și doi. Dacă funcția era void și doar afișa numărul, nu o puteai pune în afișare ca pe un număr. Încearcă tu: afișează dublul lui opt și dublul lui zero, schimbă înmulțirea cu doi în înmulțirea cu trei și șterge return ca să citești eroarea.
 
-Al treilea pas. Maxim și minim. Faci maximul a două numere, apoi maximul a trei numere, folosind funcția pentru două. Funcțiile se ajută între ele, ca niște cărămizi.
+Exemplul doi. Rezultatul poate fi folosit mai departe. Pătrat returnează x înmulțit cu x. Pătratul lui patru este șaisprezece și intră într-o variabilă. Cu unu mai mult face șaptesprezece. Pătratul lui trei plus pătratul lui patru este douăzeci și cinci. Încearcă tu: salvează pătratul lui șase și afișează dublul lui, afișează pătratul lui cinci plus pătratul lui doi și apelează pătratul dublului lui trei.
 
-Al patrulea pas. Funcții da sau nu. O funcție bool, de exemplu este par, spune adevărat sau fals. Numele care încep cu este sau are fac codul să se citească ca o propoziție. Poți scrie și o funcție care spune dacă o valoare există într-un vector.
+Exemplul trei. Return oprește funcția. Maxim compară două numere. Dacă primul este mai mare, îl returnează imediat. Altfel îl returnează pe al doilea. Maxim dintre șapte și patru este șapte. Maxim dintre doi și nouă este nouă. La egalitate iese al doilea, pentru că nu intri în dacă. Orice cale trebuie să întâlnească un return. Încearcă tu: maxim dintre zece și trei, schimbă mai mare în mai mic și pune un mesaj după ultimul return. Mesajul nu apare.
 
-Al cincilea pas. Factorial și putere. Factorialul crește foarte repede, așa că folosești long long. Faci funcții pe vectori: suma, media și maximul. Poți returna și o poziție, unde minus unu înseamnă negăsit.
+Exemplul patru. O funcție care răspunde da sau nu. Este par returnează adevărat când restul împărțirii la doi este zero. În dacă, apelul ține locul condiției. Șase este par. Dacă afișezi direct rezultatul pentru șapte, pe ecran vezi zero, adică fals. Încearcă tu: testează zero, unu și paisprezece, afișează un mesaj doar când numărul este impar și schimbă restul zero în restul unu.
 
-Al șaselea pas. Proiecte. Calificativul unei note, ca text, ipotenuza unui triunghi, mini-teste pentru funcțiile tale și Calculatorul cu funcții.
+Exemplul cinci. Factorialul. Factorialul lui n este produsul numerelor de la unu la n. Factorialul lui patru este unu ori doi ori trei ori patru, adică douăzeci și patru. Produsul pornește de la unu. Pentru zero, bucla nu înmulțește nimic și rezultatul rămâne unu. Funcția nu afișează nimic. Main primește numărul. Un int ține factorialul în siguranță până la doisprezece. De la treisprezece, numărul nu încape și se strică, fără mesaj de eroare. Încearcă tu: factorialul lui cinci este o sută douăzeci. Afișează și factorialul lui șase și pe cel al lui trei. Pune o afișare în buclă ca să vezi pașii, apoi șterge-o.
 
-Greșeli frecvente. Pe unele drumuri nu ai return, iar compilatorul se plânge că ai ajuns la sfârșit fără valoare. Ai scris return cu valoare într-o funcție void. Rezultat greșit la factorial de cincisprezece, pentru că ai folosit int. Ai chemat funcția și nu ai folosit valoarea. Bool se afișează ca unu sau zero: folosește un if și afișează un text. Media apare întreagă, pentru că ai împărțit două numere întregi.
+Exemplul șase. Factorialul, proiectul orei. Citești n. Dacă este negativ, spui că factorialul nu este definit. Dacă este mai mare decât doisprezece, ceri un număr între zero și doisprezece. Altfel salvezi rezultatul. Din el afli și factorialul următor: înmulțești valoarea salvată cu n plus unu, fără a doua buclă. Pentru cinci vezi o sută douăzeci, apoi șapte sute douăzeci. Încearcă tu: rulează cu patru, cu zero și cu doisprezece, apoi cu un număr negativ și cu treisprezece. La urmă scrie calculul direct cu apelul funcției, fără variabilă.
 
-Tema. Scrii funcții pentru maximul, minimul și media unui vector și faci un raport pentru șapte temperaturi. Scrii funcția este palindrom și afișezi palindroamele între o sută și trei sute. Salvezi ca Tema, linie jos, M trei, L trei.
+De făcut azi. Factorialul. Minim: o funcție int factorial care returnează produsul de la unu la n. Main citește n și afișează rezultatul. Complet: salvezi rezultatul într-o variabilă și din el afișezi și factorialul următor, fără a doua buclă. Refuzi numărul negativ și numărul mai mare decât doisprezece.
 
-Recapitulare. Return trimite valoarea înapoi și oprește funcția. Tipul din față spune ce fel de valoare se întoarce. Succes!
+Bonus, trei stele. Suma de la unu la n. Doar dacă ai terminat varianta completă. Lucrezi în același fișier. Adaugi funcția suma, care returnează unu plus doi plus și așa mai departe până la n. Nu afișa din interior. Suma lui cinci este cincisprezece. Suma lui zero este zero, pentru că bucla nu adună nimic. Main afișează factorialul și suma pentru același număr.
+
+Greșeli frecvente. Folosești o funcție void ca pe un număr. O cale din funcție nu are return. Funcția afișează, dar nu returnează, și variabila rămâne goală. Factorialul iese zero sau ciudat, pentru că numărul este mai mare decât doisprezece. Pentru zero iese zero, fiindcă produsul a pornit de la zero. Te aștepți ca după return să mai ruleze cod. Afișezi bool și vezi zero sau unu, în loc să îl pui într-un dacă. Factorialul următor este greșit, pentru că ai înmulțit cu n, nu cu n plus unu.
+
+Tema. Refaci exemplele din lecție. Scrii triplu, care returnează numărul înmulțit cu trei, și folosești rezultatul într-o sumă. Scrii minim după modelul lui maxim. Salvezi ca Tema, linie jos, M trei, L trei. Găsești în lecție și exemple pentru acasă.
+
+Recapitulare. În loc de void scrii tipul valorii care iese. Return trimite valoarea și oprește funcția. Apelul ține locul valorii. Orice cale trebuie să ajungă la un return. Factorialul este produsul de la unu la n, iar factorialul lui zero este unu. Cu int, calculul este sigur până la doisprezece. Succes!

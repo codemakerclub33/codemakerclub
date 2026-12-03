@@ -1,19 +1,29 @@
-Lecția zece din Modulul trei. Recapitulare și proiectul Seiful secret.
+Lecția zece din Modulul trei. Generator de parole. Funcții, text și un număr la întâmplare.
 
-Astăzi încheiem Modulul trei. Recapitulăm funcțiile, textele, algoritmii pe numere și numerele aleatoare, apoi le folosim într-un proiect: un generator de parole, un verificator de parole și un cifru pentru mesaje secrete, toate într-un singur program cu meniu. Fișierul tău este Prenume, linie jos, Nume, linie jos, M trei, L zece.
+Astăzi legi ce ai învățat în modul. O funcție întoarce o literă, alta o cifră, iar a treia le adună într-un string. La final ai o parolă de lungimea aleasă de tine. Fișierul tău este Prenume, linie jos, Nume, linie jos, M trei, L zece. Este un fișier nou. Clinica din lecția nouă rămâne salvată.
 
-Obiectivul. Minim: generatorul de parole și cifrul lui Cezar, fiecare ca funcție, chemate din main. Complet: minim, plus verificatorul de parole și un meniu complet, cu teste assert pentru cifru.
+Ce facem azi. La final, programul citește o lungime între patru și doisprezece, pornește srand o singură dată și afișează o parolă din litere mici și cifre. Parola este un text, nu un număr. Rand îl știi de la zaruri. String îl știi de la vocale și de la oglindă. Azi le pui în aceleași funcții.
 
-Primul pas. Recapitulare. Funcții cu parametri, funcții care întorc un rezultat, funcția bool pentru numere prime, numărarea vocalelor într-un string, suma și oglinditul cifrelor, două zaruri aleatoare și sortarea unui vector, într-o funcție.
+Instrucțiuni noi azi. Litera mică se face din a, plus restul împărțirii la douăzeci și șase. Cifra, ca semn, se face din caracterul zero, plus restul împărțirii la zece. Textul pornește gol și crește prin lipire. Restul se calculează înainte de adunare, deci rezultatul este litera. Dacă pui litera într-un int și o afișezi, pe ecran apare codul, nu litera.
 
-Al doilea pas. Cifrul lui Cezar. E un cifru foarte vechi: muți fiecare literă cu un număr fix de poziții în alfabet, numit cheie. Pentru o literă mare scazi A mare, adaugi cheia, iei restul împărțirii la douăzeci și șase și adaugi înapoi A mare. La fel faci cu literele mici. Caracterele care nu sunt litere rămân neschimbate. Pentru decriptare folosești aceeași funcție, dar cu cheia douăzeci și șase minus cheia.
+Exemplul unu. O literă mică. Opt chemări. Toate sunt între a și z. La tine pot fi altele. Srand este în main. Încearcă tu: două rulări, apoi douăzeci de litere, apoi mută srand în funcție și spune de ce literele pot ieși la fel.
 
-Al treilea pas. Parole aleatoare. Generezi o parolă dintr-un alfabet ales, cu rand. Apoi faci o parolă cu cerințe: cel puțin o literă mare, una mică, o cifră și un simbol. Ca să te asiguri, alegi obligatoriu câte unul din fiecare categorie și completezi restul la întâmplare. La final faci o funcție care evaluează cât de puternică este o parolă.
+Exemplul doi. Un cuvânt de n litere. Funcția pornește de la un text gol și lipește câte o literă. Prima linie are patru litere. A doua are șase. Nu scrii pe o poziție într-un text gol: locul acela încă nu există. Încearcă tu: trei litere, lungimea unui cuvânt de șase, și un cuvânt de lungime zero.
 
-Al patrulea pas. Testul scurt. Zece minute, fără calculator.
+Exemplul trei. Cifra este un caracter. Semnul șapte, afișat ca literă, este șapte. Același semn, afișat ca int, este codul lui. Funcția cifra întoarce char, deci vezi cifre desenate, nu coduri. A treia linie are patru cifre și se schimbă la fiecare rulare. Încearcă tu: schimbă semnul, pune rezultatul într-un int și apoi pune-l înapoi într-un char.
 
-Al cincilea pas. Proiectul. Seiful secret este un program cu meniu în care generezi parole, verifici parole, criptezi și decriptezi mesaje. Ai nevoie de funcții bine alese, cu un main scurt. Testezi cifrul cu assert: un mesaj criptat și apoi decriptat trebuie să revină la ce era.
+Exemplul patru. Litere și cifre în același text. La fiecare pas, restul împărțirii la doi alege litera sau cifra. Opt semne. O parolă poate ieși doar din litere. Regulile cer ca fiecare semn să fie literă sau cifră. Încearcă tu: trei parole, apoi lungimea patru, apoi doar litere.
 
-Greșeli frecvente. Cifrul strică literele mari, pentru că ai folosit doar litera a mică. După Z apar caractere ciudate, pentru că ai uitat restul la douăzeci și șase. Decriptarea nu dă mesajul inițial, pentru că ai folosit aceeași cheie. Getline sare peste mesaj, pentru că ai citit înainte un număr: folosești cin punct ignore. Parolele sunt la fel la fiecare rulare, pentru că lipsește srand. Parola nu are cifră, pentru că ai ales totul la întâmplare. Main-ul are o sută de linii, pentru că ai pus toată logica în el.
+Exemplul cinci. Între patru și doisprezece. Dacă lungimea este prea mică sau prea mare, programul afișează mesajul și se oprește. La trei apare mesajul. Patru și doisprezece sunt bune. Zero și douăzeci nu. Fără test, lungimea zero dă un text gol. Încearcă tu: trei, douăzeci, patru și doisprezece.
 
-Tema. Termini și testezi Seiful secret și îl încarci. Alegi și implementezi o extindere. Scrii cele mai utile cinci funcții din acest modul, cu câte un exemplu de apel. Bravo, ai terminat Modulul trei!
+Exemplul șase. Generator de parole. Este proiectul pe care îl salvezi. La opt, textul are opt semne, litere sau cifre. La doi, programul refuză. Semnele de la tine diferă. Încearcă tu: patru, opt și doisprezece, apoi zero și cincisprezece. Srand rămâne o singură dată, în main.
+
+De făcut azi. Generator de parole. Minim: o funcție de litere și un text de lungime citită. Complet: și cifre, amestecate cu literele. Lungimea este acceptată doar între patru și doisprezece.
+
+Bonus, trei stele. Cât de tare este parola. Doar dacă ai terminat varianta completă. Lucrezi în același fișier, pe parola deja generată. Funcția putere întoarce un int și nu afișează nimic. Pornește de la zero. Un punct dacă lungimea este cel puțin opt. Un punct dacă există măcar o cifră. Un punct dacă există măcar o literă. Trei este buna. Doi este medie. Zero și unu sunt slaba. Cod are un punct. Opt cifre fără literă au două. Un text scurt cu literă și cifră are două. Codul cu cifre după el, de opt semne, are trei.
+
+Greșeli frecvente. Aceleași litere, pentru că srand este în funcție. Numere mari, pentru că rezultatul stă într-un int. Parolă goală sau uriașă, pentru că lungimea nu este verificată. Oprire ciudată, pentru că scrii într-un text gol. Doar litere, pentru că nu alegi și cifra. Scor amestecat cu textul, pentru că funcția afișează ea însăși.
+
+Tema. Refaci exemplele. Generezi cinci parole de lungime zece. Calculezi puterea pentru un cuvânt scurt, pentru cifre scurte și pentru un text de opt semne cu litere și cifre. Salvezi ca Tema, linie jos, M trei, L zece. Găsești în lecție și exemple pentru acasă.
+
+Recapitulare. Litera și cifra sunt funcții care întorc un caracter. Textul pornește gol și crește prin lipire. Srand se cheamă o dată, în main. Lungimea stă între patru și doisprezece. Puterea dă trei puncte, pentru lungime, cifră și literă. Din modul ai folosit funcții, return, string și rand. Modulul trei este gata. În modulul patru, programul scrie un text într-un fișier și îl citește data viitoare. Succes!

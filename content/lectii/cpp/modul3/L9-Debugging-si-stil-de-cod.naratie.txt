@@ -1,25 +1,29 @@
-Lecția nouă din Modulul trei. Debugging și stil de cod.
+Lecția nouă din Modulul trei. Clinica de cod. Programul pornește, dar răspunsul este greșit.
 
-Orice programator greșește, zilnic. Diferența dintre un începător și un profesionist este că profesionistul știe cum să găsească și să repare greșelile. Astăzi înveți să citești mesajele compilatorului, să urmărești un program pas cu pas și să scrii cod curat, ca să faci mai puține greșeli. Fișierul tău este Prenume, linie jos, Nume, linie jos, M trei, L nouă.
+Astăzi programele se compilează. Nu apare o eroare roșie. Răspunsul este totuși greșit: zarul poate arăta zero, iar unu este anunțat prim. Găsești locul și îl repari. Fișierul tău este Prenume, linie jos, Nume, linie jos, M trei, L nouă. Este un fișier nou. Zarurile din lecția opt rămân salvate.
 
-Obiectivul. Minim: repari trei dintre cele cinci programe din proiect. Complet: repari toate cele cinci, explici fiecare greșeală și rescrii un program urât într-unul curat.
+Ce facem azi. La final ai un singur fișier, clinica. Funcția zar dă de la unu la șase, cu srand o singură dată, în main. Funcția estePrim spune nu pentru unu și da pentru doi. Ambele stau în același program. Nu înveți o unealtă nouă. Folosești zarul din lecția opt și primii din lecția șapte. Schimbi doar liniile care mint.
 
-Primul pas. Tipuri de erori. Eroarea de sintaxă apare la compilare, de exemplu un punct și virgulă lipsă. Eroarea de logică înseamnă că programul rulează, dar dă un rezultat greșit. Eroarea de execuție înseamnă că programul se oprește sau se blochează în timp ce rulează.
+Instrucțiuni noi azi. Dacă programul compilează și rezultatul este fals, greșeala este în regulă. Fețe de la zero la cinci înseamnă că lipsește plus unu. Aceeași față, în aceeași secundă, înseamnă că srand este chemat prea des. Unu anunțat prim înseamnă că lipsește oprirea de la început. Niciun număr prim înseamnă că bucla începe la unu sau ajunge până la numărul însuși. Testezi cazuri pe care le știi: unu nu este prim, doi este prim, un zar nu arată zero.
 
-Al doilea pas. Mesajele compilatorului. Uneori apar zeci de erori deodată, dar de multe ori ele vin dintr-una singură. Repari prima eroare și recompilezi. Dacă eroarea apare pe o linie care pare corectă, te uiți la linia de dinainte.
+Exemplul unu. Zarul poate arăta zero. Funcția returnează restul împărțirii la șase, fără plus unu. Douăzeci de aruncări dau numere de la zero la cinci. Șase nu apare. Încearcă tu: adaugi plus unu, confirmi că șapte tot nu apare și spui care linie era greșită.
 
-Al treilea pas. Greșeli clasice de logică. Cu unu mai puțin sau mai mult, de exemplu mai mic în loc de mai mic sau egal. Un singur egal în loc de două. Împărțire între numere întregi. Variabilă care nu a fost pusă la zero. Punct și virgulă după for sau if. Ordinea operațiilor. Buclă care nu se termină. Și o variabilă umbrită, adică una cu același nume declarată în interior.
+Exemplul doi. Aceeași față, de opt ori. Srand stă în funcția zar. În aceeași secundă, time nu se schimbă, șirul repornește din același loc și primul rand este mereu la fel. Plus unu este corect. Locul lui srand nu este. Încearcă tu: muți srand în main, o singură dată, înainte de buclă. Cele opt fețe nu mai sunt obligate să fie egale.
 
-Al patrulea pas. Tehnici. Prima: afișări de control, adică pui c-out în program ca să vezi valorile variabilelor. A doua: tabelul de urmărire, în care notezi pe foaie valorile pas cu pas. A treia: assert, o verificare care oprește programul dacă rezultatul nu e cel așteptat. Mai testezi mereu cazurile limită, nu doar un exemplu.
+Exemplul trei. Unu este anunțat prim. Bucla pornește de la doi și se oprește la jumătate, dar lipsește testul de la început. La unu, jumătatea este zero, bucla nu pornește, iar funcția cade pe return true. Doi iese da, corect. Nouă iese nu, corect. Două teste bune nu salvează un test greșit. Încearcă tu: pui oprirea pentru numere mai mici decât doi, înainte de buclă. Unu dă nu, doi dă da, nouă dă nu. Și zero dă nu.
 
-Al cincilea pas. Stil de cod. Nume clare pentru variabile, indentare corectă, o instrucțiune pe linie, constante în loc de numere scrise direct în cod, funcții mici cu un singur scop și comentarii scurte. Un main lung se împarte în funcții.
+Exemplul patru. Niciun număr nu este prim. Bucla începe la unu și merge până la numărul însuși. Orice număr se împarte exact la unu, deci funcția se oprește imediat cu nu. Nici doi, nici șapte nu scapă. D nu are voie să înceapă la unu și nu are voie să ajungă la numărul însuși. Încearcă tu: pornești de la doi, te oprești la jumătate și pui la loc testul de la început. Doi și șapte dau da. Nouă și unu dau nu.
 
-Al șaselea pas. Proiectul. Clinica de programe: primești cinci programe cu greșeli și le repari pe rând.
+Exemplul cinci. Două zaruri dintr-o singură aruncare. Al doilea număr copiază primul. Zar a fost chemat o dată, deci fețele sunt mereu egale. Un al doilea zar este al doilea apel. Încearcă tu: chemi zar și pentru al doilea număr, rulezi de câteva ori și afișezi suma.
 
-O metodă bună: reproduci greșeala pe un exemplu mic, o izolezi, afișezi valorile și abia apoi repari.
+Exemplul șase. Clinica de cod. Zarul și primii stau în același fișier. Srand este o singură dată, în main. EstePrim este funcția reparată. Programul aruncă două zaruri, afișează suma, citește un număr și spune dacă este prim. Fețele de la tine pot fi altele. La unu, mesajul este nu. La doi, da. La nouă, nu. La șapte, da. Încearcă tu: cele patru teste, fețele între unu și șase, și srand rămas în main.
 
-Greșeli frecvente. Repari ceva și apar alte greșeli, pentru că nu ai teste. Programul nu face nimic, pentru că bucla e infinită sau ai uitat un apel. Rezultate uriașe, pentru că variabila nu are valoare de început. Pierzi timp căutând la întâmplare, fără o metodă.
+De făcut azi. Clinica de cod. Minim: zar de la unu la șase, srand o singură dată în main, două apeluri pentru două zaruri. Complet: și estePrim în același fișier. Unu și nouă dau nu. Doi și șapte dau da.
 
-Tema. Repari toate programele cu greșeli. Scrii teste cu assert pentru cinci funcții. Rescrii un program mai vechi, după regulile de stil. Salvezi ca Tema, linie jos, M trei, L nouă.
+Bonus, trei stele. Mai lipsește un număr. Doar dacă ai terminat varianta completă. Lucrezi în același fișier. După mesaj, numeri câte numere prime sunt de la unu la douăzeci. Codul din lecție se compilează și afișează șapte. La lecția șapte erau opt. Găsești numărul care lipsește și repari bucla. EstePrim rămâne neschimbat. Nouăsprezece trebuie să intre în numărătoare. Pe ecran apare opt.
 
-Recapitulare. Prima eroare, mai întâi. Afișează valorile. Scrie cod curat. Succes!
+Greșeli frecvente. Apare zero, pentru că lipsește plus unu. Opt fețe egale, pentru că srand este în zar. Unu este prim, pentru că lipsește oprirea. Doi și șapte nu sunt prime, pentru că bucla începe la unu. Zarurile sunt mereu egale, pentru că al doilea copiază primul. Numărătoarea dă șapte, pentru că bucla se oprește înainte de nouăsprezece.
+
+Tema. Refaci exemplele. Strici intenționat plus unu, rulezi, apoi îl pui la loc. Scoți oprirea de la început, testezi unu, apoi pui linia înapoi. Salvezi ca Tema, linie jos, M trei, L nouă. Găsești în lecție și exemple pentru acasă, deja reparate.
+
+Recapitulare. Un program care compilează poate da un răspuns fals. Testezi cazuri știute. Srand stă o dată, în main. Două zaruri înseamnă două apeluri. EstePrim iese imediat când numărul este mai mic decât doi și caută divizori de la doi până la jumătate. O buclă care se oprește înainte de nouăsprezece nu îl vede pe nouăsprezece. De la unu la douăzeci sunt opt numere prime. Succes!

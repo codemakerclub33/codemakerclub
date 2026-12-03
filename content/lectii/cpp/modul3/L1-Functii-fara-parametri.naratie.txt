@@ -1,23 +1,29 @@
-Lecția unu din Modulul trei. Funcții fără parametri.
+Lecția unu din Modulul trei. Semaforul virtual. Funcții fără parametri.
 
-Astăzi înveți să împarți programul în bucăți mici, cu nume, numite funcții. În loc să scrii același cod de zece ori, îl scrii o singură dată și îl chemi de câte ori ai nevoie. Fișierul tău este Prenume, linie jos, Nume, linie jos, M trei, L unu.
+Astăzi înveți să împarți programul în bucăți cu nume, numite funcții. Scrii o bucată o singură dată și o chemi de câte ori ai nevoie. La final faci un semafor: alegi culoarea, iar programul îți spune ce ai de făcut. Fișierul tău este Prenume, linie jos, Nume, linie jos, M trei, L unu.
 
-Obiectivul. Minim: două funcții proprii, chemate din main. Complet: minim, plus o funcție care cheamă altă funcție și un program organizat pe funcții, de exemplu cu meniu, titlu și conținut.
+Ce facem azi. La final scrii o funcție cu void, o chemi din main cu numele și parantezele, pui funcțiile înainte de main sau le anunți cu un prototip, știi că o variabilă dintr-o funcție nu se vede în alta și oprești o funcție mai devreme cu return. Până acum tot programul stătea în main. Dacă voiai același mesaj de trei ori, îl scriai de trei ori. De azi îl scrii o dată, îi dai un nume și îl chemi. Fiecare culoare a semaforului are bucata ei.
 
-Primul pas. Problema. Dacă ai același desen de afișat de mai multe ori, ajungi să scrii aceleași linii iar și iar. O funcție rezolvă asta.
+Instrucțiuni noi azi. Void, numele funcției și acolade definesc o funcție care nu dă o valoare înapoi. Numele urmat de paranteze o cheamă. Același rând, dar cu punct și virgulă și fără acolade, este prototipul: anunță funcția înainte să o scrii. Return, singur, oprește funcția pe loc și se întoarce acolo de unde a fost chemată.
 
-Al doilea pas. Prima funcție. Scrii void, apoi numele funcției, paranteze rotunde goale și, între acolade, instrucțiunile. Void înseamnă că funcția nu trimite nimic înapoi. Funcția nu face nimic singură: ea rulează doar când o chemi, adică scrii numele ei cu paranteze și punct și virgulă, de exemplu din main. O poți chema de câte ori vrei și poți avea mai multe funcții, care rulează în ordinea în care le chemi.
+Exemplul unu. Același mesaj, scris de mai multe ori. Fără funcție scrii roșu, stai, de trei ori. Cu funcția roșu îl scrii o dată și îl chemi de trei ori. Dacă schimbi textul, se schimbă toate rândurile. Funcția stă deasupra lui main. Încearcă tu: rulează ambele variante, schimbă textul și mai cheamă funcția o dată.
 
-Al treilea pas. Ordinea în fișier. Calculatorul citește de sus în jos, deci o funcție trebuie cunoscută înainte să fie chemată. Fie o scrii deasupra lui main, fie pui sus un prototip, adică prima linie a funcției, urmată de punct și virgulă. Atunci poți scrie funcția după main, iar main arată ca un cuprins al programului.
+Exemplul doi. O funcție, chemată de mai multe ori. Funcția galben afișează două mesaje. O chemi de două ori și mesajele apar de două ori. Dacă uiți parantezele, funcția nu este chemată. Încearcă tu: cheamă galben de patru ori, adaugă un al treilea mesaj și șterge parantezele de la un apel ca să vezi eroarea.
 
-Al patrulea pas. Funcții cu buclă, care desenează un triunghi, și funcții care cheamă alte funcții.
+Exemplul trei. Cele trei culori, iar main este un cuprins. Roșu, galben și verde sunt trei funcții. Main doar le cheamă, în ordine. Dacă schimbi ordinea apelurilor, se schimbă și semaforul. Încearcă tu: pune verde, apoi galben, apoi roșu. Cheamă galben de două ori. Adaugă o funcție linie, cu liniuțe, și cheam-o înainte de fiecare culoare.
 
-Al cincilea pas. Variabile locale. O variabilă creată într-o funcție există doar acolo. Altă funcție nu o vede. O constantă globală, scrisă în afara funcțiilor, poate fi folosită peste tot. Instrucțiunea return, fără valoare, oprește funcția mai devreme.
+Exemplul patru. Prototipul. Poți scrie funcțiile sub main dacă le anunți înainte: void, numele și punct și virgulă, fără acolade. La definiție, acolo unde sunt acoladele, nu pui punct și virgulă după paranteze. La prototip pui. Încearcă tu: mută verde deasupra lui main și șterge-i prototipul, apoi șterge prototipul lui roșu și citește eroarea. Adaugă galben, cu prototip, scrisă după main.
 
-Al șaselea pas. Proiecte. Un meniu cu funcții, un robot desenat din bucăți și mini-proiectul Cartea de vizită.
+Exemplul cinci. O funcție cheamă alte funcții. Linia desenează șaisprezece egaluri cu un for. Roșu, galben și verde o cheamă, apoi își scriu mesajul. Ciclul le cheamă pe cele trei, în ordine. Funcția o dată citește un număr. Dacă este zero, spune că nu aprinde nicio culoare și se oprește cu return, înainte de restul. Numărul există doar în funcția asta: în main nu îl poți folosi. Se numește variabilă locală. Încearcă tu: rulează cu unu, cu trei și cu nouă. În main înlocuiește apelul cu ciclul și vezi cele trei culori. Schimbă șaisprezece în douăzeci și patru.
 
-Greșeli frecvente. Funcția este scrisă după main, fără prototip. Ai scris funcția, dar ai uitat să chemi funcția. Ai pus punct și virgulă după numele funcției, la definiție. Ai scris numele funcției fără paranteze. Ai scris o funcție în interiorul lui main: funcțiile se scriu în afara altor funcții. Ai folosit în altă funcție o variabilă locală.
+Exemplul șase. Semaforul virtual. Meniul oferă unu pentru roșu, doi pentru galben, trei pentru verde, patru pentru un ciclu complet și zero pentru ieșire. Main ține meniul deschis cu un fă cât timp, până când alegi zero. Ciclul nu știe de taste: doar cheamă cele trei culori. Dacă schimbi textul din roșu, se schimbă și la tasta unu, și în ciclu. Încearcă tu: alege pe rând unu, doi, trei și patru, schimbă mesajul din verde și adaugă în ciclu, după verde, încă un apel la galben.
 
-Tema. Faci programul Salutul zilei, cu trei funcții: dimineața, prânz și seara. Faci o funcție care desenează un dreptunghi gol din steluțe și una care îl desenează plin. Salvezi ca Tema, linie jos, M trei, L unu.
+De făcut azi. Semaforul virtual. Minim: trei funcții, roșu, galben și verde, chemate din main după ce utilizatorul alege unu, doi sau trei. Complet: minim, plus funcția ciclu, care le cheamă pe cele trei în ordine, și opțiunea patru din meniu, care o pornește.
 
-Recapitulare. O funcție este un grup de instrucțiuni cu nume. O chemi cu paranteze. Succes!
+Bonus, trei stele. Galben intermitent. Doar dacă ai terminat varianta completă. Lucrezi în același fișier. Adaugi o funcție intermitent. Ea aprinde galbenul de trei ori, cu un for. O chemi din ciclu, după verde, și o legi de o tastă nouă, cinci. La patru vezi ciclul vechi plus cele trei galbene de la final. Nu modifici funcțiile roșu, galben și verde.
+
+Greșeli frecvente. Funcția nu este cunoscută, pentru că stă după main fără prototip. Ai scris funcția, dar nu ai chemat-o. Ai uitat parantezele la apel. Ai pus punct și virgulă după definiție, înainte de acolade. Ai scris funcția în interiorul lui main. Ai două funcții cu același nume. Ai folosit în ciclu variabila din main, deși este locală. Tasta patru arată o singură culoare, pentru că ciclul nu le cheamă pe toate.
+
+Tema. Refaci exemplele din lecție. Schimbi mesajele semaforului cu regulile tale, fără să copiezi textul în main. Muți funcțiile după main și adaugi prototipurile. Salvezi ca Tema, linie jos, M trei, L unu. Găsești în lecție și exemple pentru acasă.
+
+Recapitulare. O funcție este un grup de instrucțiuni cu un nume. O chemi cu numele și parantezele. Void înseamnă că nu dă o valoare înapoi. Prototipul o anunță înainte de main. Variabilele dintr-o funcție sunt locale. Return oprește funcția pe loc. Ciclul cheamă roșu, galben și verde. Succes!

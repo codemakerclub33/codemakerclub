@@ -63,16 +63,16 @@
 
 | # | Titlu | Conținut | Proiect / exercițiu cheie |
 |---|--------|----------|---------------------------|
-| L21 | Funcții fără parametri | De ce modularizăm | `saluta()`, `deseneaza()` |
-| L22 | Funcții cu parametri | Argumente | `afiseazaSuma(a,b)` |
-| L23 | Funcții cu `return` | Valori returnate | `maxim`, `estePar`, `factorial` mic |
-| L24 | String — bazele | `string`, lungime, index, concatenare | Palindrom simplu |
-| L25 | String — căutare și litere | Parcurgere caracter cu caracter | Numără vocale |
-| L26 | Algoritmi pe cifre | Extragere cifre, sumă cifre, oglindit | Probleme tip olimpiadă ușoară |
-| L27 | Divizibilitate + numere prime (intro) | `%`, divizori | Este prim? |
-| L28 | Numere aleatoare (`rand`) + probleme combinate | `rand()`, `srand(time(0))`, `%` pentru un interval, zar, monedă | Zar virtual + set pbinfo / antrenament |
-| L29 | Debugging + stil de cod | Erori tipice, indentare, nume clare | Repară 5 programe greșite |
-| L30 | Recapitulare Modul 3 | Mix | **Mini-proiect:** Generator parole (cu `rand`) / cifruri litere |
+| L21 | Semaforul virtual | Funcții void, apel, variabile locale | roșu, galben, verde |
+| L22 | Tabla înmulțirii | Parametri, valori copiate | `tabla(n)` |
+| L23 | Factorialul | `return` int și bool | `factorial`, `suma` |
+| L24 | Numărător de vocale și consoane | `string`, lungime, index, `getline` | vocale și consoane |
+| L25 | Oglinda cuvintelor | doi indici, palindrom | `esteOglinda` |
+| L26 | Cifrele unui număr | `% 10` și `/ 10` | sumă și oglindă |
+| L27 | Verificator de numere prime | divizori, `estePrim` | 1 nu, 2 da |
+| L28 | Zaruri virtuale | `rand`, `srand` o singură dată | două zaruri și suma |
+| L29 | Clinica de cod | programe care compilează, dar mint | zarul și primii, reparate |
+| L30 | Generator de parole | funcții, `string` și `rand` | parolă și scor de tărie |
 
 ---
 
@@ -81,16 +81,16 @@
 
 | # | Titlu | Conținut | Proiect / exercițiu cheie |
 |---|--------|----------|---------------------------|
-| L31 | Fișiere text — citire și scriere | `ifstream`, `ofstream`, citire valori/linii, salvare rezultate | Citește note din fișier și scrie un raport |
-| L32 | `vector` din STL | `#include <vector>`, `push_back`, `size()`, `[ ]`, parcurgere, `pop_back`, `clear` | Listă de note care crește fără limită |
-| L33 | Structuri (`struct`) | Date grupate | Elev: nume + notă |
-| L34 | `vector` de structuri | Listă de obiecte, adăugare, căutare, ștergere | Catalog cu nume + note |
-| L35 | Meniuri + stare program | Loop principal, opțiuni | Schelet aplicație |
-| L36 | Proiect A — Joc pe consolă | Logică joc, scor, reguli | Ghici numărul / X și 0 simplu |
-| L37 | Proiect B — Magazin / inventar | CRUD simplu pe listă | Adaugă / listează / caută produs |
-| L38 | Proiect C — Quiz educațional | Întrebări, scor, salvare | Quiz C++ cu scor în fișier |
-| L39 | Optimizare + prezentare | Refactor, comentarii, demo | Pregătire prezentare |
-| L40 | Showcase final | Prezentare proiecte | **Proiect final la alegere** |
+| L31 | Jurnalul | `ofstream`, `ifstream`, `getline` | scrii o zi și o citești înapoi |
+| L32 | Lista de făcut | `vector`, `push_back`, `size`, `pop_back` | sarcini până la `gata` |
+| L33 | Agenda de contacte | `struct` cu nume și telefon | o fișă, apoi încă un prieten |
+| L34 | Biblioteca | `vector` de `struct` | raft de cărți, una împrumutată |
+| L35 | Meniul bibliotecii | meniu, raftul rămâne în `main` | adaugă, arată, caută |
+| L36 | Animalul virtual | fișă, meniu, limite 0 și 10 | foame, joacă, somn, salvare |
+| L37 | X și 0 | tablă de 9 căsuțe, doi jucători | trei în linie, remiză |
+| L38 | Agenda salvată | contacte în fișier, două rânduri | încarcă, adaugă până la `gata`, șterge ultimul |
+| L39 | Biblioteca salvată | raft în fișier, două rânduri | încarcă, adaugă până la `gata`, scoate un titlu |
+| L40 | Jurnalul secret | parolă, apoi fișierul | meniu: scrie, citește, trei încercări |
 
 ---
 

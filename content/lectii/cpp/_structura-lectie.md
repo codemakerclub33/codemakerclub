@@ -37,4 +37,24 @@ Reguli: numerele în cuvinte, fără simboluri sau cod în text (se spune „c-o
 - [x] Modul 1 · L1
 - [x] Modul 1 · L2–L10
 - [x] Modul 2 · L1–L10 (refăcut pe tiparul M1)
-- [ ] Modulele 3–5
+- [x] Modul 3 · L1 (Semaforul virtual)
+- [x] Modul 3 · L2 (Tabla înmulțirii)
+- [x] Modul 3 · L3 (Factorialul)
+- [x] Modul 3 · L4 (Numărător de vocale și consoane)
+- [x] Modul 3 · L5 (Oglinda cuvintelor)
+- [x] Modul 3 · L6 (Cifrele unui număr)
+- [x] Modul 3 · L7 (Verificator de numere prime)
+- [x] Modul 3 · L8 (Zaruri virtuale)
+- [x] Modul 3 · L9 (Clinica de cod)
+- [x] Modul 3 · L10 (Generator de parole)
+- [x] Modul 4 · L1 (Jurnalul)
+- [x] Modul 4 · L2 (Lista de făcut)
+- [x] Modul 4 · L3 (Agenda de contacte)
+- [x] Modul 4 · L4 (Biblioteca)
+- [x] Modul 4 · L5 (Meniul bibliotecii)
+- [x] Modul 4 · L6 (Animalul virtual)
+- [x] Modul 4 · L7 (X și 0)
+- [x] Modul 4 · L8 (Agenda salvată)
+- [x] Modul 4 · L9 (Biblioteca salvată)
+- [x] Modul 4 · L10 (Jurnalul secret)
+- [ ] Modulul 5

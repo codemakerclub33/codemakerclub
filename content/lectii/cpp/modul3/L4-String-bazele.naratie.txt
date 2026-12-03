@@ -1,21 +1,29 @@
-Lecția patru din Modulul trei. String: bazele.
+Lecția patru din Modulul trei. Numărător de vocale și consoane. Primele texte, string.
 
-Până acum ai lucrat mai ales cu numere. Astăzi intri în lumea textului: un string este un șir de litere pe care îl poți măsura, îl poți parcurge literă cu literă, îl poți lipi cu altul și îl poți răsturna. Fișierul tău este Prenume, linie jos, Nume, linie jos, M trei, L patru.
+Până acum ai lucrat cu numere. Astăzi un string ține un cuvânt sau o propoziție. Îl citești întreg, treci literă cu literă și numeri vocalele și consoanele. Fișierul tău este Prenume, linie jos, Nume, linie jos, M trei, L patru. Este un fișier nou. Factorialul din lecția trei rămâne salvat.
 
-Obiectivul. Minim: un program care citește un cuvânt și îi afișează lungimea, prima și ultima literă. Complet: minim, plus afișarea cuvântului invers și verificarea palindromului, într-o funcție.
+Ce facem azi. La final declari un string, afli câte caractere are, citești o propoziție cu spații, iei o literă după poziția ei și scrii o funcție care returnează câte vocale sunt. Consoanele sunt literele care nu sunt vocale. Numărăm a, e, i, o, u, mici și mari. Literele ă, â și î nu intră în acest numărător. Programul de azi lucrează cu alfabetul simplu, fără diacritice.
 
-Primul pas. Lungime și litere. Un string se scrie între ghilimele duble. Lungimea o afli cu punct length, iar spațiul se numără și el. O literă o iei scriind numele și, între paranteze pătrate, poziția. Pozițiile încep de la zero, iar ultima literă este pe poziția lungime minus unu. Parcurgi textul litera cu literă cu un for.
+Instrucțiuni noi azi. Include string aduce tipul string. Poți scrie un text direct sau îl citești. Lungimea îți spune câte caractere are, inclusiv spațiile. Prima literă este pe poziția zero. Ultima este lungimea minus unu. Getline cu cin citește toată linia, până la Enter.
 
-Al doilea pas. Lipirea. Lipești două texte cu plus, sau adaugi la un text cu plus egal. Măcar unul dintre cele două trebuie să fie string. Nu poți lipi direct două texte scrise între ghilimele. Poți schimba și o singură literă din text.
+Exemplul unu. Un text și lungimea lui. Ana are lungimea trei. Spațiul contează: Ana, spațiu, Pop are șapte caractere, nu șase. Încearcă tu: pune prenumele tău, adaugă un spațiu și afișează lungimea textului gol.
 
-Al treilea pas. Citirea. C-in citește doar un cuvânt, până la spațiu. Pentru o propoziție întreagă folosești getline. Dacă ai citit înainte ceva cu c-in, scrii cin punct ignore înainte de getline, ca să dispară Enter-ul rămas. Compari texte cu egal egal, iar literele mari și mici sunt diferite: Ana nu este ana.
+Exemplul doi. Prima și ultima literă. În mare, prima este m, pe poziția zero. Ultima este e. Pozițiile sunt zero, unu, doi și trei. Ultima nu este lungimea, ci lungimea minus unu. Dacă textul este gol, nu există ultima literă. Încearcă tu: prima și ultima din cod, litera de pe poziția unu din mare și spune ce se întâmplă la poziția patru.
 
-Al patrulea pas. Substr, inversare și palindrom. Cu substr scoți o bucată din text, dând poziția și lungimea. Inversezi un text parcurgând textul de la coadă la cap. Un palindrom este un text care este egal cu inversul lui.
+Exemplul trei. Literă cu literă. Bucla trece prin cod și afișează poziția și litera: zero c, unu o, doi d. Int din fața lungimii o face număr întreg, ca să o compari cu contorul. Fără buclă ai scrie fiecare poziție și nu ar mai merge pentru un cuvânt mai lung. Încearcă tu: parcurge Ana, afișează literele pe același rând și schimbă textul într-unul de șase litere, fără să modifici bucla.
 
-Al cincilea pas. Proiecte. Construiești texte cu string de n ori un caracter, scoți inițialele numelui și faci mini-proiectul Analizorul de nume.
+Exemplul patru. Un cuvânt sau toată propoziția. Cin cu săgeți se oprește la primul spațiu. Getline citește până la Enter. Din Imi place codul, getline păstrează toată propoziția, cincisprezece caractere. Cin ar păstra doar Imi. Dacă ai citit înainte un număr cu cin, Enter-ul rămâne în așteptare și getline citește un text gol. Înainte de getline pui cin punct ignore. Încearcă tu: citește o propoziție cu două spații, înlocuiește getline cu cin și fă un program care citește întâi un număr, apoi un nume cu spațiu.
 
-Greșeli frecvente. Getline sare peste citire, pentru că a rămas Enter în memorie. Se citește doar primul cuvânt, pentru că ai folosit c-in în loc de getline. Ultima literă nu apare, pentru că ai scris lungimea fără minus unu. Substr cu o poziție mai mare decât lungimea oprește programul. Ai încurcat apostroful, pentru un caracter, cu ghilimelele, pentru un text.
+Exemplul cinci. Câte vocale. Este vocală răspunde da pentru a, e, i, o, u, mici și mari. Vocale numără și returnează, nu afișează. Ana are două. Cod are una, o. Spațiul, cifra și punctul nu se adună. Încearcă tu: mere și xyz, apoi A E i o u scris împreună, și salvează vocalele din Ana are într-o variabilă.
 
-Tema. Citești o propoziție și afișezi lungimea, numărul de cuvinte, prima și ultima literă și propoziția scrisă invers. Scrii o funcție care repetă un text de mai multe ori. Citești cinci cuvinte într-un vector și afișezi palindroamele. Salvezi ca Tema, linie jos, M trei, L patru.
+Exemplul șase. Numărătorul. Este literă răspunde da de la a la z și de la A la Z. Consoane numără literele care nu sunt vocale. Semnul exclamării din fața apelului înseamnă nu. Pentru Ana are mere, vocalele sunt șase, consoanele sunt patru. Cele două spații nu intră. Încearcă tu: verifică propoziția asta, apoi una cu cifră și punct, și afișează și lungimea.
 
-Recapitulare. Pozițiile încep de la zero. Getline citește o linie întreagă. Succes!
+De făcut azi. Numărător de vocale și consoane. Minim: citești o propoziție cu getline. Funcția vocale returnează câte vocale are, iar main afișează numărul. Complet: și consoane, doar litere care nu sunt vocale. Spațiile și semnele nu intră.
+
+Bonus, trei stele. Și spațiile. Doar dacă ai terminat varianta completă. Lucrezi în același fișier. Adaugi funcția spații, care returnează câte caractere sunt spațiu. Pentru Ana are mere, spațiile sunt două. Pentru un cuvânt fără spațiu, rezultatul este zero. Funcția nu are afișare. Dacă în text mai sunt semne sau cifre, vocalele plus consoanele plus spațiile nu dau lungimea.
+
+Greșeli frecvente. Ai uitat include string. Cin citește doar primul cuvânt. Getline citește un text gol, pentru că a rămas Enter după cin. Ai cerut litera de pe poziția lungime, nu lungime minus unu. Bucla pornește de la unu și pierde prima literă. Compari doar cu a mic și Ana pare să aibă o singură vocală. Spațiul este numărat ca o consoană. Ceri ultima literă dintr-un text gol.
+
+Tema. Refaci exemplele din lecție. Citești numele tău complet și afișezi lungimea, prima și ultima literă. Afișezi doar vocalele, una după alta. Salvezi ca Tema, linie jos, M trei, L patru. Găsești în lecție și exemple pentru acasă.
+
+Recapitulare. String ține un text. Lungimea numără și spațiile. Prima literă este pe poziția zero, ultima pe lungime minus unu. Cin citește un cuvânt, getline toată linia. După cin, înainte de getline, golești Enter-ul rămas. O funcție poate primi un text și poate returna câte vocale are. Consoanele sunt litere care nu sunt vocale. Succes!

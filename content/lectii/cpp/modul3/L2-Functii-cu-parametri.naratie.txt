@@ -1,23 +1,29 @@
-Lecția doi din Modulul trei. Funcții cu parametri.
+Lecția doi din Modulul trei. Tabla înmulțirii. Funcții cu parametri.
 
-Astăzi înveți să trimiți informații unei funcții. O funcție linie fără parametri desenează mereu aceeași linie, dar una cu parametru desenează o linie de orice lungime îi ceri. Parametrii fac funcțiile flexibile. Fișierul tău este Prenume, linie jos, Nume, linie jos, M trei, L doi.
+Astăzi aceeași funcție poate lucra cu numere diferite. Îi trimiți o valoare între paranteze, iar ea o folosește. La final afișezi tabla înmulțirii pentru numărul ales de tine. Fișierul tău este Prenume, linie jos, Nume, linie jos, M trei, L doi. Semaforul rămâne salvat. Astăzi deschizi un fișier nou.
 
-Obiectivul. Minim: o funcție cu un parametru și una cu doi parametri. Complet: minim, plus o funcție care primește un vector și un program cu meniu, organizat pe funcții cu parametri.
+Ce facem azi. La final scrii o funcție cu unul sau doi parametri, o chemi cu argumente, știi că ordinea argumentelor contează și că funcția primește o copie. Dacă o modifică, variabila din main rămâne la fel. La semafor, funcția roșu făcea mereu același lucru. Parametrul este valoarea pe care o trimiți la apel. Așa o singură funcție afișează tabla lui doi, a lui șapte sau a oricărui număr citit de la tastatură.
 
-Primul pas. Primul parametru. Între parantezele funcției scrii tipul și numele, de exemplu int n. La apel scrii doar valoarea, de exemplu linie de zece. Cu doi parametri îi desparți prin virgulă și fiecare are propriul tip, de exemplu un caracter și o lungime. Argumentele se potrivesc cu parametrii în ordine, deci ordinea contează. Parametrul este variabila din definiție, iar argumentul este valoarea trimisă la apel.
+Instrucțiuni noi azi. La definiție, numele dintre paranteze se numește parametru. La apel, valoarea trimisă se numește argument. Tabla cu un int n primește numărul. Apelul cu șapte, sau cu variabila ta, copiază valoarea în n. Doi parametri se despart prin virgulă și fiecare are tipul lui. Dacă în funcție mărești n cu unu, se schimbă doar copia.
 
-Al doilea pas. Parametrii sunt copii. Dacă funcția modifică parametrul, variabila din main rămâne neschimbată. Funcția lucrează pe o copie. Argumentul poate fi un număr, o variabilă sau chiar o expresie.
+Exemplul unu. Linie de lungime aleasă. Funcția linie primește lungimea și desenează atâtea liniuțe. Apelurile cu cinci, cu doisprezece și cu trei dau trei linii diferite. Lungimea există doar în funcție. Încearcă tu: apelează cu unu și cu douăzeci, schimbă liniuța în egal și citește un număr pe care îl trimiți funcției.
 
-Al treilea pas. Tipuri diferite. Poți trimite double, string, char. Un double trimis într-un parametru int pierde zecimalele, așa că alege tipul potrivit.
+Exemplul doi. Un rând din tablă. Funcția rândul primește numărul și cu cât îl înmulțești. Rândul cu patru și unu scrie patru ori unu egal patru. Rândul cu unu și patru scrie unu ori patru egal patru. Primul argument intră în primul parametru. Scrii int n, virgulă, int i, nu lași al doilea fără tip. Încearcă tu: afișează șapte ori opt, schimbă ordinea în opt și șapte și adaugă nouă ori nouă.
 
-Al patrulea pas. Vectori. Un vector se trimite ca tip, nume și paranteze pătrate goale, împreună cu n, numărul de elemente. Funcția poate modifica vectorul primit, pentru că primește chiar vectorul, nu o copie.
+Exemplul trei. Tabla unui număr. Bucla din funcție repetă rândul de la unu la zece. Tu trimiți doar numărul. Tabla lui trei afișează toate rândurile până la trei ori zece egal treizeci. Aceeași funcție, cu opt, afișează tabla lui opt, fără să modifici bucla. Încearcă tu: apelează tabla lui doi și tabla lui opt, schimbă zece în cinci și pune două apeluri unul după altul.
 
-Al cincilea pas. Referința. Dacă vrei ca funcția să schimbe o variabilă simplă din main, pui semnul ampersand înaintea numelui parametrului. Atunci funcția lucrează chiar cu variabila originală. Așa faci o funcție care schimbă între ele două valori. Este o provocare opțională, dar foarte utilă.
+Exemplul patru. Până unde vrei tu. Al doilea parametru spune până la ce înmulțire mergi. Tabla lui șase până la patru are patru rânduri. Tabla lui șase până la doi are două rânduri. Nu o poți chema doar cu șase: lipsește al doilea argument. Este o funcție din alt program față de cea cu un singur parametru. Încearcă tu: tabla lui nouă până la trei, tabla lui patru până la patru și un apel cu un singur argument, ca să citești eroarea.
 
-Al șaselea pas. Proiecte. Statistici pentru un vector, într-o funcție, un program cu referință pentru citire și mini-proiectul Desenatorul parametric.
+Exemplul cinci. Parametrul este o copie. Funcția dublează primește n, îl înmulțește cu doi și îl afișează. În main, numărul cinci rămâne cinci. Pe ecran vezi zece în funcție și cinci în main. Poți trimite și o expresie: trei plus unu copiază patru. Încearcă tu: pornește de la opt, apelează cu trei plus unu și mută afișarea din main înainte de apel.
 
-Greșeli frecvente. Prea puține sau prea multe argumente la apel. Rezultate inversate, pentru că ai trimis argumentele în altă ordine. Funcția nu schimbă variabila din main, pentru că parametrul este o copie, fără ampersand. Ai uitat tipul pentru al doilea parametru. Ai uitat să trimiți și n, împreună cu vectorul. Ai scris tipul și la apel, nu doar valoarea.
+Exemplul șase. Tabla înmulțirii. Main citește numărul și până la cât, apoi cheamă tabla. Funcția desenează o linie de douăzeci și patru de egaluri, scrie titlul și rândurile de la unu până la valoarea primită. Pentru șapte până la trei, ultimul rând este șapte ori trei egal douăzeci și unu. Dacă până la cât este zero, bucla nu pornește. Încearcă tu: opt până la cinci, apoi încă un apel până la zece, apoi un apel cu numărul plus unu și până la trei.
 
-Tema. Faci o funcție triunghi și una piramidă, apelate pentru n de la unu la patru. Citești cinci note și faci funcții separate pentru afișare, medie, maxim și numărul notelor peste medie. Salvezi ca Tema, linie jos, M trei, L doi.
+De făcut azi. Tabla înmulțirii. Minim: o funcție tabla cu un parametru, care afișează înmulțirile de la unu la zece. În main citești numărul și o chemi. Complet: funcția are și până la cât. Utilizatorul alege numărul și până unde merge tabla.
 
-Recapitulare. Parametrul primește o copie. Ampersandul îi dă funcției variabila originală. Succes!
+Bonus, trei stele. Tabla pornește de la un al doilea număr. Doar dacă ai terminat varianta completă. Lucrezi în același fișier. Adaugi parametrul de la, la aceeași funcție tabla. Bucla pornește de la el, nu de la unu. Utilizatorul mai tastează de la cât. Pentru șase, de la patru, până la șase, apar doar trei rânduri: ori patru, ori cinci și ori șase. Dacă de la este mai mare decât până la, nu apare niciun rând. Nu scrii a doua funcție.
+
+Greșeli frecvente. Prea puține argumente la apel. Prea multe argumente. Rezultatul este pe dos, pentru că ordinea nu se potrivește. Numele parametrului nu există în main. Te aștepți ca funcția să schimbe numărul original, dar primește o copie. În text ai scris un număr fix, nu parametrul. Bucla nu afișează nimic, pentru că până la cât este mai mic decât unu. Al doilea parametru nu are tipul scris.
+
+Tema. Refaci exemplele din lecție. Scrii o funcție pătrat, care afișează numărul înmulțit cu el însuși. Citești două numere și afișezi ambele table până la cinci, cu aceeași funcție. Salvezi ca Tema, linie jos, M trei, L doi. Găsești în lecție și exemple pentru acasă.
+
+Recapitulare. Parametrul stă la definiție, argumentul la apel. Apelul copiază valoarea. Doi parametri se despart prin virgulă și fiecare are tip. Ordinea contează. Funcția lucrează cu o copie. Poți trimite și o expresie. Succes!

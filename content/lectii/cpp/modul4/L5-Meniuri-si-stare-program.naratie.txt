@@ -1,21 +1,29 @@
-Lecția cinci din Modulul patru. Meniuri și starea programului: scheletul unei aplicații.
+Lecția cinci din Modulul patru. Meniul bibliotecii. Raftul rămâne deschis.
 
-Astăzi înveți ce trebuie să aibă o aplicație adevărată: citire sigură, care nu se strică dacă utilizatorul scrie litere în loc de numere, meniuri bine făcute și o stare a programului, adică datele pe care aplicația le ține minte. Fișierul tău este Prenume, linie jos, Nume, linie jos, M patru, L cinci.
+La biblioteca din lecția patru, cărțile se citeau o dată și programul se închidea. Azi meniul rămâne pe ecran: adaugi o carte, te uiți la raft, mai adaugi una și ieși când vrei. Fișierul programului este Prenume, linie jos, Nume, linie jos, M patru, L cinci. Este un fișier nou. Biblioteca din lecția patru rămâne salvată.
 
-Obiectivul. Minim: o funcție citește int care nu se strică la litere și un meniu care o folosește. Complet: minim, plus o structură de stare, confirmarea „Ești sigur?” și salvarea doar dacă a fost schimbat ceva.
+Ce facem azi. La final ai un meniu cu trei opțiuni. Unu adaugă o carte, doi arată raftul, zero închide programul. Vectorul de cărți stă în main, în afara buclei, ca să nu se golească la fiecare alegere. Nu salvăm raftul în fișier. Când programul se termină, cărțile dispar.
 
-Primul pas. Când citirea eșuează. Dacă programul așteaptă un număr și tu scrii litere, c-in intră în starea de eroare, iar meniul se poate repeta la nesfârșit. Cu c-in punct fail afli dacă citirea a eșuat. Apoi cu c-in punct clear scoți programul din eroare, iar cu c-in punct ignore arunci ce a rămas pe linie. Pui totul într-o funcție, citește int, care repetă cererea până primește un număr dintr-un interval. Faci funcții asemănătoare pentru numere cu zecimale și pentru texte.
+Instrucțiuni noi azi. Do while arată meniul cel puțin o dată și se oprește la zero. Raftul este declarat înainte de do. Cin cu săgeata citește numărul opțiunii. Cin ignore aruncă Enter-ul lăsat de citirea numărului și stă imediat după ea. Cin clear pornește din nou citirea, dacă ai scris litere în loc de număr. Arata primește o copie și doar afișează. Push back stă în main. Dacă stă într-o funcție care a primit raftul copiat, în main nu apare nimic.
 
-Al doilea pas. Meniuri. Un calculator cu meniu și switch. Meniul într-o funcție, iar starea în main. Confirmarea „Ești sigur?” înainte de ștergere. Un enum, adică o listă de nume pentru opțiuni, ca să scrii case adaugă, nu case unu. Dacă declari o variabilă într-un case, ai nevoie de acolade.
+Exemplul unu. Meniul se repetă. Unu scrie că adaugă o carte. Doi scrie că arată raftul. Nouă spune că opțiunea este necunoscută. Zero spune la revedere. Încă nu există cărți. Încearcă tu: unu de două ori, apoi patru, apoi zero din prima.
 
-Al treilea pas. Comenzi text și submeniuri. Provocări opționale: comenzi scrise în loc de numere și meniuri în meniuri.
+Exemplul doi. Raftul stă în afara buclei. La unu se adaugă Amintiri, de Ion Creangă. Două apăsări pe unu lasă două cărți. La doi le vezi pe amândouă. Dacă muți vectorul în interiorul buclei, raftul o ia de la capăt la fiecare alegere. Încearcă tu: trei adăugări, raftul gol la început și vectorul mutat în buclă.
 
-Al patrulea pas. Starea programului. Ții datele aplicației într-o structură, de exemplu portofelul cu sold și tranzacții. Mai poți ține un jurnal de activitate, cu ios două puncte app, și setări salvate. Ții și un steag, modificat: la ieșire salvezi în fișier doar dacă a fost schimbat ceva. Mai faci un meniu frumos, cu antet, linii și pauză.
+Exemplul trei. Copia nu păstrează cartea. Funcția adaugă Basme și afișează lungimea unu. Main afișează lungimea zero. Push back a umplut copia, nu raftul adevărat. De aceea adăugarea din meniu stă în main. Arata poate primi o copie, pentru că doar citește. Încearcă tu: încă un apel, push back direct în main și spune diferența.
 
-Al cincilea pas. Scheletul unei aplicații. Încarci datele la pornire, rulezi meniul și salvezi la ieșire. Proiectul este Lista de sarcini.
+Exemplul patru. Enter-ul rămas. Alegi unu și apeși Enter. Programul cere titlul și trece mai departe. Unu de după cerere este opțiunea. Lungimea titlului este zero. Cin a lăsat Enter-ul, iar getline l-a citit ca pe un titlu gol. Cuvântul pe care voiai să îl scrii nu este citit. Încearcă tu: uită-te la lungime, mai pune un getline și spune care citire a lăsat Enter-ul.
 
-Greșeli frecvente. Meniul se repetă la nesfârșit când scrii o literă, pentru că nu ai curățat c-in. Lipsește biblioteca limits pentru numeric limits. Getline citește un șir gol, pentru că a rămas Enter pe linie. Funcția acceptă douăsprezece a-b-c ca douăsprezece. Apare eroarea jump to case label. Se execută mai multe case-uri, pentru că lipsește break.
+Exemplul cinci. Aruncăm Enter-ul. Cin ignore stă imediat după număr. Getline citește abia rândul următor. Pe ecran apare Amintiri. Dacă muți ignore după getline, este prea târziu. Încearcă tu: un titlu cu două cuvinte, șterge ignore și compară cu exemplul anterior.
 
-Tema. Termini exercițiile A, B și C. Scrii o funcție care repetă întrebarea până când utilizatorul scrie un nume cu cel puțin trei litere, formate doar din litere. Alegi proiectul pentru lecțiile următoare. Salvezi ca Tema, linie jos, M patru, L cinci.
+Exemplul șase. Meniul bibliotecii. Unu citește titlul și autorul și pune cartea pe raft. Doi arată raftul. Zero iese. Dacă scrii litere, programul spune să scrii un număr, curăță citirea și meniul continuă. Titlul gol se sare. Încearcă tu: două cărți, un titlu cu două cuvinte și literele a b c la meniu.
 
-Recapitulare. Citirea sigură, meniul și starea sunt scheletul oricărei aplicații. Succes!
+De făcut azi. Meniul bibliotecii. Minim: meniul cu unu, doi și zero. La unu se adaugă o carte scrisă în cod. La doi se afișează raftul. La zero programul iese. Complet: titlul și autorul citite cu getline, cin ignore după număr, raftul declarat înainte de buclă.
+
+Bonus, trei stele. Caută titlul. Doar dacă ai terminat varianta completă. Lucrezi în același fișier, în același meniu. Opțiunea trei întreabă un titlu. Dacă este pe raft, afișezi autorul. Dacă nu este, scrii că nu este pe raft. Căutarea cere același titlu, cu aceleași litere mari și mici. Basme îl găsește pe Petre Ispirescu. Poezii nu este pe raftul din model. Opțiunile unu, doi și zero merg mai departe.
+
+Greșeli frecvente. Raftul este gol la opțiunea doi, pentru că vectorul este în buclă. Titlul iese gol, pentru că a rămas Enter-ul. Meniul nu se mai oprește pe litere, pentru că citirea a eșuat. Lungimea din main rămâne zero, pentru că push back a fost pe o copie. Basme scris cu literă mică nu găsește Basme cu literă mare. Opțiunea nouă închide programul, pentru că bucla nu testează zero. Autorul se lipește de titlu, pentru că lipsește a doua citire de rând.
+
+Tema. Refaci exemplele. Adaugi trei cărți din meniu și afișezi raftul. Cauți una care există și una care nu există. Salvezi ca Tema, linie jos, M patru, L cinci. Găsești în lecție și exemple pentru acasă.
+
+Recapitulare. Meniul este un do while care se oprește la zero. Raftul stă în main, în afara buclei. Push back pe o copie nu umple raftul adevărat. Cin ignore aruncă Enter-ul înainte de getline. Literele în loc de număr se curăță cu cin clear. Căutarea compară titlul exact și, dacă îl găsește, afișează autorul. Succes!

@@ -1,21 +1,29 @@
-Lecția șapte din Modulul trei. Divizibilitate și numere prime.
+Lecția șapte din Modulul trei. Verificator de numere prime. Divizori și numere care se împart doar la unu și la ele.
 
-Astăzi explorăm personalitatea numerelor: cu ce se împart exact, care sunt numerele prime, adică cele care nu se împart decât la unu și la ele însele, și cum aflăm cel mai mare divizor comun. Sunt teme clasice de olimpiadă și baza criptografiei moderne. Fișierul tău este Prenume, linie jos, Nume, linie jos, M trei, L șapte.
+Un număr este prim dacă are exact doi divizori: unu și el însuși. Doi, trei și șapte sunt prime. Unu nu este, pentru că are un singur divizor. Nouă nu este, pentru că se împarte și la trei. Fișierul tău este Prenume, linie jos, Nume, linie jos, M trei, L șapte. Este un fișier nou. Cifrele din lecția șase rămân salvate.
 
-Obiectivul. Minim: funcțiile este prim și număr de divizori. Complet: minim, plus cel mai mare divizor comun, descompunerea în factori primi și un meniu care le folosește.
+Ce facem azi. La final știi că restul împărțirii lui n la d este zero când d îl împarte pe n. Scrii o funcție care returnează da sau nu: este prim. Unu, zero și numerele negative nu sunt prime. Te oprești la primul divizor găsit, nu verifici până la n. Nu căutăm toți factorii primi și nu calculăm cel mai mare divizor comun. Azi ajunge întrebarea: prim sau nu.
 
-Primul pas. Divizibilitate. Un număr a se împarte exact la b dacă restul împărțirii este zero. Cu o buclă găsești toți divizorii unui număr, câți sunt și suma lor.
+Instrucțiuni noi azi. Restul zero înseamnă că d este divizor. O buclă încearcă fiecare candidat, de la unu la n, când vrei lista. Înainte de bucla de prim, dacă n este mai mic decât doi, returnezi fals. Cauți divizori doar până la jumătate din n. Doi este singurul număr prim par. Orice alt par se împarte la doi.
 
-Al doilea pas. Optimizare. Divizorii vin în perechi, așa că ajunge să verifici până la rădăcina numărului, adică atât timp cât d ori d este mai mic sau egal cu n. Pentru numere mari, asta face programul de multe ori mai rapid.
+Exemplul unu. Se împarte sau nu. Funcția divide returnează adevărat când restul este zero. Doisprezece la trei dă unu, adică da. Doisprezece la cinci dă zero, adică nu. Nu chema funcția cu d egal cu zero. Împărțirea la zero nu are sens și programul se oprește cu eroare. Încearcă tu: doisprezece la patru și la șapte, apoi șapte la unu și șapte la șapte. Spune ce rest are doisprezece împărțit la cinci.
 
-Al treilea pas. Numere prime. Un număr prim are exact doi divizori. Zero și unu nu sunt prime, iar doi este singurul prim par. Funcția este prim întoarce fals dacă n este mai mic ca doi, apoi încearcă pe rând d de la doi, cât timp d ori d este mai mic sau egal cu n, și întoarce fals dacă găsește un divizor. Dacă nu, întoarce adevărat. Cu ea afișezi numerele prime dintr-un interval sau găsești următorul număr prim.
+Exemplul doi. Toți divizorii. Funcția este void, pentru că afișează o listă, nu un singur număr. Șase se împarte la unu, doi, trei și șase. Șapte se împarte doar la unu și la șapte. Încearcă tu: divizorii lui doisprezece, ai lui unu și ai lui nouă. Pe foaie, câți divizori are zece.
 
-Al patrulea pas. Factori primi, cel mai mare divizor comun și cel mai mic multiplu comun. Pentru descompunere, la fiecare d împarți cât timp se poate, cu while. Dacă la final a rămas ceva mai mare ca unu, acela este ultimul factor. Cel mai mare divizor comun îl afli cu algoritmul lui Euclid: cât timp b nu este zero, schimbi a cu b și b cu restul. Cel mai mic multiplu comun este a împărțit la cel mai mare divizor comun, înmulțit cu b. Cu ele simplifici o fracție.
+Exemplul trei. Câți divizori sunt. Șase are patru. Șapte are doi. Unu are unul singur, pe el însuși. Un număr prim are exact doi divizori. De aceea unu nu este prim. Încearcă tu: câți divizori au zece, nouă și doi. Spune care are exact doi. Salvează rezultatul lui opt într-o variabilă.
 
-Al cincilea pas. Numere speciale. Numere perfecte, numere prime gemene, ciurul lui Eratostene și conjectura lui Goldbach, provocări opționale. Proiectul este Laboratorul de numere.
+Exemplul patru. Prim, după numărul de divizori. Este prim returnează adevărat doar când sunt exact doi divizori. Șapte este prim. Nouă are unu, trei și nouă, deci nu. Unu nu. Varianta asta nu primește bine numerele negative: bucla nu pornește și numărul de divizori iese zero. O reparăm în exemplul următor. Încearcă tu: doi, patru și unsprezece. Pune apelul într-un dacă și afișează prim sau nu. Spune câți divizori are nouă.
 
-Greșeli frecvente. Unu apare ca prim, pentru că lipsește verificarea n mai mic ca doi. Patru apare ca prim, pentru că bucla pornește greșit. Programul rulează lent, pentru că verifici până la n. Cel mai mic multiplu comun este greșit la numere mari, pentru că înmulțirea depășește int. Factorii se afișează de două ori, pentru că ai folosit if în loc de while. Lipsește ultimul factor prim.
+Exemplul cinci. Te oprești la primul divizor. Dacă n este mai mic decât doi, returnezi fals. Apoi cauți de la doi până la jumătate din n. La primul divizor, returnezi fals. Dacă bucla se termină, returnezi adevărat. La doi, jumătatea este unu, bucla nu pornește, deci doi este prim. La nouă, d ajunge la trei și funcția iese. Unu și zero cad în testul de la început. La fel și numerele negative. Încearcă tu: șaptesprezece, cincisprezece și douăzeci și cinci. Afișează numerele prime de la unu la douăzeci. Spune de ce patru iese din funcție la d egal cu doi.
 
-Tema. Citești un număr și afli dacă este prim, câți divizori are, suma lor și factorii primi. Afișezi perechile de numere prime gemene dintre o sută și trei sute. Salvezi ca Tema, linie jos, M trei, L șapte.
+Exemplul șase. Verificatorul. Main citește n și scrie este prim sau nu este prim. Șapte este prim. Unu nu este. Nouă nu este. Main nu mai caută divizori. Doar întreabă funcția. Încearcă tu: doi, șapte, nouă, unu și cincisprezece, apoi zero și un număr negativ. La urmă afișează toate numerele prime de la unu la treizeci.
 
-Recapitulare. Prim înseamnă exact doi divizori. Verifici doar până la rădăcină. Succes!
+De făcut azi. Verificator de numere prime. Minim: este prim returnează da sau nu. Doi și șapte sunt prime. Nouă și unu nu sunt. Main citește n și afișează mesajul. Complet: n mai mic decât doi returnează fals, bucla se oprește la jumătate din n și iese la primul divizor.
+
+Bonus, trei stele. Arată și divizorii. Doar dacă ai terminat varianta completă. Lucrezi în același fișier. Adaugi o funcție void care afișează toți divizorii de la unu la n. Dacă n este mai mic decât unu, nu afișa nimic și ieși. Main o cheamă după mesajul prim sau nu. Pentru șase, lista este unu, doi, trei, șase. Pentru șapte, unu și șapte. Pentru unu, doar unu. Funcția este prim rămâne neschimbată.
+
+Greșeli frecvente. Crezi că unu este prim. Bucla sare peste doi și patru pare prim. Doi nu iese prim, pentru că l-ai testat pe el însuși ca divizor. Împărțire la zero. Numerele negative par prime, pentru că bucla nu pornește și returnezi adevărat la sfârșit. Nouă pare prim, pentru că nu ai ajuns la trei. Lista de divizori nu începe de la unu. Ai afișare în bucla lui este prim și mesajul apare de multe ori.
+
+Tema. Refaci exemplele din lecție. Scrii pe foaie divizorii lui optsprezece și spui dacă este prim, apoi verifici. Afișezi numerele prime dintre douăzeci și patruzeci. Salvezi ca Tema, linie jos, M trei, L șapte. Găsești în lecție și exemple pentru acasă.
+
+Recapitulare. Restul zero înseamnă divizor. Un prim are exact doi divizori, unu și el însuși. Unu nu este prim. Doi este prim. Zero și numerele negative nu sunt prime. Cauți de la doi până la jumătate. La primul divizor returnezi fals. Dacă bucla se termină, returnezi adevărat. Succes!

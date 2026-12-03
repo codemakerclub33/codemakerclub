@@ -1,21 +1,29 @@
-Lecția zece din Modulul patru. Showcase final.
+Lecția zece din Modulul patru. Jurnalul secret. Întâi parola, apoi textul.
 
-Astăzi încheiem Modulul patru cu o recapitulare, un proiect mic, complet, și prezentarea proiectului tău final. Fișierul tău este Prenume, linie jos, Nume, linie jos, M patru, L zece.
+Jurnalul din prima lecție se deschidea oricui. Azi programul cere o parolă. Dacă nu este cuvântul secret, se oprește și nu arată textul. Dacă este, meniul scrie un rând nou sau citește jurnalul. Fișierul programului este Prenume, linie jos, Nume, linie jos, M patru, L zece. Este un fișier nou. Biblioteca din lecția nouă rămâne salvată.
 
-Obiectivul. Minim: proiectul tău din lecțiile șase, șapte sau opt, curățat în lecția nouă, care rulează fără greșeli și are meniu, fișier și date demo. Complet: minim, plus prezentarea de trei minute, o autoevaluare după grilă și un plan scris pentru ce ai adăuga în continuare.
+Ce facem azi. La final parola este un text comparat cu secret. Literele mari și mici diferă: Secret, cu s mare, nu deschide jurnalul. După parola bună, meniul rămâne deschis. Unu adaugă un rând la sfârșit, doi îl citește, zero închide. Rândurile vechi rămân, pentru că scrierea adaugă la sfârșit. Nu generăm o parolă nouă la fiecare rulare. Parola este cuvântul scris în program. Fișierul de azi este jurnalul secret, nu jurnalul din lecția unu.
 
-Primul pas. Testul de recapitulare. Răspunzi la întrebările despre fișiere, vectori, structuri, citire sigură și meniuri, fără să te uiți în lecții.
+Instrucțiuni noi azi. Dacă parola nu este secret, afișezi mesajul și te oprești înainte de fișier. Scrierea cu adăugare la sfârșit pune un rând nou și nu golește jurnalul. Dacă fișierul nu se deschide, spui jurnal gol. Meniul se repetă până la zero. Unu scrie, doi citește. După ce citești numărul, arunci enterul rămas, altfel rândul nou iese gol și programul nu așteaptă textul tău.
 
-Al doilea pas. Fișele de recapitulare. Reiei pe scurt programele-cheie: scrierea și citirea fișierelor, vectorul cu funcții cu const și ampersand, structura cu sortare după un comparator, citirea sigură și meniul cu enum și switch. Mai reiei citirea unei linii cu nume și notă, ștergerea și inserarea în vector, amestecarea cu algoritmul Fisher și Yates, căutarea binară cu numărarea comparațiilor și mini-testele automate.
+Exemplul unu. Aceeași parolă, alte litere. Secret cu litere mici deschide. Secret cu s mare este greșit. Comparația nu deschide încă niciun fișier. Doar decide dacă ai voie să continui. Încearcă tu: fă a doua parolă corectă, încearcă tot cu litere mari și pune un rând gol.
 
-Al treilea pas. Un proiect mic, complet. Jurnalul de note: adaugi note, le salvezi într-un fișier și le citești la următoarea rulare. Verifici ce a rămas în fișier. Poți face și statistici despre un fișier text.
+Exemplul doi. Parola greșită nu citește jurnalul. Rândul este scris în fișier, apoi parola nu oprește programul înainte de citire. Pe ecran vezi doar mesajul de parolă greșită. Rândul rămâne pe disc. Dacă muți citirea deasupra verificării, jurnalul s-ar vedea și cu parola greșită. Încearcă tu: deschide fișierul, schimbă parola în cea bună și mută citirea deasupra.
 
-Al patrulea pas. Proiectul final. Îl pui în ordine, cu meniu, fișier, date demo, comentarii și teste. Îl rulezi de la zero, ca un utilizator nou, ca să vezi dacă e clar.
+Exemplul trei. Parola bună arată textul. Întâi comparația, apoi fișierul. Mesajul spune că jurnalul este deschis, apoi apare propoziția Am citit o pagină. Închiderea scrierii stă înainte de citire. Deschiderea fără adăugare la sfârșit lasă un singur rând. La proiect, adăugarea nu mai golește. Încearcă tu: schimbă propoziția, pune s mare și adaugă un al doilea rând înainte de închidere.
 
-Al cincilea pas. Showcase. Prezinți în trei minute: ce problemă rezolvă proiectul, o demonstrație cu date demo, o bucată de cod de care ești mândru și ce ai învățat. Apoi te evaluezi singur, după grilă, și scrii un plan pentru ce ai adăuga în continuare.
+Exemplul patru. Un rând nou, zilele vechi rămân. Parola este verificată întâi. Prima deschidere scrie Ieri și pornește de la zero. A doua adaugă Azi dedesubt. Fără adăugare la sfârșit, a doua deschidere ar șterge ziua veche. Încearcă tu: deschide fișierul, scoate adăugarea și schimbă parola.
 
-Greșeli frecvente la proiecte. Ultima valoare din fișier apare de două ori. Programul se blochează la introducerea unei litere. Getline sare peste o linie după c-in. Datele dispar la următoarea rulare, pentru că nu ai salvat datele. Elemente sărite la ștergerea din vector. Fișierul de date lipsește și programul se oprește, în loc să explice.
+Exemplul cinci. Parola bună, jurnalul încă nu există. Dosarul lipsește, deci fișierul nu se deschide. Mesajul este jurnal gol, nu parolă greșită. Sunt doi pași: poarta, apoi fișierul. Încearcă tu: schimbă calea după exemplul trei, spune care mesaj ține de parolă și pune o parolă greșită.
 
-Tema. Păstrezi proiectul final și continui să îmbunătățești proiectul. Rezolvi din nou întrebările din test la care ai greșit. Alegi un nume și un decor pentru jocul din Modulul cinci și scrii o jumătate de pagină despre el: cine este eroul, unde se petrece povestea și ce vrea să facă.
+Exemplul șase. Jurnalul secret. Citești parola. Dacă nu este secret, mesaj și oprire, fără meniu. Dacă este, meniul are scrie, citește și ieșire. Unu întreabă rândul și îl adaugă la sfârșit. Doi arată tot textul. Zero spune la revedere. Cu secret, apoi unu, propoziția Am citit o pagină, apoi doi și zero, vezi propoziția și la revedere. Un rând gol nu scrie nimic. A doua rulare păstrează rândul vechi deasupra. Opțiunea nouă spune opțiune necunoscută și nu închide. Literele la meniu cer un număr. Încearcă tu: două porniri, două rânduri, apoi Secret, opțiunea nouă și litere.
 
-Bravo, ai terminat Modulul patru!
+De făcut azi. Jurnalul secret. Minim: parola citită și comparată cu secret. Dacă nu coincide, mesaj și oprire, fără să citești fișierul. Complet: și meniul. Unu adaugă un rând la sfârșit, doi citește, zero iese. Un rând nou nu șterge rândurile vechi. După număr arunci enterul rămas.
+
+Bonus, trei stele. Trei încercări. Doar dacă ai terminat varianta completă. Lucrezi în același program, pe același jurnal. Parola se cere de cel mult trei ori. La fiecare greșeală crești un contor. După trei greșeli, mesajul este prea multe încercări, iar jurnalul nu se deschide. Dacă a doua parolă este secret, jurnalul se deschide. Secret cu s mare tot nu este parola bună.
+
+Greșeli frecvente. Secret cu s mare deschide jurnalul, pentru că nu ai ținut cont de litera mare. Textul apare și cu parola greșită, pentru că citirea stă înainte de verificare. A doua rulare șterge rândul vechi, pentru că scrierea nu adaugă la sfârșit. La rând nu apuci să scrii, pentru că enterul rămas după număr a fost citit ca text. Meniul se blochează pe litere, pentru că citirea numărului a rămas eșuată. Jurnal gol deși ai scris, pentru că numele fișierului diferă. Trei greșeli și tot intri, pentru că după buclă nu ai mai verificat parola.
+
+Tema. Refaci exemplele. Scrii două rânduri, la două porniri, și le citești împreună. Încerci de trei ori o parolă greșită. Salvezi ca Tema, linie jos, M patru, L zece. Găsești în lecție și exemple pentru acasă.
+
+Recapitulare. Parola este un text. Secret cu litere mici și Secret cu s mare nu sunt egale. Dacă parola este greșită, te oprești înainte de fișier. Adăugarea la sfârșit lasă jurnalul vechi. Meniul: unu scrie, doi citește, zero iese. După număr arunci enterul, altfel rândul nou este gol. Bonusul cere parola de cel mult trei ori. Succes!

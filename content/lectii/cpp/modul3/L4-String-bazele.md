@@ -1,19 +1,18 @@
-# LECȚIA 4 — String: bazele
+# LECȚIA 4 — Numărător de vocale și consoane
+### Primele texte: `string`
 **Modulul 3 · Funcții, string, algoritmi · 2 ore**  
 **Code Maker Club · Problem Solver**
 
-> Până acum ai lucrat mai ales cu numere. Azi intri în lumea **textului**: un `string` este un șir de litere pe care îl poți măsura, îl poți parcurge literă cu literă, îl poți lipi cu altul și îl poți răsturna.  
-> Proiect: **„Analizorul de nume”** · fișier: `Prenume_Nume_M3L4.cpp` (ex. `Ana_Pop_M3L4.cpp`)
+> Până acum ai lucrat cu numere. Azi un `string` ține un cuvânt sau o propoziție. Îl citești întreg, treci literă cu literă și numeri vocalele și consoanele.  
+> Fișier: `Prenume_Nume_M3L4.cpp`  
+> Fișier nou. Factorialul din L3 rămâne salvat.
 
 ---
 
-## Obiectiv
-La finalul orei declari și afișezi string-uri, afli lungimea cu `length()`, accesezi litere cu `s[i]`, lipești texte cu `+`, citești o propoziție întreagă cu `getline`, extragi bucăți cu `substr`, inversezi un text și verifici dacă este palindrom.  
-**Minim:** un program care citește un cuvânt și îi afișează lungimea, prima și ultima literă.  
-**Ținta orei (Complet):** + afișarea cuvântului invers și verificarea palindromului, într-o funcție.
+## Ce facem azi
+La final declari un `string`, afli câte caractere are, citești o propoziție cu spații, iei o literă după poziția ei și scrii o funcție care returnează câte vocale sunt. Consoanele sunt literele care nu sunt vocale.
 
-## De ce contează
-Aproape tot ce vezi într-o aplicație este text: nume, parole, mesaje, adrese, titluri. Un jucător își scrie numele, un chat trimite mesaje, o parolă trebuie verificată. Pentru toate acestea ai nevoie de `string`.
+Numărăm `a`, `e`, `i`, `o`, `u`, mici și mari. Literele `ă`, `â`, `î` nu intră în acest numărător: programul de azi lucrează cu alfabetul simplu, fără diacritice.
 
 ---
 
@@ -21,57 +20,31 @@ Aproape tot ce vezi într-o aplicație este text: nume, parole, mesaje, adrese, 
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–10 | Recapitulare: funcții cu `return` |
-| 10–35 | Lungime și acces la litere (**Exemplele 1–4**) |
-| 35–55 | Lipirea și modificarea textelor (**Exemplele 5–7**) |
-| 55–75 | Citirea cu `getline`, comparații (**Exemplele 8–10**) |
-| 75–95 | `substr`, inversare, palindrom (**Exemplele 11–13**) |
-| 95–118 | Proiecte (**Exemplele 14–16**) |
-| 118–120 | Recap și temă |
-
-> **Pentru ritm lent sau începători:** în clasă faceți mai întâi cele **8 exemple marcate [Esențial]** (inclusiv proiectul sau exemplul final, acolo unde e cazul). Ele acoperă tot ce trebuie să rămână după lecție. Restul exemplelor sunt pentru cine merge repede sau pentru acasă.
+| 0–15 | Recapitulare L3 și primul text (**Exemplul 1**) |
+| 15–40 | Poziția unei litere și parcurgerea (**Exemplele 2–3**) |
+| 40–70 | Cuvânt sau propoziție, apoi vocalele (**Exemplele 4–5**) |
+| 70–115 | Proiectul: Numărătorul + Provocarea (**Exemplul 6**) |
+| 115–120 | Recap și temă |
 
 ---
 
-## 1. Lungime și acces la litere
+## Instrucțiuni noi azi
 
-Un `string` este un șir de caractere. Ca să folosești `string`, ai nevoie de `#include <string>`. Fiecare literă are o **poziție**, numerotată ca la vectori: **de la 0**.
+| Ce scriem | Ce face | Exemplu |
+|-----------|---------|---------|
+| `#include <string>` | Aduce tipul `string` | sus, lângă `iostream` |
+| `string text = "Ana";` | Un text. Poți și `string text;` apoi îl citești | `string text;` |
+| `text.length()` | Câte caractere are, inclusiv spațiile | `text.length()` |
+| `text[0]` | Litera de pe poziția 0, adică prima | `text[text.length() - 1]` este ultima |
+| `getline(cin, text)` | Citește toată linia, cu spații, până la Enter | `getline(cin, text);` |
 
-```
-text:      C   o   d   e
-poziție:   0   1   2   3
-```
+Pozițiile încep de la **0**, nu de la 1. În `"Ana"`, `A` este pe 0, `n` pe 1, `a` pe 2.
 
-- `s.length()` (sau `s.size()`) = numărul de caractere;
-- `s[0]` = prima literă; `s[s.length() - 1]` = ultima literă.
+---
 
-### Exemplul 1 — Declarare și afișare **[Esențial]**
+## Pas cu pas
 
-```cpp
-#include <iostream>
-#include <string>
-using namespace std;
-
-int main() {
-    string salut = "Salut";
-    string nume = "Ana";
-    string gol = "";
-
-    cout << salut << ", " << nume << "!" << endl;
-    cout << "Textul gol are lungimea " << gol.length() << endl;
-    return 0;
-}
-```
-
-**Ieșire:**
-```
-Salut, Ana!
-Textul gol are lungimea 0
-```
-
-Un string se pune între ghilimele duble: `"…"`. Un string poate fi și **gol** (`""`), adică fără niciun caracter.
-
-### Exemplul 2 — Lungimea unui text **[Esențial]**
+### Exemplul 1 — Un text și lungimea lui
 
 ```cpp
 #include <iostream>
@@ -79,94 +52,27 @@ Un string se pune între ghilimele duble: `"…"`. Un string poate fi și **gol*
 using namespace std;
 
 int main() {
-    string cuvant = "programare";
-
-    cout << "Cuvantul: " << cuvant << endl;
-    cout << "Lungime: " << cuvant.length() << endl;
-    cout << "Lungime (size): " << cuvant.size() << endl;
-    cout << "Textul 'Salut lume' are " << string("Salut lume").length() << " caractere" << endl;
+    string text = "Ana";
+    cout << text << endl;
+    cout << "Lungime: " << text.length() << endl;
     return 0;
 }
 ```
 
 **Ieșire:**
 ```
-Cuvantul: programare
-Lungime: 10
-Lungime (size): 10
-Textul 'Salut lume' are 10 caractere
+Ana
+Lungime: 3
 ```
 
-`length()` și `size()` fac același lucru. Spațiul este și el un caracter: „Salut lume” are 10 caractere, nu 9.
-
-### Exemplul 3 — Prima și ultima literă
-
-```cpp
-#include <iostream>
-#include <string>
-using namespace std;
-
-int main() {
-    string cuvant = "Calculator";
-
-    cout << "Prima litera: " << cuvant[0] << endl;
-    cout << "A doua litera: " << cuvant[1] << endl;
-    cout << "Ultima litera: " << cuvant[cuvant.length() - 1] << endl;
-    return 0;
-}
-```
-
-**Ieșire:**
-```
-Prima litera: C
-A doua litera: a
-Ultima litera: r
-```
-
-Ultima poziție este `length() - 1`, la fel ca la vectori: „Calculator” are 10 litere, deci pozițiile sunt de la 0 la 9. Rezultatul lui `cuvant[i]` este un `char`.
-
-### Exemplul 4 — Parcurgem textul literă cu literă **[Esențial]**
-
-```cpp
-#include <iostream>
-#include <string>
-using namespace std;
-
-int main() {
-    string cuvant = "robot";
-
-    int n = cuvant.length();
-
-    for (int i = 0; i < n; i++) {
-        cout << i << ": " << cuvant[i] << endl;
-    }
-    return 0;
-}
-```
-
-**Ieșire:**
-```
-0: r
-1: o
-2: b
-3: o
-4: t
-```
-
-Bucla standard pentru un text este exact cea de la vectori. Am salvat mai întâi lungimea într-o variabilă `int n`; așa bucla compară doi întregi de același fel.
+`string` ține mai multe caractere la rând. `length()` le numără. Spațiul contează și el: `"Ana Pop"` are 7 caractere, nu 6.
 
 **Încearcă tu (8 min)**  
-- [ ] Declari un string cu numele tău și afișezi lungimea lui  
-- [ ] Afișezi prima și ultima literă  
-- [ ] Afișezi fiecare literă pe un rând, numerotată de la 1  
+- [ ] Schimbi textul în prenumele tău și afișezi lungimea  
+- [ ] Pui un spațiu în text și vezi că lungimea crește cu 1  
+- [ ] Afișezi lungimea textului gol `""`  
 
----
-
-## 2. Lipirea și modificarea textelor
-
-### Exemplul 5 — Concatenare cu `+` **[Esențial]**
-
-**Concatenare** înseamnă „lipirea” textelor unul după altul.
+### Exemplul 2 — Prima și ultima literă
 
 ```cpp
 #include <iostream>
@@ -174,29 +80,27 @@ Bucla standard pentru un text este exact cea de la vectori. Am salvat mai întâ
 using namespace std;
 
 int main() {
-    string prenume = "Ana";
-    string nume = "Popescu";
-
-    string complet = prenume + " " + nume;
-    cout << complet << endl;
-
-    string mesaj = "Salut, " + complet + "!";
-    cout << mesaj << endl;
-    cout << "Lungime: " << mesaj.length() << endl;
+    string text = "mare";
+    cout << "Prima: " << text[0] << endl;
+    cout << "Ultima: " << text[text.length() - 1] << endl;
     return 0;
 }
 ```
 
 **Ieșire:**
 ```
-Ana Popescu
-Salut, Ana Popescu!
-Lungime: 19
+Prima: m
+Ultima: e
 ```
 
-Poți lipi string-uri cu `+`, inclusiv cu un text scris direct, ca `" "`. Nu poți lipi însă două texte scrise direct între ele: `"Salut" + "lume"` este o eroare; măcar unul dintre cele două trebuie să fie un `string`.
+`"mare"` are pozițiile 0, 1, 2 și 3. Ultima este `length() - 1`, adică 3, nu 4. Dacă textul este gol, `length()` este 0 și nu există ultima literă: nu scrie `text[text.length() - 1]` pe un text gol.
 
-### Exemplul 6 — Adăugăm la un text existent cu `+=`
+**Încearcă tu (8 min)**  
+- [ ] Afișezi prima și ultima literă din `"cod"`  
+- [ ] Afișezi litera de pe poziția 1 din `"mare"`  
+- [ ] Încerci poziția 4 la `"mare"` și spui ce apare  
+
+### Exemplul 3 — Literă cu literă
 
 ```cpp
 #include <iostream>
@@ -204,93 +108,31 @@ Poți lipi string-uri cu `+`, inclusiv cu un text scris direct, ca `" "`. Nu po�
 using namespace std;
 
 int main() {
-    string text = "C";
-
-    text += "+";
-    text += "+";
-    cout << text << endl;
-
-    text += " este distractiv";
-    cout << text << endl;
-
-    string litere = "";
-    for (char c = 'a'; c <= 'e'; c++) {
-        litere += c;
+    string text = "cod";
+    for (int i = 0; i < (int)text.length(); i++) {
+        cout << i << ": " << text[i] << endl;
     }
-    cout << litere << endl;
     return 0;
 }
 ```
 
 **Ieșire:**
 ```
-C++
-C++ este distractiv
-abcde
+0: c
+1: o
+2: d
 ```
 
-`+=` adaugă la sfârșit. Poți adăuga un text sau un singur caracter. Ultima parte construiește litera cu literă textul `abcde`; metoda aceasta este baza multor algoritmi pe text.
+`(int)` din fața lungimii o transformă în `int`, ca să o compari cu `i`. Fără buclă ai scrie `text[0]`, `text[1]`, `text[2]` și nu ar mai merge pentru un cuvânt mai lung.
 
-### Exemplul 7 — Schimbăm o literă
+**Încearcă tu (8 min)**  
+- [ ] Parcurgi `"Ana"` și verifici pozițiile 0, 1 și 2  
+- [ ] Afișezi literele pe același rând, despărțite de spațiu  
+- [ ] Schimbi textul într-unul de 6 litere, fără să modifici bucla  
 
-Spre deosebire de literele dintr-un text scris direct, într-un `string` poți modifica o literă:
+### Exemplul 4 — Un cuvânt sau toată propoziția
 
-```cpp
-#include <iostream>
-#include <string>
-using namespace std;
-
-int main() {
-    string cuvant = "casa";
-    cout << "Inainte: " << cuvant << endl;
-
-    cuvant[0] = 'm';
-    cout << "Dupa: " << cuvant << endl;
-
-    cuvant[cuvant.length() - 1] = 'e';
-    cout << "Si dupa: " << cuvant << endl;
-    return 0;
-}
-```
-
-**Ieșire:**
-```
-Inainte: casa
-Dupa: masa
-Si dupa: mase
-```
-
-Aici ai transformat `casa` în `masa`, apoi în `mase`. Observă că pentru o literă folosești **ghilimele simple** (`'m'`), pentru un text întreg ghilimele duble (`"masa"`), ca în Modulul 1.
-
----
-
-## 3. Citirea cu `getline` și compararea textelor
-
-### Exemplul 8 — `cin >>` citește doar un cuvânt
-
-```cpp
-#include <iostream>
-#include <string>
-using namespace std;
-
-int main() {
-    string text;
-    cout << "Scrie o propozitie: ";
-    cin >> text;
-    cout << "Am citit: " << text << endl;
-    return 0;
-}
-```
-
-**Rulare** (tastezi `Imi place C++`):
-```
-Scrie o propozitie: Imi place C++
-Am citit: Imi
-```
-
-`cin >>` se oprește la primul spațiu. Din „Imi place C++” a citit doar „Imi”. Pentru o propoziție întreagă folosim `getline`.
-
-### Exemplul 9 — `getline` citește o linie întreagă **[Esențial]**
+`cin >>` se oprește la primul spațiu. `getline` citește până la Enter.
 
 ```cpp
 #include <iostream>
@@ -301,407 +143,164 @@ int main() {
     string text;
     cout << "Scrie o propozitie: ";
     getline(cin, text);
-
     cout << "Am citit: " << text << endl;
-    cout << "Are " << text.length() << " caractere." << endl;
+    cout << "Lungime: " << text.length() << endl;
     return 0;
 }
 ```
 
-**Rulare** (tastezi `Imi place C++`):
+**Rulare** (tastezi `Imi place codul`):
 ```
-Scrie o propozitie: Imi place C++
-Am citit: Imi place C++
-Are 13 caractere.
+Scrie o propozitie: Imi place codul
+Am citit: Imi place codul
+Lungime: 15
 ```
 
-`getline(cin, text)` citește tot ce scrii până apeși Enter, inclusiv spațiile.
+Dacă în loc de `getline` pui `cin >> text`, din aceeași propoziție rămâne doar `Imi`.
 
-**Capcană!** Dacă ai citit înainte un număr cu `cin >>`, în memorie mai rămâne caracterul Enter. Atunci `getline` îl găsește imediat și citește un text gol. Soluția: `cin.ignore();` înainte de `getline`.
+Dacă ai citit înainte un număr cu `cin >>`, Enter-ul rămâne în așteptare. `getline` îl găsește imediat și citește un text gol. Înainte de `getline` pui `cin.ignore();`.
+
+**Încearcă tu (8 min)**  
+- [ ] Citești o propoziție cu două spații și verifici lungimea  
+- [ ] Înlocuiești `getline` cu `cin >>` și scrii aceeași propoziție  
+- [ ] Pui `cin.ignore();` într-un program care citește întâi un număr, apoi un nume cu spațiu  
+
+### Exemplul 5 — Câte vocale
+
+Vocalele de azi: `a`, `e`, `i`, `o`, `u` și variantele mari. Funcția nu afișează. Returnează numărul, ca la factorial.
 
 ```cpp
 #include <iostream>
 #include <string>
 using namespace std;
 
-int main() {
-    int varsta;
-    string nume;
-
-    cout << "Varsta: ";
-    cin >> varsta;
-
-    cin.ignore();
-
-    cout << "Numele complet: ";
-    getline(cin, nume);
-
-    cout << nume << " are " << varsta << " ani." << endl;
-    return 0;
+bool esteVocala(char c) {
+    return c == 'a' || c == 'e' || c == 'i' || c == 'o' || c == 'u'
+        || c == 'A' || c == 'E' || c == 'I' || c == 'O' || c == 'U';
 }
-```
 
-**Rulare** (tastezi `13`, apoi `Ana Maria Pop`):
-```
-Varsta: 13
-Numele complet: Ana Maria Pop
-Ana Maria Pop are 13 ani.
-```
-
-Fără linia `cin.ignore();`, programul ar sări peste citirea numelui. Reține regula: **după `cin >>` și înainte de `getline` pui `cin.ignore();`**.
-
-### Exemplul 10 — Compararea textelor **[Esențial]**
-
-```cpp
-#include <iostream>
-#include <string>
-using namespace std;
+int vocale(string text) {
+    int n = 0;
+    for (int i = 0; i < (int)text.length(); i++) {
+        if (esteVocala(text[i])) {
+            n++;
+        }
+    }
+    return n;
+}
 
 int main() {
-    string a = "mere";
-    string b = "pere";
-    string c = "mere";
-
-    if (a == c) {
-        cout << a << " este egal cu " << c << endl;
-    }
-    if (a != b) {
-        cout << a << " este diferit de " << b << endl;
-    }
-    if (a < b) {
-        cout << a << " apare inaintea lui " << b << " in ordine alfabetica" << endl;
-    }
-    if (string("Ana") == string("ana")) {
-        cout << "egale" << endl;
-    } else {
-        cout << "Ana si ana sunt diferite (litere mari/mici)" << endl;
-    }
+    cout << vocale("Ana") << endl;
+    cout << vocale("cod") << endl;
     return 0;
 }
 ```
 
 **Ieșire:**
 ```
-mere este egal cu mere
-mere este diferit de pere
-mere apare inaintea lui pere in ordine alfabetica
-Ana si ana sunt diferite (litere mari/mici)
+2
+1
 ```
 
-Pentru texte funcționează `==`, `!=`, `<`, `>`. Ordinea este alfabetică, dar diferența dintre literele mari și mici contează: `"Ana"` și `"ana"` sunt texte diferite.
+`"Ana"` are `A` și `a`. `"cod"` are doar `o`. Spațiul, cifra și punctul nu sunt vocale, deci nu se adună.
 
 **Încearcă tu (10 min)**  
-- [ ] Citești numele complet cu `getline` și îi afișezi lungimea  
-- [ ] Citești o vârstă și apoi un nume, cu `cin.ignore()`  
-- [ ] Compari două cuvinte citite și spui care vine primul alfabetic  
+- [ ] Afișezi vocalele din `"mere"` și din `"xyz"`  
+- [ ] Afișezi vocalele din `"AEiou"`  
+- [ ] Salvezi rezultatul: `int v = vocale("Ana are");` și afișezi `v`  
+
+### Exemplul 6 — Numărător de vocale și consoane (proiectul orei)
+
+O consoană este o literă de la `a` la `z` sau de la `A` la `Z` care nu este vocală. Spațiul nu este nici vocală, nici consoană.
+
+```cpp
+#include <iostream>
+#include <string>
+using namespace std;
+
+bool esteVocala(char c) {
+    return c == 'a' || c == 'e' || c == 'i' || c == 'o' || c == 'u'
+        || c == 'A' || c == 'E' || c == 'I' || c == 'O' || c == 'U';
+}
+
+bool esteLitera(char c) {
+    return (c >= 'a' && c <= 'z') || (c >= 'A' && c <= 'Z');
+}
+
+int vocale(string text) {
+    int n = 0;
+    for (int i = 0; i < (int)text.length(); i++) {
+        if (esteVocala(text[i])) {
+            n++;
+        }
+    }
+    return n;
+}
+
+int consoane(string text) {
+    int n = 0;
+    for (int i = 0; i < (int)text.length(); i++) {
+        if (esteLitera(text[i]) && !esteVocala(text[i])) {
+            n++;
+        }
+    }
+    return n;
+}
+
+int main() {
+    string text;
+    cout << "Scrie o propozitie: ";
+    getline(cin, text);
+
+    cout << "Vocale: " << vocale(text) << endl;
+    cout << "Consoane: " << consoane(text) << endl;
+    return 0;
+}
+```
+
+**Rulare** (tastezi `Ana are mere`):
+```
+Scrie o propozitie: Ana are mere
+Vocale: 6
+Consoane: 4
+```
+
+`A`, `a`, `a`, `e`, `e`, `e` sunt vocalele. `n`, `r`, `m`, `r` sunt consoanele. Cele două spații nu intră în niciun număr. `!` din fața lui `esteVocala` înseamnă „nu”.
+
+**Încearcă tu (15 min)**  
+- [ ] Verifici `Ana are mere`: 6 vocale și 4 consoane  
+- [ ] Scrii o propoziție cu o cifră și un punct și verifici că nu intră la consoane  
+- [ ] Afișezi și lungimea, lângă cele două numere  
 
 ---
 
-## 4. `substr`, inversare, palindrom
+## De făcut azi — „Numărător de vocale și consoane”
 
-### Exemplul 11 — Extragem o bucată cu `substr`
-
-`text.substr(poziție, lungime)` returnează o bucată din text, începând de la `poziție`, cu `lungime` caractere.
-
-```cpp
-#include <iostream>
-#include <string>
-using namespace std;
-
-int main() {
-    string text = "programare";
-
-    cout << text.substr(0, 3) << endl;
-    cout << text.substr(3, 4) << endl;
-    cout << text.substr(6) << endl;
-    cout << text.substr(text.length() - 3, 3) << endl;
-    return 0;
-}
-```
-
-**Ieșire:**
-```
-pro
-gram
-mare
-are
-```
-
-Dacă omiți lungimea (`text.substr(6)`), primești tot ce urmează de la poziția 6 până la sfârșit. Ultima linie extrage ultimele trei litere.
-
-### Exemplul 12 — Inversăm un text
-
-```cpp
-#include <iostream>
-#include <string>
-using namespace std;
-
-int main() {
-    string text = "calculator";
-    string invers = "";
-
-    for (int i = text.length() - 1; i >= 0; i--) {
-        invers += text[i];
-    }
-
-    cout << text << " -> " << invers << endl;
-    return 0;
-}
-```
-
-**Ieșire:**
-```
-calculator -> rotaluclac
-```
-
-Parcurgem textul de la sfârșit către început și adăugăm fiecare literă la rezultat. Ca la vectori, ultimul indice este `length() - 1`.
-
-### Exemplul 13 — Palindrom (versiunea simplă) **[Esențial]**
-
-Un **palindrom** este un text care se citește la fel în ambele sensuri: `ana`, `cojoc`, `aerisirea`. Comparăm textul cu inversul lui.
-
-```cpp
-#include <iostream>
-#include <string>
-using namespace std;
-
-string inverseaza(string s) {
-    string rezultat = "";
-    for (int i = s.length() - 1; i >= 0; i--) {
-        rezultat += s[i];
-    }
-    return rezultat;
-}
-
-bool estePalindrom(string s) {
-    return s == inverseaza(s);
-}
-
-int main() {
-    string cuvinte[5] = {"ana", "cojoc", "calculator", "rotor", "oradea"};
-
-    for (int i = 0; i < 5; i++) {
-        if (estePalindrom(cuvinte[i])) {
-            cout << cuvinte[i] << " este palindrom" << endl;
-        } else {
-            cout << cuvinte[i] << " nu este palindrom" << endl;
-        }
-    }
-    return 0;
-}
-```
-
-**Ieșire:**
-```
-ana este palindrom
-cojoc este palindrom
-calculator nu este palindrom
-rotor este palindrom
-oradea nu este palindrom
-```
-
-Ai folosit tot ce știi: funcții cu `return`, `string`, bucle și vectori de texte. Funcția `inverseaza` este mică și poate fi refolosită în alte programe.
-
----
-
-## 5. Proiecte
-
-### Exemplul 14 — Construim texte: `string(n, c)`, `empty()`, `push_back`
-
-```cpp
-#include <iostream>
-#include <string>
-using namespace std;
-
-int main() {
-    string stele(8, '*');
-    cout << stele << endl;
-
-    string cuvant = "";
-    if (cuvant.empty()) {
-        cout << "Cuvantul este gol." << endl;
-    }
-
-    cuvant.push_back('H');
-    cuvant.push_back('i');
-    cout << cuvant << " (lungime " << cuvant.length() << ")" << endl;
-
-    if (!cuvant.empty()) {
-        cout << "Acum are continut." << endl;
-    }
-
-    cuvant.clear();
-    cout << "Dupa clear, lungime " << cuvant.length() << endl;
-    return 0;
-}
-```
-
-**Ieșire:**
-```
-********
-Cuvantul este gol.
-Hi (lungime 2)
-Acum are continut.
-Dupa clear, lungime 0
-```
-
-- `string stele(8, '*')` creează un text cu 8 steluțe;
-- `empty()` spune dacă textul e gol;
-- `push_back(c)` adaugă un caracter la sfârșit;
-- `clear()` golește textul.
-
-### Exemplul 15 — Inițialele numelui
-
-Citim numele complet și afișăm prima literă din fiecare cuvânt, cu o parcurgere simplă: o literă este inițială dacă este prima din text sau urmează după un spațiu.
-
-```cpp
-#include <iostream>
-#include <string>
-using namespace std;
-
-int main() {
-    string nume;
-    cout << "Numele complet: ";
-    getline(cin, nume);
-
-    int n = nume.length();
-
-    cout << "Initiale: ";
-    for (int i = 0; i < n; i++) {
-        if (nume[i] != ' ' && (i == 0 || nume[i - 1] == ' ')) {
-            cout << nume[i] << ".";
-        }
-    }
-    cout << endl;
-    return 0;
-}
-```
-
-**Rulare** (tastezi `Ana Maria Popescu`):
-```
-Numele complet: Ana Maria Popescu
-Initiale: A.M.P.
-```
-
-Condiția are două părți legate prin `&&`: caracterul curent nu e spațiu și (e primul din text sau cel dinaintea lui e spațiu). Ordinea contează: `i == 0` este verificat înaintea lui `nume[i - 1]`, ca să nu citim `nume[-1]`.
-
-### Exemplul 16 — „Analizorul de nume” (mini-proiect) **[Esențial]**
-
-```cpp
-/*
-   Program: Analizorul de nume
-   Scop:    citeste un nume si afiseaza informatii despre el
-*/
-#include <iostream>
-#include <string>
-using namespace std;
-
-string inverseaza(string s) {
-    string rezultat = "";
-    for (int i = s.length() - 1; i >= 0; i--) {
-        rezultat += s[i];
-    }
-    return rezultat;
-}
-
-bool estePalindrom(string s) {
-    return s == inverseaza(s);
-}
-
-int numaraCuvinte(string s) {
-    int cuvinte = 0;
-    int n = s.length();
-    for (int i = 0; i < n; i++) {
-        if (s[i] != ' ' && (i == 0 || s[i - 1] == ' ')) {
-            cuvinte++;
-        }
-    }
-    return cuvinte;
-}
-
-void linie() {
-    cout << "------------------------------" << endl;
-}
-
-int main() {
-    string nume;
-    cout << "Introdu numele complet: ";
-    getline(cin, nume);
-
-    if (nume.empty()) {
-        cout << "Nu ai scris nimic." << endl;
-        return 0;
-    }
-
-    linie();
-    cout << "Nume:            " << nume << endl;
-    cout << "Lungime:         " << nume.length() << " caractere" << endl;
-    cout << "Cuvinte:         " << numaraCuvinte(nume) << endl;
-    cout << "Prima litera:    " << nume[0] << endl;
-    cout << "Ultima litera:   " << nume[nume.length() - 1] << endl;
-    cout << "Invers:          " << inverseaza(nume) << endl;
-
-    if (estePalindrom(nume)) {
-        cout << "Palindrom:       da" << endl;
-    } else {
-        cout << "Palindrom:       nu" << endl;
-    }
-    linie();
-    return 0;
-}
-```
-
-**Rulare** (tastezi `Ana Maria Pop`):
-```
-Introdu numele complet: Ana Maria Pop
-------------------------------
-Nume:            Ana Maria Pop
-Lungime:         13 caractere
-Cuvinte:         3
-Prima litera:    A
-Ultima litera:   p
-Invers:          poP airaM anA
-Palindrom:       nu
-------------------------------
-```
-
-Ai pus cap la cap: `getline`, funcții cu `return`, `string`, bucle și o verificare pentru textul gol.
-
----
-
-## Proiect / exerciții de finalizat AZI
-
-### Exercițiul A — „Analizorul de nume” (obligatoriu)
-Scrie programul din Exemplul 16. Adaugă: afișarea inițialelor (ca la Exemplul 15) și a numelui scris cu câte o literă pe rând.
-
-### Exercițiul B — Cuvânt invers
-Citește un cuvânt și afișează cuvântul invers. Apoi spune dacă este palindrom, folosind funcții.
-
-### Exercițiul C — Lipire
-Citește prenumele și numele pe rânduri diferite (cu `cin >>`) și afișează `Nume, Prenume` (de exemplu `Popescu, Ana`).
-
-### Exercițiul D — Bucăți
-Citește un cuvânt de cel puțin 6 litere și afișează: primele 3 litere, ultimele 3 litere și litera din mijloc.
-
-### Exercițiul E — Piramida de litere
-Citește un cuvânt și afișează o piramidă formată din prefixele lui: pentru `cod` → `c`, `co`, `cod`. Folosește `substr`.
+| | Ce trebuie să ai |
+|---|---|
+| **Minim** | Citești o propoziție cu `getline`. Funcția `vocale` returnează câte vocale are, iar `main` afișează numărul |
+| **Complet** | Minim + `consoane`, care numără doar literele care nu sunt vocale. Spațiile și semnele nu intră |
 
 **Gata când:**
 - [ ] Programul compilează fără erori  
-- [ ] Folosești `length()`, `s[i]` și `getline` corect  
-- [ ] Ai pus `cin.ignore()` când ai amestecat `cin >>` cu `getline`  
-- [ ] Ai o funcție care returnează un `string` sau un `bool`  
-- [ ] Ai verificat cazul „text gol”  
-- [ ] Fișierul se numește `Prenume_Nume_M3L4.cpp`  
+- [ ] Ai `#include <string>`  
+- [ ] O propoziție cu spații este citită toată, nu doar primul cuvânt  
+- [ ] Pentru `Ana`, vocalele sunt 2  
+- [ ] (Complet) Pentru `Ana are mere`, consoanele sunt 4  
+- [ ] (Complet) O cifră sau un punct nu crește numărul de consoane  
+- [ ] Fișierul se numește `Prenume_Nume_M3L4.cpp`
 
 ---
 
-## Bonus / Provocare (dacă ai terminat)
-- [ ] Afișează un text cu fiecare literă dublată: `casa` → `ccaassaa`  
-- [ ] Afișează textul pe verticală, ca un „zid de litere”  
-- [ ] Verifică dacă o propoziție este palindrom ignorând spațiile (de exemplu `"ele fac cafele"`)  
-- [ ] Citește mai multe cuvinte și afișează cel mai lung cuvânt  
-- [ ] Afișează un text cu literele în ordine inversă, dar cu cuvintele în ordinea inițială  
+## Bonus ★★★ — Provocare: Și spațiile
+*Doar dacă ai terminat Complet. Lucrezi în același fișier.*
+
+Adaugi `int spatii(string text)`. Returnează câte caractere sunt egale cu `' '`. În `main`, după vocale și consoane, afișezi și spațiile.
+
+- [ ] Pentru `Ana are mere`, spațiile sunt 2  
+- [ ] Pentru un cuvânt fără spațiu, rezultatul este 0  
+- [ ] Funcția nu are `cout`. Numărul iese prin `return`  
+- [ ] Vocalele plus consoanele plus spațiile nu trebuie să dea lungimea, dacă în text mai sunt semne sau cifre  
 
 ---
 
@@ -709,48 +308,123 @@ Citește un cuvânt și afișează o piramidă formată din prefixele lui: pentr
 
 | Ce vezi | Cauza | Corect |
 |---------|-------|--------|
-| `getline` „sare” peste citire | A rămas Enter în memorie după `cin >>` | `cin.ignore();` înainte de `getline` |
-| Se citește doar primul cuvânt | Ai folosit `cin >>` | `getline(cin, text);` |
-| Eroare la `"Salut" + "lume"` | Nu poți lipi două texte scrise direct | Folosește un `string`: `string a = "Salut"; a + "lume"` |
-| Ultima literă nu apare / program ciudat | `s[s.length()]` este în afara textului | Ultima literă: `s[s.length() - 1]` |
-| `terminate called … out_of_range` | `substr` cu poziția mai mare decât lungimea | Verifică poziția înainte |
-| `'a'` și `"a"` se încurcă | Ghilimele simple = un caracter; duble = text | Folosește tipul potrivit |
-| `Ana` ≠ `ana` | Literele mari și mici sunt caractere diferite | Compară texte scrise la fel |
-| Avertisment `comparison of integers of different signs` | `i < s.length()` compară `int` cu un tip fără semn | Salvează lungimea într-un `int`: `int n = s.length();` |
+| `string` was not declared | Lipsește biblioteca | `#include <string>` |
+| Citește doar primul cuvânt | Ai folosit `cin >>` | `getline(cin, text)` |
+| `getline` citește un text gol | Înainte ai avut `cin >>` și a rămas Enter | `cin.ignore();` înainte de `getline` |
+| Ultima literă este greșită | Ai folosit `text[text.length()]` | Ultima poziție este `length() - 1` |
+| Prima literă lipsește | Ai pornit bucla de la 1 | Pozițiile încep de la 0 |
+| `Ana` are o singură vocală | Compari doar cu `a` mic | Verifici și `A`, `E`, `I`, `O`, `U` |
+| Spațiul este numărat ca o consoană | Orice caracter care nu e vocală intră la consoane | Consoana trebuie să fie literă: `esteLitera` |
+| Programul se blochează la text gol | Ceri ultima literă când `length()` este 0 | Verifici întâi că textul nu este gol |
 
 ---
 
 ## Recapitulare pe scurt
-
-- `string` necesită `#include <string>`. Un text se scrie între ghilimele duble.
-- `s.length()` / `s.size()` = numărul de caractere (spațiul contează).
-- `s[i]` = litera de pe poziția `i`; pozițiile încep de la `0`, ultima este `length() - 1`.
-- Concatenare: `a + b`, `a += b`; măcar unul dintre operanzi trebuie să fie `string`.
-- `cin >> s` citește un cuvânt; `getline(cin, s)` citește o linie; după `cin >>` pui `cin.ignore();`.
-- Comparații: `==`, `!=`, `<`, `>`; literele mari și mici sunt diferite.
-- `s.substr(poz, lung)` extrage o bucată; `s.empty()`, `s.clear()`, `s.push_back(c)`.
-- Palindrom: textul este egal cu inversul lui.
+- `string` ține un text. `length()` numără caracterele, inclusiv spațiile.  
+- Prima literă este `text[0]`. Ultima este `text[text.length() - 1]`.  
+- `cin >>` citește un cuvânt. `getline(cin, text)` citește toată linia.  
+- După `cin >>`, înainte de `getline`, pui `cin.ignore();`.  
+- O funcție poate primi un `string` și poate returna câte vocale are.  
+- Consoanele sunt litere care nu sunt vocale. Spațiul nu este literă.  
 
 ---
 
 ## Quiz scurt
-- Ce trebuie inclus ca să folosești `string`?  
-- Ce dă `s.length()` și de unde încep pozițiile?  
-- Care e diferența dintre `cin >> s` și `getline(cin, s)`?  
-- De ce punem `cin.ignore();` după `cin >>`?  
-- Când este un text palindrom?  
+- Ce lungime are `"Ana Pop"` și de ce?  
+- Pe ce poziție este ultima literă din `"cod"`?  
+- De ce `cin >>` nu citește o propoziție întreagă?  
+- Câte vocale are `"Ana"`?  
+- De ce spațiul nu este o consoană în programul de azi?  
 
 ---
 
 ## Temă
-1. Refă **Exemplele 1–16** pe calculatorul tău.  
-2. Scrie un program care citește o propoziție și afișează: lungimea, numărul de cuvinte, prima și ultima literă și propoziția scrisă invers.  
-3. Scrie o funcție `string repeta(string s, int ori)` care lipește textul `s` de `ori` ori, și un program care o testează.  
-4. Scrie un program care citește 5 cuvinte într-un vector de `string` și afișează toate palindroamele din el.  
-5. **Bonus:** scrie un program care citește un cuvânt și îl afișează „în scară”: `c`, `co`, `cod`, `code`, apoi înapoi `cod`, `co`, `c`.  
-6. Salvează tot ca `Tema_M3L4_Prenume_Nume.cpp`.
+1. Refă **Exemplele 1–6** pe calculatorul tău.  
+2. Citește numele tău complet cu `getline` și afișează lungimea, prima și ultima literă.  
+3. Afișează doar vocalele din text, una după alta, pe același rând.  
+4. Salvează tot ca `Tema_M3L4_Prenume_Nume.cpp`.
+
+### Exemple pentru acasă
+Aceste exemple folosesc exact ce ai învățat azi. Scrie-le, rulează-le și schimbă-le.
+
+**Acasă 1 — Lungimea**
+```cpp
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main() {
+    string text = "cod";
+    cout << text << endl;
+    cout << text.length() << endl;
+    return 0;
+}
+```
+Pe ecran: `cod`, apoi 3.
+
+**Acasă 2 — Literele, pe rând**
+```cpp
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main() {
+    string text = "cod";
+    for (int i = 0; i < (int)text.length(); i++) {
+        cout << text[i] << " ";
+    }
+    cout << endl;
+    return 0;
+}
+```
+Pe ecran: `c o d`.
+
+**Acasă 3 — Vocalele dintr-un cuvânt**
+```cpp
+#include <iostream>
+#include <string>
+using namespace std;
+
+bool esteVocala(char c) {
+    return c == 'a' || c == 'e' || c == 'i' || c == 'o' || c == 'u'
+        || c == 'A' || c == 'E' || c == 'I' || c == 'O' || c == 'U';
+}
+
+int vocale(string text) {
+    int n = 0;
+    for (int i = 0; i < (int)text.length(); i++) {
+        if (esteVocala(text[i])) {
+            n++;
+        }
+    }
+    return n;
+}
+
+int main() {
+    cout << vocale("mere") << endl;
+    return 0;
+}
+```
+`mere` are două vocale: `e` și `e`.
+
+**Acasă 4 — Toată propoziția**
+```cpp
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main() {
+    string text;
+    cout << "Scrie: ";
+    getline(cin, text);
+    cout << text << endl;
+    cout << text.length() << endl;
+    return 0;
+}
+```
+Dacă scrii `imi place`, lungimea este 9: opt litere și un spațiu.
 
 ---
 
 ## Ce urmează — Lecția 5
-Mergem mai adânc în text: **cum numărăm vocale, cum transformăm literele mici în mari, cum căutăm o bucată de text** și cum construim un mic program de statistici pe litere.
+Comparăm textul din două părți: de la început și de la sfârșit. Așa aflăm dacă un cuvânt se citește la fel și invers. Este oglinda cuvintelor.
