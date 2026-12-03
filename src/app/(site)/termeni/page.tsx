@@ -93,7 +93,7 @@ export default function TermeniPage() {
               repartizați în funcție de categoria de vârstă și nivelul de experiență:
             </p>
             <ul className="list-disc pl-5 mt-2 space-y-1">
-              <li><strong>Micii Exploratori (8–10 ani):</strong> robotică LEGO WeDo 2.0, Scratch, micro:bit, Tinkercad 3D.</li>
+              <li><strong>Micii Exploratori (8–10 ani):</strong> robotică LEGO WeDo 2.0, Scratch, micro:bit, Tinkercad 3D, AI pentru copii.</li>
               <li><strong>Micii Creatori Digitali (10–12 ani):</strong> HTML/CSS/JS, Python, micro:bit Python, modelare Blender.</li>
               <li><strong>Micii Programatori (12+ ani):</strong> C++, Python, HTML/CSS/JS, Arduino, Unity (C#), Roblox Studio (Lua).</li>
             </ul>

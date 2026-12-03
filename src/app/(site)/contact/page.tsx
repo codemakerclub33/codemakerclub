@@ -13,6 +13,7 @@ const MAP_LNG = '27.181703'
 /** Embed pe coordonate (Clădirea RIX) — `?q=adresă&output=embed` cade pe glob. */
 const MAP_EMBED = `https://maps.google.com/maps?q=${MAP_LAT},${MAP_LNG}&z=17&hl=ro&output=embed`
 const MAP_LINK = `https://www.google.com/maps/search/?api=1&query=${MAP_LAT},${MAP_LNG}`
+const SITE_URL = 'https://codemakerclub.ro'
 
 export default function ContactPage() {
   return (
@@ -41,12 +42,11 @@ export default function ContactPage() {
           Scrie-ne, sună-ne sau vino direct la atelier.
         </p>
 
-        <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 mb-12">
-          {/* Stânga: Date de contact + Hartă integrată */}
-          <div className="flex flex-col justify-between space-y-8">
+        <div className="grid lg:grid-cols-2 gap-6 lg:gap-8 items-stretch">
+          <section className="rounded-2xl border border-[var(--ckp-ink)]/10 bg-white p-6 sm:p-7 shadow-sm flex flex-col h-full">
             <div>
               <h2
-                className="text-lg font-semibold mb-3 text-[var(--ckp-ink)]"
+                className="text-lg font-semibold mb-5 text-[var(--ckp-ink)]"
                 style={{ fontFamily: 'var(--font-display)' }}
               >
                 Date de contact
@@ -124,48 +124,76 @@ export default function ContactPage() {
               </ul>
             </div>
 
-            {/* Hartă adusă la nivelul formularului */}
-            <div className="pt-2">
-              <div className="flex flex-wrap items-end justify-between gap-2 mb-2.5">
+            <div className="mt-auto pt-6 border-t border-[var(--ckp-ink)]/10 flex items-center gap-4">
+              <a
+                href={SITE_URL}
+                className="shrink-0 rounded-xl"
+                aria-label="Cod QR către codemakerclub.ro"
+              >
+                <img
+                  src="/qr-codemakerclub.svg"
+                  alt="Cod QR care deschide codemakerclub.ro"
+                  width={132}
+                  height={132}
+                  className="w-[132px] h-[132px]"
+                />
+              </a>
+              <div className="min-w-0">
                 <h3
-                  className="text-base font-semibold text-[var(--ckp-ink)]"
+                  className="text-base font-semibold text-[var(--ckp-ink)] mb-1"
                   style={{ fontFamily: 'var(--font-display)' }}
                 >
-                  Unde ne găsești
+                  Site-ul pe telefon
                 </h3>
-                <a
-                  href={MAP_LINK}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-xs font-medium text-[var(--ckp-blue)] hover:underline"
-                >
-                  Google Maps ↗
+                <p className="text-sm text-[var(--ckp-ink-soft)] leading-relaxed mb-2">
+                  Scanează codul și ajungi pe pagina Code Maker Club.
+                </p>
+                <a href={SITE_URL} className="text-sm font-medium text-[var(--ckp-blue)] hover:underline">
+                  codemakerclub.ro
                 </a>
               </div>
-              <div className="rounded-2xl overflow-hidden border border-[var(--ckp-ink)]/10 bg-white h-[260px] sm:h-[280px] w-full shadow-sm">
-                <iframe
-                  title="Harta Code Maker Club Focșani — Clădirea RIX"
-                  src={MAP_EMBED}
-                  className="w-full h-full border-0"
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
-                  allowFullScreen
-                />
-              </div>
             </div>
-          </div>
+          </section>
 
-          {/* Dreapta: Formular */}
-          <div>
+          <section className="rounded-2xl border border-[var(--ckp-ink)]/10 bg-white p-6 sm:p-7 shadow-sm h-full">
             <h2
-              className="text-lg font-semibold mb-3 text-[var(--ckp-ink)]"
+              className="text-lg font-semibold mb-5 text-[var(--ckp-ink)]"
               style={{ fontFamily: 'var(--font-display)' }}
             >
               Solicită o ședință gratuită
             </h2>
             <ContactForm />
-          </div>
+          </section>
         </div>
+
+        <section className="mt-6 lg:mt-8">
+          <div className="flex flex-wrap items-end justify-between gap-2 mb-2.5">
+            <h2
+              className="text-lg font-semibold text-[var(--ckp-ink)]"
+              style={{ fontFamily: 'var(--font-display)' }}
+            >
+              Unde ne găsești
+            </h2>
+            <a
+              href={MAP_LINK}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-sm font-medium text-[var(--ckp-blue)] hover:underline"
+            >
+              Google Maps ↗
+            </a>
+          </div>
+          <div className="rounded-2xl overflow-hidden border border-[var(--ckp-ink)]/10 bg-white h-[260px] sm:h-[320px] w-full shadow-sm">
+            <iframe
+              title="Harta Code Maker Club Focșani — Clădirea RIX"
+              src={MAP_EMBED}
+              className="w-full h-full border-0"
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              allowFullScreen
+            />
+          </div>
+        </section>
       </main>
 
       <footer

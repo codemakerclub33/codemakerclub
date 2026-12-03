@@ -37,7 +37,7 @@ export const grupeVarsta = [
     id: '8-10',
     label: 'Micii Exploratori (8–10 ani)',
     blurb: 'Primii pași în tehnologie prin joacă logică, gândire creativă și construcții\u00A0interactive.',
-    curs_ids: ['c6', 'c7', 'c8', 'c9'],
+    curs_ids: ['c6', 'c7', 'c8', 'c9', 'c13'],
   },
   {
     id: '10-14',
