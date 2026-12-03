@@ -1,19 +1,18 @@
-# LECȚIA 9 — Curățare cod și depanare
-**Modulul 5 · Proiect RPG în consolă · 2 ore**  
+# LECȚIA 9 — Gata de arătat
+### Încarcă, trage, salvează
+**Modulul 5 · Bătălia spațială · 2 ore**  
 **Code Maker Club · RPG Creator**
 
-> Jocul tău a crescut: are sute de linii, zeci de funcții și destule locuri în care se poate ascunde o greșeală. Azi nu adăugăm o regulă nouă de joc, ci învățăm cum arată **un cod îngrijit**, cum **găsim o greșeală** pas cu pas și cum **verificăm automat** că funcțiile merg bine, cu un meniu de **teste interne**.  
-> Proiect: **„Joc_L49.cpp”** · meniul „9. Teste interne”.
+> Jocul din L7 este întreg. Azi îl împarți în funcții cu nume. `noua` face flotele. `deschide` citește fișierul. `puneSemn` înapoiază rândul cu semnul pus. `alege` dă căsuța calculatorului. `salveaza` scrie cele zece rânduri. Nu afișezi structura întreagă: afișezi câmpurile.  
+> Fișierul programului: `Prenume_Nume_M5L9.cpp`  
+> Fișier nou. Clinica din L8 rămâne salvată.
 
 ---
 
-## Obiectiv
-La finalul orei știi să faci codul mai ușor de citit (nume bune, constante, funcții scurte, comentarii utile), cum cauți o greșeală cu afișări de control și cum scrii teste simple. Jocul tău are opțiunea „Teste interne”, care verifică 15 lucruri deodată.  
-**Minim:** înțelegi diferența dintre cod încâlcit și cod curat și rulezi testele interne.  
-**Ținta orei (Complet):** adaugi testele în jocul tău, găsești o greșeală ascunsă și îți îngrijești codul.
+## Ce facem azi
+La final același joc pornește din funcții. Prima rulare: `1`, apoi `1` și `1`, apoi `0`. El ratează la `3` și `5`. Fișierul păstrează `..N..` și `....o`. A doua rulare spune `Batalie incarcata.` La `5` și `5` mesajul este `Ai castigat.` El nu mai trage.
 
-## De ce contează
-Programatorii citesc cod mult mai mult decât scriu. Un cod curat se citește repede, se repară ușor și poate fi arătat cu mândrie. Testele sunt plasa de siguranță: după fiecare schimbare rulezi testele și afli imediat dacă ai stricat ceva.
+Navele stau pe aceleași locuri. `srand(1)` se cheamă o singură dată, în `main`, după `deschide`.
 
 ---
 
@@ -21,137 +20,31 @@ Programatorii citesc cod mult mai mult decât scriu. Un cod curat se citește re
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–10 | Recapitulare: funcții și constante |
-| 10–40 | Cod curat: nume, constante, comentarii, funcții mici (**Exemplele 1–4**) |
-| 40–70 | Depanare: găsim greșelile (**Exemplele 5 și 6**) |
-| 70–90 | Teste automate (**Exemplele 7 și 8**) |
-| 90–105 | Jocul lecției, **Joc_L49.cpp** (**Exemplul 12**) |
-| 105–118 | Idei în plus (**Exemplele 9–11**, opționale) |
-| 118–120 | Recap și temă |
-
-> **Pentru ritm lent sau începători:** în clasă faceți mai întâi cele **8 exemple marcate [Esențial]** (inclusiv proiectul sau exemplul final, acolo unde e cazul). Ele acoperă tot ce trebuie să rămână după lecție. Restul exemplelor sunt pentru cine merge repede sau pentru acasă.
+| 0–25 | Bătălia nouă și fișierul (**Exemplele 1–2**) |
+| 25–50 | Semnul și căsuța lui (**Exemplele 3–4**) |
+| 50–70 | Oprirea înainte de el (**Exemplul 5**) |
+| 70–115 | Proiectul: Gata de arătat + Provocarea (**Exemplul 6**) |
+| 115–120 | Recap și temă |
 
 ---
 
-## 1. Cod curat
+## Instrucțiuni noi azi
 
-### Exemplul 1 — Același program, scris încâlcit și scris curat **[Esențial]**
+| Ce scriem | Ce face | Exemplu |
+|-----------|---------|---------|
+| `struct Batalie { ... };` | Ține cele două hărți | punct și virgulă după acoladă |
+| `Batalie noua()` | Înapoiază flotele de la început | `return b;` |
+| `Pachet deschide()` | Citește `batalie.txt` sau face una nouă | `p.incarcat` spune care dintre ele |
+| `string puneSemn(string randul, int col, char semn)` | Înapoiază rândul cu semnul pus | `harta[i] = puneSemn(...)` |
+| `Casuta alege(vector<string> harta)` | O căsuță liberă, cu `rand` | sări peste `X` și `o` |
 
-Ambele programe fac exact același lucru: calculează câte monede îți rămân după ce cumperi 2 poțiuni. Care se înțelege mai ușor?
+`salveaza` și `arata` primesc o copie. Schimbarea hărții se face în `main`, cu semnul `=`.
 
-**Încâlcit:**
+---
 
-```cpp
-#include <iostream>
-using namespace std;
-int main(){int a=20,b=8,c=2;int d=a-b*c;if(d<0)d=0;cout<<d<<"\n";return 0;}
-```
+## Pas cu pas
 
-**Ieșire:**
-```
-4
-```
-
-**Curat:**
-
-```cpp
-#include <iostream>
-using namespace std;
-
-int main() {
-    int monede = 20;
-    int pretPotiune = 8;
-    int cantitate = 2;
-
-    int ramas = monede - pretPotiune * cantitate;
-    if (ramas < 0) {
-        ramas = 0;
-    }
-
-    cout << "Monede ramase: " << ramas << "\n";
-    return 0;
-}
-```
-
-**Ieșire:**
-```
-Monede ramase: 4
-```
-
-Ce a făcut diferența: **nume cu sens** (`monede`, nu `a`), **o instrucțiune pe linie**, **indentare** și **rânduri goale** între pași.
-
-### Exemplul 2 — Numerele magice devin constante **[Esențial]**
-
-Un număr scris direct în cod (`160`, `120`) se numește **număr magic**: cine citește nu știe ce înseamnă și, dacă vrei să îl schimbi, trebuie să îl cauți peste tot. Dăm numelui o constantă:
-
-```cpp
-#include <iostream>
-#include <string>
-using namespace std;
-
-const int PRAG_AVENTURIER = 120;
-const int PRAG_EROU = 160;
-
-string rang(int puncte) {
-    if (puncte >= PRAG_EROU) {
-        return "Erou al castelului";
-    }
-    if (puncte >= PRAG_AVENTURIER) {
-        return "Aventurier";
-    }
-    return "Incepator curajos";
-}
-
-int main() {
-    int scoruri[] = {170, 130, 40};
-    for (int s : scoruri) {
-        cout << s << " puncte -> " << rang(s) << "\n";
-    }
-    return 0;
-}
-```
-
-**Ieșire:**
-```
-170 puncte -> Erou al castelului
-130 puncte -> Aventurier
-40 puncte -> Incepator curajos
-```
-
-Dacă mâine vrei ca „Eroul” să înceapă de la 200 de puncte, schimbi **o singură linie**.
-
-### Exemplul 3 — Comentarii care ajută
-
-Un comentariu bun explică **de ce** faci ceva, nu repetă ce face codul. Compară:
-
-```cpp
-#include <iostream>
-using namespace std;
-
-int pretVanzare(int pretCumparare) {
-    // negustorul rascumpara la jumatate din pret (rotunjit in jos)
-    return pretCumparare / 2;
-}
-
-int main() {
-    int x = 7;      // x este egal cu 7        <- comentariu inutil
-    cout << "Pretul de vanzare: " << pretVanzare(15) << "\n";
-    cout << "x = " << x << "\n";
-    return 0;
-}
-```
-
-**Ieșire:**
-```
-Pretul de vanzare: 7
-x = 7
-```
-
-Comentariul din funcție este util: spune **regula jocului**. Cel de la `x` este inutil, fiindcă se vede și fără el.
-
-### Exemplul 4 — O funcție mare, împărțită în funcții mici **[Esențial]**
-
-O funcție ar trebui să facă **un singur lucru**. Aici, afișarea stării eroului este împărțită în trei părți, iar `afiseazaStare` doar le apelează:
+### Exemplul 1 — Funcția care face flotele
 
 ```cpp
 #include <iostream>
@@ -159,1243 +52,812 @@ O funcție ar trebui să facă **un singur lucru**. Aici, afișarea stării erou
 #include <vector>
 using namespace std;
 
-struct Jucator {
-    string nume = "Ana";
-    int viata = 22;
-    int monede = 45;
-    vector<string> inventar = {"Sabie", "Cheie"};
+struct Batalie {
+    vector<string> hartaTa;
+    vector<string> hartaLui;
 };
 
-void afiseazaNume(const Jucator &j) {
-    cout << "Erou: " << j.nume << "\n";
-}
-
-void afiseazaStatistici(const Jucator &j) {
-    cout << "Viata: " << j.viata << "  Monede: " << j.monede << "\n";
-}
-
-void afiseazaRucsac(const Jucator &j) {
-    cout << "Rucsac: ";
-    for (const string &o : j.inventar) {
-        cout << o << " ";
+Batalie noua() {
+    Batalie b;
+    for (int i = 0; i < 5; i++) {
+        b.hartaTa.push_back(".....");
+        b.hartaLui.push_back(".....");
     }
-    cout << "\n";
+    b.hartaTa[1][2] = 'N';
+    b.hartaTa[3][4] = 'N';
+    b.hartaLui[0][0] = 'N';
+    b.hartaLui[4][4] = 'N';
+    return b;
 }
 
-void afiseazaStare(const Jucator &j) {
-    afiseazaNume(j);
-    afiseazaStatistici(j);
-    afiseazaRucsac(j);
-}
-
-int main() {
-    Jucator ana;
-    afiseazaStare(ana);
-    return 0;
-}
-```
-
-**Ieșire:**
-```
-Erou: Ana
-Viata: 22  Monede: 45
-Rucsac: Sabie Cheie 
-```
-
-Dacă vrei să schimbi felul în care arată rucsacul, știi exact unde: în `afiseazaRucsac`.
-
-**Încearcă tu (10 min)**  
-- [ ] Redenumești variabilele ca să spună ce conțin  
-- [ ] Înlocuiești numerele magice cu constante  
-- [ ] Împarți o funcție mare în funcții mici  
-
----
-
-## 2. Depanare (*debugging*)
-
-O greșeală în program se numește **bug**. Când rezultatul nu e cel așteptat, nu ghici! Procedează așa:
-1. **Reproduci** greșeala (ce date o provoacă?).
-2. **Afișezi valorile** de pe parcurs cu `cout`.
-3. **Găsești primul loc** unde valoarea nu mai este cea așteptată.
-4. **Repari** și rulezi din nou.
-
-### Exemplul 5 — Viața depășește maximul **[Esențial]**
-
-Eroul are `viata = 28` din maxim `30` și bea o poțiune de `10`. Afișăm valorile de control (`[DEBUG]`) ca să vedem ce se întâmplă:
-
-```cpp
-#include <iostream>
-#include <algorithm>
-using namespace std;
-
-void vindecaGresit(int &viata, int viataMax, int puncte) {
-    viata += puncte;
-    cout << "[DEBUG] viata = " << viata << ", maxim = " << viataMax << "\n";
-}
-
-void vindeca(int &viata, int viataMax, int puncte) {
-    viata = min(viata + puncte, viataMax);
-    cout << "[DEBUG] viata = " << viata << ", maxim = " << viataMax << "\n";
-}
-
-int main() {
-    int viata = 28;
-    cout << "Varianta gresita:\n";
-    vindecaGresit(viata, 30, 10);
-
-    viata = 28;
-    cout << "Varianta corecta:\n";
-    vindeca(viata, 30, 10);
-    return 0;
-}
-```
-
-**Ieșire:**
-```
-Varianta gresita:
-[DEBUG] viata = 38, maxim = 30
-Varianta corecta:
-[DEBUG] viata = 30, maxim = 30
-```
-
-Afișarea arată clar problema: `38` este peste maxim. Funcția `min(a, b)` alege valoarea mai mică și rezolvă totul.
-
-### Exemplul 6 — Bara de viață rămâne goală **[Esențial]**
-
-Bara de viață ar trebui să afișeze `[#####.....]` pentru viața `15` din `30`, dar apare goală. Afișăm pasul intermediar:
-
-```cpp
-#include <iostream>
-#include <string>
-using namespace std;
-
-string baraGresita(int valoare, int maxim) {
-    int plin = valoare / maxim * 10;
-    cout << "[DEBUG] plin = " << plin << "\n";
-    return "[" + string(plin, '#') + string(10 - plin, '.') + "]";
-}
-
-string bara(int valoare, int maxim) {
-    int plin = valoare * 10 / maxim;
-    cout << "[DEBUG] plin = " << plin << "\n";
-    return "[" + string(plin, '#') + string(10 - plin, '.') + "]";
-}
-
-int main() {
-    cout << baraGresita(15, 30) << "\n";
-    cout << bara(15, 30) << "\n";
-    return 0;
-}
-```
-
-**Ieșire:**
-```
-[DEBUG] plin = 0
-[..........]
-[DEBUG] plin = 5
-[#####.....]
-```
-
-Cauza: `15 / 30` este **împărțire între întregi**, deci `0` (nu `0.5`), iar `0 * 10` rămâne `0`. Dacă **înmulțim întâi** (`15 * 10 / 30`), obținem `5`. Este o capcană clasică la împărțirea cu numere întregi.
-
-**Încearcă tu (8 min)**  
-- [ ] Găsești de ce viața depășește maximul  
-- [ ] Găsești de ce bara de viață rămâne goală  
-
----
-
-## 3. Teste automate
-
-### Exemplul 7 — Funcția `verifica` **[Esențial]**
-
-Verificarea manuală este obositoare. Scriem o funcție `verifica(nume, condiție)` care numără testele și anunță doar pe cele **picate**:
-
-```cpp
-#include <iostream>
-#include <string>
-using namespace std;
-
-int teste = 0;
-int picate = 0;
-
-void verifica(const string &nume, bool conditie) {
-    teste++;
-    if (!conditie) {
-        picate++;
-        cout << "PICAT: " << nume << "\n";
-    }
-}
-
-int pretVanzare(const string &obiect) {
-    if (obiect == "Elixir") {
-        return 7;
-    }
-    return 4;
-}
-
-int main() {
-    verifica("elixir se vinde cu 7", pretVanzare("Elixir") == 7);
-    verifica("sabia se vinde cu 4", pretVanzare("Sabie") == 4);
-    verifica("orice altceva se vinde cu 4", pretVanzare("Scut") == 4);
-
-    cout << "Teste: " << teste << ", picate: " << picate << "\n";
-    return 0;
-}
-```
-
-**Ieșire:**
-```
-Teste: 3, picate: 0
-```
-
-Dacă toate trec, nu apare niciun `PICAT`, iar rezumatul spune `picate: 0`.
-
-### Exemplul 8 — Un test care prinde o greșeală **[Esențial]**
-
-Funcția `pozitie` caută un obiect în rucsac și întoarce poziția lui (de la `0`) sau `-1` dacă nu îl găsește. Cineva a scris greșit funcția: întoarce `i + 1`. Testele o prind imediat:
-
-```cpp
-#include <iostream>
-#include <string>
-#include <vector>
-using namespace std;
-
-int teste = 0;
-int picate = 0;
-
-void verifica(const string &nume, bool conditie) {
-    teste++;
-    if (!conditie) {
-        picate++;
-        cout << "PICAT: " << nume << "\n";
-    }
-}
-
-int pozitie(const vector<string> &v, const string &cautat) {
-    for (size_t i = 0; i < v.size(); i++) {
-        if (v[i] == cautat) {
-            return i + 1;   // GRESEALA: pozitiile incep de la 0
-        }
-    }
-    return -1;
-}
-
-int main() {
-    vector<string> v = {"Sabie", "Potiune"};
-    verifica("prima pozitie este 0", pozitie(v, "Sabie") == 0);
-    verifica("a doua pozitie este 1", pozitie(v, "Potiune") == 1);
-    verifica("lipsa da -1", pozitie(v, "Scut") == -1);
-
-    cout << "Teste: " << teste << ", picate: " << picate << "\n";
-    return 0;
-}
-```
-
-**Ieșire:**
-```
-PICAT: prima pozitie este 0
-PICAT: a doua pozitie este 1
-Teste: 3, picate: 2
-```
-
-Două teste pică și arată exact unde e problema. Înlocuiește `i + 1` cu `i`, rulează din nou și toate trec. Fără teste, greșeala ar fi apărut abia în joc, când rucsacul ar fi „pierdut” obiecte.
-
-**Încearcă tu (8 min)**  
-- [ ] Scrii funcția `verifica`  
-- [ ] Scrii un test care prinde o greșeală  
-
----
-
-## 4. Alte idei
-
-### Exemplul 9 — `assert`, verificarea care oprește programul *(Provocare, opțional)*
-
-> **Notă:** exemplul de mai jos este mai greu și **nu este necesar pentru proiectul lecției**. Dacă te simți nesigur, citește exemplul doar ca să vezi ce se poate face, apoi treci mai departe.
-
-`assert(condiție)` din `<cassert>` **oprește programul** cu un mesaj dacă condiția este falsă. E util pentru lucruri care nu au voie niciodată să se întâmple:
-
-```cpp
-#include <iostream>
-#include <cassert>
-#include <string>
-#include <vector>
-using namespace std;
-
-int pozitie(const vector<string> &v, const string &cautat) {
-    for (size_t i = 0; i < v.size(); i++) {
-        if (v[i] == cautat) {
-            return i;
-        }
-    }
-    return -1;
-}
-
-int main() {
-    vector<string> v = {"Sabie", "Potiune"};
-    assert(pozitie(v, "Sabie") == 0);
-    assert(pozitie(v, "Potiune") == 1);
-    assert(pozitie(v, "Scut") == -1);
-    cout << "Toate asertiunile au trecut.\n";
-    return 0;
-}
-```
-
-**Ieșire:**
-```
-Toate asertiunile au trecut.
-```
-
-### Exemplul 10 — Testăm harta: ieșirile sunt simetrice *(Provocare, opțional)*
-
-Dacă din camera A poți merge spre nord în B, atunci din B trebuie să poți merge spre sud în A. Direcțiile sunt `0=nord, 1=sud, 2=est, 3=vest`; direcția opusă se obține cu `d ^ 1` (0↔1 și 2↔3):
-
-```cpp
-#include <iostream>
-using namespace std;
-
-const int NR_CAMERE = 4;
-const int IESIRI[NR_CAMERE][4] = {
-    {1, -1, -1, -1},
-    {-1, 0, 2, -1},
-    {-1, -1, -1, 1},
-    {-1, -1, -1, -1}
-};
-
-int main() {
-    bool ok = true;
-    for (int c = 0; c < NR_CAMERE; c++) {
-        for (int d = 0; d < 4; d++) {
-            int vecin = IESIRI[c][d];
-            if (vecin >= 0 && IESIRI[vecin][d ^ 1] != c) {
-                cout << "Problema: camera " << c << " are iesire in directia " << d
-                     << " spre camera " << vecin << ", dar nu si invers.\n";
-                ok = false;
+int cateNave(vector<string> harta) {
+    int cate = 0;
+    for (int i = 0; i < (int)harta.size(); i++) {
+        for (int j = 0; j < (int)harta[i].size(); j++) {
+            if (harta[i][j] == 'N') {
+                cate = cate + 1;
             }
         }
     }
-    cout << (ok ? "Harta este in regula." : "Harta are probleme.") << "\n";
+    return cate;
+}
+
+int main() {
+    Batalie b = noua();
+    cout << b.hartaTa[1] << endl;
+    cout << b.hartaLui[0] << endl;
+    cout << cateNave(b.hartaTa) << endl;
+    cout << cateNave(b.hartaLui) << endl;
     return 0;
 }
 ```
 
 **Ieșire:**
 ```
-Harta este in regula.
+..N..
+N....
+2
+2
 ```
 
-### Exemplul 11 — Testăm o luptă de 200 de ori *(Provocare, opțional)*
+`noua` înapoiază o `Batalie`. În `main` o primești cu `Batalie b = noua();`. Nu scrii `cout << b`. Scrii câmpul: `b.hartaTa[1]` este `..N..`, nava ta de pe rândul 2. `b.hartaLui[0]` este `N....`, nava lui de pe rândul 1. Ambele flote au câte 2 nave. Acolada structurii se închide cu punct și virgulă.
 
-Pentru lucruri cu zaruri, un singur test nu ajunge. Simulăm 200 de lupte și verificăm că eroul (atac 8, viață 30) bate mereu un goblin (viață 14, atac 3, lovește cu 0–2 în plus):
+**Încearcă tu (8 min)**  
+- [ ] Afișezi `b.hartaTa[3]` și citești `....N`  
+- [ ] Scoți punctul și virgula de după structură și citești eroarea  
+- [ ] Schimbi un `N` în `noua` și vezi cum se schimbă cifra  
+
+### Exemplul 2 — Deschide ce ai salvat
 
 ```cpp
 #include <iostream>
-#include <cstdlib>
-#include <ctime>
-using namespace std;
-
-int zar(int minim, int maxim) {
-    return minim + rand() % (maxim - minim + 1);
-}
-
-bool luptaCastigata() {
-    int eroul = 30;
-    int goblin = 14;
-    while (eroul > 0 && goblin > 0) {
-        goblin -= 8 + zar(0, 2);
-        if (goblin > 0) {
-            eroul -= 3 + zar(0, 2);
-        }
-    }
-    return eroul > 0;
-}
-
-int main() {
-    srand(time(0));
-    int victorii = 0;
-    for (int i = 0; i < 200; i++) {
-        if (luptaCastigata()) {
-            victorii++;
-        }
-    }
-    cout << "Victorii: " << victorii << " din 200\n";
-    return 0;
-}
-```
-
-**Exemplu de ieșire** (la tine numerele aleatoare vor fi altele):
-```
-Victorii: 200 din 200
-```
-
----
-
-## 5. Jocul lecției
-
-### Exemplul 12 — **Joc_L49.cpp**: teste interne **[Esențial]**
-
-Pornim de la **Joc_L48.cpp**. Adăugăm secțiunea „teste” (variabilele `teste` și `picate`, funcția `verifica` și funcția `ruleazaTeste`) și opțiunea **9. Teste interne** în meniu. Funcția `ruleazaTeste` verifică 15 lucruri din joc: căutarea în rucsac, viața, bara, prețurile, mișcările și simetria hărții.
-
-Iată ce este **nou** față de lecția trecută (`+` = linii de adăugat, `-` = linii de șters, `...` = restul codului rămâne la fel):
-
-```diff
-...
- 
- // ---------- teste ----------
-+int teste = 0;
-+int picate = 0;
-+
-+void verifica(const string &nume, bool conditie) {
-+    teste++;
-+    if (!conditie) {
-+        picate++;
-+        cout << "PICAT: " << nume << "\n";
-+    }
-+}
-+
-+void ruleazaTeste() {
-+    teste = 0;
-+    picate = 0;
-+
-+    vector<string> v = {"Sabie", "Potiune"};
-+    verifica("pozitie gaseste", pozitie(v, "Potiune") == 1);
-+    verifica("pozitie nu gaseste", pozitie(v, "Scut") == -1);
-+
-+    Jucator j;
-+    raneste(j, 10);
-+    verifica("raneste scade viata", j.viata == 20);
-+    raneste(j, 100);
-+    verifica("viata nu coboara sub 0", j.viata == 0);
-+    verifica("jucatorul mort", !esteViu(j));
-+    vindeca(j, 1000);
-+    verifica("viata nu depaseste maximul", j.viata == j.viataMax);
-+
-+    verifica("bara plina", bara(30, 30) == "[##########]");
-+    verifica("bara goala", bara(0, 30) == "[..........]");
-+    verifica("bara pe jumatate", bara(15, 30) == "[#####.....]");
-+
-+    verifica("pret vanzare produs", pretVanzare("Elixir") == 7);
-+    verifica("pret vanzare alt obiect", pretVanzare("Sabie") == 4);
-+
-+    Joc g;
-+    verifica("miscare valida", muta(g, NORD) && g.j.camera == CAMERA_SALA);
-+    verifica("miscare inapoi", muta(g, SUD) && g.j.camera == CAMERA_POARTA);
-+    verifica("nu exista iesire spre vest din Poarta", IESIRI[CAMERA_POARTA][VEST] == -1);
-+
-+    bool hartaOk = true;
-+    for (int c = 0; c < NR_CAMERE; c++) {
-+        for (int d = 0; d < 4; d++) {
-+            int vecin = IESIRI[c][d];
-+            if (vecin >= 0 && IESIRI[vecin][d ^ 1] != c) {
-+                hartaOk = false;
-+            }
-+        }
-+    }
-+    verifica("harta este simetrica", hartaOk);
-+
-+    cout << "Teste: " << teste << ", picate: " << picate << "\n";
-+}
- 
- // ---------- bucla jocului ----------
-...
-     cout << "  3. Cum se joaca\n";
-     cout << "  4. Continua jocul\n";
-+    cout << "  9. Teste interne\n";
-     cout << "  0. Iesire\n";
- }
-...
-                 continuaJoc();
-                 break;
-+            case 9:
-+                ruleazaTeste();
-+                break;
-             case 0:
-                 cout << "\nLa revedere!\n";
-```
-
-Alege din meniu opțiunea `9`: dacă totul este în regulă, vezi `Teste: 15, picate: 0`. Dacă modifici ceva în joc și un test pică, afli imediat **ce** ai stricat.
-
-<details>
-<summary>Fișierul complet <code>Joc_L49.cpp</code> (ca să compari cu al tău)</summary>
-
-```cpp
-/*
-   Joc RPG in consola: CASTELUL UITAT
-   Fisier: Joc_L49.cpp
-   Autor:  Prenume Nume
-*/
-#include <iostream>
-#include <string>
-#include <limits>
-#include <vector>
-#include <cstdlib>
-#include <ctime>
 #include <fstream>
+#include <string>
+#include <vector>
 using namespace std;
 
-// ---------- constante ----------
-const string NUME_JOC = "CASTELUL UITAT";
-const int NR_CAMERE = 6;
-const int NORD = 0;
-const int SUD = 1;
-const int EST = 2;
-const int VEST = 3;
-
-const int CAMERA_POARTA = 0;
-const int CAMERA_SALA = 1;
-const int CAMERA_ARMURARIA = 2;
-const int CAMERA_BUCATARIA = 3;
-const int CAMERA_PIVNITA = 4;
-const int CAMERA_TURN = 5;
-
-const string DIRECTII[4] = {"nord", "sud", "est", "vest"};
-
-const string NUME_CAMERA[NR_CAMERE] = {
-    "Poarta castelului", "Sala Mare", "Armuraria",
-    "Bucataria", "Pivnita", "Turnul"
+struct Batalie {
+    vector<string> hartaTa;
+    vector<string> hartaLui;
 };
 
-const string DESCRIERE[NR_CAMERE] = {
-    "Poarta veche, ruginita, scartaie in vant. In fata ta se vede Sala Mare.",
-    "O sala uriasa, cu un candelabru plin de panze de paianjen. Un negustor ciudat zambeste in colt.",
-    "Pe pereti atarna scuturi si sulite ruginite. Aici se pastreaza armele castelului.",
-    "Oale mari, cuptoare reci si miros de supa veche. O scara coboara spre pivnita.",
-    "Un loc intunecat si umed, cu butoaie sparte. Se aude un mormait.",
-    "Camera din varful turnului. In mijloc sta un cufar greu, incuiat."
+struct Pachet {
+    Batalie joc;
+    bool incarcat;
 };
 
-// iesirile fiecarei camere, in ordinea: nord, sud, est, vest (-1 = nu exista)
-const int IESIRI[NR_CAMERE][4] = {
-    {1, -1, -1, -1},
-    {5, 0, 3, 2},
-    {-1, -1, 1, -1},
-    {-1, 4, -1, 1},
-    {3, -1, -1, -1},
-    {-1, 1, -1, -1}
-};
-const int NR_PRODUSE = 4;
-const string PRODUS[NR_PRODUSE] = {"Potiune", "Elixir", "Scut", "Amuleta"};
-const int PRET[NR_PRODUSE] = {8, 15, 12, 20};
-const string FISIER_SALVARE = "salvare.txt";
+Batalie noua() {
+    Batalie b;
+    for (int i = 0; i < 5; i++) {
+        b.hartaTa.push_back(".....");
+        b.hartaLui.push_back(".....");
+    }
+    b.hartaTa[1][2] = 'N';
+    b.hartaTa[3][4] = 'N';
+    b.hartaLui[0][0] = 'N';
+    b.hartaLui[4][4] = 'N';
+    return b;
+}
 
-// ---------- structuri ----------
-struct Jucator {
-    string nume;
-    int viata = 30;
-    int viataMax = 30;
-    int atac = 5;
-    int monede = 10;
-    int scor = 0;
-    int camera = CAMERA_POARTA;
-    vector<string> inventar;
-};
-struct Joc {
-    Jucator j;
-    bool gata = false;
-    string obiect[NR_CAMERE];
-    bool monstruInvins = false;
-    bool cheiaGasita = false;
-    bool cufarDeschis = false;
-};
-struct Monstru {
-    string nume;
-    int viata;
-    int viataMax;
-    int atac;
-    int recompensa;
-};
-
-// ---------- citire sigura ----------
-int citesteInt(const string &mesaj, int minim, int maxim) {
-    int x;
-    while (true) {
-        cout << mesaj;
-        if (cin >> x) {
-            cin.ignore(numeric_limits<streamsize>::max(), '\n');
-            if (x >= minim && x <= maxim) {
-                return x;
+int cateNave(vector<string> harta) {
+    int cate = 0;
+    for (int i = 0; i < (int)harta.size(); i++) {
+        for (int j = 0; j < (int)harta[i].size(); j++) {
+            if (harta[i][j] == 'N') {
+                cate = cate + 1;
             }
-        } else {
-            if (cin.eof()) {
-                return minim;
-            }
-            cin.clear();
-            cin.ignore(numeric_limits<streamsize>::max(), '\n');
-        }
-        cout << "Valoare invalida.\n";
-    }
-}
-
-string citesteText(const string &mesaj) {
-    string s;
-    cout << mesaj;
-    getline(cin, s);
-    if (s.empty()) {
-        return "Erou";
-    }
-    return s;
-}
-
-int zar(int minim, int maxim) {
-    return minim + rand() % (maxim - minim + 1);
-}
-
-// ---------- jucatorul ----------
-string bara(int valoare, int maxim) {
-    if (valoare < 0) {
-        valoare = 0;
-    }
-    int plin = valoare * 10 / maxim;
-    return "[" + string(plin, '#') + string(10 - plin, '.') + "]";
-}
-
-Jucator creeazaJucator() {
-    Jucator j;
-    j.nume = citesteText("Cum se numeste eroul tau? ");
-    return j;
-}
-
-void raneste(Jucator &j, int puncte) {
-    j.viata -= puncte;
-    if (j.viata < 0) {
-        j.viata = 0;
-    }
-}
-
-void vindeca(Jucator &j, int puncte) {
-    j.viata += puncte;
-    if (j.viata > j.viataMax) {
-        j.viata = j.viataMax;
-    }
-}
-
-bool esteViu(const Jucator &j) {
-    return j.viata > 0;
-}
-
-int pozitie(const vector<string> &lista, const string &nume) {
-    for (size_t i = 0; i < lista.size(); i++) {
-        if (lista[i] == nume) {
-            return (int)i;
         }
     }
-    return -1;
+    return cate;
 }
 
-int atacTotal(const Jucator &j) {
-    int total = j.atac;
-    if (pozitie(j.inventar, "Sabie") >= 0) {
-        total += 3;
+void salveaza(Batalie b) {
+    ofstream fout("batalie.txt");
+    for (int i = 0; i < (int)b.hartaTa.size(); i++) {
+        fout << b.hartaTa[i] << endl;
     }
-    if (pozitie(j.inventar, "Amuleta") >= 0) {
-        total += 2;
+    for (int i = 0; i < (int)b.hartaLui.size(); i++) {
+        fout << b.hartaLui[i] << endl;
     }
-    return total;
+    fout.close();
 }
 
-int aparare(const Jucator &j) {
-    if (pozitie(j.inventar, "Scut") >= 0) {
-        return 2;
+Pachet deschide() {
+    Pachet p;
+    p.incarcat = false;
+    p.joc = noua();
+    ifstream fin("batalie.txt");
+    if (!fin) {
+        return p;
     }
-    return 0;
-}
-
-void afiseazaStare(const Jucator &j) {
-    cout << "--- " << j.nume << " ---\n";
-    cout << "Viata:  " << bara(j.viata, j.viataMax) << " " << j.viata << "/" << j.viataMax << "\n";
-    cout << "Atac:   " << j.atac << "\n";
-    cout << "Monede: " << j.monede << "\n";
-    cout << "Scor:   " << j.scor << "\n";
-    cout << "Locatie: " << NUME_CAMERA[j.camera] << "\n";
-}
-
-// ---------- povestea, harta, ajutorul ----------
-void afiseazaTitlu() {
-    cout << "\n=============================\n";
-    cout << "   " << NUME_JOC << "\n";
-    cout << "=============================\n";
-}
-
-void afiseazaPoveste() {
-    cout << "\nDemult, un rege intelept a ascuns o comoara in Turnul castelului.\n";
-    cout << "Cheia comorii a fost luata de un goblin, care a fugit in pivnita.\n";
-    cout << "Tu esti eroul care trebuie sa gaseasca cheia si sa deschida cufarul.\n";
-}
-
-string caseta(int numar, int camera) {
-    const string NUME_SCURT[6] = {
-        "POARTA   ", "SALA MARE", "ARMURARIA", "BUCATARIA", "PIVNITA  ", "TURNUL   "
-    };
-    string semn = (numar == camera) ? "*" : " ";
-    return "[" + semn + to_string(numar) + " " + NUME_SCURT[numar] + " ]";
-}
-
-void afiseazaHarta(int camera) {
-    cout << "\n";
-    cout << string(17, ' ') << caseta(5, camera) << "\n";
-    cout << string(24, ' ') << "|\n";
-    cout << caseta(2, camera) << "--" << caseta(1, camera) << "--" << caseta(3, camera) << "\n";
-    cout << string(24, ' ') << "|" << string(16, ' ') << "|\n";
-    cout << string(17, ' ') << caseta(0, camera) << "  " << caseta(4, camera) << "\n";
-    if (camera >= 0) {
-        cout << "(* = aici esti tu)\n";
-    }
-}
-
-void afiseazaAjutor() {
-    cout << "\nComenzi:\n";
-    cout << "  nord, sud, est, vest   - te muti (sau n, s, e, v)\n";
-    cout << "  stare                  - vezi viata, monedele, scorul\n";
-    cout << "  harta                  - vezi harta castelului\n";
-    cout << "  ia                     - iei obiectul din camera\n";
-    cout << "  inventar               - vezi ce ai in rucsac\n";
-    cout << "  foloseste              - folosesti un obiect\n";
-    cout << "  magazin                - cumperi si vinzi (doar in Sala Mare)\n";
-    cout << "  deschide               - deschizi cufarul (doar in Turn)\n";
-    cout << "  misiuni                - vezi ce ai de facut\n";
-    cout << "  salveaza               - salvezi jocul\n";
-    cout << "  ajutor                 - afisezi aceasta lista\n";
-    cout << "  iesire                 - parasesti jocul\n";
-}
-
-// ---------- lumea jocului ----------
-int directieDin(const string &cmd) {
-    if (cmd == "nord" || cmd == "n") {
-        return NORD;
-    }
-    if (cmd == "sud" || cmd == "s") {
-        return SUD;
-    }
-    if (cmd == "est" || cmd == "e") {
-        return EST;
-    }
-    if (cmd == "vest" || cmd == "v") {
-        return VEST;
-    }
-    return -1;
-}
-
-void descrieCamera(const Joc &g) {
-    int c = g.j.camera;
-    cout << "\n== " << NUME_CAMERA[c] << " ==\n";
-    cout << DESCRIERE[c] << "\n";
-    if (!g.obiect[c].empty()) {
-        cout << "Pe jos se afla: " << g.obiect[c] << ".\n";
-    }
-    cout << "Iesiri:";
-    for (int d = 0; d < 4; d++) {
-        if (IESIRI[c][d] >= 0) {
-            cout << " " << DIRECTII[d];
-        }
-    }
-    cout << "\n";
-}
-
-bool muta(Joc &g, int directie) {
-    int urmatoarea = IESIRI[g.j.camera][directie];
-    if (urmatoarea < 0) {
-        cout << "Nu poti merge in directia aceea.\n";
-        return false;
-    }
-    g.j.camera = urmatoarea;
-    return true;
-}
-
-void initObiecte(Joc &g) {
-    g.obiect[CAMERA_ARMURARIA] = "Sabie";
-    g.obiect[CAMERA_BUCATARIA] = "Potiune";
-    g.obiect[CAMERA_PIVNITA] = "Cheie";
-}
-
-void iaObiect(Joc &g) {
-    string &obiect = g.obiect[g.j.camera];
-    if (obiect.empty()) {
-        cout << "Nu este nimic de luat aici.\n";
-        return;
-    }
-    cout << "Ai luat: " << obiect << ".\n";
-    g.j.inventar.push_back(obiect);
-    g.j.scor += 5;
-    if (obiect == "Cheie") {
-        g.cheiaGasita = true;
-    }
-    obiect = "";
-}
-
-void afiseazaInventar(const Jucator &j) {
-    if (j.inventar.empty()) {
-        cout << "Rucsacul este gol.\n";
-        return;
-    }
-    cout << "In rucsac:\n";
-    for (size_t i = 0; i < j.inventar.size(); i++) {
-        cout << "  " << i + 1 << ". " << j.inventar[i] << "\n";
-    }
-}
-
-void foloseste(Joc &g) {
-    string nume;
-    cout << "Ce obiect folosesti? ";
-    cin >> nume;
-    cin.ignore(numeric_limits<streamsize>::max(), '\n');
-    int p = pozitie(g.j.inventar, nume);
-    if (p < 0) {
-        cout << "Nu ai asa ceva in rucsac.\n";
-        return;
-    }
-    if (nume == "Potiune") {
-        vindeca(g.j, 15);
-        cout << "Bei potiunea. Te simti mai bine!\n";
-        g.j.inventar.erase(g.j.inventar.begin() + p);
-    } else if (nume == "Elixir") {
-        vindeca(g.j, 30);
-        cout << "Bei elixirul. Ai din nou putere!\n";
-        g.j.inventar.erase(g.j.inventar.begin() + p);
-    } else {
-        cout << nume << " nu se foloseste asa. Il porti la tine si te ajuta singur.\n";
-    }
-}
-
-// ---------- lupta ----------
-void lupta(Joc &g) {
-    Monstru m = {"Goblin", 14, 14, 4, 15};
-    cout << "\n!!! Un " << m.nume << " iti iese in cale !!!\n";
-    while (m.viata > 0 && esteViu(g.j)) {
-        cout << "\n" << g.j.nume << " " << bara(g.j.viata, g.j.viataMax) << " " << g.j.viata;
-        cout << "   |   " << m.nume << " " << bara(m.viata, m.viataMax) << " " << m.viata << "\n";
-        int alegere = citesteInt("1 Ataca   2 Potiune   3 Fugi: ", 1, 3);
-        if (alegere == 1) {
-            int lovitura = atacTotal(g.j) + zar(0, 2);
-            m.viata -= lovitura;
-            cout << "Il lovesti pe " << m.nume << " cu " << lovitura << " puncte!\n";
-        } else if (alegere == 2) {
-            int p = pozitie(g.j.inventar, "Potiune");
-            if (p < 0) {
-                cout << "Nu ai nicio potiune!\n";
-                continue;
-            }
-            vindeca(g.j, 15);
-            g.j.inventar.erase(g.j.inventar.begin() + p);
-            cout << "Bei o potiune si te simti mai bine.\n";
-        } else {
-            cout << "Fugi inapoi in Bucatarie!\n";
-            g.j.camera = CAMERA_BUCATARIA;
-            return;
-        }
-        if (m.viata <= 0) {
-            break;
-        }
-        int dauna = m.atac + zar(0, 2) - aparare(g.j);
-        if (dauna < 1) {
-            dauna = 1;
-        }
-        raneste(g.j, dauna);
-        cout << m.nume << " te loveste cu " << dauna << " puncte!\n";
-    }
-    if (esteViu(g.j)) {
-        cout << "\nAi invins " << m.nume << "! Primesti " << m.recompensa << " monede.\n";
-        g.j.monede += m.recompensa;
-        g.j.scor += 20;
-        g.monstruInvins = true;
-    }
-}
-
-// ---------- magazinul ----------
-int pretVanzare(const string &nume) {
-    for (int i = 0; i < NR_PRODUSE; i++) {
-        if (PRODUS[i] == nume) {
-            return PRET[i] / 2;
-        }
-    }
-    return 4;
-}
-
-void cumpara(Jucator &j, int i) {
-    if (j.monede < PRET[i]) {
-        cout << "Nu ai destule monede (iti trebuie " << PRET[i] << ").\n";
-        return;
-    }
-    j.monede -= PRET[i];
-    j.inventar.push_back(PRODUS[i]);
-    cout << "Ai cumparat: " << PRODUS[i] << ".\n";
-}
-
-void vinde(Jucator &j) {
-    if (j.inventar.empty()) {
-        cout << "Nu ai nimic de vandut.\n";
-        return;
-    }
-    cout << "Ce vinzi?\n";
-    for (size_t i = 0; i < j.inventar.size(); i++) {
-        cout << "  " << i + 1 << ". " << j.inventar[i] << " (" << pretVanzare(j.inventar[i]) << " monede)\n";
-    }
-    int nr = citesteInt("Numarul obiectului (0 = renunt): ", 0, (int)j.inventar.size());
-    if (nr == 0) {
-        return;
-    }
-    string nume = j.inventar[nr - 1];
-    if (nume == "Cheie") {
-        cout << "Cheia nu se vinde! Fara ea nu poti deschide cufarul.\n";
-        return;
-    }
-    j.monede += pretVanzare(nume);
-    j.inventar.erase(j.inventar.begin() + (nr - 1));
-    cout << "Ai vandut: " << nume << ".\n";
-}
-
-void magazin(Joc &g) {
-    if (g.j.camera != CAMERA_SALA) {
-        cout << "Negustorul nu este aici. Il gasesti in Sala Mare.\n";
-        return;
-    }
-    int optiune;
-    do {
-        cout << "\n=== Negustorul Pip === (monedele tale: " << g.j.monede << ")\n";
-        for (int i = 0; i < NR_PRODUSE; i++) {
-            cout << "  " << i + 1 << ". " << PRODUS[i] << " - " << PRET[i] << " monede\n";
-        }
-        cout << "  " << NR_PRODUSE + 1 << ". Vinde un obiect\n";
-        cout << "  0. Iesi din magazin\n";
-        optiune = citesteInt("Alege: ", 0, NR_PRODUSE + 1);
-        if (optiune >= 1 && optiune <= NR_PRODUSE) {
-            cumpara(g.j, optiune - 1);
-        } else if (optiune == NR_PRODUSE + 1) {
-            vinde(g.j);
-        }
-    } while (optiune != 0);
-}
-
-// ---------- misiuni si final ----------
-void afiseazaMisiuni(const Joc &g) {
-    cout << "\n--- Misiunile tale ---\n";
-    cout << (g.monstruInvins ? "[x]" : "[ ]") << " Invinge goblinul din pivnita\n";
-    cout << (g.cheiaGasita ? "[x]" : "[ ]") << " Gaseste cheia\n";
-    cout << (g.cufarDeschis ? "[x]" : "[ ]") << " Deschide cufarul din Turn\n";
-}
-
-void deschideCufar(Joc &g) {
-    if (g.j.camera != CAMERA_TURN) {
-        cout << "Aici nu este niciun cufar.\n";
-        return;
-    }
-    if (pozitie(g.j.inventar, "Cheie") < 0) {
-        cout << "Cufarul este incuiat. Ai nevoie de o cheie.\n";
-        return;
-    }
-    cout << "Cheia se potriveste! Cufarul se deschide si lumineaza tot turnul.\n";
-    g.cufarDeschis = true;
-    g.j.scor += 100;
-    g.gata = true;
-}
-void afiseazaFinal(const Joc &g) {
-    if (g.cufarDeschis) {
-        cout << "\n*****************************\n";
-        cout << "   FELICITARI, " << g.j.nume << "!\n";
-        cout << "   Ai gasit comoara castelului!\n";
-        cout << "*****************************\n";
-    } else if (!esteViu(g.j)) {
-        cout << "\nAi pierdut... Castelul isi pastreaza secretul.\n";
-    } else {
-        return;
-    }
-    cout << "Scor final: " << g.j.scor + g.j.monede << "\n";
-}
-
-// ---------- salvare ----------
-bool salveaza(const Joc &g) {
-    ofstream fout(FISIER_SALVARE);
-    if (!fout.is_open()) {
-        return false;
-    }
-    const Jucator &j = g.j;
-    fout << j.nume << "\n";
-    fout << j.viata << " " << j.viataMax << " " << j.atac << " " << j.monede << " ";
-    fout << j.scor << " " << j.camera << "\n";
-    fout << g.monstruInvins << " " << g.cheiaGasita << " " << g.cufarDeschis << "\n";
-    fout << j.inventar.size() << "\n";
-    for (const string &o : j.inventar) {
-        fout << o << "\n";
-    }
-    for (int i = 0; i < NR_CAMERE; i++) {
-        fout << (g.obiect[i].empty() ? "-" : g.obiect[i]) << "\n";
-    }
-    return true;
-}
-
-bool incarca(Joc &g) {
-    ifstream fin(FISIER_SALVARE);
-    if (!fin.is_open()) {
-        return false;
-    }
-    Joc nou;
-    Jucator &j = nou.j;
-    getline(fin, j.nume);
-    fin >> j.viata >> j.viataMax >> j.atac >> j.monede >> j.scor >> j.camera;
-    fin >> nou.monstruInvins >> nou.cheiaGasita >> nou.cufarDeschis;
-    size_t n;
-    fin >> n;
+    vector<string> linii;
     string linie;
-    getline(fin, linie);
-    for (size_t i = 0; i < n; i++) {
-        getline(fin, linie);
-        j.inventar.push_back(linie);
+    while (getline(fin, linie)) {
+        linii.push_back(linie);
     }
-    for (int i = 0; i < NR_CAMERE; i++) {
-        getline(fin, linie);
-        nou.obiect[i] = (linie == "-") ? "" : linie;
+    fin.close();
+    if ((int)linii.size() < 10) {
+        return p;
     }
-    if (!fin || j.camera < 0 || j.camera >= NR_CAMERE || j.viataMax <= 0) {
-        return false;
+    p.joc.hartaTa.clear();
+    p.joc.hartaLui.clear();
+    for (int i = 0; i < 5; i++) {
+        p.joc.hartaTa.push_back(linii[i]);
+        p.joc.hartaLui.push_back(linii[i + 5]);
     }
-    g = nou;
-    return true;
-}
-
-// ---------- teste ----------
-int teste = 0;
-int picate = 0;
-
-void verifica(const string &nume, bool conditie) {
-    teste++;
-    if (!conditie) {
-        picate++;
-        cout << "PICAT: " << nume << "\n";
-    }
-}
-
-void ruleazaTeste() {
-    teste = 0;
-    picate = 0;
-
-    vector<string> v = {"Sabie", "Potiune"};
-    verifica("pozitie gaseste", pozitie(v, "Potiune") == 1);
-    verifica("pozitie nu gaseste", pozitie(v, "Scut") == -1);
-
-    Jucator j;
-    raneste(j, 10);
-    verifica("raneste scade viata", j.viata == 20);
-    raneste(j, 100);
-    verifica("viata nu coboara sub 0", j.viata == 0);
-    verifica("jucatorul mort", !esteViu(j));
-    vindeca(j, 1000);
-    verifica("viata nu depaseste maximul", j.viata == j.viataMax);
-
-    verifica("bara plina", bara(30, 30) == "[##########]");
-    verifica("bara goala", bara(0, 30) == "[..........]");
-    verifica("bara pe jumatate", bara(15, 30) == "[#####.....]");
-
-    verifica("pret vanzare produs", pretVanzare("Elixir") == 7);
-    verifica("pret vanzare alt obiect", pretVanzare("Sabie") == 4);
-
-    Joc g;
-    verifica("miscare valida", muta(g, NORD) && g.j.camera == CAMERA_SALA);
-    verifica("miscare inapoi", muta(g, SUD) && g.j.camera == CAMERA_POARTA);
-    verifica("nu exista iesire spre vest din Poarta", IESIRI[CAMERA_POARTA][VEST] == -1);
-
-    bool hartaOk = true;
-    for (int c = 0; c < NR_CAMERE; c++) {
-        for (int d = 0; d < 4; d++) {
-            int vecin = IESIRI[c][d];
-            if (vecin >= 0 && IESIRI[vecin][d ^ 1] != c) {
-                hartaOk = false;
-            }
-        }
-    }
-    verifica("harta este simetrica", hartaOk);
-
-    cout << "Teste: " << teste << ", picate: " << picate << "\n";
-}
-
-// ---------- bucla jocului ----------
-void dupaMutare(Joc &g) {
-    descrieCamera(g);
-    if (g.j.camera == CAMERA_PIVNITA && !g.monstruInvins) {
-        lupta(g);
-        if (esteViu(g.j) && g.j.camera != CAMERA_PIVNITA) {
-            descrieCamera(g);
-        }
-    }
-}
-
-void joaca(Joc &g) {
-    descrieCamera(g);
-    string cmd;
-    while (!g.gata) {
-        cout << "\n> ";
-        if (!(cin >> cmd)) {
-            break;
-        }
-        cin.ignore(numeric_limits<streamsize>::max(), '\n');
-        int d = directieDin(cmd);
-        if (d >= 0) {
-            if (muta(g, d)) {
-                dupaMutare(g);
-            }
-        } else if (cmd == "stare") {
-            afiseazaStare(g.j);
-        } else if (cmd == "harta") {
-            afiseazaHarta(g.j.camera);
-        } else if (cmd == "ajutor") {
-            afiseazaAjutor();
-        } else if (cmd == "ia") {
-            iaObiect(g);
-        } else if (cmd == "inventar") {
-            afiseazaInventar(g.j);
-        } else if (cmd == "foloseste") {
-            foloseste(g);
-        } else if (cmd == "magazin") {
-            magazin(g);
-        } else if (cmd == "deschide") {
-            deschideCufar(g);
-        } else if (cmd == "misiuni") {
-            afiseazaMisiuni(g);
-        } else if (cmd == "salveaza") {
-            if (salveaza(g)) {
-                cout << "Joc salvat.\n";
-            } else {
-                cout << "Nu am putut salva jocul.\n";
-            }
-        } else if (cmd == "iesire") {
-            g.gata = true;
-        } else {
-            cout << "Nu inteleg comanda. Scrie ajutor.\n";
-        }
-        if (!esteViu(g.j)) {
-            g.gata = true;
-        }
-    }
-    afiseazaFinal(g);
-}
-
-// ---------- meniul principal ----------
-void jocNou() {
-    Joc g;
-    g.j = creeazaJucator();
-    initObiecte(g);
-    joaca(g);
-}
-void continuaJoc() {
-    Joc g;
-    if (!incarca(g)) {
-        cout << "\nNu exista nicio salvare valida. Porneste un joc nou.\n";
-        return;
-    }
-    cout << "\nJoc incarcat. Bine ai revenit, " << g.j.nume << "!\n";
-    joaca(g);
-}
-
-void afiseazaMeniu() {
-    afiseazaTitlu();
-    cout << "  1. Joc nou\n";
-    cout << "  2. Harta castelului\n";
-    cout << "  3. Cum se joaca\n";
-    cout << "  4. Continua jocul\n";
-    cout << "  9. Teste interne\n";
-    cout << "  0. Iesire\n";
+    p.incarcat = true;
+    return p;
 }
 
 int main() {
-    srand((unsigned)time(0));
-    int optiune;
-    do {
-        afiseazaMeniu();
-        optiune = citesteInt("Alege: ", 0, 9);
-        switch (optiune) {
-            case 1:
-                jocNou();
-                break;
-            case 2:
-                afiseazaHarta(-1);
-                break;
-            case 3:
-                afiseazaPoveste();
-                afiseazaAjutor();
-                break;
-            case 4:
-                continuaJoc();
-                break;
-            case 9:
-                ruleazaTeste();
-                break;
-            case 0:
-                cout << "\nLa revedere!\n";
-                break;
-            default:
-                cout << "Optiunea nu exista.\n";
-        }
-    } while (optiune != 0);
+    salveaza(noua());
+    Pachet p = deschide();
+    if (p.incarcat) {
+        cout << "Batalie incarcata." << endl;
+    } else {
+        cout << "Batalie noua." << endl;
+    }
+    cout << p.joc.hartaTa[1] << endl;
+    cout << cateNave(p.joc.hartaTa) << endl;
+    cout << cateNave(p.joc.hartaLui) << endl;
     return 0;
 }
 ```
 
-**Exemplu de rulare** (tastezi `9`, `0`; la tine zarurile dau alte rezultate):
+**Ieșire:**
+```
+Batalie incarcata.
+..N..
+2
+2
 ```
 
-=============================
-   CASTELUL UITAT
-=============================
-  1. Joc nou
-  2. Harta castelului
-  3. Cum se joaca
-  4. Continua jocul
-  9. Teste interne
-  0. Iesire
-Alege: 9
-Teste: 15, picate: 0
+`salveaza` scrie copia. `deschide` o citește și înapoiază un `Pachet`. `incarcat` este adevărat, deci mesajul este `Batalie incarcata.` `N` a trecut prin fișier: rândul 2 este tot `..N..`. Dacă fișierul lipsește, `deschide` înapoiază `noua()` și `incarcat` rămâne fals.
 
-=============================
-   CASTELUL UITAT
-=============================
-  1. Joc nou
-  2. Harta castelului
-  3. Cum se joaca
-  4. Continua jocul
-  9. Teste interne
-  0. Iesire
-Alege: 0
+**Încearcă tu (8 min)**  
+- [ ] Ștergi `batalie.txt` înainte de `deschide` și citești `Batalie noua.`  
+- [ ] Lași în fișier doar două rânduri și vezi același mesaj  
+- [ ] Spui de ce `salveaza` poate primi o copie  
 
-La revedere!
+### Exemplul 3 — Semnul se întoarce
+
+```cpp
+#include <iostream>
+#include <string>
+#include <vector>
+using namespace std;
+
+struct Batalie {
+    vector<string> hartaTa;
+    vector<string> hartaLui;
+};
+
+Batalie noua() {
+    Batalie b;
+    for (int i = 0; i < 5; i++) {
+        b.hartaTa.push_back(".....");
+        b.hartaLui.push_back(".....");
+    }
+    b.hartaTa[1][2] = 'N';
+    b.hartaTa[3][4] = 'N';
+    b.hartaLui[0][0] = 'N';
+    b.hartaLui[4][4] = 'N';
+    return b;
+}
+
+string puneSemn(string randul, int col, char semn) {
+    randul[col] = semn;
+    return randul;
+}
+
+int cateNave(vector<string> harta) {
+    int cate = 0;
+    for (int i = 0; i < (int)harta.size(); i++) {
+        for (int j = 0; j < (int)harta[i].size(); j++) {
+            if (harta[i][j] == 'N') {
+                cate = cate + 1;
+            }
+        }
+    }
+    return cate;
+}
+
+int main() {
+    Batalie b = noua();
+    b.hartaLui[0] = puneSemn(b.hartaLui[0], 0, 'X');
+    cout << b.hartaLui[0] << endl;
+    if (cateNave(b.hartaLui) == 0) {
+        cout << "Ai castigat." << endl;
+    } else {
+        cout << "Mai are o nava." << endl;
+    }
+    cout << cateNave(b.hartaLui) << endl;
+    return 0;
+}
 ```
 
-</details>
+**Ieșire:**
+```
+X....
+Mai are o nava.
+1
+```
+
+`puneSemn` primește o copie a rândului. `X` există doar în rândul înapoiat. Linia `b.hartaLui[0] = puneSemn(...)` îl pune în bătălie. Nava lui de pe rândul 1 a devenit `X`. Mai are una, pe rândul 5. Cifra este 1.
+
+**Încearcă tu (8 min)**  
+- [ ] Pui `X` și pe rândul 5 și citești `Ai castigat.`  
+- [ ] Uiți `=` și vezi că rândul rămâne `N....`  
+- [ ] Spui de ce semnul se pune pe `hartaLui`, nu pe `hartaTa`  
+
+### Exemplul 4 — Căsuța lui, înapoiiată
+
+```cpp
+#include <iostream>
+#include <cstdlib>
+#include <string>
+#include <vector>
+using namespace std;
+
+struct Casuta {
+    int randul;
+    int coloana;
+};
+
+Casuta alege(vector<string> harta) {
+    Casuta c;
+    char loc;
+    do {
+        c.randul = rand() % 5 + 1;
+        c.coloana = rand() % 5 + 1;
+        loc = harta[c.randul - 1][c.coloana - 1];
+    } while (loc == 'X' || loc == 'o');
+    return c;
+}
+
+int main() {
+    vector<string> harta;
+    for (int i = 0; i < 5; i++) {
+        harta.push_back(".....");
+    }
+    harta[1][2] = 'N';
+    harta[3][4] = 'N';
+    srand(1);
+    Casuta c = alege(harta);
+    cout << c.randul << endl;
+    cout << c.coloana << endl;
+    return 0;
+}
+```
+
+**Ieșire:**
+```
+3
+5
+```
+
+`alege` înapoiază o `Casuta`, nu scrie pe hartă. Cu `srand(1)`, prima căsuță liberă este rândul 3, coloana 5. Acolo nu este navă. `main` decide semnul, după ce a citit litera din acea căsuță. `srand` stă în `main`, o singură dată, înainte de `alege`.
+
+**Încearcă tu (8 min)**  
+- [ ] Pui `o` pe rândul 3, coloana 5 și vezi că ies 4 și 4  
+- [ ] Muți `srand(1)` în `alege` și spui de ce șirul o ia de la capăt  
+- [ ] Afișezi `c.randul` de două ori, din două chemări, și notezi a doua pereche  
+
+### Exemplul 5 — Întâi numeri, apoi îl chemi
+
+```cpp
+#include <iostream>
+#include <string>
+#include <vector>
+using namespace std;
+
+struct Batalie {
+    vector<string> hartaTa;
+    vector<string> hartaLui;
+};
+
+Batalie noua() {
+    Batalie b;
+    for (int i = 0; i < 5; i++) {
+        b.hartaTa.push_back(".....");
+        b.hartaLui.push_back(".....");
+    }
+    b.hartaTa[1][2] = 'N';
+    b.hartaTa[3][4] = 'N';
+    b.hartaLui[0][0] = 'N';
+    b.hartaLui[4][4] = 'N';
+    return b;
+}
+
+string puneSemn(string randul, int col, char semn) {
+    randul[col] = semn;
+    return randul;
+}
+
+int cateNave(vector<string> harta) {
+    int cate = 0;
+    for (int i = 0; i < (int)harta.size(); i++) {
+        for (int j = 0; j < (int)harta[i].size(); j++) {
+            if (harta[i][j] == 'N') {
+                cate = cate + 1;
+            }
+        }
+    }
+    return cate;
+}
+
+int main() {
+    Batalie b = noua();
+    int trageri = 0;
+    b.hartaLui[0] = puneSemn(b.hartaLui[0], 0, 'X');
+    b.hartaLui[4] = puneSemn(b.hartaLui[4], 4, 'X');
+    if (cateNave(b.hartaLui) == 0) {
+        cout << "Ai castigat." << endl;
+    } else {
+        trageri = trageri + 1;
+    }
+    cout << trageri << endl;
+    return 0;
+}
+```
+
+**Ieșire:**
+```
+Ai castigat.
+0
+```
+
+Ambele nave ale lui sunt `X`. `cateNave` este 0, deci mesajul este `Ai castigat.` și `trageri` rămâne 0. În proiect, în această ramură nu chemi `alege`. El nu mai trage după ultima ta lovitură.
+
+**Încearcă tu (8 min)**  
+- [ ] Ștergi a doua linie cu `puneSemn` și vezi că `trageri` devine 1  
+- [ ] Pui verificarea după creșterea lui `trageri` și spui ce cifră iese  
+- [ ] Spui de ce numărătoarea stă pe `hartaLui`, nu pe `hartaTa`  
+
+### Exemplul 6 — Gata de arătat
+
+```cpp
+#include <iostream>
+#include <fstream>
+#include <cstdlib>
+#include <string>
+#include <vector>
+using namespace std;
+
+struct Batalie {
+    vector<string> hartaTa;
+    vector<string> hartaLui;
+};
+
+struct Pachet {
+    Batalie joc;
+    bool incarcat;
+};
+
+struct Casuta {
+    int randul;
+    int coloana;
+};
+
+Batalie noua() {
+    Batalie b;
+    for (int i = 0; i < 5; i++) {
+        b.hartaTa.push_back(".....");
+        b.hartaLui.push_back(".....");
+    }
+    b.hartaTa[1][2] = 'N';
+    b.hartaTa[3][4] = 'N';
+    b.hartaLui[0][0] = 'N';
+    b.hartaLui[4][4] = 'N';
+    return b;
+}
+
+string puneSemn(string randul, int col, char semn) {
+    randul[col] = semn;
+    return randul;
+}
+
+string puneN(string randul, int col) {
+    if (randul[col] == '.') {
+        randul[col] = 'N';
+    }
+    return randul;
+}
+
+int cateNave(vector<string> harta) {
+    int cate = 0;
+    for (int i = 0; i < (int)harta.size(); i++) {
+        for (int j = 0; j < (int)harta[i].size(); j++) {
+            if (harta[i][j] == 'N') {
+                cate = cate + 1;
+            }
+        }
+    }
+    return cate;
+}
+
+void arata(vector<string> harta) {
+    cout << "  1 2 3 4 5" << endl;
+    for (int i = 0; i < (int)harta.size(); i++) {
+        cout << i + 1;
+        for (int j = 0; j < (int)harta[i].size(); j++) {
+            char c = harta[i][j];
+            if (c == 'N') {
+                c = '.';
+            }
+            cout << " " << c;
+        }
+        cout << endl;
+    }
+}
+
+void salveaza(Batalie b) {
+    ofstream fout("batalie.txt");
+    for (int i = 0; i < (int)b.hartaTa.size(); i++) {
+        fout << b.hartaTa[i] << endl;
+    }
+    for (int i = 0; i < (int)b.hartaLui.size(); i++) {
+        fout << b.hartaLui[i] << endl;
+    }
+    fout.close();
+}
+
+Pachet deschide() {
+    Pachet p;
+    p.incarcat = false;
+    p.joc = noua();
+    ifstream fin("batalie.txt");
+    if (!fin) {
+        return p;
+    }
+    vector<string> linii;
+    string linie;
+    while (getline(fin, linie)) {
+        linii.push_back(linie);
+    }
+    fin.close();
+    int n = (int)linii.size();
+    if (n < 10) {
+        return p;
+    }
+    int start = 0;
+    if (n >= 20) {
+        start = n - 10;
+    }
+    bool bune = true;
+    for (int i = 0; i < 10; i++) {
+        if ((int)linii[start + i].size() != 5) {
+            bune = false;
+        }
+    }
+    if (!bune) {
+        return p;
+    }
+    p.joc.hartaTa.clear();
+    p.joc.hartaLui.clear();
+    for (int i = 0; i < 5; i++) {
+        p.joc.hartaTa.push_back(linii[start + i]);
+        p.joc.hartaLui.push_back(linii[start + 5 + i]);
+    }
+    p.joc.hartaTa[1] = puneN(p.joc.hartaTa[1], 2);
+    p.joc.hartaTa[3] = puneN(p.joc.hartaTa[3], 4);
+    p.joc.hartaLui[0] = puneN(p.joc.hartaLui[0], 0);
+    p.joc.hartaLui[4] = puneN(p.joc.hartaLui[4], 4);
+    p.incarcat = true;
+    return p;
+}
+
+Casuta alege(vector<string> harta) {
+    Casuta c;
+    char loc;
+    do {
+        c.randul = rand() % 5 + 1;
+        c.coloana = rand() % 5 + 1;
+        loc = harta[c.randul - 1][c.coloana - 1];
+    } while (loc == 'X' || loc == 'o');
+    return c;
+}
+
+int main() {
+    Pachet p = deschide();
+    if (p.incarcat) {
+        cout << "Batalie incarcata." << endl;
+    } else {
+        cout << "Batalie noua." << endl;
+    }
+    srand(1);
+    while (cateNave(p.joc.hartaLui) > 0 && cateNave(p.joc.hartaTa) > 0) {
+        cout << "Harta ta" << endl;
+        arata(p.joc.hartaTa);
+        cout << "Harta lui" << endl;
+        arata(p.joc.hartaLui);
+        int opt;
+        cout << "1 trage, 0 iesire: ";
+        if (!(cin >> opt)) {
+            cin.clear();
+            cin.ignore(1000, '\n');
+            cout << "Scrie un numar." << endl;
+            continue;
+        }
+        if (opt == 0) {
+            break;
+        }
+        if (opt != 1) {
+            cout << "Alege 1 sau 0." << endl;
+            continue;
+        }
+        int randul;
+        int coloana;
+        cout << "Rand: ";
+        if (!(cin >> randul)) {
+            cin.clear();
+            cin.ignore(1000, '\n');
+            cout << "Scrie un numar." << endl;
+            continue;
+        }
+        cout << "Coloana: ";
+        if (!(cin >> coloana)) {
+            cin.clear();
+            cin.ignore(1000, '\n');
+            cout << "Scrie un numar." << endl;
+            continue;
+        }
+        if (randul < 1 || randul > 5 || coloana < 1 || coloana > 5) {
+            cout << "Alege intre 1 si 5." << endl;
+            continue;
+        }
+        char loc = p.joc.hartaLui[randul - 1][coloana - 1];
+        if (loc == 'X' || loc == 'o') {
+            cout << "Deja ai tras." << endl;
+            continue;
+        }
+        if (loc == 'N') {
+            p.joc.hartaLui[randul - 1] = puneSemn(p.joc.hartaLui[randul - 1], coloana - 1, 'X');
+            if (cateNave(p.joc.hartaLui) == 0) {
+                cout << "Ai castigat." << endl;
+                cout << "Harta ta" << endl;
+                arata(p.joc.hartaTa);
+                cout << "Harta lui" << endl;
+                arata(p.joc.hartaLui);
+                break;
+            }
+            cout << "Mai are o nava." << endl;
+        } else {
+            p.joc.hartaLui[randul - 1] = puneSemn(p.joc.hartaLui[randul - 1], coloana - 1, 'o');
+            cout << "Rata!" << endl;
+        }
+        Casuta c = alege(p.joc.hartaTa);
+        loc = p.joc.hartaTa[c.randul - 1][c.coloana - 1];
+        cout << "Calculatorul trage la " << c.randul << " " << c.coloana << endl;
+        if (loc == 'N') {
+            p.joc.hartaTa[c.randul - 1] = puneSemn(p.joc.hartaTa[c.randul - 1], c.coloana - 1, 'X');
+            cout << "Calculatorul: Lovit!" << endl;
+            if (cateNave(p.joc.hartaTa) == 0) {
+                cout << "Calculatorul a scufundat flota." << endl;
+                cout << "Harta ta" << endl;
+                arata(p.joc.hartaTa);
+                cout << "Harta lui" << endl;
+                arata(p.joc.hartaLui);
+                break;
+            }
+        } else {
+            p.joc.hartaTa[c.randul - 1] = puneSemn(p.joc.hartaTa[c.randul - 1], c.coloana - 1, 'o');
+            cout << "Calculatorul: Rata!" << endl;
+        }
+    }
+    salveaza(p.joc);
+    return 0;
+}
+```
+
+**Rulare** (tastezi `1`, apoi `1`, apoi `1`, apoi `0`):
+```
+Batalie noua.
+Harta ta
+  1 2 3 4 5
+1 . . . . .
+2 . . . . .
+3 . . . . .
+4 . . . . .
+5 . . . . .
+Harta lui
+  1 2 3 4 5
+1 . . . . .
+2 . . . . .
+3 . . . . .
+4 . . . . .
+5 . . . . .
+1 trage, 0 iesire: 1
+Rand: 1
+Coloana: 1
+Mai are o nava.
+Calculatorul trage la 3 5
+Calculatorul: Rata!
+Harta ta
+  1 2 3 4 5
+1 . . . . .
+2 . . . . .
+3 . . . . o
+4 . . . . .
+5 . . . . .
+Harta lui
+  1 2 3 4 5
+1 X . . . .
+2 . . . . .
+3 . . . . .
+4 . . . . .
+5 . . . . .
+1 trage, 0 iesire: 0
+```
+
+`deschide` nu găsește fișierul, deci `noua` pune navele. `1` înseamnă o tură. `puneSemn` scrie `X` pe harta lui. `alege` dă 3 și 5, pe harta ta, și `puneSemn` scrie `o`. `0` iese din buclă. `salveaza` scrie zece rânduri, cu `N` în memorie, nu cu punctul de pe desen.
+
+**A doua rulare** (fișierul a rămas; tastezi `1`, apoi `5`, apoi `5`):
+```
+Batalie incarcata.
+Harta ta
+  1 2 3 4 5
+1 . . . . .
+2 . . . . .
+3 . . . . o
+4 . . . . .
+5 . . . . .
+Harta lui
+  1 2 3 4 5
+1 X . . . .
+2 . . . . .
+3 . . . . .
+4 . . . . .
+5 . . . . .
+1 trage, 0 iesire: 1
+Rand: 5
+Coloana: 5
+Ai castigat.
+Harta ta
+  1 2 3 4 5
+1 . . . . .
+2 . . . . .
+3 . . . . o
+4 . . . . .
+5 . . . . .
+Harta lui
+  1 2 3 4 5
+1 X . . . .
+2 . . . . .
+3 . . . . .
+4 . . . . .
+5 . . . . X
+```
+
+`deschide` citește fișierul. Dacă are cel puțin 20 de rânduri, păstrează ultimele 10. Dacă pe o navă cunoscută stă punct, `puneN` îl face `N`. `X` rămâne. La `5` și `5` flota lui ajunge la 0, deci `alege` nu se mai cheamă. Un fișier cu mai puțin de 10 rânduri, sau cu un rând care nu are 5 semne, dă `Batalie noua.`
+
+**Încearcă tu (12 min)**  
+- [ ] La a doua pornire tragi `2` și `2` și citești `4` și `4`  
+- [ ] Apeși `0` din prima și deschizi fișierul: găsești `N`  
+- [ ] Pui în fișier 20 de rânduri și spui pe care zece le citește `deschide`  
 
 ---
 
-## Proiect / exerciții de finalizat AZI
+## De făcut azi — „Gata de arătat”
 
-### Exercițiul A — Joc_L49.cpp (obligatoriu)
-Scrie programul din Exemplul 12, pornind de la `Joc_L48.cpp`. Rulează testele interne (opțiunea `9`) și verifică să vezi `picate: 0`.
-
-### Exercițiul B — Curățenie în propriul cod
-Parcurge codul jocului tău și verifică această listă:
-- [ ] Toate funcțiile au nume care spun ce fac  
-- [ ] Nu mai ai numere magice (ai pus constante în loc)  
-- [ ] Codul are indentare uniformă  
-- [ ] Există comentarii acolo unde regula nu se vede din cod  
-- [ ] Nu ai cod rămas „pentru probă” (afișări `[DEBUG]` uitate)  
-
-### Exercițiul C — Strică și repară
-Strică **intenționat** o funcție (de exemplu, schimbă prețul poțiunii în `pretVanzare`), rulează testele și observă ce pică. Apoi repară și rulează din nou.
-
-### Exercițiul D — Două teste noi
-Adaugă în `ruleazaTeste` două teste ale tale (de exemplu, „Scutul costă 12” sau „din Sala Mare se poate merge la est”).
-
-### Exercițiul E — Test de luptă *(Provocare, opțional)*
-Adaugă un test care simulează lupta cu goblinul de 200 de ori (Exemplul 11) și verifică că eroul câștigă.
+| | Ce trebuie să ai |
+|---|---|
+| **Minim** | `struct Batalie` și funcția `noua`, care înapoiază cele două flote. Afișezi câmpurile, nu structura |
+| **Complet** | Minim + `deschide`, `puneSemn`, `alege`, `salveaza`. `1` trage, `0` salvează și iese. A doua rulare continuă |
 
 **Gata când:**
-- [ ] Programul compilează fără erori sau avertismente  
-- [ ] Opțiunea 9 afișează `Teste: 15, picate: 0` (sau mai multe teste, dacă ai adăugat)  
-- [ ] Ai strâns toate numerele magice în constante  
-- [ ] Ai citit tot codul și ai respectat lista  
-- [ ] Ai salvat fișierul ca `Joc_L49.cpp`  
+- [ ] Programul compilează fără erori  
+- [ ] `srand(1)` este o singură dată, în `main`  
+- [ ] (Complet) Prima rulare, cu `1`, `1` `1`, apoi `0`, scrie `..N..` și `....o`  
+- [ ] (Complet) A doua rulare spune `Batalie incarcata.`  
+- [ ] (Complet) La `5` și `5` mesajul este `Ai castigat.` și el nu mai trage  
+- [ ] Fișierul programului se numește `Prenume_Nume_M5L9.cpp`
 
 ---
 
-## Bonus / Provocare (dacă ai terminat)
-- [ ] Mută testele în funcții separate (`testeJucator`, `testeHarta`, `testeMagazin`)  
-- [ ] Rugă un coleg să citească codul tău și să spună ce nu înțelege. Apoi îmbunătățește acele locuri  
-- [ ] Adaugă un test care verifică salvarea: salvează un erou, încarcă eroul și compară câmpurile  
-- [ ] Caută în codul tău orice funcție mai lungă de 30 de linii și împarte funcția în două  
+## Bonus ★★★ — Provocare: Gata
+*Doar dacă ai terminat Complet. Lucrezi în același fișier, pe aceeași bătălie.*
+
+O funcție `gata` primește o copie și înapoiază adevărat când una dintre flote are 0 nave. O chemi după semne, nu în locul lor.
+
+- [ ] După `1` și `1`, apoi ratarea lui, `gata` este încă fals  
+- [ ] După `5` și `5`, mesajul este `Ai castigat.`  
+- [ ] Următoarea linie este `Gata.`  
+- [ ] `alege` nu se cheamă a doua oară  
+
+```cpp
+#include <iostream>
+#include <cstdlib>
+#include <string>
+#include <vector>
+using namespace std;
+
+struct Batalie {
+    vector<string> hartaTa;
+    vector<string> hartaLui;
+};
+
+struct Casuta {
+    int randul;
+    int coloana;
+};
+
+Batalie noua() {
+    Batalie b;
+    for (int i = 0; i < 5; i++) {
+        b.hartaTa.push_back(".....");
+        b.hartaLui.push_back(".....");
+    }
+    b.hartaTa[1][2] = 'N';
+    b.hartaTa[3][4] = 'N';
+    b.hartaLui[0][0] = 'N';
+    b.hartaLui[4][4] = 'N';
+    return b;
+}
+
+string puneSemn(string randul, int col, char semn) {
+    randul[col] = semn;
+    return randul;
+}
+
+int cateNave(vector<string> harta) {
+    int cate = 0;
+    for (int i = 0; i < (int)harta.size(); i++) {
+        for (int j = 0; j < (int)harta[i].size(); j++) {
+            if (harta[i][j] == 'N') {
+                cate = cate + 1;
+            }
+        }
+    }
+    return cate;
+}
+
+Casuta alege(vector<string> harta) {
+    Casuta c;
+    char loc;
+    do {
+        c.randul = rand() % 5 + 1;
+        c.coloana = rand() % 5 + 1;
+        loc = harta[c.randul - 1][c.coloana - 1];
+    } while (loc == 'X' || loc == 'o');
+    return c;
+}
+
+bool gata(Batalie b) {
+    if (cateNave(b.hartaTa) == 0 || cateNave(b.hartaLui) == 0) {
+        return true;
+    }
+    return false;
+}
+
+int main() {
+    Batalie b = noua();
+    srand(1);
+    b.hartaLui[0] = puneSemn(b.hartaLui[0], 0, 'X');
+    cout << "Mai are o nava." << endl;
+    Casuta c = alege(b.hartaTa);
+    cout << "Calculatorul trage la " << c.randul << " " << c.coloana << endl;
+    b.hartaTa[c.randul - 1] = puneSemn(b.hartaTa[c.randul - 1], c.coloana - 1, 'o');
+    cout << "Calculatorul: Rata!" << endl;
+    b.hartaLui[4] = puneSemn(b.hartaLui[4], 4, 'X');
+    cout << "Ai castigat." << endl;
+    if (gata(b)) {
+        cout << "Gata." << endl;
+    }
+    return 0;
+}
+```
+
+**Ieșire:**
+```
+Mai are o nava.
+Calculatorul trage la 3 5
+Calculatorul: Rata!
+Ai castigat.
+Gata.
+```
+
+După prima lovitură mai există o navă, deci `gata` ar fi fost fals și nu am chemat-o. După a doua, flota lui este 0. `Gata.` vine din funcție, nu dintr-o copie uitată.
 
 ---
 
@@ -1403,42 +865,329 @@ Adaugă un test care simulează lupta cu goblinul de 200 de ori (Exemplul 11) ș
 
 | Ce vezi | Cauza | Corect |
 |---------|-------|--------|
-| Viața depășește maximul | Lipsește limitarea | `viata = min(viata + puncte, viataMax);` |
-| Bara de viață apare goală | Împărțire între întregi | Înmulțește întâi: `valoare * 10 / maxim` |
-| Pozițiile din rucsac sunt mutate cu 1 | Numărătoarea începe de la `0` | Întoarce `i`, nu `i + 1` |
-| Testele trec, dar jocul tot greșește | Testul nu verifică și cazul problemă | Adaugă un test pentru cazul care a greșit |
-| Mesajele `[DEBUG]` apar și în jocul final | Au rămas în cod | Șterge mesajele după ce ai găsit greșeala |
-| Nu mai știi ce face o variabilă | Nume ca `a`, `b`, `x2` | Redenumește: `monede`, `viata`, `camera` |
-| Am schimbat un număr și jocul nu mai merge | Același număr era scris în mai multe locuri | Folosește constante |
+| Eroare la `cout << b` | Structura nu se afișează întreagă | Afișezi `b.hartaTa` sau un rând |
+| `N` nu se schimbă în `X` | Ai uitat `=` în fața lui `puneSemn` | `b.hartaLui[0] = puneSemn(...)` |
+| Lipsește punct și virgulă | Acolada structurii nu e închisă | `};` după ultimul câmp |
+| La a doua pornire bătălia e nouă | `deschide` citește mai puțin de 10 rânduri bune | Zece rânduri de câte 5 semne, sau ultimele 10 |
+| El trage după ce ai câștigat | `alege` stă înainte de numărătoare | Întâi `cateNave`, apoi `alege` doar dacă mai sunt nave |
+| Prima căsuță se schimbă mereu | `srand(1)` este în `alege` sau lipsește | O dată, în `main`, după `deschide` |
 
 ---
 
 ## Recapitulare pe scurt
-
-- Cod curat: **nume cu sens**, **constante** în loc de numere magice, **funcții mici** cu un singur scop, **comentarii** care explică „de ce”.
-- Depanare: reproduci, **afișezi valori de control**, găsești primul loc greșit, repari.
-- `min(a, b)` limitează o valoare; împărțirea între întregi trunchiază (`15 / 30` este `0`).
-- Teste: funcția `verifica` numără testele și arată doar ce pică.
-- Rulează testele după fiecare schimbare mare.
+- `Batalie` ține cele două hărți. `noua` o înapoiază.  
+- `deschide` citește fișierul. `salveaza` îl scrie. Ambele lucrează cu o copie sau cu o valoare înapoiată.  
+- `puneSemn` înapoiază rândul. `main` îl pune înapoi cu `=`.  
+- `alege` înapoiază rândul și coloana. Cu `srand(1)`, prima este 3 și 5.  
+- `1` trage, `0` salvează și iese. La `5` și `5`, a doua oară, tu câștigi.  
+- Bonusul: `gata` este adevărat când o flotă are 0 nave.  
 
 ---
 
 ## Quiz scurt
-- Ce înseamnă cod curat?  
-- Care sunt pașii de depanare?  
-- Ce dă `15 / 30` la numere întregi?  
-- Ce face funcția `verifica` din teste?  
-- Când rulezi testele?  
+- De ce nu scrii `cout << b`?  
+- Ce primești înapoi de la `puneSemn`?  
+- Unde stă `srand(1)`?  
+- Ce face `0` la meniu?  
+- Când este `gata` adevărat?  
 
 ---
 
 ## Temă
-1. Termină Exercițiul A și rulează testele interne.  
-2. Parcurge lista de la Exercițiul B și curăță cel puțin trei locuri din codul tău.  
-3. Pregătește-ți **prezentarea de mâine**: scrie, în 3–4 propoziții, ce face jocul tău și ce îți place cel mai mult la el.  
-4. Salvează tot ca `Joc_L49.cpp`.
+1. Refă **Exemplele 1–6** pe calculatorul tău.  
+2. Joacă o tură, apasă `0`, pornește programul din nou.  
+3. Rulează bonusul și verifică `Gata.`  
+4. Salvează tot ca `Tema_M5L9_Prenume_Nume.cpp`.
+
+### Exemple pentru acasă
+Aceste exemple folosesc exact ce ai învățat azi.
+
+**Acasă 1 — Două și două**
+```cpp
+#include <iostream>
+#include <string>
+#include <vector>
+using namespace std;
+
+struct Batalie {
+    vector<string> hartaTa;
+    vector<string> hartaLui;
+};
+
+Batalie noua() {
+    Batalie b;
+    for (int i = 0; i < 5; i++) {
+        b.hartaTa.push_back(".....");
+        b.hartaLui.push_back(".....");
+    }
+    b.hartaTa[1][2] = 'N';
+    b.hartaTa[3][4] = 'N';
+    b.hartaLui[0][0] = 'N';
+    b.hartaLui[4][4] = 'N';
+    return b;
+}
+
+int cateNave(vector<string> harta) {
+    int cate = 0;
+    for (int i = 0; i < (int)harta.size(); i++) {
+        for (int j = 0; j < (int)harta[i].size(); j++) {
+            if (harta[i][j] == 'N') {
+                cate = cate + 1;
+            }
+        }
+    }
+    return cate;
+}
+
+int main() {
+    Batalie b = noua();
+    cout << cateNave(b.hartaTa) << endl;
+    cout << cateNave(b.hartaLui) << endl;
+    return 0;
+}
+```
+```
+2
+2
+```
+
+**Acasă 2 — Ultimele zece**
+```cpp
+#include <iostream>
+#include <fstream>
+#include <string>
+#include <vector>
+using namespace std;
+
+struct Batalie {
+    vector<string> hartaTa;
+    vector<string> hartaLui;
+};
+
+struct Pachet {
+    Batalie joc;
+    bool incarcat;
+};
+
+Batalie noua() {
+    Batalie b;
+    for (int i = 0; i < 5; i++) {
+        b.hartaTa.push_back(".....");
+        b.hartaLui.push_back(".....");
+    }
+    b.hartaTa[1][2] = 'N';
+    b.hartaTa[3][4] = 'N';
+    b.hartaLui[0][0] = 'N';
+    b.hartaLui[4][4] = 'N';
+    return b;
+}
+
+string puneN(string randul, int col) {
+    if (randul[col] == '.') {
+        randul[col] = 'N';
+    }
+    return randul;
+}
+
+int cateNave(vector<string> harta) {
+    int cate = 0;
+    for (int i = 0; i < (int)harta.size(); i++) {
+        for (int j = 0; j < (int)harta[i].size(); j++) {
+            if (harta[i][j] == 'N') {
+                cate = cate + 1;
+            }
+        }
+    }
+    return cate;
+}
+
+Pachet deschide() {
+    Pachet p;
+    p.incarcat = false;
+    p.joc = noua();
+    ifstream fin("batalie.txt");
+    if (!fin) {
+        return p;
+    }
+    vector<string> linii;
+    string linie;
+    while (getline(fin, linie)) {
+        linii.push_back(linie);
+    }
+    fin.close();
+    int n = (int)linii.size();
+    if (n < 10) {
+        return p;
+    }
+    int start = 0;
+    if (n >= 20) {
+        start = n - 10;
+    }
+    bool bune = true;
+    for (int i = 0; i < 10; i++) {
+        if ((int)linii[start + i].size() != 5) {
+            bune = false;
+        }
+    }
+    if (!bune) {
+        return p;
+    }
+    p.joc.hartaTa.clear();
+    p.joc.hartaLui.clear();
+    for (int i = 0; i < 5; i++) {
+        p.joc.hartaTa.push_back(linii[start + i]);
+        p.joc.hartaLui.push_back(linii[start + 5 + i]);
+    }
+    p.joc.hartaTa[1] = puneN(p.joc.hartaTa[1], 2);
+    p.joc.hartaTa[3] = puneN(p.joc.hartaTa[3], 4);
+    p.joc.hartaLui[0] = puneN(p.joc.hartaLui[0], 0);
+    p.joc.hartaLui[4] = puneN(p.joc.hartaLui[4], 4);
+    p.incarcat = true;
+    return p;
+}
+
+int main() {
+    ofstream fout("batalie.txt");
+    for (int i = 0; i < 10; i++) {
+        fout << "....." << endl;
+    }
+    fout << "....." << endl;
+    fout << "..N.." << endl;
+    fout << "....o" << endl;
+    fout << "....N" << endl;
+    fout << "....." << endl;
+    fout << "X...." << endl;
+    fout << "....." << endl;
+    fout << "....." << endl;
+    fout << "....." << endl;
+    fout << "....N" << endl;
+    fout.close();
+    Pachet p = deschide();
+    if (p.incarcat) {
+        cout << "Batalie incarcata." << endl;
+    } else {
+        cout << "Batalie noua." << endl;
+    }
+    cout << p.joc.hartaLui[0] << endl;
+    cout << p.joc.hartaTa[2] << endl;
+    cout << cateNave(p.joc.hartaTa) << endl;
+    cout << cateNave(p.joc.hartaLui) << endl;
+    return 0;
+}
+```
+```
+Batalie incarcata.
+X....
+....o
+2
+1
+```
+
+**Acasă 3 — Trei și cinci**
+```cpp
+#include <iostream>
+#include <cstdlib>
+#include <string>
+#include <vector>
+using namespace std;
+
+struct Casuta {
+    int randul;
+    int coloana;
+};
+
+Casuta alege(vector<string> harta) {
+    Casuta c;
+    char loc;
+    do {
+        c.randul = rand() % 5 + 1;
+        c.coloana = rand() % 5 + 1;
+        loc = harta[c.randul - 1][c.coloana - 1];
+    } while (loc == 'X' || loc == 'o');
+    return c;
+}
+
+int main() {
+    vector<string> harta;
+    for (int i = 0; i < 5; i++) {
+        harta.push_back(".....");
+    }
+    srand(1);
+    Casuta c = alege(harta);
+    cout << c.randul << endl;
+    cout << c.coloana << endl;
+    return 0;
+}
+```
+```
+3
+5
+```
+
+**Acasă 4 — Gata când nu mai e navă**
+```cpp
+#include <iostream>
+#include <string>
+#include <vector>
+using namespace std;
+
+struct Batalie {
+    vector<string> hartaTa;
+    vector<string> hartaLui;
+};
+
+Batalie noua() {
+    Batalie b;
+    for (int i = 0; i < 5; i++) {
+        b.hartaTa.push_back(".....");
+        b.hartaLui.push_back(".....");
+    }
+    b.hartaTa[1][2] = 'N';
+    b.hartaTa[3][4] = 'N';
+    b.hartaLui[0][0] = 'N';
+    b.hartaLui[4][4] = 'N';
+    return b;
+}
+
+string puneSemn(string randul, int col, char semn) {
+    randul[col] = semn;
+    return randul;
+}
+
+int cateNave(vector<string> harta) {
+    int cate = 0;
+    for (int i = 0; i < (int)harta.size(); i++) {
+        for (int j = 0; j < (int)harta[i].size(); j++) {
+            if (harta[i][j] == 'N') {
+                cate = cate + 1;
+            }
+        }
+    }
+    return cate;
+}
+
+bool gata(Batalie b) {
+    if (cateNave(b.hartaTa) == 0 || cateNave(b.hartaLui) == 0) {
+        return true;
+    }
+    return false;
+}
+
+int main() {
+    Batalie b = noua();
+    b.hartaLui[0] = puneSemn(b.hartaLui[0], 0, 'X');
+    b.hartaLui[4] = puneSemn(b.hartaLui[4], 4, 'X');
+    if (gata(b)) {
+        cout << "Gata." << endl;
+    }
+    return 0;
+}
+```
+```
+Gata.
+```
 
 ---
 
 ## Ce urmează — Lecția 10
-**Prezentare și finalul jocului.** Punem ultimele retușuri (rang pe ecranul final, ecranul „Despre joc”), îți personalizezi povestea, rezolvi un mic test și îți prezinți jocul colegilor. La final primești diploma **RPG Creator**.
+Azi jocul este gata de arătat. Data viitoare îl prezinți: o tură, salvare, a doua pornire, și spui ce face fiecare funcție.

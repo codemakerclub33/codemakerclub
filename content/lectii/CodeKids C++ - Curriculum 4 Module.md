@@ -15,7 +15,7 @@
 | **2** | Bucle și vectori | Repetiție + date multiple | Probleme cu numărări, sume, array 1D (vectori „clasici”) |
 | **3** | Funcții, string, algoritmi | Modularizare + text | Cod organizat, probleme mai complexe |
 | **4** | Proiecte și autonomie | Fișiere, `std::vector`, structuri, proiecte | Mini-aplicații complete la consolă |
-| **5** | Proiect RPG în consolă | Un singur joc, construit pe 10 lecții | Joc de aventură cu hartă, inventar, luptă și salvare |
+| **5** | Bătălia spațială | Un singur joc, construit pe 10 lecții | Hartă, nave ascunse, trageri și salvare |
 
 ---
 
@@ -94,27 +94,27 @@
 
 ---
 
-# MODULUL 5 — Proiect RPG în consolă
-**Obiectiv:** să construiască, lecție cu lecție, un joc de aventură complet, folosind tot ce a învățat.  
+# MODULUL 5 — Bătălia spațială
+**Obiectiv:** să construiască, lecție cu lecție, un joc de tragere pe o hartă, folosind tot ce a învățat.  
 **Format:** un singur proiect pe 10 lecții; la finalul fiecărei lecții jocul **rulează** într-o versiune nouă.  
 **Pre-cerință:** Modulele 1–4 (în special funcții, `vector`, `struct`, fișiere, `rand`). Badge: **RPG Creator**.
 
 | # | Titlu | Conținut | Ce are jocul la final de lecție |
 |---|--------|----------|----------------------------------|
-| L41 | Ideea jocului + harta | Povestea, camere, meniu principal, planul proiectului | Meniu + harta desenată în consolă |
-| L42 | Jucătorul (`struct`) | Nume, viață, scor, afișare stare | Jucător creat și afișat |
-| L43 | Mișcarea între camere | `switch`, bucla principală, hartă cu camere | Te plimbi prin 5–6 camere |
-| L44 | Obiecte și inventar | `vector`, adăugare/ștergere, afișare | Găsești și folosești obiecte |
-| L45 | Monștri și luptă | `rand()`, funcții, tururi, viață | Luptă cu un monstru |
-| L46 | Magazin și monede | Cumpărare/vânzare, validări | Magazin cu 4–5 produse |
-| L47 | Misiuni și condiții de câștig | Stări, `bool`, mesaje finale | Poți câștiga sau pierde jocul |
-| L48 | Salvare și încărcare | `ifstream`, `ofstream` | Continuă jocul de unde l-ai lăsat |
-| L49 | Curățare cod + depanare | Funcții clare, comentarii, testare, bug-uri | Cod ordonat, fără erori |
-| L50 | Prezentare + finalul jocului | Demo, feedback colegilor, îmbunătățiri | **Jocul final prezentat** |
+| L41 | Harta spațială | grilă 5×5, o navă vizibilă | o tragere: lovit sau ratat |
+| L42 | Nava ascunsă | `N` rămâne în memorie, desenul arată punct | o tragere fără să vezi nava |
+| L43 | Două nave | două `N` ascunse, numărătoare | lovituri până scufunzi flota, număr de trageri |
+| L44 | Calculatorul trage | `rand`, `srand(1)`, sare peste căsuța folosită | tu tragi, apoi el; singur, 20 de trageri |
+| L45 | Pe rând | ture până la 0 nave, `break` înainte de el | după 2 3 și 4 5, el trage o dată la 3 5 |
+| L46 | Două hărți | a doua hartă, tu tragi la el, el la tine | după 1 1 și 5 5, el trage o dată la 3 5, tu câștigi |
+| L47 | Bătălia salvată | `batalie.txt`, 5 rânduri + 5, `N` rămâne în fișier | `0` salvează; a doua rulare, `5` `5`, tu câștigi |
+| L48 | Clinica bătăliei | `N` pus înapoi, ultimele 10 rânduri, hărțile în ordinea bună | din 20 de rânduri rămân 10; `..N..`; nave 2 și 1 |
+| L49 | Gata de arătat | funcții: `noua`, `deschide`, `puneSemn`, `alege`, `salveaza` | `0` salvează; a doua rulare, `5` `5`, tu câștigi |
+| L50 | Prezentarea | `prezinta`: titlu și câte nave mai sunt | o tură, `0`, a doua pornire, `5` `5` |
 
 **Reguli ale proiectului**
-- Fiecare lecție se încheie cu o versiune funcțională salvată (`Joc_L41.cpp`, `Joc_L42.cpp`…).
-- Elevul alege tema (fantasy, spațiu, pirați, școală etc.) și personalizează povestea și numele.
+- Fiecare lecție se încheie cu un program salvat (`Prenume_Nume_M5L1.cpp` … `Prenume_Nume_M5L10.cpp`).
+- Harta, navele și fișierul `batalie.txt` sunt aceleași în tot modulul.
 - Fără grafică: totul se desfășoară în consolă, ca să meargă pe orice calculator.
 
 ---
@@ -145,7 +145,7 @@
 | 2 | Arcada de jocuri (vector + bucle) |
 | 3 | Set 5 probleme + mini-proiect string/funcții |
 | 4 | Proiect final prezentat (10–15 min) |
-| 5 | Joc RPG funcțional + demo (10–15 min) |
+| 5 | Bătălia spațială prezentată (10–15 min) |
 
 **Diploma / badge sugerat:**
 - Modul 1 → *Junior Coder*

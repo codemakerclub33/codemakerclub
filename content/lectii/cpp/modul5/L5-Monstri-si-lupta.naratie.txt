@@ -1,23 +1,29 @@
-Lecția cinci din Modulul cinci. Monștri și luptă.
+Lecția cinci din Modulul cinci. Pe rând. Trageți până nu mai ai nave.
 
-Azi apare pericolul. Folosești numere aleatoare ca un zar, creezi un monstru și scrii o luptă pe ture. Când eroul intră în pivniță, lupta începe automat. Fișierul tău este Joc, linie jos, L patruzeci și cinci, punct c p p.
+Flota ta are tot două nave ascunse: rândul doi, coloana trei, și rândul patru, coloana cinci. Azi trageți pe rând, tu și calculatorul, până când nu mai rămâne niciun N. Dacă tu le lovești pe amândouă, jocul se oprește înainte de următoarea lui tragere. Fișierul programului este Prenume, linie jos, Nume, linie jos, M cinci, L cinci. Este un fișier nou. Calculatorul din lecția patru rămâne salvat.
 
-Obiectivul. Minim: o luptă simplă pe ture între erou și monstru, până când unul dintre ei rămâne fără viață. Complet: meniul de luptă, cu atac, poțiune și fugă, bonusul sabiei, recompensa și monstrul care apare o singură dată.
+Ce facem azi. La final jocul ține mai multe ture. Tu alegi o căsuță, apoi el alege una liberă. Când numărul de nave ajunge la zero, se scrie că flota e scufundată. Cu doi și trei, apoi patru și cinci, el trage o singură dată, la trei și cinci, și tu termini. Srand cu unu rămâne o singură dată, înainte de buclă. N rămâne ascuns în desen.
 
-Primul pas. Zarul. Cu rand procent șase plus unu obții un număr de la unu la șase. Dar fără srand, dă aceleași numere la fiecare rulare, așa că pui srand de time de zero o singură dată, la început.
+Instrucțiuni noi azi. While ține o tură cât timp mai există N. Break iese din while după ultima navă, înainte de el. Continue urcă la începutul buclei: la număr greșit sau la căsuță folosită, el nu trage. Mesajul de final spune că flota e scufundată, după ce X a fost pus pe ultimul N. Prima lui pereche, cu srand pe unu, este tot rândul trei și coloana cinci, dacă tu nu ai ocupat-o deja.
 
-Al doilea pas. Monstrul. Faci o structură Monstru, cu nume, viață și atac, așa cum ai făcut pentru erou.
+Exemplul unu. Bucla nu pornește. Ambele locuri sunt deja X. Numărul de nave este zero, deci corpul lui while nu se execută. Numărul de trageri rămâne zero. Încearcă tu: lasă un N, pune break imediat în while și spune ce număr este înainte de buclă.
 
-Al treilea pas. Lupta pe ture. Mai întâi scrii o lovitură: arunci zarul și scazi din viața celuilalt. Apoi o rundă: lovește eroul, apoi monstrul. Apoi lupta întreagă, într-o buclă, până când unul rămâne fără viață. Apoi meniul de luptă, în care alegi să ataci, să bei o poțiune sau să fugi. La final, dacă ai câștigat, primești o recompensă, de exemplu monede.
+Exemplul doi. Tu termini, el trage o dată. Prima ta căsuță este nava de pe rândul doi. Mai rămâne una, deci el trage la rândul trei, coloana cinci, și ratează. A doua ta căsuță este nava de pe rândul patru. Break iese, iar el nu mai trage. Ultima linie este unu: o singură tragere de a lui. Încearcă tu: lovește întâi nava de pe rândul patru, scoate break și spune ce se întâmplă dacă srand stă în while.
 
-Al patrulea pas. Alte idei. Monstrul apare o singură dată, cu un steag. Poți verifica dacă lupta este echilibrată, simulând lupta de multe ori. Poți alege un monstru la întâmplare. Sunt provocări opționale.
+Exemplul trei. Căsuța folosită nu îi dă rând. A doua oară ceri tot rândul doi, coloana trei. Acolo este deja X. Continue urcă la început și rand nu se cheamă. El tot a tras o singură dată, la trei și cinci. Apoi tu închizi flota. Încearcă tu: înlocuiește a doua tragere cu unu și unu, scoate continue și spune de ce o mic intră în același dacă cu X.
 
-Al cincilea pas. Jocul lecției. Lupta cu goblinul din pivniță.
+Exemplul patru. El poate lovi ultima navă. Nava de pe rândul doi este deja X. Patru căsuțe din șirul lui sunt deja o mic. Tu ratezi la unu și unu. Do while sare peste ele și se oprește pe nava rămasă, rândul patru, coloana cinci. El spune că a lovit, iar navele rămase sunt zero. Încearcă tu: șterge semnul de pe rândul trei, coloana cinci, mută nava și spune de ce numeri după ce ai pus X.
 
-Un sfat bun: joacă lupta de mai multe ori, ca să vezi dacă este prea ușoară sau prea grea, și ajustează valorile.
+Exemplul cinci. Numărul din afara hărții. Rândul nouă se respinge. Continue lasă flota neschimbată și nu cheamă rand. Apoi lovești cele două nave. El trage tot o dată, la trei și cinci. Încearcă tu: schimbă nouă în zero, pune coloana șase și spune de ce continue stă înainte de citirea hărții.
 
-Greșeli frecvente. Zarul dă mereu aceleași numere, pentru că lipsește srand. Zarul dă toate aceleași numere în aceeași rulare, pentru că ai pus srand în buclă. Zarul dă șapte sau zero, pentru că formula e greșită. Monstrul mort mai lovește, pentru că nu ai verificat viața după lovitura eroului. Lupta nu se termină niciodată.
+Exemplul șase. Pe rând. Harta de la început este numai puncte. Tu tragi doi și trei și afli că mai ai o navă. Calculatorul trage la trei și cinci și ratează. Pe desen apar X și o mic. Apoi tragi patru și cinci. Flota e scufundată, înainte de o a doua tragere de a lui. La final sunt două X și un o mic. Dacă începi cu patru și cinci, el tot trage o dată, tot la trei și cinci. Căsuța repetată spune că deja ai tras. Rândul nouă cere un număr de la unu la cinci. O literă cere un număr. Încearcă tu: începe cu nava de pe rândul patru, repetă o căsuță, apoi scrie nouă și o literă.
 
-Tema. Termini exercițiul A și joci până reușești să câștigi și să pierzi măcar o dată. Notezi într-un tabel cât de grea a fost lupta și ajustezi valorile. Desenezi pe hârtie magazinul: ce produse vinde și la ce preț. Salvezi ca Joc, linie jos, L patruzeci și cinci.
+De făcut azi. Pe rând. Minim: while până când navele sunt zero și break după ultimul tău X, înainte de tragerea lui. Complet: și ture pe rând. El sare peste X și o mic. Numărul greșit, litera și căsuța folosită îl lasă să aștepte. Navele rămân ascunse. După doi, trei, apoi patru, cinci, el spune o singură dată rândul trei și coloana cinci, iar mesajul final spune că flota e scufundată.
 
-Recapitulare. Zarul, monstrul și lupta pe ture. Verifică viața după fiecare lovitură. Succes!
+Bonus, trei stele. Cine a terminat. Doar dacă ai terminat varianta completă. Lucrezi în același program, pe aceeași flotă. Numeri tragerile tale și pe ale lui, doar când pui un semn nou. Dacă tu ai pus ultimul X, scrii că ai câștigat. Dacă l-a pus el, scrii că a scufundat flota. Cu doi și trei, apoi patru și cinci, ale tale sunt două și ale lui sunt una. Linia de final spune că ai câștigat.
+
+Greșeli frecvente. El mai trage după ce tu ai scufundat flota, pentru că lipsește break. La nouă programul se oprește urât, pentru că citești harta în afara ei. Deja ai tras, și totuși el trage, pentru că lipsește continue. Mai ai o navă, deși nu mai este niciuna, pentru că mesajul stă înainte de numărătoare. El trage mereu la trei și cinci, pentru că srand este în while. N apare pe hartă, pentru că desenul nu înlocuiește litera.
+
+Tema. Refaci exemplele. Joci doi și trei, apoi patru și cinci, și numeri tragerile lui. Rulezi bonusul și verifici că ai câștigat, apoi două și unu. Salvezi ca Tema, linie jos, M cinci, L cinci. Găsești în lecție și exemple pentru acasă.
+
+Recapitulare. While ține ture până când navele sunt zero. După tragerea ta, dacă nu mai este N, break îl oprește pe el. Continue la număr greșit, la literă și la căsuța folosită: el nu trage. Cu doi și trei, apoi patru și cinci, el ratează o dată la trei și cinci, iar tu termini. Bonusul spune cine a pus ultimul X. În jocul acesta ai câștigat, cu două trageri ale tale și una a lui. Succes!

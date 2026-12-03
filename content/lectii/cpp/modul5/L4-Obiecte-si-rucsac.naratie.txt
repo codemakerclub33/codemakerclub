@@ -1,23 +1,29 @@
-Lecția patru din Modulul cinci. Obiecte și rucsac.
+Lecția patru din Modulul cinci. Calculatorul trage. O căsuță la întâmplare, pe aceeași hartă.
 
-Azi eroul tău începe să strângă comori. Pui obiecte în camere, iar eroul le poate lua în rucsac, le poate vedea și le poate folosi. Fișierul tău este Joc, linie jos, L patruzeci și patru, punct c p p.
+Flota ta are tot două nave ascunse. După tragerea ta, calculatorul alege un rând și o coloană. Cu pornirea șirului pe unu, prima lui alegere este mereu rândul trei, coloana cinci. Așa putem verifica jocul. Fișierul programului este Prenume, linie jos, Nume, linie jos, M cinci, L patru. Este un fișier nou. Cele două nave din lecția trei rămân salvate.
 
-Obiectivul. Minim: un rucsac, adică un vector de texte, în care adaugi și din care afișezi obiecte. Complet: obiectele din camere, comenzile ia, inventar și folosește, și funcția poziție.
+Ce facem azi. La final tu tragi o dată, apoi calculatorul trage o dată într-o căsuță liberă. Dacă nimerește nava, pune X și spune că a lovit. Dacă nimerește un punct, pune o mic și spune că a ratat. N rămâne ascuns în desen. Nu jucăm până la capăt. Azi este un schimb: tu, apoi calculatorul.
 
-Primul pas. Rucsacul și obiectele. Rucsacul este un vector de string-uri. Obiectele din camere stau într-un tablou, câte un obiect pentru fiecare cameră, sau un text gol, dacă nu e nimic. Poți pune, de exemplu, o poțiune într-o cameră, o sabie în alta și cheia în a treia.
+Instrucțiuni noi azi. Biblioteca cstdlib aduce rand și srand. Srand cu unu pornește șirul. Se cheamă o singură dată, în main, înainte de prima tragere. Rand, restul la împărțirea cu cinci, plus unu, dă un număr de la unu la cinci. Dacă locul este X sau o mic, mai alege o dată. Lovitura lui spune Calculatorul, Lovit. Ratarea spune Calculatorul, Rata. Prima pereche este rândul trei și coloana cinci. A doua pereche este rândul patru și coloana patru. Navele rămân pe rândul doi coloana trei și pe rândul patru coloana cinci.
 
-Al doilea pas. Căutarea în rucsac. Funcția poziție spune pe ce loc se află un obiect în rucsac sau minus unu, dacă nu este acolo. Ai învățat deja căutarea liniară.
+Exemplul unu. Prima alegere. Ieșirea este trei, apoi cinci. Aceeași pereche la fiecare rulare, pentru că șirul pornește de la unu. Restul împărțirii la cinci este de la zero la patru. Plus unu îl urcă pe hartă. Srand stă o singură dată. Dacă îl chemi din nou cu unu, șirul o ia de la capăt. Încearcă tu: rulează de două ori, schimbă unu în doi și scoate plus unu.
 
-Al treilea pas. Comenzile ia și inventar. Comanda ia mută obiectul din cameră în rucsac, iar camera rămâne goală. Atenție: dacă nu golești camera, obiectul poate fi luat la nesfârșit. Comanda inventar afișează ce ai în rucsac, sau spune că rucsacul e gol.
+Exemplul doi. A doua tragere este alta. Prima linie este trei și cinci. A doua linie este patru și patru. Fiecare rand înaintează în șir. Ambele numere sunt între unu și cinci. Încearcă tu: mai afișează o pereche, mută srand între linii și spune de ce nu stă în buclă.
 
-Al patrulea pas. Comanda folosește. Poțiunea se consumă: cauți obiectul și îl ștergi cu erase, iar eroul primește viață înapoi. Obiectul îl scrie jucătorul, iar tu verifici dacă îl are. Unele obiecte te ajută singure. Dacă ștergi greșit un element, verifică poziția.
+Exemplul trei. Pune semnul pe hartă. Rândul trei devine patru puncte și un o mic la final. Coloana cinci este ultima literă. Nu sunt nave, deci prima tragere ratează. Semnul se scrie în hartă, nu într-o copie. Încearcă tu: afișează și numerele, pune o navă chiar acolo și schimbă semnul în X.
 
-Al cincilea pas. Provocări opționale. Un rucsac cu loc limitat, inventarul în ordine alfabetică și un contor care spune câte poțiuni ai.
+Exemplul patru. Navele rămân două. Mesajul este Calculatorul, Rata. Numărul de nave este doi. Rândul trei, coloana cinci nu este o navă. O mic nu scade flota. Încearcă tu: mută o navă pe căsuța lui, numără și înainte de tragere.
 
-Al șaselea pas. Jocul lecției. Găsești și folosești obiecte.
+Exemplul cinci. Căsuța folosită se sare. Pe rândul trei, coloana cinci, este deja o mic. Prima pereche se aruncă. Ieșirea este patru, apoi patru. Fără buclă, ar fi tras din nou în același o mic. Încearcă tu: șterge semnul, pune X în loc de o mic și spune de ce bucla se uită la ambele.
 
-Greșeli frecvente. Obiectul rămâne pe jos după ce ai luat obiectul. Programul se oprește la erase, pentru că poziția nu există. Se șterge alt obiect decât cel dorit. Erase primește începutul vectorului plus poziția elementului. Poți folosi o poțiune de câte ori vrei, pentru că nu o ștergi din rucsac.
+Exemplul șase. Calculatorul trage. Harta de la început este numai puncte. Tu tragi doi și trei și afli că mai ai o navă. Calculatorul trage la trei și cinci și ratează. La final a rămas o navă. Pe desen se văd X și o mic, nu N. Dacă tu tragi chiar la trei și cinci, el sare la patru și patru. Încearcă tu: lovește nava de pe rândul patru, ratează pe unu și unu, apoi ocupă chiar căsuța lui.
 
-Tema. Termini exercițiul A și joci de câteva ori, încercând toate comenzile, inclusiv cele greșite. Scrii pe hârtie monstrul jocului tău: nume, viață, cât de tare lovește și ce recompensă dă. Adaugi încă un tip de obiect. Salvezi ca Joc, linie jos, L patruzeci și patru.
+De făcut azi. Calculatorul trage. Minim: srand cu unu, o singură dată, și o căsuță aleasă cu rand, marcată pe hartă. Complet: și tragerea ta, apoi a lui. Sare peste X și o mic. Navele rămân ascunse. După doi și trei, el spune rândul trei și coloana cinci, iar navele rămase sunt una.
 
-Recapitulare. Rucsacul este un vector. Ia mută obiectul, folosește îl consumă. Succes!
+Bonus, trei stele. Trage până scufundă. Doar dacă ai terminat varianta completă. Lucrezi în același program, pe aceeași flotă. Calculatorul trage singur, fără să întrebe. Alege mereu o căsuță liberă. Se oprește când nu mai este niciun N. Cu acest șir, numărul de trageri este douăzeci. Nava de pe rândul patru cade la tragerea cinci. Nava de pe rândul doi cade la tragerea douăzeci.
+
+Greșeli frecvente. Prima căsuță se schimbă la fiecare rulare, pentru că srand lipsește sau primește alt număr. Iese zero sau șase, pentru că ai uitat plus unu sau ai împărțit la șase. Calculatorul nu schimbă harta, pentru că a nimerit o căsuță folosită și nu a mai ales. Flota scade la ratare, pentru că ai numărat și o mic. N apare pe hartă, pentru că desenul nu înlocuiește litera. Srand este în buclă, deci șirul o ia de la capăt.
+
+Tema. Refaci exemplele. Tragi tu pe rândul patru, coloana cinci, și te uiți unde trage calculatorul. Rulezi bonusul și verifici douăzeci. Salvezi ca Tema, linie jos, M cinci, L patru. Găsești în lecție și exemple pentru acasă.
+
+Recapitulare. Srand cu unu pornește un șir pe care îl putem verifica. Rand dă un rând sau o coloană între unu și cinci. Prima căsuță este rândul trei, coloana cinci. Calculatorul sare peste X și o mic. N lovit devine X. Punctul lovit devine o mic. Bonusul îl lasă să tragă singur până nu mai rămâne nicio navă, în douăzeci de trageri. Succes!

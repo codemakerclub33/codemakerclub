@@ -1,23 +1,29 @@
-Lecția șapte din Modulul cinci. Misiuni și condiții de câștig.
+Lecția șapte din Modulul cinci. Bătălia salvată. Ambele hărți rămân pe disc.
 
-Azi jocul tău primește un scop. Eroul are misiuni, poate câștiga sau poate pierde, iar la final vede scorul. Fișierul tău este Joc, linie jos, L patruzeci și șapte, punct c p p.
+Hărțile din lecția șase dispar când închizi programul. Azi le scrii în fișierul batalie, punct, txt. Cinci rânduri ale tale, apoi cinci ale lui. La o nouă pornire le citești înapoi și continui. În fișier rămâne N, chiar dacă pe desen el este punct. Fișierul programului este Prenume, linie jos, Nume, linie jos, M cinci, L șapte. Este un fișier nou. Cele două hărți din lecția șase rămân salvate.
 
-Obiectivul. Minim: variabile bool pentru misiuni și un mesaj la câștig. Complet: comanda misiuni, câștig și pierdere, scorul final și ieșirea corectă din bucla principală.
+Ce facem azi. La final pornești bătălia, tragi o dată și alegi zero. Programul scrie ambele hărți. A doua oară citește fișierul, spui cinci și cinci, și afli că ai câștigat. El nu mai trage, pentru că tu ai închis ultima lui navă. Pe disc, rândul tău doi este tot două puncte, N, două puncte. Srand cu unu se cheamă o singură dată, după ce hărțile sunt în memorie. La fiecare pornire șirul o ia de la capăt. Căsuța deja scrisă în fișier se sare.
 
-Primul pas. Steaguri și misiuni. Un steag este o variabilă bool care spune dacă ceva a avut loc: ai luat cheia, ai învins goblinul, ai deschis cufărul. Cu ele faci lista de misiuni, în care fiecare misiune are o bifă când este îndeplinită. Comanda misiuni o afișează.
+Instrucțiuni noi azi. Ofstream deschide batalie punct txt și îl rescrie de la zero. Close pune rândurile pe disc, înainte de citire. Ifstream îl deschide ca să citești. Getline ia un rând întreg. Dacă fișierul nu se deschide, spui că bătălia e nouă. Unu înseamnă o tură. Zero oprește și salvează, fără rand. Navele tale rămân pe rândul doi coloana trei și pe rândul patru coloana cinci. Ale lui, pe rândul unu coloana unu și pe rândul cinci coloana cinci. Salvarea primește o copie. Schimbarea hărții se face în main, înainte de salvare.
 
-Al doilea pas. Câștig și pierdere. Cufărul se deschide doar dacă ai cheia și ești în turn. Pentru asta folosești operatorul și între condiții. Pierderea apare când viața ajunge la zero. Ecranul final are trei situații: ai câștigat, ai pierdut sau ai ieșit singur cu comanda ieșire. La ieșire singur nu trebuie să apară mesajul că ai pierdut.
+Exemplul unu. Un rând dus și întors. Ieșirea este două puncte, N, două puncte. Scrierea fără adăugare la sfârșit creează fișierul din nou. Close este înainte de citire. Getline ia tot rândul. Fișierul apare în folderul din care rulezi programul. Pe desen, N ar fi punct. În fișier litera rămâne. Încearcă tu: schimbă rândul, scoate close și deschide fișierul ca să cauți N.
 
-Al treilea pas. Cufărul și scorul. Comanda deschide dă mesaje diferite pentru fiecare caz: nu ești în turn, nu ai cheia sau ai reușit. Scorul final se calculează din monede, viață rămasă și misiuni. Mai poți adăuga un indiciu pentru jucător, care îi spune următorul pas, în funcție de steaguri.
+Exemplul doi. Zece rânduri, două flote. Primele cinci sunt harta ta. Următoarele cinci sunt a lui. După ce golești vectorii, navele trăiesc doar în fișier, până la getline. Rândul doi al tău vine înapoi cu N. Ambele flote au câte două nave. Dacă scrii întâi harta lui, la citire o pui peste a ta. Încearcă tu: afișează primul rând al lui, schimbă ordinea și numără rândurile.
 
-Al patrulea pas. Alte idei. O misiune secundară, de exemplu colecționarul, o limită de mutări și mai multe finaluri. Sunt provocări opționale.
+Exemplul trei. Încă nu există bătălie. Dosarul lipsă nu se deschide. Mesajul spune că bătălia e nouă. Asta înseamnă că punem navele de la început. Fără verificare, citirea nu aduce rânduri și flotele rămân goale. Încearcă tu: schimbă calea în fișierul scris la exemplul doi și spune ce flote pui când bătălia e nouă.
 
-Al cincilea pas. Jocul lecției. Poți câștiga sau poți pierde.
+Exemplul patru. Continui de la rândurile salvate. La el, primul rând este deja X. Ultimul rând mai are N. Tu tragi la cinci și cinci. Ai câștigat. Rand nu se mai cheamă. Rândul trei al tău rămâne cu o mic la final. Nava din rândul doi nu a fost atinsă. Încearcă tu: trage la unu și unu, șterge o mic și afișează rândul care încă are N.
 
-Un sfat bun: joacă toate cele trei finaluri, ca să fii sigur că funcționează.
+Exemplul cinci. Căsuța din fișier se sare. Srand cu unu ar fi ales rândul trei, coloana cinci. Acolo este deja o mic, deci următoarea pereche este rândul patru, coloana patru. Rândul patru din memorie are o mic și, la final, N. Nava ta a rămas. Ambele flote sunt tot două. Șirul o ia de la capăt, dar semnele vechi rămân. Încearcă tu: șterge o mic, pune X în locul lui și spune de ce N din acel rând nu este un semn nou.
 
-Greșeli frecvente. Cufărul se deschide fără cheie, pentru că lipsește condiția. Jocul nu se termină după ce deschizi cufărul, pentru că bucla nu verifică steagul. Apare „Ai pierdut” când ieși cu ieșire. Lista de misiuni nu se schimbă, pentru că nu actualizezi steagurile. Ai scris un singur egal în loc de două într-o condiție.
+Exemplul șase. Bătălia salvată. Prima rulare spune că bătălia e nouă. Hărțile de pe ecran sunt numai puncte. Alegi unu, tragi unu și unu, afli că mai are o navă. El trage la trei și cinci și ratează. Alegi zero. În fișier, rândul doi are N, rândul trei are o mic, rândul patru are N, iar primul rând al lui începe cu X. Ultimul rând al lui încă are N. A doua rulare spune că bătălia e încărcată. Tragi cinci și cinci și câștigi. El nu mai trage. Dacă tragi doi și doi, el sare la patru și patru. Rândul nouă, o literă și meniul doi nu salvează o tragere nouă. Dacă fișierul nu are zece rânduri de câte cinci semne, bătălia e nouă. Încearcă tu: la a doua pornire trage doi și doi, apasă zero din prima și șterge fișierul.
 
-Tema. Termini exercițiul A și joci toate cele trei finaluri. Joci cu un coleg sau cu un părinte, fără să explici nimic, și notezi unde se încurcă. Te gândești ce ar trebui să rămână dacă jucătorul închide jocul la jumătate. Salvezi ca Joc, linie jos, L patruzeci și șapte.
+De făcut azi. Bătălia salvată. Minim: fișierul cu cinci rânduri de ale tale și cinci de ale lui, închis, apoi citit cu getline. Complet: la pornire încarci fișierul. Unu este o tură, zero salvează și iese. N rămâne în fișier. A doua rulare continuă de acolo. Prima rulare scrie rândul cu N și rândul cu o mic. A doua spune că bătălia e încărcată. La cinci și cinci ai câștigat.
 
-Recapitulare. Steagurile țin minte ce a avut loc. Condițiile decid câștigul și pierderea. Succes!
+Bonus, trei stele. Și semnele. Doar dacă ai terminat varianta completă. Lucrezi în același program. După cele zece rânduri mai scrii două: câte semne ai pus tu, apoi câte a pus el. Le citești din fișier. Cu unu și unu, apoi cinci și cinci, numerele sunt două și unu. Rândul navei tale este două puncte, N, două puncte. Close stă înainte de citirea numerelor.
+
+Greșeli frecvente. La a doua pornire navele au dispărut, pentru că ai salvat punctul desenat, nu N. Fișierul are douăzeci de rânduri, pentru că scrierea lipește la sfârșit. Citești un rând gol, pentru că lipsește close. Mesajul de bătălie nouă apare deși fișierul există, pentru că numele nu este același sau un rând nu are cinci semne. El trage după zero, pentru că lipsește break. La a doua pornire el repetă trei și cinci peste o mic, pentru că nu sari peste căsuța folosită.
+
+Tema. Refaci exemplele. Joci o tură, apeși zero, închizi programul și îl pornești din nou. Rulezi bonusul și verifici rândul cu N, apoi două și unu. Salvezi ca Tema, linie jos, M cinci, L șapte. Găsești în lecție și exemple pentru acasă.
+
+Recapitulare. Fișierul are cinci rânduri de ale tale, apoi cinci de ale lui. N se salvează ca literă. Desenul îl ascunde doar pe ecran. Close stă înainte de citire. Fără fișier, bătălia e nouă. Unu este o tură. Zero salvează și iese. A doua rulare citește semnele vechi. Cu cinci și cinci tu câștigi, iar el nu mai trage. Bonusul mai scrie două și unu, apoi le citește de pe disc. Succes!

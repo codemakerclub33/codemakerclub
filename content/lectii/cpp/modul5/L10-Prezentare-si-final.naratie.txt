@@ -1,21 +1,29 @@
-Lecția zece din Modulul cinci. Prezentare și finalul jocului.
+Lecția zece din Modulul cinci. Prezentarea. O tură, salvare, a doua pornire.
 
-Astăzi încheiem cursul de C plus plus. Ai un joc terminat, îl faci al tău, după povestea ta, și îl prezinți în trei până la cinci minute. Primești diploma RPG Creator. Fișierul tău este Joc, linie jos, L cincizeci, punct c p p.
+Azi arăți jocul. Pe ecran apare bătălia spațială și câte nave mai sunt, fără locul lor. Faci o tură, apeși zero, pornești din nou și închizi cu cinci și cinci. Apoi spui, în ordine, ce face fiecare funcție. Fișierul programului este Prenume, linie jos, Nume, linie jos, M cinci, L zece. Este un fișier nou. Jocul din lecția nouă rămâne salvat.
 
-Obiectivul. Minim: jocul rulează de la început până la final, are numele tău în ecranul Despre joc și îl poți prezenta. Complet: jocul are rang pe ecranul final, o temă proprie, cel puțin o cameră sau un monstru nou, și o prezentare clară.
+Ce facem azi. La final prezentarea are două porniri. Prima scrie doi și doi, apoi după unu și unu el ratează la trei și cinci. Pe disc rămân două puncte, N, două puncte, și patru puncte cu o mic. A doua pornire scrie doi și unu. La cinci și cinci mesajul spune că ai câștigat. Navele tale rămân două. Ale lui sunt zero. Prezintă primește o copie. Nu schimbă hărțile și nu arată N.
 
-Primul pas. Ultimele retușuri. Adaugi un rang pe ecranul final, în funcție de scor. Faci ecranul Despre joc, cu numele tău.
+Instrucțiuni noi azi. Prezintă scrie titlul și cele două numere. Primește o copie. Prima linie se citește tare. Numărul navelor tale vine din harta ta. Numărul lui vine din harta lui. Desenul este ce vede sala. În fișier, pe același rând, stă N. Ordinea vorbirii este noua, deschide, pune semn, alege, salvează. La urmă, gata, când o flotă e zero.
 
-Al doilea pas. Jocul devine al tău. Alegi cel puțin una dintre variante: schimbi numele jocului, numele camerelor și descrierile, adaugi o cameră nouă, adaugi un monstru sau un obiect nou, sau schimbi misiunile și mesajele de final. Atenție la o cameră nouă: trebuie să poți intra și ieși din ea, deci verifică drumurile. Trebuie să se salveze corect și testele trebuie să treacă. Un monstru nou nu trebuie să facă jocul imposibil.
+Exemplul unu. Numerele, nu locul. Primele trei linii sunt pentru sală: titlul și cele două flote, fiecare cu doi. Rândul desenat este numai puncte. Ultima linie este memoria, cu N la mijloc. Prezintă a primit o copie, deci N rămâne. Încearcă tu: schimbă un N în X, spune de ce sala nu aude locul și afișează rândul și după prezentare.
 
-Al treilea pas. Fișa, ghidul și diploma. Completezi fișa jocului: cum se numește, cine este eroul, ce misiuni are. Citești ghidul prezentării. Diploma ta, centrată în consolă, apare cu numele tău.
+Exemplul doi. După o lovitură. Ai lovit nava lui de pe rândul unu. Pe ecran sunt doi și unu. Nu se scrie X și nu se scrie căsuța. Încearcă tu: pune X și pe rândul cinci, pune o mic pe harta ta și spune care cifră ești tu.
 
-Al patrulea pas. Prezentarea. Pregătești trei până la cinci minute: spui povestea, arăți jocul, explici o bucată de cod și spui ce îți place cel mai mult. Mai poți adăuga statistici de joc, clasamentul celor mai bune trei scoruri sau un mesaj de întâmpinare aleator. Sunt provocări opționale.
+Exemplul trei. A doua pornire spune alte cifre. Mesajul spune că bătălia e încărcată, apoi doi și unu. O mic nu scade flota ta. X a scăzut-o pe a lui. Cifrele vin din fișier. Încearcă tu: șterge o mic, schimbă X în N și caută N pe rândul doi în fișier.
 
-Al cincilea pas. Jocul final. Rulezi tot jocul de la început până la câștig, ca un jucător nou.
+Exemplul patru. Tura pe care o arăți. Mai are o navă. El trage la trei și cinci și ratează. Apoi titlul și cifrele doi și unu. Încearcă tu: ocupă căsuța lui înainte, cheamă prezentarea și înainte de lovitură și spune de ce ratarea nu schimbă doi.
 
-Greșeli frecvente. Jucătorul intră într-o cameră nouă și nu mai poate ieși. Programul se oprește la o cameră nouă, pentru că ai ieșit din tablou. Salvarea nu merge după ce ai adăugat o cameră. Monstrul nou face jocul imposibil. Prenume Nume apare în joc, în loc de numele tău adevărat.
+Exemplul cinci. Închiderea. Ai câștigat. Gata. Doi sunt navele tale. Zero sunt ale lui. Gata vine din funcție. Nu mai chemi alege. Încearcă tu: șterge al doilea X, pune X pe o navă de a ta și spune ultima propoziție.
 
-Rulezi opțiunea de teste interne după personalizare, ca să vezi că nu ai stricat nimic.
+Exemplul șase. Prezentarea. Prima rulare spune că bătălia e nouă, apoi titlul, doi și doi, și hărți din puncte. Tragi unu și unu. Mai are o navă. El ratează la trei și cinci. Apeși zero. În fișier rămân N și o mic. A doua rulare spune că bătălia e încărcată, apoi doi și unu. Tragi cinci și cinci și câștigi. El nu mai trage. În ordine spui: noua face flotele, deschide citește fișierul, pune semn dă rândul înapoi, alege dă o căsuță liberă, salvează scrie zece rânduri, prezintă spune câte nave mai sunt, gata e adevărat când o flotă are zero nave. Încearcă tu: ține prezentarea de două ori, arată N din fișier și spune funcțiile fără cod.
 
-Ai parcurs un drum lung: de la primul c-out la un joc întreg, cu erou, hartă, luptă, magazin și salvare. Bravo, ești un RPG Creator!
+De făcut azi. Prezentarea. Minim: prezintă scrie titlul și cele două numere, fără rând și coloană. Complet: o tură, zero, a doua pornire și închiderea la cinci și cinci. Spui funcțiile în ordine. Prima rulare începe cu doi și doi. După zero, în fișier sunt N și o mic. A doua începe cu doi și unu. La cinci și cinci ai câștigat.
+
+Bonus, trei stele. Fișa. Doar dacă ai terminat varianta completă. Lucrezi în același program. Înainte de închidere, programul scrie numele funcțiilor în ordinea în care le spui: noua, deschide, pune semn, alege, salvează. Apoi ai câștigat, gata, și doi, navele tale. Alege din fișă este doar un nume, nu o tragere nouă.
+
+Greșeli frecvente. Sala vede N pe hartă, pentru că ai scris memoria, nu desenul. Cifrele rămân doi și doi după lovitură, pentru că prezentarea a fost înainte de semn. La a doua pornire tot doi și doi, pentru că fișierul nu a fost citit. Gata apare din prima, pentru că o flotă e deja zero. Vorbești funcțiile în altă ordine decât fișa. Ultima cifră este zero, pentru că ai numărat flota lui, nu pe a ta.
+
+Tema. Refaci exemplele. Ții prezentarea o dată, cu cele două porniri. Rulezi bonusul și citești fișa tare. Salvezi ca Tema, linie jos, M cinci, L zece. Găsești în lecție și exemple pentru acasă.
+
+Recapitulare. Prezintă scrie titlul și câte nave mai sunt. Nu scrie locul lor. Desenul arată puncte. Fișierul păstrează N. Prima pornire: doi și doi, o tură, zero. A doua pornire: doi și unu, apoi cinci și cinci, ai câștigat. Închizi cu navele tale, două, și ale lui, zero. Bonusul îți dă ordinea: noua, deschide, pune semn, alege, salvează. Succes!

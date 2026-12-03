@@ -1,21 +1,29 @@
-Lecția nouă din Modulul cinci. Curățare cod și depanare.
+Lecția nouă din Modulul cinci. Gata de arătat. Încarcă, trage, salvează.
 
-Azi jocul tău devine mai curat și mai sigur. Înveți să faci codul ușor de citit, să cauți o greșeală cu afișări de control și să scrii teste simple. Jocul tău primește și o opțiune, teste interne, care verifică cincisprezece lucruri deodată. Fișierul tău este Joc, linie jos, L patruzeci și nouă, punct c p p.
+Jocul din lecția șapte este întreg. Azi îl împarți în funcții cu nume. Noua face flotele. Deschide citește fișierul. Pune semn înapoiază rândul cu semnul pus. Alege dă căsuța calculatorului. Salvează scrie cele zece rânduri. Nu afișezi structura întreagă. Afișezi câmpurile. Fișierul programului este Prenume, linie jos, Nume, linie jos, M cinci, L nouă. Este un fișier nou. Clinica din lecția opt rămâne salvată.
 
-Obiectivul. Minim: înțelegi diferența dintre cod încâlcit și cod curat și rulezi testele interne. Complet: adaugi testele în jocul tău, găsești o greșeală ascunsă și îți îngrijești codul.
+Ce facem azi. La final același joc pornește din funcții. Prima rulare: unu, apoi unu și unu, apoi zero. El ratează la trei și cinci. Fișierul păstrează două puncte, N, două puncte, și patru puncte cu o mic. A doua rulare spune că bătălia e încărcată. La cinci și cinci mesajul spune că ai câștigat. El nu mai trage. Navele stau pe aceleași locuri. Srand cu unu se cheamă o singură dată, în main, după deschide.
 
-Primul pas. Cod curat. Compari același program scris încâlcit și scris curat. Numerele scrise direct în cod devin constante, cu nume care spun ce sunt. Comentariile explică de ce, nu ce se vede deja. O funcție mare se împarte în funcții mici, fiecare cu un scop.
+Instrucțiuni noi azi. Structura Batalie ține cele două hărți. După acoladă pui punct și virgulă. Noua înapoiază flotele de la început. Deschide citește fișierul batalie, punct, txt, sau face una nouă. Câmpul incarcat spune care dintre ele. Pune semn înapoiază rândul, iar main îl pune înapoi cu egal. Alege dă o căsuță liberă și sare peste X și o mic. Salvează și desenul primesc o copie. Schimbarea hărții se face în main.
 
-Al doilea pas. Depanare. Debugging-ul înseamnă să cauți și să repari o greșeală. Vei găsi două greșeli ascunse: viața depășește maximul și bara de viață rămâne goală. Metoda este simplă: afișezi valorile variabilelor în punctele importante, vezi unde apare diferența și abia apoi repari. Mesajele de depanare le ștergi sau le oprești înainte de jocul final.
+Exemplul unu. Funcția care face flotele. Rândul doi al tău este două puncte, N, două puncte. Rândul unu al lui începe cu N. Ambele flote au câte două nave. Nu scrii întreaga structură pe ecran. Scrii câmpul. Acolada se închide cu punct și virgulă. Încearcă tu: afișează rândul patru, scoate punctul și virgula și schimbă un N.
 
-Al treilea pas. Teste automate. Scrii funcția verifică, care compară ce ai primit cu ce te așteptai și afișează reușit sau eșuat. Apoi scrii un test care prinde o greșeală. Poți folosi și assert, care oprește programul când o condiție nu este adevărată. Alte teste: ieșirile din hartă sunt simetrice și o luptă simulată de două sute de ori.
+Exemplul doi. Deschide ce ai salvat. Mesajul spune că bătălia e încărcată. N a trecut prin fișier. Rândul doi este tot cu N. Ambele flote au câte două. Dacă fișierul lipsește, deschide înapoiază o bătălie nouă. Încearcă tu: șterge fișierul, lasă doar două rânduri și spune de ce salvarea poate primi o copie.
 
-Al patrulea pas. Jocul lecției. Adaugi o opțiune, teste interne, în meniu.
+Exemplul trei. Semnul se întoarce. Rândul unu al lui devine X și patru puncte. Mai are o navă. Cifra este unu. Fără egal, rândul rămâne cu N. Semnul se pune pe harta lui. Încearcă tu: pune X și pe rândul cinci, uită egalul și spune de ce semnul nu stă pe harta ta.
 
-Un lucru important: testele care trec nu înseamnă că jocul nu mai are bug-uri. Dacă testezi doar ce ai prevăzut, ai nevoie și de joc real, jucat de oameni.
+Exemplul patru. Căsuța lui, înapoiată. Cu srand pe unu, prima căsuță liberă este rândul trei, coloana cinci. Alege nu scrie pe hartă. Main decide semnul. Srand stă în main, o singură dată, înainte de alege. Încearcă tu: pune o mic pe căsuța lui, mută srand în funcție și cheamă alege de două ori.
 
-Greșeli frecvente. Viața depășește maximul. Bara de viață apare goală. Pozițiile din rucsac sunt mutate cu unu. Testele trec, dar jocul tot greșește. Mesajele de debug apar și în jocul final.
+Exemplul cinci. Întâi numeri, apoi îl chemi. Ambele nave ale lui sunt X. Mesajul spune că ai câștigat. Numărul de trageri rămâne zero. În această ramură nu chemi alege. Încearcă tu: șterge a doua punere de semn, mută verificarea după număr și spune de ce numeri harta lui.
 
-Tema. Termini exercițiul A și rulezi testele interne. Parcurgi lista de la exercițiul B și cureți cel puțin trei locuri din codul tău. Pregătești prezentarea de mâine: scrii, în trei sau patru propoziții, ce face jocul tău și ce îți place cel mai mult. Salvezi ca Joc, linie jos, L patruzeci și nouă.
+Exemplul șase. Gata de arătat. Prima rulare spune că bătălia e nouă. Hărțile de pe ecran sunt numai puncte. Alegi unu, tragi unu și unu. Mai are o navă. El trage la trei și cinci și ratează. Alegi zero. În fișier rămâne N și o mic. A doua rulare spune că bătălia e încărcată. Tragi cinci și cinci și câștigi. El nu mai trage. Dacă fișierul are cel puțin douăzeci de rânduri, deschide păstrează ultimele zece. Dacă pe o navă cunoscută stă punct, el redevine N. X rămâne. Un fișier prea scurt dă bătălie nouă. Încearcă tu: la a doua pornire trage doi și doi, apasă zero din prima și pune în fișier douăzeci de rânduri.
 
-Recapitulare. Cod curat, depanare cu afișări și teste. Succes!
+De făcut azi. Gata de arătat. Minim: structura Batalie și funcția noua. Afișezi câmpurile, nu structura. Complet: și deschide, pune semn, alege, salvează. Unu trage, zero salvează și iese. A doua rulare continuă. Prima rulare scrie rândul cu N și rândul cu o mic. La cinci și cinci ai câștigat.
+
+Bonus, trei stele. Gata. Doar dacă ai terminat varianta completă. Lucrezi în același program. Funcția gata primește o copie și înapoiază adevărat când una dintre flote are zero nave. O chemi după semne. După unu și unu, apoi ratarea lui, încă nu e gata. După cinci și cinci, mesajul spune că ai câștigat, iar linia următoare spune gata. Alege nu se cheamă a doua oară.
+
+Greșeli frecvente. Eroare când afișezi toată structura, pentru că se afișează câmpurile. N nu se schimbă în X, pentru că ai uitat egalul. Lipsește punct și virgulă după acoladă. La a doua pornire bătălia e nouă, pentru că fișierul nu are zece rânduri bune. El trage după ce ai câștigat, pentru că alege stă înainte de numărătoare. Prima căsuță se schimbă mereu, pentru că srand este în alege sau lipsește.
+
+Tema. Refaci exemplele. Joci o tură, apeși zero și pornești programul din nou. Rulezi bonusul și verifici gata. Salvezi ca Tema, linie jos, M cinci, L nouă. Găsești în lecție și exemple pentru acasă.
+
+Recapitulare. Batalie ține cele două hărți. Noua o înapoiază. Deschide citește fișierul. Salvează îl scrie. Pune semn înapoiază rândul, iar main îl pune înapoi cu egal. Alege înapoiază rândul și coloana. Cu srand pe unu, prima este trei și cinci. Unu trage, zero salvează și iese. La cinci și cinci, a doua oară, tu câștigi. Bonusul: gata este adevărat când o flotă are zero nave. Succes!

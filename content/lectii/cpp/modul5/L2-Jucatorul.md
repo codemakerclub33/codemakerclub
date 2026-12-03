@@ -1,19 +1,18 @@
-# LECȚIA 2 — Jucătorul
-**Modulul 5 · Proiect RPG în consolă · 2 ore**  
+# LECȚIA 2 — Nava ascunsă
+### Pe hartă se vede punct, în memorie stă N
+**Modulul 5 · Bătălia spațială · 2 ore**  
 **Code Maker Club · RPG Creator**
 
-> Un joc fără erou nu este joc. Azi îl creăm pe **eroul tău**: are un nume, viață, putere de atac, monede și scor. Toate aceste date aparțin aceluiași personaj, deci le punem împreună într-o **structură** (`struct`), exact ca la fișa elevului din Modulul 4. Desenăm și o **bară de viață** din caractere, ca în jocurile adevărate, și scriem funcții care îl rănesc sau îl vindecă.  
-> Proiect: **„Joc_L42.cpp”** · jocul din lecția trecută, cu eroul adăugat.
+> Ieri nava se vedea înainte să tragi. Azi `arata` desenează `N` ca punct. Nava rămâne în memorie, pe rândul 2 și coloana 3. O vezi pe hartă abia când devine `X`.  
+> Fișierul programului: `Prenume_Nume_M5L2.cpp`  
+> Fișier nou. Harta din L1 rămâne salvată.
 
 ---
 
-## Obiectiv
-La finalul orei definești o `struct Jucator` cu valori implicite, citești numele eroului, afișezi starea lui cu o bară de viață și scrii funcții care îi scad sau îi cresc viața fără ca aceasta să iasă din limite.  
-**Minim:** `struct Jucator` și o funcție care îi afișează starea.  
-**Ținta orei (Complet):** + bara de viață, funcțiile `raneste` și `vindeca`, citirea numelui și integrarea în jocul din lecția 1.
+## Ce facem azi
+La final harta de pe ecran are doar puncte, un `o` sau un `X`. Litera `N` nu apare în desen. Dacă afișezi rândul direct, cu `cout << harta[1]`, secretul se vede: `..N..`. De aceea desenul trece mereu prin `arata`.
 
-## De ce contează
-Fără `struct`, ar trebui să ținem în program patru-cinci variabile separate pentru fiecare erou și să le trimitem pe toate la fiecare funcție. Cu `struct`, eroul este **un singur obiect** pe care îl trimitem ușor oriunde. În lecțiile următoare, eroul va merge prin camere, va purta obiecte și se va lupta, deci structura lui trebuie să fie bine gândită de la început.
+Nu adăugăm a doua navă și nu trage calculatorul. Azi ascundem nava pe care o știi deja.
 
 ---
 
@@ -21,872 +20,485 @@ Fără `struct`, ar trebui să ținem în program patru-cinci variabile separate
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–10 | Recapitulare: `struct`, funcții cu referințe |
-| 10–40 | Structura `Jucator`, valori implicite, afișarea stării (**Exemplele 1–4**) |
-| 40–60 | Bara de viață (**Exemplul 5**) |
-| 60–85 | Rănire, vindecare, limite (**Exemplele 6 și 9**) |
-| 85–100 | Citirea numelui și crearea eroului (**Exemplele 7 și 8**) |
-| 100–118 | Jocul lecției, **Joc_L42.cpp** (**Exemplul 12**; Exemplele 10–11 sunt opționale) |
-| 118–120 | Recap și temă |
-
-> **Pentru ritm lent sau începători:** în clasă faceți mai întâi cele **8 exemple marcate [Esențial]** (inclusiv proiectul sau exemplul final, acolo unde e cazul). Ele acoperă tot ce trebuie să rămână după lecție. Restul exemplelor sunt pentru cine merge repede sau pentru acasă.
+| 0–25 | Rândul secret și rândul văzut (**Exemplele 1–2**) |
+| 25–50 | Ratarea lasă `o`, nava rămâne ascunsă (**Exemplul 3**) |
+| 50–70 | Lovitura o arată ca `X` (**Exemplele 4–5**) |
+| 70–115 | Proiectul: Nava ascunsă + Provocarea (**Exemplul 6**) |
+| 115–120 | Recap și temă |
 
 ---
 
-## 1. Eroul ca structură
+## Instrucțiuni noi azi
 
-### Exemplul 1 — Problema: variabile separate
+| Ce scriem | Ce face | Exemplu |
+|-----------|---------|---------|
+| `if (c == 'N') c = '.';` | În desen, nava arată ca un loc gol | doar în `arata`, nu în `harta` |
+| `cout << harta[1];` | Arată rândul adevărat, cu `N` la vedere | de evitat în joc |
+| `harta[1][2] == 'N'` | Întrebarea se uită în memorie, nu la desen | înainte de `X` sau `o` |
+| `harta[randul - 1][coloana - 1] = 'X';` | Lovitura rămâne vizibilă | `arata` nu ascunde `X` |
+| `loc == 'X' \|\| loc == 'o'` | Căsuța a fost deja încercată | `Deja ai tras.` |
 
-Să ținem datele a doi eroi în variabile obișnuite:
+`arata` primește o copie. Schimbarea lui `c` în desen nu șterge `N` din `main`.
+
+---
+
+## Pas cu pas
+
+### Exemplul 1 — Două versiuni ale aceluiași rând
 
 ```cpp
 #include <iostream>
 #include <string>
+#include <vector>
 using namespace std;
 
 int main() {
-    string nume1 = "Ana";
-    int viata1 = 30;
-    int monede1 = 10;
+    vector<string> harta;
+    for (int i = 0; i < 5; i++) {
+        harta.push_back(".....");
+    }
+    harta[1][2] = 'N';
 
-    string nume2 = "Dan";
-    int viata2 = 25;
-    int monede2 = 5;
-
-    cout << nume1 << ": viata " << viata1 << ", monede " << monede1 << "\n";
-    cout << nume2 << ": viata " << viata2 << ", monede " << monede2 << "\n";
+    cout << harta[1] << endl;
+    string vazut = harta[1];
+    for (int j = 0; j < (int)vazut.size(); j++) {
+        if (vazut[j] == 'N') {
+            vazut[j] = '.';
+        }
+    }
+    cout << vazut << endl;
+    cout << harta[1] << endl;
     return 0;
 }
 ```
 
 **Ieșire:**
 ```
-Ana: viata 30, monede 10
-Dan: viata 25, monede 5
+..N..
+.....
+..N..
 ```
 
-Funcționează, dar se complică repede: pentru un al treilea erou mai scriem trei variabile, iar o funcție de afișare ar avea nevoie de trei parametri. Soluția este `struct`.
-
-### Exemplul 2 — Prima structură: `Jucator` **[Esențial]**
-
-O `struct` grupează mai multe valori sub un singur nume. Valorile din interior se numesc **câmpuri**, iar accesul la ele se face cu punct:
-
-```cpp
-#include <iostream>
-#include <string>
-using namespace std;
-
-struct Jucator {
-    string nume;
-    int viata;
-    int monede;
-};
-
-int main() {
-    Jucator eroul;
-    eroul.nume = "Ana";
-    eroul.viata = 30;
-    eroul.monede = 10;
-
-    cout << eroul.nume << ": viata " << eroul.viata << ", monede " << eroul.monede << "\n";
-    return 0;
-}
-```
-
-**Ieșire:**
-```
-Ana: viata 30, monede 10
-```
-
-`Jucator` este un **tip nou**, ca `int` sau `string`. `eroul` este o variabilă de tipul acesta. Definiția structurii se scrie **înaintea** funcțiilor care o folosesc și se încheie cu `;`.
-
-### Exemplul 3 — Valori implicite **[Esențial]**
-
-Un erou nou începe mereu cu aceeași viață și aceeași sumă de monede. Le scriem direct în structură, cu `=`. Astfel nu uităm să le inițializăm:
-
-```cpp
-#include <iostream>
-#include <string>
-using namespace std;
-
-struct Jucator {
-    string nume;
-    int viata = 30;
-    int viataMax = 30;
-    int atac = 5;
-    int monede = 10;
-    int scor = 0;
-};
-
-int main() {
-    Jucator a;
-    a.nume = "Ana";
-
-    Jucator b;
-    b.nume = "Dan";
-    b.monede = 50;
-
-    cout << a.nume << ": viata " << a.viata << ", atac " << a.atac << ", monede " << a.monede << "\n";
-    cout << b.nume << ": viata " << b.viata << ", atac " << b.atac << ", monede " << b.monede << "\n";
-    return 0;
-}
-```
-
-**Ieșire:**
-```
-Ana: viata 30, atac 5, monede 10
-Dan: viata 30, atac 5, monede 50
-```
-
-Ambii eroi au pornit cu aceleași valori, dar `b` are acum alte monede. Fiecare variabilă de tip `Jucator` are propriile câmpuri.
+Primul rând este memoria: nava stă pe coloana 3. Al doilea este ce are voie să vadă jucătorul. Al treilea arată că `harta[1]` nu s-a schimbat. `vazut` este o copie. Punctul pus în copie nu mută nava.
 
 **Încearcă tu (8 min)**  
-- [ ] Definești `struct Jucator` cu nume, viață și monede  
-- [ ] Pui valori implicite în structură  
+- [ ] Muți `N` pe prima căsuță și compari cele două rânduri  
+- [ ] Ștergi bucla care înlocuiește `N` și spui ce se vede  
+- [ ] Afișezi `vazut` de două ori și vezi că rămâne fără `N`  
 
----
-
-## 2. Afișarea stării
-
-### Exemplul 4 — Funcția `afiseazaStare` **[Esențial]**
-
-Trimitem eroul funcției ca `const Jucator &`: `&` evită copierea, iar `const` promite că funcția doar citește:
+### Exemplul 2 — Harta desenată nu spune unde e nava
 
 ```cpp
 #include <iostream>
 #include <string>
+#include <vector>
 using namespace std;
 
-struct Jucator {
-    string nume;
-    int viata = 30;
-    int viataMax = 30;
-    int atac = 5;
-    int monede = 10;
-    int scor = 0;
-};
-
-void afiseazaStare(const Jucator &j) {
-    cout << "--- " << j.nume << " ---\n";
-    cout << "Viata:  " << j.viata << "/" << j.viataMax << "\n";
-    cout << "Atac:   " << j.atac << "\n";
-    cout << "Monede: " << j.monede << "\n";
-    cout << "Scor:   " << j.scor << "\n";
-}
-
-int main() {
-    Jucator eroul;
-    eroul.nume = "Ana";
-    afiseazaStare(eroul);
-    return 0;
-}
-```
-
-**Ieșire:**
-```
---- Ana ---
-Viata:  30/30
-Atac:   5
-Monede: 10
-Scor:   0
-```
-
-### Exemplul 5 — Bara de viață **[Esențial]**
-
-În jocurile adevărate, viața se vede ca o bară. O desenăm din `#` (viață) și `.` (viață pierdută). Bara are mereu 10 căsuțe; câte sunt pline depinde de procentul de viață rămasă:
-
-```cpp
-#include <iostream>
-#include <string>
-using namespace std;
-
-string bara(int valoare, int maxim) {
-    if (valoare < 0) {
-        valoare = 0;
+void arata(vector<string> harta) {
+    cout << "  1 2 3 4 5" << endl;
+    for (int i = 0; i < (int)harta.size(); i++) {
+        cout << i + 1;
+        for (int j = 0; j < (int)harta[i].size(); j++) {
+            char c = harta[i][j];
+            if (c == 'N') {
+                c = '.';
+            }
+            cout << " " << c;
+        }
+        cout << endl;
     }
-    int plin = valoare * 10 / maxim;
-    return "[" + string(plin, '#') + string(10 - plin, '.') + "]";
 }
 
 int main() {
-    cout << bara(30, 30) << " 30/30\n";
-    cout << bara(24, 30) << " 24/30\n";
-    cout << bara(15, 30) << " 15/30\n";
-    cout << bara(4, 30) << " 4/30\n";
-    cout << bara(0, 30) << " 0/30\n";
-    cout << bara(-5, 30) << " -5/30 (nu se strica)\n";
+    vector<string> harta;
+    for (int i = 0; i < 5; i++) {
+        harta.push_back(".....");
+    }
+    harta[1][2] = 'N';
+    arata(harta);
+    cout << harta[1][2] << endl;
     return 0;
 }
 ```
 
 **Ieșire:**
 ```
-[##########] 30/30
-[########..] 24/30
-[#####.....] 15/30
-[#.........] 4/30
-[..........] 0/30
-[..........] -5/30 (nu se strica)
+  1 2 3 4 5
+1 . . . . .
+2 . . . . .
+3 . . . . .
+4 . . . . .
+5 . . . . .
+N
 ```
 
-`valoare * 10 / maxim` este o împărțire între numere întregi, deci rezultatul se rotunjește în jos: `24 * 10 / 30` este `8`. Bara se „golește” treptat, pe măsură ce viața scade.
+Desenul este gol. Ultimul rând, `N`, vine din memorie, nu din desen. `arata` a schimbat doar litera `c`, o copie a căsuței. `harta[1][2]` a rămas `N`.
 
 **Încearcă tu (8 min)**  
-- [ ] Scrii funcția `afiseazaStare`  
-- [ ] Afișezi bara de viață pentru viață plină, pe jumătate și zero  
+- [ ] Pui nava în alt loc și verifici că desenul tot nu o arată  
+- [ ] Scoți `if` din `arata` și vezi `N` pe hartă  
+- [ ] Afișezi `harta[0][0]`: este punct, nu `N`  
 
----
-
-## 3. Rănire și vindecare
-
-### Exemplul 6 — `raneste` și `vindeca`, cu limite **[Esențial]**
-
-Viața nu poate fi mai mică decât `0` și nici mai mare decât `viataMax`. Punem aceste limite **o singură dată**, în funcții, ca să nu le uităm în restul jocului. Funcțiile primesc eroul prin **referință** (`&`, fără `const`), pentru că îl modifică:
+### Exemplul 3 — Ratarea se vede, nava nu
 
 ```cpp
 #include <iostream>
 #include <string>
+#include <vector>
 using namespace std;
 
-struct Jucator {
-    string nume;
-    int viata = 30;
-    int viataMax = 30;
-};
-
-void raneste(Jucator &j, int puncte) {
-    j.viata -= puncte;
-    if (j.viata < 0) {
-        j.viata = 0;
-    }
-}
-
-void vindeca(Jucator &j, int puncte) {
-    j.viata += puncte;
-    if (j.viata > j.viataMax) {
-        j.viata = j.viataMax;
-    }
-}
-
-int main() {
-    Jucator eroul;
-    eroul.nume = "Ana";
-    cout << "Start:        " << eroul.viata << "\n";
-
-    raneste(eroul, 12);
-    cout << "Dupa -12:     " << eroul.viata << "\n";
-
-    vindeca(eroul, 5);
-    cout << "Dupa +5:      " << eroul.viata << "\n";
-
-    vindeca(eroul, 100);
-    cout << "Dupa +100:    " << eroul.viata << " (nu depaseste maximul)\n";
-
-    raneste(eroul, 100);
-    cout << "Dupa -100:    " << eroul.viata << " (nu coboara sub 0)\n";
-    return 0;
-}
-```
-
-**Ieșire:**
-```
-Start:        30
-Dupa -12:     18
-Dupa +5:      23
-Dupa +100:    30 (nu depaseste maximul)
-Dupa -100:    0 (nu coboara sub 0)
-```
-
-### Exemplul 7 — Citim numele eroului
-
-Numele poate avea spații („Ana Maria”), deci îl citim cu `getline`. Dacă jucătorul apasă doar Enter, primește numele „Erou”:
-
-```cpp
-#include <iostream>
-#include <string>
-using namespace std;
-
-string citesteText(const string &mesaj) {
-    string s;
-    cout << mesaj;
-    getline(cin, s);
-    if (s.empty()) {
-        return "Erou";
-    }
-    return s;
-}
-
-int main() {
-    string nume = citesteText("Cum se numeste eroul tau? ");
-    cout << "Bun venit, " << nume << "!\n";
-
-    string alt = citesteText("Alt nume (sau Enter): ");
-    cout << "Bun venit, " << alt << "!\n";
-    return 0;
-}
-```
-
-**Rulare** (tastezi `Ana Maria`, ``):
-```
-Cum se numeste eroul tau? Ana Maria
-Bun venit, Ana Maria!
-Alt nume (sau Enter): 
-Bun venit, Erou!
-```
-
-### Exemplul 8 — `creeazaJucator()` întoarce un erou nou **[Esențial]**
-
-O funcție poate întoarce o structură întreagă. Partea de pregătire a eroului (citirea numelui) se adună într-o singură funcție:
-
-```cpp
-#include <iostream>
-#include <string>
-using namespace std;
-
-struct Jucator {
-    string nume;
-    int viata = 30;
-    int viataMax = 30;
-    int atac = 5;
-    int monede = 10;
-    int scor = 0;
-};
-
-string citesteText(const string &mesaj) {
-    string s;
-    cout << mesaj;
-    getline(cin, s);
-    if (s.empty()) {
-        return "Erou";
-    }
-    return s;
-}
-
-Jucator creeazaJucator() {
-    Jucator j;
-    j.nume = citesteText("Cum se numeste eroul tau? ");
-    return j;
-}
-
-int main() {
-    Jucator eroul = creeazaJucator();
-    cout << "Ai creat eroul " << eroul.nume << " cu " << eroul.viata << " puncte de viata.\n";
-    return 0;
-}
-```
-
-**Rulare** (tastezi `Mihai`):
-```
-Cum se numeste eroul tau? Mihai
-Ai creat eroul Mihai cu 30 puncte de viata.
-```
-
-### Exemplul 9 — Mai trăiește? **[Esențial]**
-
-Funcția `esteViu` întoarce `true` cât timp eroul are viață. O vom folosi în luptă, în lecția 5, ca să știm când se termină jocul:
-
-```cpp
-#include <iostream>
-#include <string>
-using namespace std;
-
-struct Jucator {
-    string nume = "Ana";
-    int viata = 30;
-    int viataMax = 30;
-};
-
-void raneste(Jucator &j, int puncte) {
-    j.viata -= puncte;
-    if (j.viata < 0) {
-        j.viata = 0;
-    }
-}
-
-bool esteViu(const Jucator &j) {
-    return j.viata > 0;
-}
-
-int main() {
-    Jucator eroul;
-    int lovituri[] = {10, 12, 15};
-
-    for (int lovitura : lovituri) {
-        raneste(eroul, lovitura);
-        cout << "Lovitura de " << lovitura << " -> viata " << eroul.viata;
-        if (esteViu(eroul)) {
-            cout << " (mai lupta)\n";
-        } else {
-            cout << " (a cazut!)\n";
-        }
-    }
-    return 0;
-}
-```
-
-**Ieșire:**
-```
-Lovitura de 10 -> viata 20 (mai lupta)
-Lovitura de 12 -> viata 8 (mai lupta)
-Lovitura de 15 -> viata 0 (a cazut!)
-```
-
-**Încearcă tu (10 min)**  
-- [ ] Scrii `raneste` și `vindeca`, cu limite  
-- [ ] Verifici că viața nu coboară sub `0` și nu trece de `viataMax`  
-- [ ] Scrii `creeazaJucator()` care întoarce un erou nou  
-
----
-
-## 4. Alte idei cu structuri
-
-### Exemplul 10 — Doi eroi, un câștigător *(Provocare, opțional)*
-
-> **Notă:** exemplul de mai jos este mai greu și **nu este necesar pentru proiectul lecției**. Dacă te simți nesigur, citește exemplul doar ca să vezi ce se poate face, apoi treci mai departe.
-
-Putem pune mai mulți eroi într-un tablou și să comparăm eroii:
-
-```cpp
-#include <iostream>
-#include <string>
-using namespace std;
-
-struct Jucator {
-    string nume;
-    int viata;
-    int atac;
-};
-
-int main() {
-    Jucator echipa[2] = {
-        {"Ana", 30, 6},
-        {"Dan", 25, 9}
-    };
-
-    int cel = 0;
-    for (int i = 1; i < 2; i++) {
-        if (echipa[i].atac > echipa[cel].atac) {
-            cel = i;
-        }
-    }
-    cout << "Cel mai puternic: " << echipa[cel].nume << " (atac " << echipa[cel].atac << ")\n";
-    return 0;
-}
-```
-
-**Ieșire:**
-```
-Cel mai puternic: Dan (atac 9)
-```
-
-### Exemplul 11 — Alegem clasa eroului *(Provocare, opțional)*
-
-Jucătorul poate alege o clasă, care schimbă valorile de pornire:
-
-```cpp
-#include <iostream>
-#include <string>
-using namespace std;
-
-struct Jucator {
-    string clasa;
-    int viata;
-    int atac;
-};
-
-Jucator alegeClasa(int numar) {
-    Jucator j;
-    switch (numar) {
-        case 1:
-            j = {"Razboinic", 40, 6};
-            break;
-        case 2:
-            j = {"Magician", 25, 9};
-            break;
-        default:
-            j = {"Hot", 30, 7};
-    }
-    return j;
-}
-
-int main() {
-    for (int c = 1; c <= 3; c++) {
-        Jucator j = alegeClasa(c);
-        cout << j.clasa << ": viata " << j.viata << ", atac " << j.atac << "\n";
-    }
-    return 0;
-}
-```
-
-**Ieșire:**
-```
-Razboinic: viata 40, atac 6
-Magician: viata 25, atac 9
-Hot: viata 30, atac 7
-```
-
----
-
-## 5. Jocul lecției
-
-### Exemplul 12 — **Joc_L42.cpp**: eroul intră în joc **[Esențial]**
-
-Pornim de la **Joc_L41.cpp** și adăugăm, în ordine: structura `Jucator`, funcția `citesteText`, `bara`, `creeazaJucator`, `raneste`, `vindeca`, `esteViu` și `afiseazaStare`. La final, opțiunea `1` din meniu creează eroul și îi arată starea. Ca să vezi cum merg funcțiile, `jocNou` îl și rănește, apoi îl vindecă.
-
-Iată ce este **nou** față de lecția trecută (liniile cu `+` se adaugă, cele cu `-` se șterg, iar `...` înseamnă „restul codului rămâne la fel”):
-
-```diff
-...
- 
- // ---------- structuri ----------
-+struct Jucator {
-+    string nume;
-+    int viata = 30;
-+    int viataMax = 30;
-+    int atac = 5;
-+    int monede = 10;
-+    int scor = 0;
-+};
- 
- // ---------- citire sigura ----------
-...
- }
- 
-+string citesteText(const string &mesaj) {
-+    string s;
-+    cout << mesaj;
-+    getline(cin, s);
-+    if (s.empty()) {
-+        return "Erou";
-+    }
-+    return s;
-+}
-+
- // ---------- jucatorul ----------
-+string bara(int valoare, int maxim) {
-+    if (valoare < 0) {
-+        valoare = 0;
-+    }
-+    int plin = valoare * 10 / maxim;
-+    return "[" + string(plin, '#') + string(10 - plin, '.') + "]";
-+}
-+
-+Jucator creeazaJucator() {
-+    Jucator j;
-+    j.nume = citesteText("Cum se numeste eroul tau? ");
-+    return j;
-+}
-+
-+void raneste(Jucator &j, int puncte) {
-+    j.viata -= puncte;
-+    if (j.viata < 0) {
-+        j.viata = 0;
-+    }
-+}
-+
-+void vindeca(Jucator &j, int puncte) {
-+    j.viata += puncte;
-+    if (j.viata > j.viataMax) {
-+        j.viata = j.viataMax;
-+    }
-+}
-+
-+bool esteViu(const Jucator &j) {
-+    return j.viata > 0;
-+}
-+
-+void afiseazaStare(const Jucator &j) {
-+    cout << "--- " << j.nume << " ---\n";
-+    cout << "Viata:  " << bara(j.viata, j.viataMax) << " " << j.viata << "/" << j.viataMax << "\n";
-+    cout << "Atac:   " << j.atac << "\n";
-+    cout << "Monede: " << j.monede << "\n";
-+    cout << "Scor:   " << j.scor << "\n";
-+}
- 
- // ---------- povestea, harta, ajutorul ----------
-...
- // ---------- meniul principal ----------
- void jocNou() {
--    cout << "\nJocul va incepe in lectia urmatoare.\n";
-+    Jucator j = creeazaJucator();
-+    afiseazaStare(j);
-+    cout << "\nUn monstru te loveste: -12 viata.\n";
-+    raneste(j, 12);
-+    afiseazaStare(j);
-+    cout << "\nBei o potiune: +5 viata.\n";
-+    vindeca(j, 5);
-+    afiseazaStare(j);
- }
-```
-
-<details>
-<summary>Fișierul complet <code>Joc_L42.cpp</code> (ca să compari cu al tău)</summary>
-
-```cpp
-/*
-   Joc RPG in consola: CASTELUL UITAT
-   Fisier: Joc_L42.cpp
-   Autor:  Prenume Nume
-*/
-#include <iostream>
-#include <string>
-#include <limits>
-using namespace std;
-
-// ---------- constante ----------
-const string NUME_JOC = "CASTELUL UITAT";
-
-// ---------- structuri ----------
-struct Jucator {
-    string nume;
-    int viata = 30;
-    int viataMax = 30;
-    int atac = 5;
-    int monede = 10;
-    int scor = 0;
-};
-
-// ---------- citire sigura ----------
-int citesteInt(const string &mesaj, int minim, int maxim) {
-    int x;
-    while (true) {
-        cout << mesaj;
-        if (cin >> x) {
-            cin.ignore(numeric_limits<streamsize>::max(), '\n');
-            if (x >= minim && x <= maxim) {
-                return x;
+void arata(vector<string> harta) {
+    cout << "  1 2 3 4 5" << endl;
+    for (int i = 0; i < (int)harta.size(); i++) {
+        cout << i + 1;
+        for (int j = 0; j < (int)harta[i].size(); j++) {
+            char c = harta[i][j];
+            if (c == 'N') {
+                c = '.';
             }
-        } else {
-            if (cin.eof()) {
-                return minim;
-            }
-            cin.clear();
-            cin.ignore(numeric_limits<streamsize>::max(), '\n');
+            cout << " " << c;
         }
-        cout << "Valoare invalida.\n";
+        cout << endl;
     }
-}
-
-string citesteText(const string &mesaj) {
-    string s;
-    cout << mesaj;
-    getline(cin, s);
-    if (s.empty()) {
-        return "Erou";
-    }
-    return s;
-}
-
-// ---------- jucatorul ----------
-string bara(int valoare, int maxim) {
-    if (valoare < 0) {
-        valoare = 0;
-    }
-    int plin = valoare * 10 / maxim;
-    return "[" + string(plin, '#') + string(10 - plin, '.') + "]";
-}
-
-Jucator creeazaJucator() {
-    Jucator j;
-    j.nume = citesteText("Cum se numeste eroul tau? ");
-    return j;
-}
-
-void raneste(Jucator &j, int puncte) {
-    j.viata -= puncte;
-    if (j.viata < 0) {
-        j.viata = 0;
-    }
-}
-
-void vindeca(Jucator &j, int puncte) {
-    j.viata += puncte;
-    if (j.viata > j.viataMax) {
-        j.viata = j.viataMax;
-    }
-}
-
-bool esteViu(const Jucator &j) {
-    return j.viata > 0;
-}
-
-void afiseazaStare(const Jucator &j) {
-    cout << "--- " << j.nume << " ---\n";
-    cout << "Viata:  " << bara(j.viata, j.viataMax) << " " << j.viata << "/" << j.viataMax << "\n";
-    cout << "Atac:   " << j.atac << "\n";
-    cout << "Monede: " << j.monede << "\n";
-    cout << "Scor:   " << j.scor << "\n";
-}
-
-// ---------- povestea, harta, ajutorul ----------
-void afiseazaTitlu() {
-    cout << "\n=============================\n";
-    cout << "   " << NUME_JOC << "\n";
-    cout << "=============================\n";
-}
-
-void afiseazaPoveste() {
-    cout << "\nDemult, un rege intelept a ascuns o comoara in Turnul castelului.\n";
-    cout << "Cheia comorii a fost luata de un goblin, care a fugit in pivnita.\n";
-    cout << "Tu esti eroul care trebuie sa gaseasca cheia si sa deschida cufarul.\n";
-}
-
-string caseta(int numar, int camera) {
-    const string NUME_SCURT[6] = {
-        "POARTA   ", "SALA MARE", "ARMURARIA", "BUCATARIA", "PIVNITA  ", "TURNUL   "
-    };
-    string semn = (numar == camera) ? "*" : " ";
-    return "[" + semn + to_string(numar) + " " + NUME_SCURT[numar] + " ]";
-}
-
-void afiseazaHarta(int camera) {
-    cout << "\n";
-    cout << string(17, ' ') << caseta(5, camera) << "\n";
-    cout << string(24, ' ') << "|\n";
-    cout << caseta(2, camera) << "--" << caseta(1, camera) << "--" << caseta(3, camera) << "\n";
-    cout << string(24, ' ') << "|" << string(16, ' ') << "|\n";
-    cout << string(17, ' ') << caseta(0, camera) << "  " << caseta(4, camera) << "\n";
-    if (camera >= 0) {
-        cout << "(* = aici esti tu)\n";
-    }
-}
-
-// ---------- lumea jocului ----------
-
-// ---------- lupta ----------
-
-// ---------- magazinul ----------
-
-// ---------- misiuni si final ----------
-
-// ---------- salvare ----------
-
-// ---------- teste ----------
-
-// ---------- bucla jocului ----------
-
-// ---------- meniul principal ----------
-void jocNou() {
-    Jucator j = creeazaJucator();
-    afiseazaStare(j);
-    cout << "\nUn monstru te loveste: -12 viata.\n";
-    raneste(j, 12);
-    afiseazaStare(j);
-    cout << "\nBei o potiune: +5 viata.\n";
-    vindeca(j, 5);
-    afiseazaStare(j);
-}
-
-void afiseazaMeniu() {
-    afiseazaTitlu();
-    cout << "  1. Joc nou\n";
-    cout << "  2. Harta castelului\n";
-    cout << "  3. Cum se joaca\n";
-    cout << "  0. Iesire\n";
 }
 
 int main() {
-    int optiune;
-    do {
-        afiseazaMeniu();
-        optiune = citesteInt("Alege: ", 0, 9);
-        switch (optiune) {
-            case 1:
-                jocNou();
-                break;
-            case 2:
-                afiseazaHarta(-1);
-                break;
-            case 3:
-                afiseazaPoveste();
-                break;
-            case 0:
-                cout << "\nLa revedere!\n";
-                break;
-            default:
-                cout << "Optiunea nu exista.\n";
-        }
-    } while (optiune != 0);
+    vector<string> harta;
+    for (int i = 0; i < 5; i++) {
+        harta.push_back(".....");
+    }
+    harta[1][2] = 'N';
+
+    int randul = 1;
+    int coloana = 1;
+    if (harta[randul - 1][coloana - 1] == 'N') {
+        harta[randul - 1][coloana - 1] = 'X';
+        cout << "Lovit!" << endl;
+    } else {
+        harta[randul - 1][coloana - 1] = 'o';
+        cout << "Rata!" << endl;
+    }
+    arata(harta);
+    cout << harta[1][2] << endl;
     return 0;
 }
 ```
 
-**Rulare** (tastezi `1`, `Ana`, `0`):
+**Ieșire:**
+```
+Rata!
+  1 2 3 4 5
+1 o . . . .
+2 . . . . .
+3 . . . . .
+4 . . . . .
+5 . . . . .
+N
 ```
 
-=============================
-   CASTELUL UITAT
-=============================
-  1. Joc nou
-  2. Harta castelului
-  3. Cum se joaca
-  0. Iesire
-Alege: 1
-Cum se numeste eroul tau? Ana
---- Ana ---
-Viata:  [##########] 30/30
-Atac:   5
-Monede: 10
-Scor:   0
+`o` se desenează, pentru că nu este `N`. Nava nu apare pe rândul 2. Ultimul `N` dovedește că este tot în memorie. Întrebarea `== 'N'` se uită la hartă, nu la ce a desenat `arata`.
 
-Un monstru te loveste: -12 viata.
---- Ana ---
-Viata:  [######....] 18/30
-Atac:   5
-Monede: 10
-Scor:   0
+**Încearcă tu (8 min)**  
+- [ ] Tragi pe rândul 5, coloana 5  
+- [ ] Verifici că `harta[1][2]` rămâne `N`  
+- [ ] Spui de ce `o` se vede, iar `N` nu  
 
-Bei o potiune: +5 viata.
---- Ana ---
-Viata:  [#######...] 23/30
-Atac:   5
-Monede: 10
-Scor:   0
+### Exemplul 4 — Lovitura nu se mai ascunde
 
-=============================
-   CASTELUL UITAT
-=============================
-  1. Joc nou
-  2. Harta castelului
-  3. Cum se joaca
-  0. Iesire
-Alege: 0
+```cpp
+#include <iostream>
+#include <string>
+#include <vector>
+using namespace std;
 
-La revedere!
+void arata(vector<string> harta) {
+    cout << "  1 2 3 4 5" << endl;
+    for (int i = 0; i < (int)harta.size(); i++) {
+        cout << i + 1;
+        for (int j = 0; j < (int)harta[i].size(); j++) {
+            char c = harta[i][j];
+            if (c == 'N') {
+                c = '.';
+            }
+            cout << " " << c;
+        }
+        cout << endl;
+    }
+}
+
+int main() {
+    vector<string> harta;
+    for (int i = 0; i < 5; i++) {
+        harta.push_back(".....");
+    }
+    harta[1][2] = 'N';
+
+    int randul = 2;
+    int coloana = 3;
+    if (harta[randul - 1][coloana - 1] == 'N') {
+        harta[randul - 1][coloana - 1] = 'X';
+        cout << "Lovit!" << endl;
+    } else {
+        harta[randul - 1][coloana - 1] = 'o';
+        cout << "Rata!" << endl;
+    }
+    arata(harta);
+    cout << harta[1][2] << endl;
+    return 0;
+}
 ```
 
-</details>
+**Ieșire:**
+```
+Lovit!
+  1 2 3 4 5
+1 . . . . .
+2 . . X . .
+3 . . . . .
+4 . . . . .
+5 . . . . .
+X
+```
+
+Căsuța nu mai este `N`, este `X`. `arata` ascunde doar `N`, deci `X` rămâne pe hartă. Ultimul rând confirmă memoria: tot `X`, nu `N`.
+
+**Încearcă tu (8 min)**  
+- [ ] Tragi lângă navă și vezi că `X` nu apare  
+- [ ] Pui `arata` și înainte de tragere: harta pare goală  
+- [ ] Spui ce caracter ascunde `arata` și ce caractere lasă vizibile  
+
+### Exemplul 5 — Secretul scapă dacă afișezi rândul
+
+```cpp
+#include <iostream>
+#include <string>
+#include <vector>
+using namespace std;
+
+int main() {
+    vector<string> harta;
+    for (int i = 0; i < 5; i++) {
+        harta.push_back(".....");
+    }
+    harta[1][2] = 'N';
+    cout << harta[1] << endl;
+    return 0;
+}
+```
+
+**Ieșire:**
+```
+..N..
+```
+
+`cout << harta[1]` tipărește textul din memorie, cu `N` la vedere. Jocul nu are voie să facă asta. Singura afișare a hărții este `arata`. Acolo `N` devine punct.
+
+**Încearcă tu (6 min)**  
+- [ ] Afișezi `harta[0]` și spui de ce nu vezi nava  
+- [ ] Muți nava pe rândul 4 și afișezi din greșeală `harta[3]`  
+- [ ] Înlocuiești acest `cout` cu ideea din `arata`: `N` devine punct  
+
+### Exemplul 6 — Nava ascunsă
+
+```cpp
+#include <iostream>
+#include <string>
+#include <vector>
+using namespace std;
+
+void arata(vector<string> harta) {
+    cout << "  1 2 3 4 5" << endl;
+    for (int i = 0; i < (int)harta.size(); i++) {
+        cout << i + 1;
+        for (int j = 0; j < (int)harta[i].size(); j++) {
+            char c = harta[i][j];
+            if (c == 'N') {
+                c = '.';
+            }
+            cout << " " << c;
+        }
+        cout << endl;
+    }
+}
+
+int main() {
+    vector<string> harta;
+    for (int i = 0; i < 5; i++) {
+        harta.push_back(".....");
+    }
+    harta[1][2] = 'N';
+    arata(harta);
+
+    int randul;
+    int coloana;
+    cout << "Rand: ";
+    if (!(cin >> randul)) {
+        cin.clear();
+        cin.ignore(1000, '\n');
+        cout << "Scrie un numar." << endl;
+        return 0;
+    }
+    cout << "Coloana: ";
+    if (!(cin >> coloana)) {
+        cin.clear();
+        cin.ignore(1000, '\n');
+        cout << "Scrie un numar." << endl;
+        return 0;
+    }
+    if (randul < 1 || randul > 5 || coloana < 1 || coloana > 5) {
+        cout << "Alege intre 1 si 5." << endl;
+        return 0;
+    }
+
+    if (harta[randul - 1][coloana - 1] == 'N') {
+        harta[randul - 1][coloana - 1] = 'X';
+        cout << "Lovit!" << endl;
+    } else {
+        harta[randul - 1][coloana - 1] = 'o';
+        cout << "Rata!" << endl;
+    }
+    arata(harta);
+    return 0;
+}
+```
+
+**Rulare** (tastezi `2`, apoi `3`):
+```
+  1 2 3 4 5
+1 . . . . .
+2 . . . . .
+3 . . . . .
+4 . . . . .
+5 . . . . .
+Rand: 2
+Coloana: 3
+Lovit!
+  1 2 3 4 5
+1 . . . . .
+2 . . X . .
+3 . . . . .
+4 . . . . .
+5 . . . . .
+```
+
+Înainte de tragere, rândul 2 arată gol. `N` este tot în `harta[1][2]`, de aceea `2` și `3` lovesc. Tragerea `1` și `1` pune `o` și lasă restul hărții plin de puncte. `9` și literele nu schimbă harta.
+
+**Încearcă tu (12 min)**  
+- [ ] La prima hartă nu vezi `N`  
+- [ ] `2` și `3` dau `X`  
+- [ ] `1` și `1` dau `o`, fără să arate nava  
 
 ---
 
-## Proiect / exerciții de finalizat AZI
+## De făcut azi — „Nava ascunsă”
 
-### Exercițiul A — Joc_L42.cpp (obligatoriu)
-Scrie programul din Exemplul 12, pornind de la `Joc_L41.cpp`. Apoi schimbă valorile de pornire ale eroului (viață, monede, atac) după preferința ta și verifică dacă bara de viață arată bine.
-
-### Exercițiul B — Mai multe câmpuri
-Adaugă în `Jucator` un câmp `nivel` (pornește de la `1`) și afișează nivelul în `afiseazaStare`.
-
-### Exercițiul C — Bara pentru monede *(Provocare, opțional)*
-Scrie o funcție care desenează cu `*` câte o stea pentru fiecare 10 monede ale eroului (de exemplu, 35 de monede înseamnă `***`).
-
-### Exercițiul D — Clasa eroului *(Provocare, opțional)*
-Pornind de la Exemplul 11, lasă jucătorul să aleagă o clasă când își creează eroul, iar `creeazaJucator` să seteze valorile potrivite.
+| | Ce trebuie să ai |
+|---|---|
+| **Minim** | `arata` desenează `N` ca punct. În memorie, nava rămâne pe rândul 2, coloana 3 |
+| **Complet** | Minim + o tragere. `Lovit!` arată `X`. `Rata!` arată `o`. Desenul nu folosește `cout << harta[i]` |
 
 **Gata când:**
-- [ ] Programul compilează fără erori sau avertismente  
-- [ ] `Jucator` are valori implicite, iar numele se citește de la tastatură  
-- [ ] Bara de viață arată corect pentru viață plină, pe jumătate și zero  
-- [ ] Viața nu iese niciodată din intervalul `0`…`viataMax`  
-- [ ] Ai salvat fișierul ca `Joc_L42.cpp`  
+- [ ] Programul compilează fără erori  
+- [ ] Prima hartă nu conține `N`  
+- [ ] `harta[1][2]` este `N` înainte de lovitură  
+- [ ] (Complet) După `2` și `3`, pe hartă este `X`  
+- [ ] (Complet) O ratare nu dezvăluie nava  
+- [ ] Fișierul programului se numește `Prenume_Nume_M5L2.cpp`
 
 ---
 
-## Bonus / Provocare (dacă ai terminat)
-- [ ] Colorează bara de viață: caută pe internet „ANSI escape codes C++” (funcționează în unele console)  
-- [ ] Adaugă un câmp `experienta` și o funcție `castigaExperienta` care crește nivelul la fiecare 100 de puncte  
-- [ ] Scrie funcția `afiseazaCompact` care afișează starea pe o singură linie  
-- [ ] Adaugă un câmp `numeArma` și afișează numele armei în stare  
+## Bonus ★★★ — Provocare: Cauți nava ascunsă
+*Doar dacă ai terminat Complet. Lucrezi în același fișier, pe aceeași hartă.*
+
+Întrebi până lovești. `N` nu apare niciodată în desen. O căsuță cu `X` sau `o` spune `Deja ai tras.` Nava rămâne pe rândul 2, coloana 3.
+
+- [ ] Prima hartă este numai puncte  
+- [ ] `Rata!` lasă `o` și mai întreabă o dată  
+- [ ] Aceeași căsuță, a doua oară, spune `Deja ai tras.`  
+- [ ] `Lovit!` pune `X` și oprește jocul  
+
+```cpp
+#include <iostream>
+#include <string>
+#include <vector>
+using namespace std;
+
+void arata(vector<string> harta) {
+    cout << "  1 2 3 4 5" << endl;
+    for (int i = 0; i < (int)harta.size(); i++) {
+        cout << i + 1;
+        for (int j = 0; j < (int)harta[i].size(); j++) {
+            char c = harta[i][j];
+            if (c == 'N') {
+                c = '.';
+            }
+            cout << " " << c;
+        }
+        cout << endl;
+    }
+}
+
+int main() {
+    vector<string> harta;
+    for (int i = 0; i < 5; i++) {
+        harta.push_back(".....");
+    }
+    harta[1][2] = 'N';
+
+    while (true) {
+        arata(harta);
+        int randul;
+        int coloana;
+        cout << "Rand: ";
+        if (!(cin >> randul)) {
+            cin.clear();
+            cin.ignore(1000, '\n');
+            cout << "Scrie un numar." << endl;
+            continue;
+        }
+        cout << "Coloana: ";
+        if (!(cin >> coloana)) {
+            cin.clear();
+            cin.ignore(1000, '\n');
+            cout << "Scrie un numar." << endl;
+            continue;
+        }
+        if (randul < 1 || randul > 5 || coloana < 1 || coloana > 5) {
+            cout << "Alege intre 1 si 5." << endl;
+            continue;
+        }
+        char loc = harta[randul - 1][coloana - 1];
+        if (loc == 'X' || loc == 'o') {
+            cout << "Deja ai tras." << endl;
+            continue;
+        }
+        if (loc == 'N') {
+            harta[randul - 1][coloana - 1] = 'X';
+            cout << "Lovit!" << endl;
+            arata(harta);
+            break;
+        }
+        harta[randul - 1][coloana - 1] = 'o';
+        cout << "Rata!" << endl;
+    }
+    return 0;
+}
+```
+
+**Rulare** (tastezi `1` `1`, apoi iar `1` `1`, apoi `2` `3`):
+```
+Rand: 1
+Coloana: 1
+Rata!
+Rand: 1
+Coloana: 1
+Deja ai tras.
+Rand: 2
+Coloana: 3
+Lovit!
+```
+
+Între întrebări, harta se afișează. Înainte de lovitură nu vezi `N`. După `Lovit!`, pe rândul 2 stă `X`.
 
 ---
 
@@ -894,42 +506,150 @@ Pornind de la Exemplul 11, lasă jucătorul să aleagă o clasă când își cre
 
 | Ce vezi | Cauza | Corect |
 |---------|-------|--------|
-| Funcția `raneste` nu schimbă viața | Ai uitat `&` la parametru | `void raneste(Jucator &j, int puncte)` |
-| `error: expected ';' after struct definition` | Lipsește `;` după `}` | `struct Jucator { … };` |
-| Viața devine negativă sau mai mare decât maximul | Limitele nu sunt puse | Verifică `< 0` și `> viataMax` în funcții |
-| `getline` citește un text gol | A rămas un Enter în buffer după `cin >>` | Citește numele înainte de alte citiri sau folosește `cin.ignore()` |
-| Bara arată `[..........]` când viața este plină | Împărțirea întreagă cu `maxim` greșit | `valoare * 10 / maxim` (nu `maxim / valoare`) |
-| `error: 'Jucator' does not name a type` | Structura este definită după funcție | Definește `struct` înaintea funcțiilor |
+| `N` apare pe hartă | `arata` tipărește căsuța direct | `if (c == 'N') c = '.';` |
+| `N` apare într-un rând | `cout << harta[1]` | Desenezi doar cu `arata` |
+| Lovitura spune `Rata!` | Compari desenul, nu memoria | `harta[randul - 1][coloana - 1] == 'N'` |
+| După `Lovit!` căsuța e tot punct | Ai lăsat `N` și te bazezi pe desen | Pui `X` în `main` |
+| `o` dispare la desen | Ascunzi și alte litere, nu doar `N` | `if` se uită numai la `N` |
+| Literele blochează jocul | `cin >>` a eșuat | `cin.clear();` și `cin.ignore(1000, '\n');` |
 
 ---
 
 ## Recapitulare pe scurt
-
-- `struct Jucator { … };` grupează datele eroului; câmpurile se accesează cu punct (`eroul.viata`).
-- Valorile implicite se scriu în structură: `int viata = 30;`.
-- `const Jucator &j` = citire fără copiere; `Jucator &j` = modificare a eroului original.
-- Funcțiile `raneste` și `vindeca` păstrează viața între `0` și `viataMax`.
-- `string(n, c)` desenează bara de viață; `valoare * 10 / maxim` spune câte căsuțe sunt pline.
-- O funcție poate întoarce o structură întreagă (`creeazaJucator`).
+- `N` stă în memorie. `arata` îl desenează ca punct.  
+- `X` și `o` rămân vizibile.  
+- `cout << harta[i]` strică secretul.  
+- Întrebarea de lovitură citește memoria.  
+- Schimbarea din `arata` nu șterge nava din `main`.  
+- Bonusul caută nava fără să o arate, până la `Lovit!`.  
 
 ---
 
 ## Quiz scurt
-- Cum accesezi un câmp al eroului din `struct Jucator`?  
-- Ce diferență este între `const Jucator &j` și `Jucator &j`?  
-- Între ce valori păstrează `raneste` și `vindeca` viața eroului?  
-- Cum calculezi câte căsuțe sunt pline în bara de viață?  
-- Poate o funcție să întoarcă o structură întreagă?  
+- Unde este nava când harta desenată e plină de puncte?  
+- De ce `cout << harta[1]` nu e bun în joc?  
+- Ce caractere ascunde `arata` și ce caractere lasă?  
+- Cum rămâne `N` în `main` dacă `arata` îl schimbă în punct?  
+- Ce se vede pe hartă după `Lovit!`?  
 
 ---
 
 ## Temă
-1. Termină Exercițiul A și testează jocul cu nume lungi, cu spații și cu nume gol.  
-2. Rulează de mai multe ori `raneste` și `vindeca` cu valori mari și verifică limitele.  
-3. Scrie pe hârtie ce **obiecte** ar putea găsi eroul tău (cel puțin patru) și ce face fiecare.  
-4. Salvează tot ca `Joc_L42.cpp`.
+1. Refă **Exemplele 1–6** pe calculatorul tău.  
+2. Mută nava pe rândul 4, coloana 1. Harta desenată rămâne goală până o lovești.  
+3. Ratează de două ori, trage încă o dată în prima căsuță, apoi lovește.  
+4. Salvează tot ca `Tema_M5L2_Prenume_Nume.cpp`.
+
+### Exemple pentru acasă
+Aceste exemple folosesc exact ce ai învățat azi.
+
+**Acasă 1 — Memorie și desen**
+```cpp
+#include <iostream>
+#include <string>
+#include <vector>
+using namespace std;
+
+int main() {
+    vector<string> harta;
+    for (int i = 0; i < 5; i++) {
+        harta.push_back(".....");
+    }
+    harta[1][2] = 'N';
+    cout << harta[1] << endl;
+    string vazut = harta[1];
+    for (int j = 0; j < (int)vazut.size(); j++) {
+        if (vazut[j] == 'N') {
+            vazut[j] = '.';
+        }
+    }
+    cout << vazut << endl;
+    return 0;
+}
+```
+```
+..N..
+.....
+```
+
+**Acasă 2 — Desenul tace, memoria vorbește**
+```cpp
+#include <iostream>
+#include <string>
+#include <vector>
+using namespace std;
+
+int main() {
+    vector<string> harta;
+    for (int i = 0; i < 5; i++) {
+        harta.push_back(".....");
+    }
+    harta[1][2] = 'N';
+    char c = harta[1][2];
+    if (c == 'N') {
+        c = '.';
+    }
+    cout << c << endl;
+    cout << harta[1][2] << endl;
+    return 0;
+}
+```
+```
+.
+N
+```
+
+**Acasă 3 — Ratarea nu mută nava**
+```cpp
+#include <iostream>
+#include <string>
+#include <vector>
+using namespace std;
+
+int main() {
+    vector<string> harta;
+    for (int i = 0; i < 5; i++) {
+        harta.push_back(".....");
+    }
+    harta[1][2] = 'N';
+    harta[0][0] = 'o';
+    cout << harta[0][0] << endl;
+    cout << harta[1][2] << endl;
+    return 0;
+}
+```
+```
+o
+N
+```
+
+**Acasă 4 — X rămâne vizibil**
+```cpp
+#include <iostream>
+#include <string>
+#include <vector>
+using namespace std;
+
+int main() {
+    vector<string> harta;
+    for (int i = 0; i < 5; i++) {
+        harta.push_back(".....");
+    }
+    harta[1][2] = 'N';
+    harta[1][2] = 'X';
+    char c = harta[1][2];
+    if (c == 'N') {
+        c = '.';
+    }
+    cout << c << endl;
+    return 0;
+}
+```
+```
+X
+```
 
 ---
 
 ## Ce urmează — Lecția 3
-**Mișcarea între camere.** Eroul nostru învață să se plimbe prin castel: tastezi `nord`, `sud`, `est` sau `vest`, iar jocul îți descrie camera în care ai ajuns. Folosim tablouri, un tablou cu două dimensiuni pentru ieșiri și o buclă principală de joc.
+Ai o singură navă, ascunsă. Data viitoare sunt două, tot ascunse. Jocul se termină când le-ai lovit pe amândouă.

@@ -1,21 +1,29 @@
-Lecția opt din Modulul cinci. Salvare și încărcare.
+Lecția opt din Modulul cinci. Clinica bătăliei. Trei fișiere stricate.
 
-Azi jocul tău învață să-și amintească. Poți salva jocul cu comanda salvează și îl continui mai târziu din meniu, cu eroul, rucsacul și obiectele din camere exact ca înainte. Fișierul tău este Joc, linie jos, L patruzeci și opt, punct c p p.
+Fișierul batalie, punct, txt, poate arăta bine și totuși să fie stricat. Azi repari trei greșeli. N salvat ca punct. Douăzeci de rânduri lipite. Hărțile puse în vectorul celălalt. X rămâne X. Punctul de pe o navă cunoscută redevine N. Fișierul programului este Prenume, linie jos, Nume, linie jos, M cinci, L opt. Este un fișier nou. Bătălia salvată din lecția șapte rămâne salvată.
 
-Obiectivul. Minim: salvezi și încarci numele, viața și monedele eroului. Complet: salvezi tot, adică eroul, rucsacul, obiectele din camere și misiunile, și tratezi cazul când fișierul lipsește sau este stricat.
+Ce facem azi. La final citești un fișier de douăzeci de rânduri, păstrezi ultimele zece și pui N înapoi pe cele patru căsuțe cunoscute, dacă acolo este punct. Căsuța care începe cu X rămâne lovită. Pe disc rămân zece rânduri. Rândul doi este două puncte, N, două puncte. Navele tale sunt două. Ale lui sunt una. Navele stau pe aceleași locuri: la tine rândul doi coloana trei și rândul patru coloana cinci, la el rândul unu coloana unu și rândul cinci coloana cinci.
 
-Primul pas. Fișiere text. Reiei ce ai învățat în Modulul patru: of-stream scrie într-un fișier, if-stream citește. Scrii un fișier, îl citești înapoi și verifici ce se întâmplă dacă fișierul nu există.
+Instrucțiuni noi azi. Dacă sunt cel puțin douăzeci de rânduri, păstrezi ultimele zece. Primești rândul reparat și îl pui înapoi în vector. Copia din funcție nu schimbă vectorul. Dacă semnul este punct, el redevine N. X nu intră în această verificare. Dacă rândul nu are cinci semne, spui că rândul e stricat. Primele cinci rânduri sunt harta ta. Următoarele cinci sunt a lui.
 
-Al doilea pas. Salvăm eroul. Funcția salvează scrie în fișierul salvare punct t-x-t numele, viața, monedele și nivelul, în ordine. Funcția încarcă citește exact în aceeași ordine. Apoi salvezi și rucsacul: mai întâi scrii câte obiecte sunt, apoi obiectele. La citire, mai întâi citești numărul, apoi obiectele.
+Exemplul unu. N a devenit punct. Primele două cifre sunt zero și zero. Punctul de pe căsuțele cunoscute redevine N. Ratarea cu o mic rămâne. Rândul care începe cu X rămâne lovit. La final tu ai două nave, el are una. Încearcă tu: schimbă X în punct, mută coloana și spune de ce o mic nu este o navă.
 
-Al treilea pas. Capcane. Prima: dacă citești un număr cu semnul mai mare și apoi un text cu getline, rămâne Enter pe linie și getline citește un text gol. Rezolvi cu c-in punct ignore sau cu fișier punct ignore. A doua: un fișier stricat nu trebuie să strice jocul. Verifici fiecare citire și, dacă ceva nu merge, afișezi un mesaj și pornești un joc nou.
+Exemplul doi. Douăzeci de rânduri. Primele zece sunt salvarea veche, goală. Dacă le citești, ambele flote sunt zero. Ultimele zece sunt salvarea nouă. Rândul cu N este înapoi. Tu ai două nave, el are una. Adăugarea la sfârșit lipește salvarea nouă după cea veche. Clinica păstrează sfârșitul fișierului. Încearcă tu: citește al doilea rând, mută începutul la zero și numără rândurile.
 
-Al patrulea pas. Alte idei. Un marcator, de exemplu liniuță, pentru camerele fără obiect, mai multe locuri de salvare și un jurnal al aventurii, adăugat cu ios două puncte app. Sunt provocări opționale.
+Exemplul trei. Harta citită invers. Primele două linii arată nava lui pe harta ta și nava ta la el. Numărul de N rămâne două și două, deci numărătoarea nu arată greșeala. Ultimele două linii sunt citirea bună. Rândul unu al tău este cinci puncte. Rândul unu al lui începe cu N. Încearcă tu: numără la ambele citiri și spune al cui este rândul cu N din mijloc.
 
-Al cincilea pas. Jocul lecției. Salvare și continuare.
+Exemplul patru. Funcția primește o copie. Scrierea lui N în copie dispare la ieșire. Prima linie rămâne cinci puncte. Funcția care înapoiază rândul îl pune în vectorul din main. A doua linie este două puncte, N, două puncte. Încearcă tu: afișează în interiorul funcției, uită egalul și spune de ce desenul poate primi o copie, iar reparația nu.
 
-Greșeli frecvente. Numele eroului apare gol după încărcare, din cauza capcanei cu getline. Datele apar amestecate, pentru că ai citit într-o altă ordine decât ai scris. Fișierul de salvare nu apare, pentru că ai uitat close sau îl cauți în alt folder. Programul se blochează dacă nu există salvare. Obiectele din camere se pierd, pentru că nu ai salvat obiectele.
+Exemplul cinci. Rândul scurt. Patru semne nu ajung. Mesajul spune că rândul e stricat. Rândul bun are cinci semne și poate fi tipărit. Verificarea stă înainte de citirea coloanei. Încearcă tu: lungeste rândul rău până la cinci, pune șase semne și spune unde stă verificarea.
 
-Tema. Termini exercițiul A și testezi salvarea de cel puțin trei ori, în momente diferite. Deschizi fișierul și schimbi un număr, de exemplu monedele, încarci jocul și observi ce se întâmplă. Te gândești ce ar fi dacă cineva ar scrie litere în loc de număr. Salvezi ca Joc, linie jos, L patruzeci și opt.
+Exemplul șase. Clinica bătăliei. Fișierul începe cu douăzeci de rânduri. Ultimele zece sunt desenul: puncte în loc de N, o ratare și un X. Înainte de reparație flotele sunt zero și zero. După scriere, pe disc sunt zece rânduri. N a revenit pe rândul doi și pe rândul navei de la capăt. Ratarea și X au rămas. Navele sunt două și una. Rândurile de la final vin din fișier. Încearcă tu: scoate primele zece scrieri, scurtează un rând și inversează vectorii la citirea finală.
 
-Recapitulare. Citești în aceeași ordine în care scrii. Un fișier stricat nu strică jocul. Succes!
+De făcut azi. Clinica bătăliei. Minim: funcția înapoiază rândul, iar main îl pune în vector. Punctul de pe nava cunoscută devine N. X rămâne X. Complet: din douăzeci de rânduri păstrezi ultimele zece. Primele cinci sunt harta ta. Rescrii fișierul și îl citești înapoi. Rândul doi este două puncte, N, două puncte. Navele sunt două și una.
+
+Bonus, trei stele. O pe navă. Doar dacă ai terminat varianta completă. Lucrezi în același program, pe aceleași patru căsuțe. O navă nu poate fi o mic. Dacă pe căsuța cunoscută stă o mic, spui o pe nava și pui N. X rămâne lovit. Mesajul apare o dată. Rândul devine patru puncte și N. Ambele flote au câte două nave.
+
+Greșeli frecvente. Flotele sunt zero după încărcare, pentru că în fișier este punct, nu N. Reparația nu se vede în main, pentru că funcția a primit o copie. Fișierul are douăzeci de rânduri și citești harta goală, pentru că salvarea nouă a fost lipită la sfârșit. X a devenit N, pentru că ai pus N pe orice căsuță. Nava lui apare pe harta ta, pentru că ai inversat vectorii. Programul se oprește urât, pentru că rândul are patru semne și citești dincolo de el.
+
+Tema. Refaci exemplele. Deschizi fișierul după clinică și numeri rândurile. Rulezi bonusul și verifici mesajul, apoi rândul cu N la final. Salvezi ca Tema, linie jos, M cinci, L opt. Găsești în lecție și exemple pentru acasă.
+
+Recapitulare. Desenul salvează puncte. Fișierul bun păstrează N. Funcția înapoiază rândul, iar main îl pune în vector. X rămâne. Din douăzeci de rânduri păstrezi ultimele zece. Primele cinci sunt harta ta, următoarele cinci sunt a lui. Un rând care nu are cinci semne este stricat. Bonusul schimbă o mic de pe o navă cunoscută în N. Succes!

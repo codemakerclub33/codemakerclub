@@ -1,23 +1,29 @@
-Lecția doi din Modulul cinci. Jucătorul.
+Lecția doi din Modulul cinci. Nava ascunsă. Pe hartă se vede punct, în memorie stă N.
 
-Azi îți creezi eroul. Eroul are un nume, viață, monede și un nivel, iar toate acestea stau într-o structură. Fișierul tău este Joc, linie jos, L patruzeci și doi, punct c p p.
+Ieri nava se vedea înainte să tragi. Azi desenul transformă N în punct. Nava rămâne în memorie, pe rândul doi și coloana trei. O vezi pe hartă abia când devine X. Fișierul programului este Prenume, linie jos, Nume, linie jos, M cinci, L doi. Este un fișier nou. Harta din lecția unu rămâne salvată.
 
-Obiectivul. Minim: o structură Jucator și o funcție care îi afișează starea. Complet: minim, plus bara de viață, funcțiile care îl rănesc și îl vindecă, citirea numelui și integrarea în jocul din lecția unu.
+Ce facem azi. La final harta de pe ecran are doar puncte, un o mic sau un X. Litera N nu apare în desen. Dacă afișezi rândul direct, secretul se vede. De aceea desenul trece mereu prin funcția care ascunde nava. Nu adăugăm a doua navă și nu trage calculatorul.
 
-Primul pas. Problema. Dacă ții numele, viața și monedele în variabile separate, ajungi să le trimiți pe toate la fiecare funcție. E încurcat.
+Instrucțiuni noi azi. În desen, dacă litera este N, o înlocuiești cu punct. Asta se întâmplă doar la afișare, nu în hartă. Afișarea rândului întreg arată N. Întrebarea de lovitură se uită în memorie. X rămâne vizibil, la fel o mic. O căsuță care este deja X sau o mic spune că ai tras deja. Funcția de desen primește o copie. Schimbarea literei din desen nu șterge nava din main.
 
-Al doilea pas. Prima structură. Faci struct Jucator, cu câmpuri pentru nume, viață, viață maximă, monede și nivel. Apoi îi dai valori implicite, ca să pornească mereu corect. Atenție la punct și virgulă după acoladă.
+Exemplul unu. Două versiuni ale aceluiași rând. Memoria arată două puncte, N, două puncte. Copia văzută este cinci puncte. Al treilea rând este din nou memoria, deci nava nu s-a mutat. Încearcă tu: mută nava pe prima căsuță, scoate înlocuirea și afișează copia de două ori.
 
-Al treilea pas. Afișarea stării. O funcție, afișează starea, scrie numele, viața și monedele eroului. Apoi faci o bară de viață din caractere, de exemplu o paranteză pătrată cu semne egal pentru viața rămasă și puncte pentru restul. Verifici bara pentru viață plină, pe jumătate și zero.
+Exemplul doi. Harta desenată nu spune unde este nava. Toate căsuțele par goale. Dedesubt, programul afișează N din memorie. Desenul a schimbat o copie a literei. Încearcă tu: mută nava, scoate verificarea din desen și afișează colțul din stânga sus.
 
-Al patrulea pas. Rănire și vindecare. Funcția raneste scade viața, iar vindeca o crește. Amândouă primesc eroul prin referință, adică cu ampersand, altfel lucrează pe o copie și nu se schimbă nimic. Viața nu trebuie să coboare sub zero și nu trebuie să treacă de viața maximă, așa că pui limitele în funcție. Mai scrii o funcție care citește numele eroului, cu getline, și una, creează jucător, care întoarce un erou nou. Și o funcție, mai trăiește, care spune dacă viața este mai mare decât zero.
+Exemplul trei. Ratarea se vede, nava nu. Tragerea este pe rândul unu, coloana unu. Mesajul este Rata. Pe hartă apare o mic, iar rândul doi pare gol. Dedesubt, memoria încă spune N. Încearcă tu: trage în colțul din dreapta jos și spune de ce o mic se vede, iar N nu.
 
-Al cincilea pas. Provocări opționale: doi eroi și un câștigător, alegerea clasei eroului.
+Exemplul patru. Lovitura nu se mai ascunde. Rândul doi, coloana trei. Mesajul este Lovit. Pe hartă apare X. Memoria spune tot X, nu N. Desenul ascunde doar N. Încearcă tu: trage lângă navă, desenează harta și înainte de tragere și spune ce litere rămân vizibile.
 
-Al șaselea pas. Jocul lecției. Eroul intră în joc, iar starea lui se vede în meniu.
+Exemplul cinci. Secretul scapă dacă afișezi rândul. Ieșirea este două puncte, N, două puncte. Jocul nu are voie să afișeze rândul direct. Singura hartă este desenul în care N devine punct. Încearcă tu: afișează primul rând, mută nava pe rândul patru și înlocuiește afișarea directă.
 
-Greșeli frecvente. Funcția raneste nu schimbă viața, pentru că lipsește ampersandul. Lipsește punct și virgulă după structură. Viața devine negativă sau mai mare decât maximul. Getline citește un text gol, pentru că a rămas Enter pe linie. Bara arată goală când viața este plină, pentru că ai calculat greșit proporția.
+Exemplul șase. Nava ascunsă. Prima hartă este numai puncte. Doi și trei dau Lovit și X. Unu și unu dau Rata și o mic, fără să arate nava. Nouă și literele nu schimbă harta. Încearcă tu: prima hartă fără N, apoi lovitura, apoi ratarea.
 
-Tema. Termini exercițiul A și testezi jocul cu nume lungi, cu spații și cu nume gol. Rulezi raneste și vindeca cu valori mari și verifici limitele. Scrii pe hârtie ce obiecte ar putea găsi eroul tău, cel puțin patru. Salvezi ca Joc, linie jos, L patruzeci și doi.
+De făcut azi. Nava ascunsă. Minim: desenul transformă N în punct, iar în memorie nava rămâne pe rândul doi, coloana trei. Complet: și o tragere. Lovit arată X. Rata arată o mic. Desenul nu afișează rândul direct.
 
-Recapitulare. Eroul este o structură. Funcțiile care îl schimbă primesc referință și respectă limitele. Succes!
+Bonus, trei stele. Cauți nava ascunsă. Doar dacă ai terminat varianta completă. Lucrezi în același program, pe aceeași hartă. Întrebi până lovești. N nu apare în desen. O căsuță deja încercată spune că ai tras deja. Modelul: unu și unu ratează, aceeași căsuță spune că ai tras deja, apoi doi și trei lovesc. Pe hartă apare X și jocul se oprește.
+
+Greșeli frecvente. N apare pe hartă, pentru că desenul nu înlocuiește litera. N apare într-un rând, pentru că ai afișat memoria direct. Lovitura spune Rata, pentru că ai comparat desenul, nu memoria. După Lovit căsuța rămâne punct, pentru că nu ai pus X în main. O mic dispare, pentru că ascunzi și alte litere. Literele blochează jocul, pentru că citirea a rămas eșuată.
+
+Tema. Refaci exemplele. Muți nava pe rândul patru, coloana unu. Harta rămâne goală până o lovești. Ratezi de două ori, tragi încă o dată în prima căsuță, apoi lovești. Salvezi ca Tema, linie jos, M cinci, L doi. Găsești în lecție și exemple pentru acasă.
+
+Recapitulare. N stă în memorie. Desenul îl face punct. X și o mic rămân vizibile. Afișarea rândului direct strică secretul. Întrebarea de lovitură citește memoria. Schimbarea din desen nu șterge nava din main. Bonusul caută nava fără să o arate, până la Lovit. Succes!

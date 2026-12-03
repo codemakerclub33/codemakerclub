@@ -1,23 +1,29 @@
-Lecția șase din Modulul cinci. Magazin și monede.
+Lecția șase din Modulul cinci. Două hărți. Tu tragi la el, el trage la tine.
 
-Azi eroul tău primește bani și un loc unde să cheltuiască banii. Faci un magazin cu patru produse. Eroul poate cumpăra, dacă are destule monede, și poate vinde obiecte din rucsac. Fișierul tău este Joc, linie jos, L patruzeci și șase, punct c p p.
+Navele tale rămân pe rândul doi, coloana trei, și pe rândul patru, coloana cinci. Calculatorul are două nave, pe o a doua hartă: rândul unu, coloana unu, și rândul cinci, coloana cinci. Tu tragi pe harta lui. El trage pe harta ta. Fișierul programului este Prenume, linie jos, Nume, linie jos, M cinci, L șase. Este un fișier nou. Jocul de pe rând din lecția cinci rămâne salvat.
 
-Obiectivul. Minim: o listă de produse cu prețuri și o funcție cumpără care verifică monedele. Complet: meniul magazinului, vinde, produsele care dau bonusuri și integrarea în joc.
+Ce facem azi. La final sunt două hărți. Cu unu și unu, apoi cinci și cinci, lovești ambele nave ale lui. El apucă o singură tragere, la trei și cinci, pe harta ta, și ratează. Mesajul spune că ai câștigat. Navele tale rămân două. N este ascuns pe ambele desene. Srand cu unu se cheamă o singură dată, înainte de buclă.
 
-Primul pas. Produsele. Faci o listă cu numele și prețurile, de exemplu într-un tablou. Cumpărarea are o regulă: dacă eroul nu are destule monede, nu cumpără. Verifici asta întâi.
+Instrucțiuni noi azi. Al doilea vector este harta lui. Semnul tău, X sau o mic, se scrie acolo. Semnul lui se scrie pe harta ta. While ține o tură cât timp ambele flote mai au N. Dacă tu îi golești flota, spui că ai câștigat, înainte de următoarea lui tragere. Dacă el îți golește flota, spui că a scufundat-o. Prima lui pereche este tot rândul trei și coloana cinci, pe harta ta. Acolo nu ai navă.
 
-Al doilea pas. Funcția cumpără. Verifică monedele, scade prețul, pune produsul în rucsac și afișează un mesaj. Apoi faci meniul magazinului, în care alegi produsul sau ieși. Magazinul poate fi accesat doar într-o anumită cameră, de exemplu la negustorul Pip, în Sala Mare.
+Exemplul unu. Două memorii. Rândul doi din harta ta este două puncte, N, două puncte. Rândul unu din harta lui începe cu N. După ce schimbi nava lui în X, rândul tău rămâne cu N. Sunt doi vectori. Aici se tipărește memoria, deci N se vede. În joc, desenul îl ascunde. Încearcă tu: pune X pe harta ta, mută nava lui pe coloana cinci și spune de ce un singur vector nu ajunge.
 
-Al treilea pas. Vânzarea. Eroul vinde un obiect din rucsac la jumătate din preț. Atenție: nu lași să se vândă obiectele de care ai nevoie ca să termini jocul, de exemplu cheia.
+Exemplul doi. Un schimb, două hărți. Tu lovești nava lui de pe rândul unu. Mai are o navă. El trage la trei și cinci și ratează. Prima cifră este unu, navele lui. A doua este doi, navele tale. X stă la el. O mic de la el stă la tine. Încearcă tu: trage la cinci și cinci, apoi la doi și trei, și spune în ce vector se scrie o mic de la el.
 
-Al patrulea pas. Obiecte care te ajută. Un scut reduce loviturile primite, iar o amuletă crește atacul. Bonusurile se calculează din rucsac, în funcție de ce are eroul. Elixirul vindecă mai mult decât poțiunea.
+Exemplul trei. Tu termini înaintea lui. Prima lovitură îi lasă o navă, deci el trage o dată și ratează. A doua lovitură, rândul cinci coloana cinci, îi golește flota. Break iese înainte de a doua tragere a lui. Navele tale sunt două. Tragerile lui sunt una. Încearcă tu: începe cu nava de pe rândul cinci, scoate break și spune de ce while se uită la ambele flote.
 
-Al cincilea pas. Provocări opționale. Oferta zilei, istoricul cumpărăturilor și produsele sortate de la cel mai ieftin.
+Exemplul patru. Căsuța folosită este pe harta lui. A doua cerere este tot rândul unu, coloana unu. Acolo este deja X. Continue urcă la început și rand nu se cheamă. El a tras o singură dată. Verificarea se face pe harta lui. Încearcă tu: schimbă a doua tragere în doi și doi, scoate continue și spune de ce nu te uiți la harta ta.
 
-Al șaselea pas. Jocul lecției. Magazinul negustorului Pip.
+Exemplul cinci. El îți scufundă flota. Nava ta de pe rândul doi este deja X. Patru căsuțe de pe harta ta sunt deja o mic. Tu ratezi la doi și doi, pe harta lui. Do while sare peste căsuțele folosite și nimerește nava rămasă, rândul patru, coloana cinci. Navele lui rămân două. Încearcă tu: șterge semnul de pe rândul trei, coloana cinci, și spune de ce o mic de pe harta ta nu se caută la el.
 
-Greșeli frecvente. Poți cumpăra și când nu ai monede, pentru că ai uitat verificarea. Se cumpără produsul greșit, pentru că ai încurcat poziția din listă. Monedele devin negative. Cheia se vinde și jocul nu mai poate fi terminat. Se șterge alt obiect decât cel vândut.
+Exemplul șase. Două hărți. La început ambele desene sunt numai puncte. Tu tragi unu și unu. Mai are o navă. El trage la trei și cinci și ratează. X apare pe harta lui, o mic pe harta ta. Apoi tragi cinci și cinci. Ai câștigat, înainte de o a doua tragere de a lui. Pe harta ta nu apare X. Dacă începi cu cinci și cinci, el tot trage o dată, la trei și cinci. Doi și trei este ratare, pentru că aceea este nava ta. Rândul nouă și o literă nu îl pun să tragă. Încearcă tu: începe cu rândul cinci, trage doi și trei, repetă unu și unu, apoi scrie nouă și o literă.
 
-Tema. Termini exercițiul A și joci până reușești să cumperi și să folosești fiecare produs. Faci un tabel cu produsele jocului tău: preț de cumpărare, preț de vânzare și efect. Te gândești la finalul jocului: ce trebuie să facă eroul ca să câștige? Salvezi ca Joc, linie jos, L patruzeci și șase.
+De făcut azi. Două hărți. Minim: doi vectori, o tragere a ta la el și o tragere a lui la tine, cu srand pe unu. Complet: ture până când o flotă ajunge la zero. Dacă tu termini, break vine înainte de el. Navele sunt ascunse pe ambele desene. După unu, unu, apoi cinci, cinci, el spune o singură dată rândul trei și coloana cinci, iar mesajul spune că ai câștigat.
 
-Recapitulare. Verifici monedele înainte de cumpărare. Nu lăsa jucătorul să-și strice jocul. Succes!
+Bonus, trei stele. Câte semne. Doar dacă ai terminat varianta completă. Lucrezi în același program, pe aceleași două hărți. Numeri semnele tale, semnele lui și navele tale de la final. Continue nu crește niciun număr. Cu unu și unu, apoi cinci și cinci, ale tale sunt două, ale lui sunt una, iar navele tale rămase sunt două. Dacă el pune ultimul X pe harta ta, mesajul spune că a scufundat flota.
+
+Greșeli frecvente. X al tău apare pe harta ta, pentru că ai scris în vectorul greșit. El mai trage după ce ai câștigat, pentru că lipsește break. Deja ai tras, și totuși el trage, pentru că lipsește continue sau te uiți la harta ta. La doi și trei spui că ai lovit, dar acolo este nava ta. El trage mereu la trei și cinci, pentru că srand este în while. N apare pe desen, pentru că desenul nu înlocuiește litera.
+
+Tema. Refaci exemplele. Joci unu și unu, apoi cinci și cinci, și te uiți pe care hartă apare X. Rulezi bonusul și verifici două, unu și două. Salvezi ca Tema, linie jos, M cinci, L șase. Găsești în lecție și exemple pentru acasă.
+
+Recapitulare. Harta ta și harta lui sunt doi vectori. Tu scrii X sau o mic la el. El scrie X sau o mic la tine. While ține ture până când una dintre flote ajunge la zero. Cu unu și unu, apoi cinci și cinci, el ratează o dată la trei și cinci, iar tu câștigi. Navele tale rămân două. Bonusul numără semnele: două, una și încă două nave ale tale. Succes!

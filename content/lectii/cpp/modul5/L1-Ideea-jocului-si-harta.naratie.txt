@@ -1,23 +1,29 @@
-Lecția unu din Modulul cinci. Ideea jocului și harta.
+Lecția unu din Modulul cinci. Harta spațială. O grilă de cinci pe cinci și prima navă.
 
-Începem cea mai frumoasă parte a cursului: ne facem propriul joc. Un joc de aventură are un erou, camere de explorat, obiecte de găsit, monștri de învins și o comoară de câștigat. În următoarele zece lecții construim, pas cu pas, jocul Castelul Uitat, în consolă, fără grafică. La sfârșitul fiecărei lecții jocul rulează într-o versiune nouă. Fișierul tău de azi este Joc, linie jos, L patruzeci și unu, punct c p p.
+Bătălia spațială se joacă pe o hartă de cinci rânduri și cinci coloane. Azi o desenezi, pui o navă și tragi o dată. Nava se vede, ca să înțelegi harta. De la lecția următoare se ascunde. Fișierul programului este Prenume, linie jos, Nume, linie jos, M cinci, L unu. Este un fișier nou. Jurnalul secret din Modulul patru rămâne salvat.
 
-Obiectivul. Minim: un meniu principal funcțional, cu joc nou, harta, cum se joacă și ieșire. Complet: minim, plus harta cu un semn care arată unde se află eroul și povestea jocului, scrise în funcții separate.
+Ce facem azi. La final harta are douăzeci și cinci de puncte. Nava este litera N, pe rândul doi și coloana trei. Alegi un rând și o coloană. Dacă nimerești nava, punctul devine X și apare Lovit. Dacă nu, devine o literă o mică și apare Rata. Nu trage calculatorul și nu punem mai multe nave. Azi este harta ta și o singură tragere.
 
-Cum arată jocul. Se joacă prin comenzi scrise de la tastatură. Eroul pornește de la poarta castelului, explorează camerele, ia obiecte, învinge un goblin, găsește o cheie și deschide cufărul din turn. Castelul are șase camere. Dacă vrei altă temă, pirați, spațiu, școală sau junglă, o schimbi ușor, pentru că numele și descrierile stau în tablouri, nu în mijlocul codului.
+Instrucțiuni noi azi. Push back cu cinci puncte adaugă un rând gol. De cinci ori, harta are cinci rânduri. Rândul doi, coloana trei, este în memorie rândul unu și poziția doi, pentru că numărătoarea pornește de la zero. Arata desenează harta și primește o copie. Tragerea se scrie în main: X dacă ai lovit, o mic dacă ai ratat. Dacă rândul este sub unu sau peste cinci, spui să aleagă între unu și cinci. Arata doar desenează. Dacă schimbi harta în interiorul ei, copia dispare la ieșire.
 
-Primul pas. Titlul și povestea. Afișezi titlul jocului și o poveste scurtă, fiecare într-o funcție.
+Exemplul unu. Un rând din spațiu. Cinci puncte, cu spațiu între ele. Prima căsuță este poziția zero. A cincea este poziția patru. Încearcă tu: schimbă al treilea punct în N, pune patru puncte și spune ce căsuță este poziția zero.
 
-Al doilea pas. Meniul principal. Faci un meniu cu switch și îl repeți până când alegi ieșirea. Meniul trebuie să nu se strice dacă scrii litere în loc de numere.
+Exemplul doi. Harta întreagă. Sus sunt coloanele, de la unu la cinci. În stânga sunt rândurile. Primul rând din memorie se vede cu numărul unu. Cinci rânduri a câte cinci fac douăzeci și cinci de căsuțe. Încearcă tu: numără căsuțele, schimbă un rând în stele și cheamă desenul încă o dată.
 
-Al treilea pas. Funcții pentru fiecare parte. Fiecare lucru stă într-o funcție, iar main arată ca un cuprins.
+Exemplul trei. Nava pe rândul doi, coloana trei. Pe ecran, N stă pe rândul doi. În memorie, rândul acela este unu, iar coloana trei este poziția doi. Un punct rămâne loc gol. Încearcă tu: mută nava în colțul din stânga sus, pune a doua navă în colțul din dreapta jos și spune de ce rândul doi nu este poziția doi.
 
-Al patrulea pas. Camerele și harta. Pui camerele într-un tablou. Desenezi o cameră ca o casetă, folosind caractere. Ca să ai spații la început de rând, folosești string cu numărul de spații și caracterul spațiu. Apoi desenezi harta întreagă și marchezi cu o steluță camera în care se află eroul.
+Exemplul patru. Ce este în căsuță. Întâi te uiți, apoi decizi. Rândul doi, coloana trei, spune că aici este nava. Colțul din stânga sus spune gol. Încearcă tu: verifică rândul cinci înainte să pui ceva, mută nava în colț și spune că compari litera N.
 
-Al cincilea pas. Planul proiectului. Completezi o foaie de plan, cu bife, pentru următoarele nouă lecții: erou, mișcare, obiecte, luptă, magazin, misiuni, salvare, curățare și prezentare.
+Exemplul cinci. O tragere scrisă în cod. Tragerea este pe rândul unu, coloana unu. Acolo nu era navă, deci mesajul este Rata și apare o mic. Nava de pe rândul doi rămâne. Dacă tragerea era pe rândul doi și coloana trei, mesajul era Lovit, iar N devenea X. Schimbarea stă în main. Desenul vine după schimbare. Încearcă tu: lovește nava, trage lângă ea și spune de ce desenul este după schimbare.
 
-Greșeli frecvente. Harta nu este aliniată. Apar caractere ciudate în loc de diacritice: scrie fără diacritice în consolă. Lipsește biblioteca pentru to string. Meniul se repetă la nesfârșit după ce ai scris o literă. Apare eroarea jump to case label.
+Exemplul șase. Harta spațială. Harta se arată cu nava vizibilă. Apoi întreabă rândul și coloana. Doi și trei dau Lovit, iar N devine X. Unu și unu dau Rata și un o mic, iar nava rămâne. Rândul nouă oprește programul și nu schimbă harta. Literele cer un număr. Încearcă tu: lovitura, ratarea, apoi nouă și litere.
 
-Tema. Termini exercițiul A și rulezi jocul de cel puțin trei ori, cu date corecte și greșite. Desenezi pe hârtie harta jocului tău, cu șase camere. Scrii trei lucruri pe care vrei să le poată face eroul tău. Salvezi ca Joc, linie jos, L patruzeci și unu.
+De făcut azi. Harta spațială. Minim: cinci rânduri de câte cinci puncte și o navă N pe rândul doi, coloana trei. Complet: și un rând și o coloană citite. Lovit pune X. Rata pune o mic. În afara hărții, programul se oprește fără să scrie în hartă.
 
-Recapitulare. Un meniu care nu se strică, o poveste și o hartă. Succes la primul pas spre jocul tău!
+Bonus, trei stele. Tragi până lovești. Doar dacă ai terminat varianta completă. Lucrezi în același program, pe aceeași hartă. După fiecare ratare, harta se arată din nou și mai întreabă o dată. Bucla se oprește la Lovit. O căsuță deja lovită sau deja ratată spune că ai tras deja și nu se schimbă. Modelul: unu și unu ratează, aceeași căsuță spune că ai tras deja, apoi doi și trei lovesc și jocul se oprește. Nava nu se mută.
+
+Greșeli frecvente. Nava apare pe rândul trei, pentru că ai folosit poziția doi pentru rândul doi. Harta rămâne cu N după Lovit, pentru că ai schimbat copia din desen. Programul se oprește la prima ratare, pentru că lipsește bucla. Nouă scrie într-o căsuță care nu există, pentru că nu ai verificat limitele. Literele blochează programul, pentru că citirea a rămas eșuată. Toată harta iese pe o singură linie, pentru că lipsește sfârșitul de rând.
+
+Tema. Refaci exemplele. Muți nava pe rândul patru, coloana unu, și o lovești. Ratezi de două ori, apoi lovești. Salvezi ca Tema, linie jos, M cinci, L unu. Găsești în lecție și exemple pentru acasă.
+
+Recapitulare. Harta are cinci rânduri, fiecare cu cinci căsuțe. Pe ecran numeri de la unu. În memorie, prima căsuță este zero. N este nava, X este lovitură, o mic este ratare. Arata desenează o copie. Tragerea se scrie în main. În afara hărții nu se scrie nimic. Bonusul întreabă din nou până când nava este lovită. Succes!

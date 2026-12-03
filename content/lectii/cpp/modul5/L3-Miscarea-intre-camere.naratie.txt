@@ -1,21 +1,29 @@
-Lecția trei din Modulul cinci. Mișcarea între camere.
+Lecția trei din Modulul cinci. Două nave. Flota e gata când nu mai rămâne niciun N.
 
-Azi eroul tău începe să exploreze. Scrii comenzi și el se mută din cameră în cameră, vede descrierile și ieșirile și nu poate trece prin pereți. Fișierul tău este Joc, linie jos, L patruzeci și trei, punct c p p.
+Ieri era o navă, ascunsă. Azi sunt două: rândul doi, coloana trei, și rândul patru, coloana cinci. Desenul le arată tot ca puncte. Jocul se oprește când ambele au devenit X. Fișierul programului este Prenume, linie jos, Nume, linie jos, M cinci, L trei. Este un fișier nou. Nava ascunsă din lecția doi rămâne salvată.
 
-Obiectivul. Minim: eroul se mută între cel puțin trei camere cu comenzile nord și sud. Complet: toate cele șase camere, patru direcții, descrieri, ajutor, hartă și structura Joc.
+Ce facem azi. La final numeri câte N mai sunt în memorie. O lovitură schimbă un N în X și spune că mai ai o navă. Când nu mai rămâne niciun N, mesajul este că flota e scufundată. O ratare pune o mic și nu schimbă numărul de nave. Nu trage calculatorul. Navele stau pe locurile scrise în cod.
 
-Primul pas. Camerele. Ții minte camera curentă într-o variabilă, care este un număr. Descrierile sunt într-un tablou de texte. Pentru drumuri folosești un tablou cu două dimensiuni: pe fiecare rând este o cameră, iar pe coloane sunt nord, sud, est și vest. Unde nu există drum, scrii minus unu. Un exemplu e un culoar cu trei camere.
+Instrucțiuni noi azi. Prima navă este în memorie pe rândul unu, poziția doi. A doua este pe rândul trei, poziția patru. Funcția care numără primește o copie și numără doar litera N. După ce ai pus X, dacă numărătoarea este zero, flota e scufundată. Altfel spui că mai ai o navă. Bucla întreabă cât timp mai există o navă. Numărătoarea se face după X, altfel nava lovită încă se numără.
 
-Al doilea pas. Bucla principală. Programul citește o comandă, o execută și repetă, până când scrii ieșire.
+Exemplul unu. Două litere N. Programul afișează N, N și doi. Funcția trece prin toate căsuțele. Douăzeci și cinci de căsuțe, două nave. Copia nu șterge nimic. Încearcă tu: mută a doua navă, șterge-o și spune prin câte căsuțe trece funcția.
 
-Al treilea pas. Mutarea. Transformi cuvântul în direcție, de exemplu nord devine zero. Funcția muta se uită în tablou. Dacă rezultatul este minus unu, afișează „Nu poți merge într-acolo” și eroul rămâne pe loc. Altfel, camera curentă devine camera nouă. Apoi afișezi descrierea camerei, cu ieșirile ei.
+Exemplul doi. Desenul nu arată niciuna. Harta pare goală, apoi numărul este doi. Desenul schimbă litera afișată. Numărătoarea citește memoria. Încearcă tu: scoate ascunderea, afișează cele două căsuțe și pune o a treia navă.
 
-Al patrulea pas. Alte comenzi. Ajutor, care listează comenzile, stare, care arată eroul, harta și un mesaj pentru comenzi necunoscute. Provocări opționale: ții minte camerele vizitate și verifici dacă harta este corectă, adică dacă drumurile merg în ambele sensuri.
+Exemplul trei. Prima lovitură lasă o navă. X se pune înainte de numărătoare. Mesajul spune că mai ai o navă. Numărul este unu. A rămas nava de pe rândul patru. Încearcă tu: lovește întâi cealaltă navă, numără înainte de X și afișează ambele căsuțe.
 
-Al cincilea pas. Jocul lecției. Te plimbi prin castel.
+Exemplul patru. Ratarea nu scade flota. Mesajul este Rata. Numărul rămâne doi. Căsuța este o mic. O mic nu este N, deci nu intră în numărătoare. Încearcă tu: mai pune o ratare, schimbă o mic în N din greșeală și spune de ce ratarea nu termină jocul.
 
-Greșeli frecvente. Programul se oprește când mergi spre un perete, pentru că nu ai verificat minus unu. Apar valori ciudate sau eroare de memorie, pentru că ai ieșit din tablou. Eroul nu se mută, deși mutarea a reușit, pentru că ai uitat să schimbi camera curentă. Jocul se blochează când intrarea se termină și nu mai vine nimic de la tastatură: ieși din buclă când citirea eșuează. Comanda Nord cu N mare nu este recunoscută: transformă literele în mici.
+Exemplul cinci. A doua lovitură termină jocul. Ambele căsuțe sunt X. Mesajul spune că flota e scufundată. Pe hartă, X se vede pe rândul doi și pe rândul patru. Nu mai există N de ascuns. Încearcă tu: lasă a doua navă, mută un X și spune de ce mesajul stă după ambele înlocuiri.
 
-Tema. Termini exercițiul A și te plimbi prin castel de cel puțin două ori, încercând și drumurile imposibile. Desenezi pe hârtie harta ta, cu șase camere, și completezi pentru fiecare rândul cu ieșiri. Salvezi ca Joc, linie jos, L patruzeci și trei.
+Exemplul șase. Două nave. Harta nu arată N. Doi și trei spun că mai ai o navă. Unu și unu ratează. Patru și cinci scufundă flota. Harta finală are două X. Nouă și literele nu schimbă harta. Aceeași căsuță, a doua oară, spune că ai tras deja. Încearcă tu: lovește întâi nava de pe rândul patru, ratează de două ori și trage de două ori în aceeași căsuță.
 
-Recapitulare. Camerele sunt numere, drumurile sunt un tablou, iar minus unu înseamnă perete. Succes!
+De făcut azi. Două nave. Minim: două N, ascunse, iar numărătoarea pornește de la doi. Complet: trageri până când numărătoarea este zero. Prima lovitură spune că mai ai o navă. Ultima spune că flota e scufundată. Jocul nu se oprește după prima navă.
+
+Bonus, trei stele. Câte trageri ai folosit. Doar dacă ai terminat varianta completă. Lucrezi în același program, pe aceeași flotă. Contorul crește doar când pui X sau o mic. Căsuța repetată, numărul din afara hărții și literele nu îl cresc. Modelul lovește ambele nave și ratează o dată, fără întrebări. Mesajul de flotă scufundată este urmat de trei.
+
+Greșeli frecvente. Jocul se oprește după prima navă, pentru că bucla nu se uită la câte N au rămas. După lovitură tot vezi doi, pentru că ai numărat înainte de X. N se vede pe hartă, pentru că desenul nu înlocuiește litera. Ratarea scade flota, pentru că numeri și o mic. A doua navă este pe rândul greșit, pentru că rândul patru nu este poziția patru. Contorul crește când ai tras deja, pentru că ai adunat înainte de verificare.
+
+Tema. Refaci exemplele. Muți a doua navă pe rândul cinci, coloana unu, și scufunzi flota. Numeri tragerile dintr-o partidă cu două ratări. Salvezi ca Tema, linie jos, M cinci, L trei. Găsești în lecție și exemple pentru acasă.
+
+Recapitulare. Două nave stau în memorie, pe rândul doi coloana trei și pe rândul patru coloana cinci. Funcția numără N. Desenul le face puncte. X și o mic rămân vizibile. Prima lovitură spune că mai ai o navă. Când numărătoarea ajunge la zero, flota este scufundată. Bonusul numără tragerile care chiar schimbă harta. Succes!

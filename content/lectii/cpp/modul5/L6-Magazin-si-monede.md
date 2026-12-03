@@ -1,19 +1,18 @@
-# LECȚIA 6 — Magazin și monede
-**Modulul 5 · Proiect RPG în consolă · 2 ore**  
+# LECȚIA 6 — Două hărți
+### Tu tragi la el, el trage la tine
+**Modulul 5 · Bătălia spațială · 2 ore**  
 **Code Maker Club · RPG Creator**
 
-> Eroul tău a câștigat monede în luptă. E timpul să le cheltuiască! În **Sala Mare** își are tejgheaua **negustorul Pip**: vinde poțiuni, elixiruri, un scut și o amuletă, iar cumpără înapoi (la jumătate de preț) ce nu mai folosești. Azi scriem magazinul: o listă de produse, cumpărarea cu verificarea monedelor, vânzarea și obiectele care te ajută singure în luptă.  
-> Proiect: **„Joc_L46.cpp”** · negustorul Pip își deschide magazinul.
+> Navele tale rămân pe rândul 2 coloana 3 și pe rândul 4 coloana 5. Calculatorul are două nave, pe o a doua hartă: rândul 1 coloana 1 și rândul 5 coloana 5. Tu tragi pe harta lui. El trage pe harta ta.  
+> Fișierul programului: `Prenume_Nume_M5L6.cpp`  
+> Fișier nou. Jocul de pe rând din L5 rămâne salvat.
 
 ---
 
-## Obiectiv
-La finalul orei jocul are un magazin cu patru produse. Eroul poate cumpăra (dacă are destule monede), poate vinde obiecte din rucsac și își vede efectul în luptă: scutul reduce loviturile primite, iar amuleta îi crește atacul. Elixirul vindecă mai mult decât poțiunea.  
-**Minim:** o listă de produse cu prețuri și o funcție `cumpara` care verifică monedele.  
-**Ținta orei (Complet):** meniul magazinului, `vinde`, produsele care îți dau bonusuri și integrarea în joc.
+## Ce facem azi
+La final sunt două hărți. Cu `1` și `1`, apoi `5` și `5`, lovești ambele nave ale lui. El apucă o singură tragere, la `3` și `5`, pe harta ta, și ratează. Mesajul este `Ai castigat.` Navele tale rămân două. `N` este ascuns pe ambele desene.
 
-## De ce contează
-Orice aplicație cu cumpărare funcționează la fel: o listă de produse, o verificare („ai destui bani?”) și o modificare a stării (bani mai puțini, obiect în plus). Tabloul de produse, cu două tablouri „paralele” (nume și preț), este o tehnică simplă, folosită și în Modulul 2. Fii atent la **validări**: un magazin care te lasă să cumperi fără bani sau să vinzi ce nu ai este un magazin stricat.
+`srand(1)` se cheamă o singură dată, înainte de buclă.
 
 ---
 
@@ -21,1480 +20,757 @@ Orice aplicație cu cumpărare funcționează la fel: o listă de produse, o ver
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–10 | Recapitulare: tablouri, `vector`, `struct`, funcții cu `&` |
-| 10–30 | Produsele și prețurile (**Exemplele 1 și 2**) |
-| 30–55 | `cumpara`, meniul magazinului (**Exemplele 3–5**) |
-| 55–80 | Vânzarea (**Exemplul 6**) |
-| 80–100 | Bonusuri din obiecte, elixirul (**Exemplele 7 și 8**) |
-| 100–118 | Jocul lecției, **Joc_L46.cpp** (**Exemplul 12**; Exemplele 9–11 sunt opționale) |
-| 118–120 | Recap și temă |
-
-> **Pentru ritm lent sau începători:** în clasă faceți mai întâi cele **8 exemple marcate [Esențial]** (inclusiv proiectul sau exemplul final, acolo unde e cazul). Ele acoperă tot ce trebuie să rămână după lecție. Restul exemplelor sunt pentru cine merge repede sau pentru acasă.
+| 0–25 | Două memorii, un schimb (**Exemplele 1–2**) |
+| 25–50 | Tu termini, căsuța folosită (**Exemplele 3–4**) |
+| 50–70 | El poate termina (**Exemplul 5**) |
+| 70–115 | Proiectul: Două hărți + Provocarea (**Exemplul 6**) |
+| 115–120 | Recap și temă |
 
 ---
 
-## 1. Produsele
+## Instrucțiuni noi azi
 
-### Exemplul 1 — Lista de produse **[Esențial]**
+| Ce scriem | Ce face | Exemplu |
+|-----------|---------|---------|
+| `vector<string> hartaLui` | A doua hartă, a lui | navele lui stau aici |
+| `hartaLui[randul - 1][coloana - 1] = 'X'` | Semnul tău cade la el | `hartaTa` primește semnul lui |
+| `while (cateNave(hartaLui) > 0 && cateNave(hartaTa) > 0)` | Mai ține o tură | se oprește când o flotă ajunge la 0 |
+| `Ai castigat.` | Tu i-ai scufundat flota | înainte de următoarea lui tragere |
+| `Calculatorul a scufundat flota.` | El ți-a scufundat flota | după `X` pus pe ultimul tău `N` |
 
-Ținem produsele în **două tablouri paralele**: unul cu numele, unul cu prețurile. Produsul de pe poziția `i` are numele `PRODUS[i]` și prețul `PRET[i]`:
+Prima lui pereche, cu `srand(1)`, este tot rândul 3 și coloana 5, pe harta ta. Acolo nu ai navă.
+
+---
+
+## Pas cu pas
+
+### Exemplul 1 — Două memorii
 
 ```cpp
 #include <iostream>
 #include <string>
+#include <vector>
 using namespace std;
 
-const int NR_PRODUSE = 4;
-const string PRODUS[NR_PRODUSE] = {"Potiune", "Elixir", "Scut", "Amuleta"};
-const int PRET[NR_PRODUSE] = {8, 15, 12, 20};
-
 int main() {
-    cout << "=== Negustorul Pip ===\n";
-    for (int i = 0; i < NR_PRODUSE; i++) {
-        cout << "  " << i + 1 << ". " << PRODUS[i] << " - " << PRET[i] << " monede\n";
+    vector<string> hartaTa;
+    vector<string> hartaLui;
+    for (int i = 0; i < 5; i++) {
+        hartaTa.push_back(".....");
+        hartaLui.push_back(".....");
     }
+    hartaTa[1][2] = 'N';
+    hartaLui[0][0] = 'N';
+    cout << hartaTa[1] << endl;
+    cout << hartaLui[0] << endl;
+    hartaLui[0][0] = 'X';
+    cout << hartaTa[1] << endl;
+    cout << hartaLui[0] << endl;
     return 0;
 }
 ```
 
 **Ieșire:**
 ```
-=== Negustorul Pip ===
-  1. Potiune - 8 monede
-  2. Elixir - 15 monede
-  3. Scut - 12 monede
-  4. Amuleta - 20 monede
+..N..
+N....
+..N..
+X....
 ```
 
-Pentru jucător numerotăm de la `1`; în program poziția începe de la `0`. Tema ta: schimbă produsele și prețurile după tema jocului.
-
-### Exemplul 2 — Cumpărarea, cu verificare **[Esențial]**
-
-Regula magazinului: poți cumpăra doar dacă ai **cel puțin** atâtea monede cât costă produsul. După cumpărare, monedele scad:
-
-```cpp
-#include <iostream>
-#include <string>
-using namespace std;
-
-int main() {
-    int monede = 20;
-    string produs = "Scut";
-    int pret = 12;
-
-    cout << "Ai " << monede << " monede. Vrei sa cumperi: " << produs << " (" << pret << ")\n";
-    if (monede >= pret) {
-        monede -= pret;
-        cout << "Cumparat! Mai ai " << monede << " monede.\n";
-    } else {
-        cout << "Nu ai destule monede.\n";
-    }
-
-    produs = "Amuleta";
-    pret = 20;
-    cout << "Vrei sa cumperi: " << produs << " (" << pret << ")\n";
-    if (monede >= pret) {
-        monede -= pret;
-        cout << "Cumparat! Mai ai " << monede << " monede.\n";
-    } else {
-        cout << "Nu ai destule monede (iti trebuie " << pret << ", ai " << monede << ").\n";
-    }
-    return 0;
-}
-```
-
-**Ieșire:**
-```
-Ai 20 monede. Vrei sa cumperi: Scut (12)
-Cumparat! Mai ai 8 monede.
-Vrei sa cumperi: Amuleta (20)
-Nu ai destule monede (iti trebuie 20, ai 8).
-```
+Rândul 2 din harta ta este `..N..`. Rândul 1 din harta lui este `N....`. După ce schimbi nava lui în `X`, rândul tău rămâne `..N..`. Sunt doi vectori. Un semn scris într-unul îl lasă pe celălalt cum era. Aici am tipărit memoria, deci `N` se vede. În joc, `arata` îl ascunde.
 
 **Încearcă tu (8 min)**  
-- [ ] Faci lista de produse cu prețuri  
-- [ ] Verifici dacă ai destule monede înainte să cumperi  
+- [ ] Pui `X` pe harta ta și vezi că rândul lui rămâne `N....`  
+- [ ] Muți nava lui pe coloana 5 și citești `....N`  
+- [ ] Spui de ce un singur vector nu poate ține ambele flote  
 
----
-
-## 2. Funcția `cumpara` și meniul
-
-### Exemplul 3 — `cumpara`: monede, rucsac, mesaj **[Esențial]**
-
-Punem regula într-o funcție care primește eroul (prin `&`, pentru că îl modifică) și numărul produsului. Dacă are monede, plătește și produsul intră în rucsac:
+### Exemplul 2 — Un schimb, două hărți
 
 ```cpp
 #include <iostream>
-#include <string>
-#include <vector>
-using namespace std;
-
-const int NR_PRODUSE = 4;
-const string PRODUS[NR_PRODUSE] = {"Potiune", "Elixir", "Scut", "Amuleta"};
-const int PRET[NR_PRODUSE] = {8, 15, 12, 20};
-
-struct Jucator {
-    string nume = "Ana";
-    int monede = 20;
-    vector<string> inventar;
-};
-
-void cumpara(Jucator &j, int i) {
-    if (j.monede < PRET[i]) {
-        cout << "Nu ai destule monede (iti trebuie " << PRET[i] << ").\n";
-        return;
-    }
-    j.monede -= PRET[i];
-    j.inventar.push_back(PRODUS[i]);
-    cout << "Ai cumparat: " << PRODUS[i] << ".\n";
-}
-
-int main() {
-    Jucator eroul;
-    cumpara(eroul, 0);
-    cumpara(eroul, 2);
-    cumpara(eroul, 3);
-
-    cout << "Monede ramase: " << eroul.monede << "\n";
-    cout << "In rucsac:";
-    for (const string &o : eroul.inventar) {
-        cout << " [" << o << "]";
-    }
-    cout << "\n";
-    return 0;
-}
-```
-
-**Ieșire:**
-```
-Ai cumparat: Potiune.
-Ai cumparat: Scut.
-Nu ai destule monede (iti trebuie 20).
-Monede ramase: 0
-In rucsac: [Potiune] [Scut]
-```
-
-Cu 20 de monede: poțiunea costă 8 (rămân 12), scutul 12 (rămân 0), iar amuleta (20) nu mai poate fi cumpărată.
-
-### Exemplul 4 — Meniul magazinului **[Esențial]**
-
-Jucătorul rămâne în magazin cât timp vrea. Meniul se repetă cu `do … while` până când alege `0`:
-
-```cpp
-#include <iostream>
-#include <string>
-#include <vector>
-#include <limits>
-using namespace std;
-
-const int NR_PRODUSE = 4;
-const string PRODUS[NR_PRODUSE] = {"Potiune", "Elixir", "Scut", "Amuleta"};
-const int PRET[NR_PRODUSE] = {8, 15, 12, 20};
-
-struct Jucator {
-    int monede = 20;
-    vector<string> inventar;
-};
-
-int citesteInt(const string &mesaj, int minim, int maxim) {
-    int x;
-    while (true) {
-        cout << mesaj;
-        if (cin >> x) {
-            cin.ignore(numeric_limits<streamsize>::max(), '\n');
-            if (x >= minim && x <= maxim) {
-                return x;
-            }
-        } else {
-            if (cin.eof()) {
-                return minim;
-            }
-            cin.clear();
-            cin.ignore(numeric_limits<streamsize>::max(), '\n');
-        }
-        cout << "Valoare invalida.\n";
-    }
-}
-
-void cumpara(Jucator &j, int i) {
-    if (j.monede < PRET[i]) {
-        cout << "Nu ai destule monede (iti trebuie " << PRET[i] << ").\n";
-        return;
-    }
-    j.monede -= PRET[i];
-    j.inventar.push_back(PRODUS[i]);
-    cout << "Ai cumparat: " << PRODUS[i] << ".\n";
-}
-
-int main() {
-    Jucator eroul;
-    int optiune;
-    do {
-        cout << "\n=== Negustorul Pip === (monedele tale: " << eroul.monede << ")\n";
-        for (int i = 0; i < NR_PRODUSE; i++) {
-            cout << "  " << i + 1 << ". " << PRODUS[i] << " - " << PRET[i] << " monede\n";
-        }
-        cout << "  0. Iesi din magazin\n";
-        optiune = citesteInt("Alege: ", 0, NR_PRODUSE);
-        if (optiune >= 1) {
-            cumpara(eroul, optiune - 1);
-        }
-    } while (optiune != 0);
-    cout << "La revedere!\n";
-    return 0;
-}
-```
-
-**Rulare** (tastezi `1`, `3`, `3`, `9`, `0`):
-```
-
-=== Negustorul Pip === (monedele tale: 20)
-  1. Potiune - 8 monede
-  2. Elixir - 15 monede
-  3. Scut - 12 monede
-  4. Amuleta - 20 monede
-  0. Iesi din magazin
-Alege: 1
-Ai cumparat: Potiune.
-
-=== Negustorul Pip === (monedele tale: 12)
-  1. Potiune - 8 monede
-  2. Elixir - 15 monede
-  3. Scut - 12 monede
-  4. Amuleta - 20 monede
-  0. Iesi din magazin
-Alege: 3
-Ai cumparat: Scut.
-
-=== Negustorul Pip === (monedele tale: 0)
-  1. Potiune - 8 monede
-  2. Elixir - 15 monede
-  3. Scut - 12 monede
-  4. Amuleta - 20 monede
-  0. Iesi din magazin
-Alege: 3
-Nu ai destule monede (iti trebuie 12).
-
-=== Negustorul Pip === (monedele tale: 0)
-  1. Potiune - 8 monede
-  2. Elixir - 15 monede
-  3. Scut - 12 monede
-  4. Amuleta - 20 monede
-  0. Iesi din magazin
-Alege: 9
-Valoare invalida.
-Alege: 0
-La revedere!
-```
-
-Alegerea `9` este respinsă de `citesteInt` (nu există produs cu numărul acela), iar `0` închide magazinul. Pentru numărul ales de jucător (`optiune`) produsul se află pe poziția `optiune - 1`.
-
-### Exemplul 5 — Magazinul se află doar într-o cameră **[Esențial]**
-
-Negustorul Pip stă în Sala Mare (camera `1`). Dacă eroul scrie `magazin` în altă parte, îi spunem unde să meargă:
-
-```cpp
-#include <iostream>
-#include <string>
-using namespace std;
-
-const int CAMERA_SALA = 1;
-
-void magazin(int camera) {
-    if (camera != CAMERA_SALA) {
-        cout << "Negustorul nu este aici. Il gasesti in Sala Mare.\n";
-        return;
-    }
-    cout << "Bine ai venit la negustorul Pip!\n";
-}
-
-int main() {
-    int drum[] = {0, 1, 3, 1};
-    for (int camera : drum) {
-        cout << "Camera " << camera << ": ";
-        magazin(camera);
-    }
-    return 0;
-}
-```
-
-**Ieșire:**
-```
-Camera 0: Negustorul nu este aici. Il gasesti in Sala Mare.
-Camera 1: Bine ai venit la negustorul Pip!
-Camera 3: Negustorul nu este aici. Il gasesti in Sala Mare.
-Camera 1: Bine ai venit la negustorul Pip!
-```
-
-**Încearcă tu (10 min)**  
-- [ ] Scrii funcția `cumpara`  
-- [ ] Faci meniul magazinului  
-- [ ] Magazinul apare doar într-o cameră  
-
----
-
-## 3. Vânzarea
-
-### Exemplul 6 — `vinde`: jumătate de preț **[Esențial]**
-
-Negustorul cumpără ce nu mai vrei, dar cu jumătate din preț (`PRET[i] / 2`). Un obiect care nu se află în lista lui valorează `4` monede. **Cheia nu se vinde**: fără ea nu poți deschide cufărul, iar jocul ar deveni imposibil:
-
-```cpp
-#include <iostream>
-#include <string>
-#include <vector>
-#include <limits>
-using namespace std;
-
-const int NR_PRODUSE = 4;
-const string PRODUS[NR_PRODUSE] = {"Potiune", "Elixir", "Scut", "Amuleta"};
-const int PRET[NR_PRODUSE] = {8, 15, 12, 20};
-
-struct Jucator {
-    int monede = 5;
-    vector<string> inventar = {"Sabie", "Potiune", "Cheie"};
-};
-
-int citesteInt(const string &mesaj, int minim, int maxim) {
-    int x;
-    while (true) {
-        cout << mesaj;
-        if (cin >> x) {
-            cin.ignore(numeric_limits<streamsize>::max(), '\n');
-            if (x >= minim && x <= maxim) {
-                return x;
-            }
-        } else {
-            if (cin.eof()) {
-                return minim;
-            }
-            cin.clear();
-            cin.ignore(numeric_limits<streamsize>::max(), '\n');
-        }
-        cout << "Valoare invalida.\n";
-    }
-}
-
-int pretVanzare(const string &nume) {
-    for (int i = 0; i < NR_PRODUSE; i++) {
-        if (PRODUS[i] == nume) {
-            return PRET[i] / 2;
-        }
-    }
-    return 4;
-}
-
-void vinde(Jucator &j) {
-    if (j.inventar.empty()) {
-        cout << "Nu ai nimic de vandut.\n";
-        return;
-    }
-    cout << "Ce vinzi?\n";
-    for (size_t i = 0; i < j.inventar.size(); i++) {
-        cout << "  " << i + 1 << ". " << j.inventar[i] << " (" << pretVanzare(j.inventar[i]) << " monede)\n";
-    }
-    int nr = citesteInt("Numarul obiectului (0 = renunt): ", 0, (int)j.inventar.size());
-    if (nr == 0) {
-        return;
-    }
-    string nume = j.inventar[nr - 1];
-    if (nume == "Cheie") {
-        cout << "Cheia nu se vinde! Fara ea nu poti deschide cufarul.\n";
-        return;
-    }
-    j.monede += pretVanzare(nume);
-    j.inventar.erase(j.inventar.begin() + (nr - 1));
-    cout << "Ai vandut: " << nume << ". Monede: " << j.monede << "\n";
-}
-
-int main() {
-    Jucator eroul;
-    vinde(eroul);
-    vinde(eroul);
-    vinde(eroul);
-    return 0;
-}
-```
-
-**Rulare** (tastezi `2`, `2`, `1`):
-```
-Ce vinzi?
-  1. Sabie (4 monede)
-  2. Potiune (4 monede)
-  3. Cheie (4 monede)
-Numarul obiectului (0 = renunt): 2
-Ai vandut: Potiune. Monede: 9
-Ce vinzi?
-  1. Sabie (4 monede)
-  2. Cheie (4 monede)
-Numarul obiectului (0 = renunt): 2
-Cheia nu se vinde! Fara ea nu poti deschide cufarul.
-Ce vinzi?
-  1. Sabie (4 monede)
-  2. Cheie (4 monede)
-Numarul obiectului (0 = renunt): 1
-Ai vandut: Sabie. Monede: 13
-```
-
-Prima vânzare: poțiunea (`PRET / 2 = 4`). A doua: încearcă să vândă cheia (respinsă). A treia: vinde sabia (valoarea implicită `4`).
-
-**Încearcă tu (8 min)**  
-- [ ] Scrii `vinde`, la jumătate de preț  
-
----
-
-## 4. Obiecte care te ajută
-
-### Exemplul 7 — Bonusuri din rucsac: scut și amuletă **[Esențial]**
-
-Unele obiecte nu se consumă: te ajută cât timp le ai în rucsac. **Scutul** reduce cu `2` puncte loviturile primite, **amuleta** adaugă `2` la atac, iar **sabia** (din lecția 4) adaugă `3`. Funcțiile `atacTotal` și `aparare` adună aceste bonusuri:
-
-```cpp
-#include <iostream>
-#include <string>
-#include <vector>
-using namespace std;
-
-int pozitie(const vector<string> &lista, const string &nume) {
-    for (size_t i = 0; i < lista.size(); i++) {
-        if (lista[i] == nume) {
-            return (int)i;
-        }
-    }
-    return -1;
-}
-
-int atacTotal(const vector<string> &inventar, int atacDeBaza) {
-    int total = atacDeBaza;
-    if (pozitie(inventar, "Sabie") >= 0) {
-        total += 3;
-    }
-    if (pozitie(inventar, "Amuleta") >= 0) {
-        total += 2;
-    }
-    return total;
-}
-
-int aparare(const vector<string> &inventar) {
-    if (pozitie(inventar, "Scut") >= 0) {
-        return 2;
-    }
-    return 0;
-}
-
-int main() {
-    vector<string> a;
-    vector<string> b = {"Sabie"};
-    vector<string> c = {"Sabie", "Amuleta", "Scut"};
-
-    cout << "Fara obiecte:   atac " << atacTotal(a, 5) << ", aparare " << aparare(a) << "\n";
-    cout << "Cu sabie:       atac " << atacTotal(b, 5) << ", aparare " << aparare(b) << "\n";
-    cout << "Echipat complet: atac " << atacTotal(c, 5) << ", aparare " << aparare(c) << "\n";
-    return 0;
-}
-```
-
-**Ieșire:**
-```
-Fara obiecte:   atac 5, aparare 0
-Cu sabie:       atac 8, aparare 0
-Echipat complet: atac 10, aparare 2
-```
-
-În luptă, daunele primite devin `atacul monstrului + zar - aparare`, dar nu mai puțin de `1` (altfel un scut puternic ar face eroul nemuritor).
-
-### Exemplul 8 — Elixirul vindecă mai mult
-
-Poțiunea dă `15` puncte de viață, elixirul `30`. În funcția `foloseste`, adăugăm o ramură nouă pentru elixir:
-
-```cpp
-#include <iostream>
-#include <string>
-#include <vector>
-using namespace std;
-
-int pozitie(const vector<string> &lista, const string &nume) {
-    for (size_t i = 0; i < lista.size(); i++) {
-        if (lista[i] == nume) {
-            return (int)i;
-        }
-    }
-    return -1;
-}
-
-void foloseste(vector<string> &inventar, int &viata, int viataMax, const string &nume) {
-    int p = pozitie(inventar, nume);
-    if (p < 0) {
-        cout << "Nu ai " << nume << ".\n";
-        return;
-    }
-    int vindecare = 0;
-    if (nume == "Potiune") {
-        vindecare = 15;
-    } else if (nume == "Elixir") {
-        vindecare = 30;
-    } else {
-        cout << nume << " nu se foloseste asa.\n";
-        return;
-    }
-    viata += vindecare;
-    if (viata > viataMax) {
-        viata = viataMax;
-    }
-    inventar.erase(inventar.begin() + p);
-    cout << "Folosesti " << nume << ": +" << vindecare << ". Viata: " << viata << "/" << viataMax << "\n";
-}
-
-int main() {
-    vector<string> inventar = {"Potiune", "Elixir", "Scut"};
-    int viata = 5;
-    foloseste(inventar, viata, 30, "Potiune");
-    foloseste(inventar, viata, 30, "Elixir");
-    foloseste(inventar, viata, 30, "Scut");
-    foloseste(inventar, viata, 30, "Elixir");
-    return 0;
-}
-```
-
-**Ieșire:**
-```
-Folosesti Potiune: +15. Viata: 20/30
-Folosesti Elixir: +30. Viata: 30/30
-Scut nu se foloseste asa.
-Nu ai Elixir.
-```
-
-**Încearcă tu (8 min)**  
-- [ ] Scutul sau amuleta te ajută automat din rucsac  
-
----
-
-## 5. Alte idei
-
-### Exemplul 9 — Oferta zilei *(Provocare, opțional)*
-
-> **Notă:** exemplul de mai jos este mai greu și **nu este necesar pentru proiectul lecției**. Dacă te simți nesigur, citește exemplul doar ca să vezi ce se poate face, apoi treci mai departe.
-
-Un negustor poate avea o ofertă: un produs ales la întâmplare costă cu jumătate mai puțin. Aici prețul este calculat dintr-un zar:
-
-```cpp
-#include <iostream>
-#include <string>
 #include <cstdlib>
-#include <ctime>
-using namespace std;
-
-const int NR_PRODUSE = 4;
-const string PRODUS[NR_PRODUSE] = {"Potiune", "Elixir", "Scut", "Amuleta"};
-const int PRET[NR_PRODUSE] = {8, 15, 12, 20};
-
-int main() {
-    srand((unsigned)time(0));
-    int oferta = rand() % NR_PRODUSE;
-
-    cout << "OFERTA ZILEI: " << PRODUS[oferta] << " la jumatate de pret!\n";
-    for (int i = 0; i < NR_PRODUSE; i++) {
-        int pret = (i == oferta) ? PRET[i] / 2 : PRET[i];
-        cout << "  " << PRODUS[i] << " - " << pret << " monede\n";
-    }
-    return 0;
-}
-```
-
-**Exemplu de ieșire** (la tine numerele aleatoare vor fi altele):
-```
-OFERTA ZILEI: Elixir la jumatate de pret!
-  Potiune - 8 monede
-  Elixir - 7 monede
-  Scut - 12 monede
-  Amuleta - 20 monede
-```
-
-### Exemplul 10 — Istoricul cumpărăturilor *(Provocare, opțional)*
-
-Magazinul poate nota ce ai cumpărat și cât ai cheltuit:
-
-```cpp
-#include <iostream>
 #include <string>
 #include <vector>
 using namespace std;
 
-int main() {
-    vector<string> cumparaturi = {"Potiune", "Scut", "Potiune"};
-    vector<int> preturi = {8, 12, 8};
-
-    int total = 0;
-    cout << "Istoric cumparaturi:\n";
-    for (size_t i = 0; i < cumparaturi.size(); i++) {
-        cout << "  " << i + 1 << ". " << cumparaturi[i] << " - " << preturi[i] << " monede\n";
-        total += preturi[i];
-    }
-    cout << "Total cheltuit: " << total << " monede\n";
-    return 0;
-}
-```
-
-**Ieșire:**
-```
-Istoric cumparaturi:
-  1. Potiune - 8 monede
-  2. Scut - 12 monede
-  3. Potiune - 8 monede
-Total cheltuit: 28 monede
-```
-
-### Exemplul 11 — Produsele, de la cel mai ieftin *(Provocare, opțional)*
-
-Cu `sort` și un comparator (ca la catalogul clasei, din Modulul 4) afișăm produsele în ordinea prețului:
-
-```cpp
-#include <iostream>
-#include <string>
-#include <vector>
-#include <algorithm>
-using namespace std;
-
-struct Produs {
-    string nume;
-    int pret;
-};
-
-bool maiIeftin(const Produs &a, const Produs &b) {
-    return a.pret < b.pret;
-}
-
-int main() {
-    vector<Produs> produse = {
-        {"Potiune", 8}, {"Elixir", 15}, {"Scut", 12}, {"Amuleta", 20}
-    };
-    sort(produse.begin(), produse.end(), maiIeftin);
-
-    for (const Produs &p : produse) {
-        cout << p.nume << " - " << p.pret << " monede\n";
-    }
-    return 0;
-}
-```
-
-**Ieșire:**
-```
-Potiune - 8 monede
-Scut - 12 monede
-Elixir - 15 monede
-Amuleta - 20 monede
-```
-
----
-
-## 6. Jocul lecției
-
-### Exemplul 12 — **Joc_L46.cpp**: magazinul negustorului Pip **[Esențial]**
-
-Pornim de la **Joc_L45.cpp**. Adăugăm: constantele `NR_PRODUSE`, `PRODUS`, `PRET` și `CAMERA_SALA`, funcțiile `aparare`, `pretVanzare`, `cumpara`, `vinde` și `magazin`, o ramură pentru `Elixir` în `foloseste`, bonusul amuletei în `atacTotal` și comanda `magazin` în `joaca`. În `lupta`, loviturile monstrului țin acum cont de apărare.
-
-Iată ce este **nou** față de lecția trecută (`+` = linii de adăugat, `-` = linii de șters, `...` = restul codului rămâne la fel):
-
-```diff
-...
- 
- const int CAMERA_POARTA = 0;
-+const int CAMERA_SALA = 1;
- const int CAMERA_ARMURARIA = 2;
- const int CAMERA_BUCATARIA = 3;
-...
-     {-1, 1, -1, -1}
- };
-+const int NR_PRODUSE = 4;
-+const string PRODUS[NR_PRODUSE] = {"Potiune", "Elixir", "Scut", "Amuleta"};
-+const int PRET[NR_PRODUSE] = {8, 15, 12, 20};
- 
- // ---------- structuri ----------
-...
-         total += 3;
-     }
-+    if (pozitie(j.inventar, "Amuleta") >= 0) {
-+        total += 2;
-+    }
-     return total;
-+}
-+
-+int aparare(const Jucator &j) {
-+    if (pozitie(j.inventar, "Scut") >= 0) {
-+        return 2;
-+    }
-+    return 0;
- }
- 
-...
-     cout << "  inventar               - vezi ce ai in rucsac\n";
-     cout << "  foloseste              - folosesti un obiect\n";
-+    cout << "  magazin                - cumperi si vinzi (doar in Sala Mare)\n";
-     cout << "  ajutor                 - afisezi aceasta lista\n";
-     cout << "  iesire                 - parasesti jocul\n";
-...
-         vindeca(g.j, 15);
-         cout << "Bei potiunea. Te simti mai bine!\n";
-+        g.j.inventar.erase(g.j.inventar.begin() + p);
-+    } else if (nume == "Elixir") {
-+        vindeca(g.j, 30);
-+        cout << "Bei elixirul. Ai din nou putere!\n";
-         g.j.inventar.erase(g.j.inventar.begin() + p);
-     } else {
-...
-             break;
-         }
--        int dauna = m.atac + zar(0, 2);
-+        int dauna = m.atac + zar(0, 2) - aparare(g.j);
-         if (dauna < 1) {
-             dauna = 1;
-...
- 
- // ---------- magazinul ----------
-+int pretVanzare(const string &nume) {
-+    for (int i = 0; i < NR_PRODUSE; i++) {
-+        if (PRODUS[i] == nume) {
-+            return PRET[i] / 2;
-+        }
-+    }
-+    return 4;
-+}
-+
-+void cumpara(Jucator &j, int i) {
-+    if (j.monede < PRET[i]) {
-+        cout << "Nu ai destule monede (iti trebuie " << PRET[i] << ").\n";
-+        return;
-+    }
-+    j.monede -= PRET[i];
-+    j.inventar.push_back(PRODUS[i]);
-+    cout << "Ai cumparat: " << PRODUS[i] << ".\n";
-+}
-+
-+void vinde(Jucator &j) {
-+    if (j.inventar.empty()) {
-+        cout << "Nu ai nimic de vandut.\n";
-+        return;
-+    }
-+    cout << "Ce vinzi?\n";
-+    for (size_t i = 0; i < j.inventar.size(); i++) {
-+        cout << "  " << i + 1 << ". " << j.inventar[i] << " (" << pretVanzare(j.inventar[i]) << " monede)\n";
-+    }
-+    int nr = citesteInt("Numarul obiectului (0 = renunt): ", 0, (int)j.inventar.size());
-+    if (nr == 0) {
-+        return;
-+    }
-+    string nume = j.inventar[nr - 1];
-+    if (nume == "Cheie") {
-+        cout << "Cheia nu se vinde! Fara ea nu poti deschide cufarul.\n";
-+        return;
-+    }
-+    j.monede += pretVanzare(nume);
-+    j.inventar.erase(j.inventar.begin() + (nr - 1));
-+    cout << "Ai vandut: " << nume << ".\n";
-+}
-+
-+void magazin(Joc &g) {
-+    if (g.j.camera != CAMERA_SALA) {
-+        cout << "Negustorul nu este aici. Il gasesti in Sala Mare.\n";
-+        return;
-+    }
-+    int optiune;
-+    do {
-+        cout << "\n=== Negustorul Pip === (monedele tale: " << g.j.monede << ")\n";
-+        for (int i = 0; i < NR_PRODUSE; i++) {
-+            cout << "  " << i + 1 << ". " << PRODUS[i] << " - " << PRET[i] << " monede\n";
-+        }
-+        cout << "  " << NR_PRODUSE + 1 << ". Vinde un obiect\n";
-+        cout << "  0. Iesi din magazin\n";
-+        optiune = citesteInt("Alege: ", 0, NR_PRODUSE + 1);
-+        if (optiune >= 1 && optiune <= NR_PRODUSE) {
-+            cumpara(g.j, optiune - 1);
-+        } else if (optiune == NR_PRODUSE + 1) {
-+            vinde(g.j);
-+        }
-+    } while (optiune != 0);
-+}
- 
- // ---------- misiuni si final ----------
-...
-         } else if (cmd == "foloseste") {
-             foloseste(g);
-+        } else if (cmd == "magazin") {
-+            magazin(g);
-         } else if (cmd == "iesire") {
-             g.gata = true;
-```
-
-În Sala Mare, eroul poate acum să cumpere din monedele câștigate de la goblin. Dacă vrei să încerci magazinul fără să lupți, începi cu cele 10 monede de pornire.
-
-<details>
-<summary>Fișierul complet <code>Joc_L46.cpp</code> (ca să compari cu al tău)</summary>
-
-```cpp
-/*
-   Joc RPG in consola: CASTELUL UITAT
-   Fisier: Joc_L46.cpp
-   Autor:  Prenume Nume
-*/
-#include <iostream>
-#include <string>
-#include <limits>
-#include <vector>
-#include <cstdlib>
-#include <ctime>
-using namespace std;
-
-// ---------- constante ----------
-const string NUME_JOC = "CASTELUL UITAT";
-const int NR_CAMERE = 6;
-const int NORD = 0;
-const int SUD = 1;
-const int EST = 2;
-const int VEST = 3;
-
-const int CAMERA_POARTA = 0;
-const int CAMERA_SALA = 1;
-const int CAMERA_ARMURARIA = 2;
-const int CAMERA_BUCATARIA = 3;
-const int CAMERA_PIVNITA = 4;
-
-const string DIRECTII[4] = {"nord", "sud", "est", "vest"};
-
-const string NUME_CAMERA[NR_CAMERE] = {
-    "Poarta castelului", "Sala Mare", "Armuraria",
-    "Bucataria", "Pivnita", "Turnul"
-};
-
-const string DESCRIERE[NR_CAMERE] = {
-    "Poarta veche, ruginita, scartaie in vant. In fata ta se vede Sala Mare.",
-    "O sala uriasa, cu un candelabru plin de panze de paianjen. Un negustor ciudat zambeste in colt.",
-    "Pe pereti atarna scuturi si sulite ruginite. Aici se pastreaza armele castelului.",
-    "Oale mari, cuptoare reci si miros de supa veche. O scara coboara spre pivnita.",
-    "Un loc intunecat si umed, cu butoaie sparte. Se aude un mormait.",
-    "Camera din varful turnului. In mijloc sta un cufar greu, incuiat."
-};
-
-// iesirile fiecarei camere, in ordinea: nord, sud, est, vest (-1 = nu exista)
-const int IESIRI[NR_CAMERE][4] = {
-    {1, -1, -1, -1},
-    {5, 0, 3, 2},
-    {-1, -1, 1, -1},
-    {-1, 4, -1, 1},
-    {3, -1, -1, -1},
-    {-1, 1, -1, -1}
-};
-const int NR_PRODUSE = 4;
-const string PRODUS[NR_PRODUSE] = {"Potiune", "Elixir", "Scut", "Amuleta"};
-const int PRET[NR_PRODUSE] = {8, 15, 12, 20};
-
-// ---------- structuri ----------
-struct Jucator {
-    string nume;
-    int viata = 30;
-    int viataMax = 30;
-    int atac = 5;
-    int monede = 10;
-    int scor = 0;
-    int camera = CAMERA_POARTA;
-    vector<string> inventar;
-};
-struct Joc {
-    Jucator j;
-    bool gata = false;
-    string obiect[NR_CAMERE];
-    bool monstruInvins = false;
-};
-struct Monstru {
-    string nume;
-    int viata;
-    int viataMax;
-    int atac;
-    int recompensa;
-};
-
-// ---------- citire sigura ----------
-int citesteInt(const string &mesaj, int minim, int maxim) {
-    int x;
-    while (true) {
-        cout << mesaj;
-        if (cin >> x) {
-            cin.ignore(numeric_limits<streamsize>::max(), '\n');
-            if (x >= minim && x <= maxim) {
-                return x;
+int cateNave(vector<string> harta) {
+    int cate = 0;
+    for (int i = 0; i < (int)harta.size(); i++) {
+        for (int j = 0; j < (int)harta[i].size(); j++) {
+            if (harta[i][j] == 'N') {
+                cate = cate + 1;
             }
-        } else {
-            if (cin.eof()) {
-                return minim;
-            }
-            cin.clear();
-            cin.ignore(numeric_limits<streamsize>::max(), '\n');
-        }
-        cout << "Valoare invalida.\n";
-    }
-}
-
-string citesteText(const string &mesaj) {
-    string s;
-    cout << mesaj;
-    getline(cin, s);
-    if (s.empty()) {
-        return "Erou";
-    }
-    return s;
-}
-
-int zar(int minim, int maxim) {
-    return minim + rand() % (maxim - minim + 1);
-}
-
-// ---------- jucatorul ----------
-string bara(int valoare, int maxim) {
-    if (valoare < 0) {
-        valoare = 0;
-    }
-    int plin = valoare * 10 / maxim;
-    return "[" + string(plin, '#') + string(10 - plin, '.') + "]";
-}
-
-Jucator creeazaJucator() {
-    Jucator j;
-    j.nume = citesteText("Cum se numeste eroul tau? ");
-    return j;
-}
-
-void raneste(Jucator &j, int puncte) {
-    j.viata -= puncte;
-    if (j.viata < 0) {
-        j.viata = 0;
-    }
-}
-
-void vindeca(Jucator &j, int puncte) {
-    j.viata += puncte;
-    if (j.viata > j.viataMax) {
-        j.viata = j.viataMax;
-    }
-}
-
-bool esteViu(const Jucator &j) {
-    return j.viata > 0;
-}
-
-int pozitie(const vector<string> &lista, const string &nume) {
-    for (size_t i = 0; i < lista.size(); i++) {
-        if (lista[i] == nume) {
-            return (int)i;
         }
     }
-    return -1;
+    return cate;
 }
 
-int atacTotal(const Jucator &j) {
-    int total = j.atac;
-    if (pozitie(j.inventar, "Sabie") >= 0) {
-        total += 3;
+int main() {
+    vector<string> hartaTa;
+    vector<string> hartaLui;
+    for (int i = 0; i < 5; i++) {
+        hartaTa.push_back(".....");
+        hartaLui.push_back(".....");
     }
-    if (pozitie(j.inventar, "Amuleta") >= 0) {
-        total += 2;
-    }
-    return total;
-}
-
-int aparare(const Jucator &j) {
-    if (pozitie(j.inventar, "Scut") >= 0) {
-        return 2;
-    }
-    return 0;
-}
-
-void afiseazaStare(const Jucator &j) {
-    cout << "--- " << j.nume << " ---\n";
-    cout << "Viata:  " << bara(j.viata, j.viataMax) << " " << j.viata << "/" << j.viataMax << "\n";
-    cout << "Atac:   " << j.atac << "\n";
-    cout << "Monede: " << j.monede << "\n";
-    cout << "Scor:   " << j.scor << "\n";
-    cout << "Locatie: " << NUME_CAMERA[j.camera] << "\n";
-}
-
-// ---------- povestea, harta, ajutorul ----------
-void afiseazaTitlu() {
-    cout << "\n=============================\n";
-    cout << "   " << NUME_JOC << "\n";
-    cout << "=============================\n";
-}
-
-void afiseazaPoveste() {
-    cout << "\nDemult, un rege intelept a ascuns o comoara in Turnul castelului.\n";
-    cout << "Cheia comorii a fost luata de un goblin, care a fugit in pivnita.\n";
-    cout << "Tu esti eroul care trebuie sa gaseasca cheia si sa deschida cufarul.\n";
-}
-
-string caseta(int numar, int camera) {
-    const string NUME_SCURT[6] = {
-        "POARTA   ", "SALA MARE", "ARMURARIA", "BUCATARIA", "PIVNITA  ", "TURNUL   "
-    };
-    string semn = (numar == camera) ? "*" : " ";
-    return "[" + semn + to_string(numar) + " " + NUME_SCURT[numar] + " ]";
-}
-
-void afiseazaHarta(int camera) {
-    cout << "\n";
-    cout << string(17, ' ') << caseta(5, camera) << "\n";
-    cout << string(24, ' ') << "|\n";
-    cout << caseta(2, camera) << "--" << caseta(1, camera) << "--" << caseta(3, camera) << "\n";
-    cout << string(24, ' ') << "|" << string(16, ' ') << "|\n";
-    cout << string(17, ' ') << caseta(0, camera) << "  " << caseta(4, camera) << "\n";
-    if (camera >= 0) {
-        cout << "(* = aici esti tu)\n";
-    }
-}
-
-void afiseazaAjutor() {
-    cout << "\nComenzi:\n";
-    cout << "  nord, sud, est, vest   - te muti (sau n, s, e, v)\n";
-    cout << "  stare                  - vezi viata, monedele, scorul\n";
-    cout << "  harta                  - vezi harta castelului\n";
-    cout << "  ia                     - iei obiectul din camera\n";
-    cout << "  inventar               - vezi ce ai in rucsac\n";
-    cout << "  foloseste              - folosesti un obiect\n";
-    cout << "  magazin                - cumperi si vinzi (doar in Sala Mare)\n";
-    cout << "  ajutor                 - afisezi aceasta lista\n";
-    cout << "  iesire                 - parasesti jocul\n";
-}
-
-// ---------- lumea jocului ----------
-int directieDin(const string &cmd) {
-    if (cmd == "nord" || cmd == "n") {
-        return NORD;
-    }
-    if (cmd == "sud" || cmd == "s") {
-        return SUD;
-    }
-    if (cmd == "est" || cmd == "e") {
-        return EST;
-    }
-    if (cmd == "vest" || cmd == "v") {
-        return VEST;
-    }
-    return -1;
-}
-
-void descrieCamera(const Joc &g) {
-    int c = g.j.camera;
-    cout << "\n== " << NUME_CAMERA[c] << " ==\n";
-    cout << DESCRIERE[c] << "\n";
-    if (!g.obiect[c].empty()) {
-        cout << "Pe jos se afla: " << g.obiect[c] << ".\n";
-    }
-    cout << "Iesiri:";
-    for (int d = 0; d < 4; d++) {
-        if (IESIRI[c][d] >= 0) {
-            cout << " " << DIRECTII[d];
-        }
-    }
-    cout << "\n";
-}
-
-bool muta(Joc &g, int directie) {
-    int urmatoarea = IESIRI[g.j.camera][directie];
-    if (urmatoarea < 0) {
-        cout << "Nu poti merge in directia aceea.\n";
-        return false;
-    }
-    g.j.camera = urmatoarea;
-    return true;
-}
-
-void initObiecte(Joc &g) {
-    g.obiect[CAMERA_ARMURARIA] = "Sabie";
-    g.obiect[CAMERA_BUCATARIA] = "Potiune";
-    g.obiect[CAMERA_PIVNITA] = "Cheie";
-}
-
-void iaObiect(Joc &g) {
-    string &obiect = g.obiect[g.j.camera];
-    if (obiect.empty()) {
-        cout << "Nu este nimic de luat aici.\n";
-        return;
-    }
-    cout << "Ai luat: " << obiect << ".\n";
-    g.j.inventar.push_back(obiect);
-    g.j.scor += 5;
-    obiect = "";
-}
-
-void afiseazaInventar(const Jucator &j) {
-    if (j.inventar.empty()) {
-        cout << "Rucsacul este gol.\n";
-        return;
-    }
-    cout << "In rucsac:\n";
-    for (size_t i = 0; i < j.inventar.size(); i++) {
-        cout << "  " << i + 1 << ". " << j.inventar[i] << "\n";
-    }
-}
-
-void foloseste(Joc &g) {
-    string nume;
-    cout << "Ce obiect folosesti? ";
-    cin >> nume;
-    cin.ignore(numeric_limits<streamsize>::max(), '\n');
-    int p = pozitie(g.j.inventar, nume);
-    if (p < 0) {
-        cout << "Nu ai asa ceva in rucsac.\n";
-        return;
-    }
-    if (nume == "Potiune") {
-        vindeca(g.j, 15);
-        cout << "Bei potiunea. Te simti mai bine!\n";
-        g.j.inventar.erase(g.j.inventar.begin() + p);
-    } else if (nume == "Elixir") {
-        vindeca(g.j, 30);
-        cout << "Bei elixirul. Ai din nou putere!\n";
-        g.j.inventar.erase(g.j.inventar.begin() + p);
+    hartaTa[1][2] = 'N';
+    hartaTa[3][4] = 'N';
+    hartaLui[0][0] = 'N';
+    hartaLui[4][4] = 'N';
+    srand(1);
+    int randul = 1;
+    int coloana = 1;
+    char loc = hartaLui[randul - 1][coloana - 1];
+    if (loc == 'N') {
+        hartaLui[randul - 1][coloana - 1] = 'X';
+        cout << "Mai are o nava." << endl;
     } else {
-        cout << nume << " nu se foloseste asa. Il porti la tine si te ajuta singur.\n";
+        hartaLui[randul - 1][coloana - 1] = 'o';
+        cout << "Rata!" << endl;
     }
-}
-
-// ---------- lupta ----------
-void lupta(Joc &g) {
-    Monstru m = {"Goblin", 14, 14, 4, 15};
-    cout << "\n!!! Un " << m.nume << " iti iese in cale !!!\n";
-    while (m.viata > 0 && esteViu(g.j)) {
-        cout << "\n" << g.j.nume << " " << bara(g.j.viata, g.j.viataMax) << " " << g.j.viata;
-        cout << "   |   " << m.nume << " " << bara(m.viata, m.viataMax) << " " << m.viata << "\n";
-        int alegere = citesteInt("1 Ataca   2 Potiune   3 Fugi: ", 1, 3);
-        if (alegere == 1) {
-            int lovitura = atacTotal(g.j) + zar(0, 2);
-            m.viata -= lovitura;
-            cout << "Il lovesti pe " << m.nume << " cu " << lovitura << " puncte!\n";
-        } else if (alegere == 2) {
-            int p = pozitie(g.j.inventar, "Potiune");
-            if (p < 0) {
-                cout << "Nu ai nicio potiune!\n";
-                continue;
-            }
-            vindeca(g.j, 15);
-            g.j.inventar.erase(g.j.inventar.begin() + p);
-            cout << "Bei o potiune si te simti mai bine.\n";
-        } else {
-            cout << "Fugi inapoi in Bucatarie!\n";
-            g.j.camera = CAMERA_BUCATARIA;
-            return;
-        }
-        if (m.viata <= 0) {
-            break;
-        }
-        int dauna = m.atac + zar(0, 2) - aparare(g.j);
-        if (dauna < 1) {
-            dauna = 1;
-        }
-        raneste(g.j, dauna);
-        cout << m.nume << " te loveste cu " << dauna << " puncte!\n";
-    }
-    if (esteViu(g.j)) {
-        cout << "\nAi invins " << m.nume << "! Primesti " << m.recompensa << " monede.\n";
-        g.j.monede += m.recompensa;
-        g.j.scor += 20;
-        g.monstruInvins = true;
-    }
-}
-
-// ---------- magazinul ----------
-int pretVanzare(const string &nume) {
-    for (int i = 0; i < NR_PRODUSE; i++) {
-        if (PRODUS[i] == nume) {
-            return PRET[i] / 2;
-        }
-    }
-    return 4;
-}
-
-void cumpara(Jucator &j, int i) {
-    if (j.monede < PRET[i]) {
-        cout << "Nu ai destule monede (iti trebuie " << PRET[i] << ").\n";
-        return;
-    }
-    j.monede -= PRET[i];
-    j.inventar.push_back(PRODUS[i]);
-    cout << "Ai cumparat: " << PRODUS[i] << ".\n";
-}
-
-void vinde(Jucator &j) {
-    if (j.inventar.empty()) {
-        cout << "Nu ai nimic de vandut.\n";
-        return;
-    }
-    cout << "Ce vinzi?\n";
-    for (size_t i = 0; i < j.inventar.size(); i++) {
-        cout << "  " << i + 1 << ". " << j.inventar[i] << " (" << pretVanzare(j.inventar[i]) << " monede)\n";
-    }
-    int nr = citesteInt("Numarul obiectului (0 = renunt): ", 0, (int)j.inventar.size());
-    if (nr == 0) {
-        return;
-    }
-    string nume = j.inventar[nr - 1];
-    if (nume == "Cheie") {
-        cout << "Cheia nu se vinde! Fara ea nu poti deschide cufarul.\n";
-        return;
-    }
-    j.monede += pretVanzare(nume);
-    j.inventar.erase(j.inventar.begin() + (nr - 1));
-    cout << "Ai vandut: " << nume << ".\n";
-}
-
-void magazin(Joc &g) {
-    if (g.j.camera != CAMERA_SALA) {
-        cout << "Negustorul nu este aici. Il gasesti in Sala Mare.\n";
-        return;
-    }
-    int optiune;
     do {
-        cout << "\n=== Negustorul Pip === (monedele tale: " << g.j.monede << ")\n";
-        for (int i = 0; i < NR_PRODUSE; i++) {
-            cout << "  " << i + 1 << ". " << PRODUS[i] << " - " << PRET[i] << " monede\n";
-        }
-        cout << "  " << NR_PRODUSE + 1 << ". Vinde un obiect\n";
-        cout << "  0. Iesi din magazin\n";
-        optiune = citesteInt("Alege: ", 0, NR_PRODUSE + 1);
-        if (optiune >= 1 && optiune <= NR_PRODUSE) {
-            cumpara(g.j, optiune - 1);
-        } else if (optiune == NR_PRODUSE + 1) {
-            vinde(g.j);
-        }
-    } while (optiune != 0);
-}
-
-// ---------- misiuni si final ----------
-
-// ---------- salvare ----------
-
-// ---------- teste ----------
-
-// ---------- bucla jocului ----------
-void dupaMutare(Joc &g) {
-    descrieCamera(g);
-    if (g.j.camera == CAMERA_PIVNITA && !g.monstruInvins) {
-        lupta(g);
-        if (esteViu(g.j) && g.j.camera != CAMERA_PIVNITA) {
-            descrieCamera(g);
-        }
+        randul = rand() % 5 + 1;
+        coloana = rand() % 5 + 1;
+        loc = hartaTa[randul - 1][coloana - 1];
+    } while (loc == 'X' || loc == 'o');
+    cout << "Calculatorul trage la " << randul << " " << coloana << endl;
+    if (loc == 'N') {
+        hartaTa[randul - 1][coloana - 1] = 'X';
+        cout << "Calculatorul: Lovit!" << endl;
+    } else {
+        hartaTa[randul - 1][coloana - 1] = 'o';
+        cout << "Calculatorul: Rata!" << endl;
     }
-}
-
-void joaca(Joc &g) {
-    descrieCamera(g);
-    string cmd;
-    while (!g.gata) {
-        cout << "\n> ";
-        if (!(cin >> cmd)) {
-            break;
-        }
-        cin.ignore(numeric_limits<streamsize>::max(), '\n');
-        int d = directieDin(cmd);
-        if (d >= 0) {
-            if (muta(g, d)) {
-                dupaMutare(g);
-            }
-        } else if (cmd == "stare") {
-            afiseazaStare(g.j);
-        } else if (cmd == "harta") {
-            afiseazaHarta(g.j.camera);
-        } else if (cmd == "ajutor") {
-            afiseazaAjutor();
-        } else if (cmd == "ia") {
-            iaObiect(g);
-        } else if (cmd == "inventar") {
-            afiseazaInventar(g.j);
-        } else if (cmd == "foloseste") {
-            foloseste(g);
-        } else if (cmd == "magazin") {
-            magazin(g);
-        } else if (cmd == "iesire") {
-            g.gata = true;
-        } else {
-            cout << "Nu inteleg comanda. Scrie ajutor.\n";
-        }
-        if (!esteViu(g.j)) {
-            cout << "\nAi pierdut. Jocul este gata.\n";
-            g.gata = true;
-        }
-    }
-}
-
-// ---------- meniul principal ----------
-void jocNou() {
-    Joc g;
-    g.j = creeazaJucator();
-    initObiecte(g);
-    joaca(g);
-}
-
-void afiseazaMeniu() {
-    afiseazaTitlu();
-    cout << "  1. Joc nou\n";
-    cout << "  2. Harta castelului\n";
-    cout << "  3. Cum se joaca\n";
-    cout << "  0. Iesire\n";
-}
-
-int main() {
-    srand((unsigned)time(0));
-    int optiune;
-    do {
-        afiseazaMeniu();
-        optiune = citesteInt("Alege: ", 0, 9);
-        switch (optiune) {
-            case 1:
-                jocNou();
-                break;
-            case 2:
-                afiseazaHarta(-1);
-                break;
-            case 3:
-                afiseazaPoveste();
-                afiseazaAjutor();
-                break;
-            case 0:
-                cout << "\nLa revedere!\n";
-                break;
-            default:
-                cout << "Optiunea nu exista.\n";
-        }
-    } while (optiune != 0);
+    cout << cateNave(hartaLui) << endl;
+    cout << cateNave(hartaTa) << endl;
     return 0;
 }
 ```
 
-**Exemplu de rulare** (tastezi `1`, `Ana`, `nord`, `magazin`, `1`, `2`, `5`, `1`, `0`, `inventar`, `stare`, `iesire`, `0`; la tine zarurile dau alte rezultate):
+**Ieșire:**
+```
+Mai are o nava.
+Calculatorul trage la 3 5
+Calculatorul: Rata!
+1
+2
 ```
 
-=============================
-   CASTELUL UITAT
-=============================
-  1. Joc nou
-  2. Harta castelului
-  3. Cum se joaca
-  0. Iesire
-Alege: 1
-Cum se numeste eroul tau? Ana
+Tu ai lovit nava lui de pe rândul 1. Semnul `X` stă în `hartaLui`. Lui îi mai rămâne nava de pe rândul 5, deci prima cifră este 1. El trage pe `hartaTa`, la 3 și 5, și ratează. Navele tale rămân 2. `Mai are o nava.` este despre flota lui. `Rata!` de la el este despre flota ta.
 
-== Poarta castelului ==
-Poarta veche, ruginita, scartaie in vant. In fata ta se vede Sala Mare.
-Iesiri: nord
+**Încearcă tu (8 min)**  
+- [ ] Schimbi tragerea ta în `5` și `5` și vezi că tot îi rămâne o navă  
+- [ ] Tragi la `2` și `3` și citești `Rata!`: acolo este nava ta, nu a lui  
+- [ ] Spui în ce vector se scrie `o` de la el  
 
-> nord
+### Exemplul 3 — Tu termini înaintea lui
 
-== Sala Mare ==
-O sala uriasa, cu un candelabru plin de panze de paianjen. Un negustor ciudat zambeste in colt.
-Iesiri: nord sud est vest
+```cpp
+#include <iostream>
+#include <cstdlib>
+#include <string>
+#include <vector>
+using namespace std;
 
-> magazin
+int cateNave(vector<string> harta) {
+    int cate = 0;
+    for (int i = 0; i < (int)harta.size(); i++) {
+        for (int j = 0; j < (int)harta[i].size(); j++) {
+            if (harta[i][j] == 'N') {
+                cate = cate + 1;
+            }
+        }
+    }
+    return cate;
+}
 
-=== Negustorul Pip === (monedele tale: 10)
-  1. Potiune - 8 monede
-  2. Elixir - 15 monede
-  3. Scut - 12 monede
-  4. Amuleta - 20 monede
-  5. Vinde un obiect
-  0. Iesi din magazin
-Alege: 1
-Ai cumparat: Potiune.
-
-=== Negustorul Pip === (monedele tale: 2)
-  1. Potiune - 8 monede
-  2. Elixir - 15 monede
-  3. Scut - 12 monede
-  4. Amuleta - 20 monede
-  5. Vinde un obiect
-  0. Iesi din magazin
-Alege: 2
-Nu ai destule monede (iti trebuie 15).
-
-=== Negustorul Pip === (monedele tale: 2)
-  1. Potiune - 8 monede
-  2. Elixir - 15 monede
-  3. Scut - 12 monede
-  4. Amuleta - 20 monede
-  5. Vinde un obiect
-  0. Iesi din magazin
-Alege: 5
-Ce vinzi?
-  1. Potiune (4 monede)
-Numarul obiectului (0 = renunt): 1
-Ai vandut: Potiune.
-
-=== Negustorul Pip === (monedele tale: 6)
-  1. Potiune - 8 monede
-  2. Elixir - 15 monede
-  3. Scut - 12 monede
-  4. Amuleta - 20 monede
-  5. Vinde un obiect
-  0. Iesi din magazin
-Alege: 0
-
-> inventar
-Rucsacul este gol.
-
-> stare
---- Ana ---
-Viata:  [##########] 30/30
-Atac:   5
-Monede: 6
-Scor:   0
-Locatie: Sala Mare
-
-> iesire
-
-=============================
-   CASTELUL UITAT
-=============================
-  1. Joc nou
-  2. Harta castelului
-  3. Cum se joaca
-  0. Iesire
-Alege: 0
-
-La revedere!
+int main() {
+    vector<string> hartaTa;
+    vector<string> hartaLui;
+    for (int i = 0; i < 5; i++) {
+        hartaTa.push_back(".....");
+        hartaLui.push_back(".....");
+    }
+    hartaTa[1][2] = 'N';
+    hartaTa[3][4] = 'N';
+    hartaLui[0][0] = 'N';
+    hartaLui[4][4] = 'N';
+    vector<int> planRand;
+    vector<int> planCol;
+    planRand.push_back(1);
+    planCol.push_back(1);
+    planRand.push_back(5);
+    planCol.push_back(5);
+    srand(1);
+    int pas = 0;
+    int lui = 0;
+    while (cateNave(hartaLui) > 0 && cateNave(hartaTa) > 0) {
+        int randul = planRand[pas];
+        int coloana = planCol[pas];
+        pas = pas + 1;
+        char loc = hartaLui[randul - 1][coloana - 1];
+        if (loc == 'N') {
+            hartaLui[randul - 1][coloana - 1] = 'X';
+            if (cateNave(hartaLui) == 0) {
+                cout << "Ai castigat." << endl;
+                break;
+            }
+            cout << "Mai are o nava." << endl;
+        } else {
+            hartaLui[randul - 1][coloana - 1] = 'o';
+            cout << "Rata!" << endl;
+        }
+        do {
+            randul = rand() % 5 + 1;
+            coloana = rand() % 5 + 1;
+            loc = hartaTa[randul - 1][coloana - 1];
+        } while (loc == 'X' || loc == 'o');
+        lui = lui + 1;
+        cout << "Calculatorul trage la " << randul << " " << coloana << endl;
+        if (loc == 'N') {
+            hartaTa[randul - 1][coloana - 1] = 'X';
+            cout << "Calculatorul: Lovit!" << endl;
+            if (cateNave(hartaTa) == 0) {
+                cout << "Calculatorul a scufundat flota." << endl;
+                break;
+            }
+        } else {
+            hartaTa[randul - 1][coloana - 1] = 'o';
+            cout << "Calculatorul: Rata!" << endl;
+        }
+    }
+    cout << cateNave(hartaTa) << endl;
+    cout << lui << endl;
+    return 0;
+}
 ```
 
-</details>
+**Ieșire:**
+```
+Mai are o nava.
+Calculatorul trage la 3 5
+Calculatorul: Rata!
+Ai castigat.
+2
+1
+```
+
+Prima ta lovitură îi lasă o navă, deci el trage o dată și ratează pe harta ta. A doua lovitură, rândul 5 coloana 5, îi golește flota. `break` iese înainte de a doua tragere a lui. Prima cifră de la final sunt navele tale: 2. A doua sunt tragerile lui: 1.
+
+**Încearcă tu (8 min)**  
+- [ ] Începi cu `5` și `5`, apoi `1` și `1`. El tot trage o dată, la 3 și 5  
+- [ ] Scoți `break` și spui de ce ar mai ajunge la `rand`  
+- [ ] Spui de ce `while` se uită la ambele flote  
+
+### Exemplul 4 — Căsuța folosită este pe harta lui
+
+```cpp
+#include <iostream>
+#include <cstdlib>
+#include <string>
+#include <vector>
+using namespace std;
+
+int cateNave(vector<string> harta) {
+    int cate = 0;
+    for (int i = 0; i < (int)harta.size(); i++) {
+        for (int j = 0; j < (int)harta[i].size(); j++) {
+            if (harta[i][j] == 'N') {
+                cate = cate + 1;
+            }
+        }
+    }
+    return cate;
+}
+
+int main() {
+    vector<string> hartaTa;
+    vector<string> hartaLui;
+    for (int i = 0; i < 5; i++) {
+        hartaTa.push_back(".....");
+        hartaLui.push_back(".....");
+    }
+    hartaTa[1][2] = 'N';
+    hartaTa[3][4] = 'N';
+    hartaLui[0][0] = 'N';
+    hartaLui[4][4] = 'N';
+    vector<int> planRand;
+    vector<int> planCol;
+    planRand.push_back(1);
+    planCol.push_back(1);
+    planRand.push_back(1);
+    planCol.push_back(1);
+    planRand.push_back(5);
+    planCol.push_back(5);
+    srand(1);
+    int pas = 0;
+    int lui = 0;
+    while (cateNave(hartaLui) > 0 && cateNave(hartaTa) > 0) {
+        int randul = planRand[pas];
+        int coloana = planCol[pas];
+        pas = pas + 1;
+        char loc = hartaLui[randul - 1][coloana - 1];
+        if (loc == 'X' || loc == 'o') {
+            cout << "Deja ai tras." << endl;
+            continue;
+        }
+        if (loc == 'N') {
+            hartaLui[randul - 1][coloana - 1] = 'X';
+            if (cateNave(hartaLui) == 0) {
+                cout << "Ai castigat." << endl;
+                break;
+            }
+            cout << "Mai are o nava." << endl;
+        } else {
+            hartaLui[randul - 1][coloana - 1] = 'o';
+            cout << "Rata!" << endl;
+        }
+        do {
+            randul = rand() % 5 + 1;
+            coloana = rand() % 5 + 1;
+            loc = hartaTa[randul - 1][coloana - 1];
+        } while (loc == 'X' || loc == 'o');
+        lui = lui + 1;
+        cout << "Calculatorul trage la " << randul << " " << coloana << endl;
+        if (loc == 'N') {
+            hartaTa[randul - 1][coloana - 1] = 'X';
+            cout << "Calculatorul: Lovit!" << endl;
+            if (cateNave(hartaTa) == 0) {
+                cout << "Calculatorul a scufundat flota." << endl;
+                break;
+            }
+        } else {
+            hartaTa[randul - 1][coloana - 1] = 'o';
+            cout << "Calculatorul: Rata!" << endl;
+        }
+    }
+    cout << lui << endl;
+    return 0;
+}
+```
+
+**Ieșire:**
+```
+Mai are o nava.
+Calculatorul trage la 3 5
+Calculatorul: Rata!
+Deja ai tras.
+Ai castigat.
+1
+```
+
+A doua cerere este tot rândul 1, coloana 1. Acolo, pe harta lui, este deja `X`. `continue` urcă la început și `rand` nu se cheamă. El a tras o singură dată. Verificarea se face în `hartaLui`. Un `o` de pe harta ta nu înseamnă că tu ai tras deja acolo, la el.
+
+**Încearcă tu (8 min)**  
+- [ ] Înlocuiești a doua tragere cu `2` și `2` și citești `Rata!`  
+- [ ] Scoți `continue` și numeri tragerile lui  
+- [ ] Spui de ce te uiți la `hartaLui`, nu la `hartaTa`  
+
+### Exemplul 5 — El îți scufundă flota
+
+```cpp
+#include <iostream>
+#include <cstdlib>
+#include <string>
+#include <vector>
+using namespace std;
+
+int cateNave(vector<string> harta) {
+    int cate = 0;
+    for (int i = 0; i < (int)harta.size(); i++) {
+        for (int j = 0; j < (int)harta[i].size(); j++) {
+            if (harta[i][j] == 'N') {
+                cate = cate + 1;
+            }
+        }
+    }
+    return cate;
+}
+
+int main() {
+    vector<string> hartaTa;
+    vector<string> hartaLui;
+    for (int i = 0; i < 5; i++) {
+        hartaTa.push_back(".....");
+        hartaLui.push_back(".....");
+    }
+    hartaTa[1][2] = 'X';
+    hartaTa[3][4] = 'N';
+    hartaTa[2][4] = 'o';
+    hartaTa[3][3] = 'o';
+    hartaTa[0][2] = 'o';
+    hartaTa[4][3] = 'o';
+    hartaLui[0][0] = 'N';
+    hartaLui[4][4] = 'N';
+    vector<int> planRand;
+    vector<int> planCol;
+    planRand.push_back(2);
+    planCol.push_back(2);
+    srand(1);
+    int pas = 0;
+    while (cateNave(hartaLui) > 0 && cateNave(hartaTa) > 0) {
+        int randul = planRand[pas];
+        int coloana = planCol[pas];
+        pas = pas + 1;
+        char loc = hartaLui[randul - 1][coloana - 1];
+        if (loc == 'N') {
+            hartaLui[randul - 1][coloana - 1] = 'X';
+            if (cateNave(hartaLui) == 0) {
+                cout << "Ai castigat." << endl;
+                break;
+            }
+            cout << "Mai are o nava." << endl;
+        } else {
+            hartaLui[randul - 1][coloana - 1] = 'o';
+            cout << "Rata!" << endl;
+        }
+        do {
+            randul = rand() % 5 + 1;
+            coloana = rand() % 5 + 1;
+            loc = hartaTa[randul - 1][coloana - 1];
+        } while (loc == 'X' || loc == 'o');
+        cout << "Calculatorul trage la " << randul << " " << coloana << endl;
+        if (loc == 'N') {
+            hartaTa[randul - 1][coloana - 1] = 'X';
+            cout << "Calculatorul: Lovit!" << endl;
+            if (cateNave(hartaTa) == 0) {
+                cout << "Calculatorul a scufundat flota." << endl;
+                break;
+            }
+        } else {
+            hartaTa[randul - 1][coloana - 1] = 'o';
+            cout << "Calculatorul: Rata!" << endl;
+        }
+    }
+    cout << cateNave(hartaLui) << endl;
+    return 0;
+}
+```
+
+**Ieșire:**
+```
+Rata!
+Calculatorul trage la 4 5
+Calculatorul: Lovit!
+Calculatorul a scufundat flota.
+2
+```
+
+Nava ta de pe rândul 2 este deja `X`. Pe harta ta sunt deja `o` la rândul 3 coloana 5, rândul 4 coloana 4, rândul 1 coloana 3 și rândul 5 coloana 4. Tu ratezi la 2 și 2, pe harta lui. `do while` sare peste căsuțele folosite de pe harta ta și nimerește nava rămasă, rândul 4 coloana 5. Ultima linie sunt navele lui: încă 2. Flota lui a rămas întreagă, a ta s-a terminat.
+
+**Încearcă tu (8 min)**  
+- [ ] Ștergi `o` de pe rândul 3, coloana 5 și vezi că el ratează acolo  
+- [ ] Pui și tu o lovitură la `1` și `1` înainte de ratarea lui  
+- [ ] Spui de ce `o` de pe harta ta nu se caută în `hartaLui`  
+
+### Exemplul 6 — Două hărți
+
+```cpp
+#include <iostream>
+#include <cstdlib>
+#include <string>
+#include <vector>
+using namespace std;
+
+void arata(vector<string> harta) {
+    cout << "  1 2 3 4 5" << endl;
+    for (int i = 0; i < (int)harta.size(); i++) {
+        cout << i + 1;
+        for (int j = 0; j < (int)harta[i].size(); j++) {
+            char c = harta[i][j];
+            if (c == 'N') {
+                c = '.';
+            }
+            cout << " " << c;
+        }
+        cout << endl;
+    }
+}
+
+int cateNave(vector<string> harta) {
+    int cate = 0;
+    for (int i = 0; i < (int)harta.size(); i++) {
+        for (int j = 0; j < (int)harta[i].size(); j++) {
+            if (harta[i][j] == 'N') {
+                cate = cate + 1;
+            }
+        }
+    }
+    return cate;
+}
+
+int main() {
+    vector<string> hartaTa;
+    vector<string> hartaLui;
+    for (int i = 0; i < 5; i++) {
+        hartaTa.push_back(".....");
+        hartaLui.push_back(".....");
+    }
+    hartaTa[1][2] = 'N';
+    hartaTa[3][4] = 'N';
+    hartaLui[0][0] = 'N';
+    hartaLui[4][4] = 'N';
+    srand(1);
+
+    while (cateNave(hartaLui) > 0 && cateNave(hartaTa) > 0) {
+        cout << "Harta ta" << endl;
+        arata(hartaTa);
+        cout << "Harta lui" << endl;
+        arata(hartaLui);
+        int randul;
+        int coloana;
+        cout << "Rand: ";
+        if (!(cin >> randul)) {
+            cin.clear();
+            cin.ignore(1000, '\n');
+            cout << "Scrie un numar." << endl;
+            continue;
+        }
+        cout << "Coloana: ";
+        if (!(cin >> coloana)) {
+            cin.clear();
+            cin.ignore(1000, '\n');
+            cout << "Scrie un numar." << endl;
+            continue;
+        }
+        if (randul < 1 || randul > 5 || coloana < 1 || coloana > 5) {
+            cout << "Alege intre 1 si 5." << endl;
+            continue;
+        }
+        char loc = hartaLui[randul - 1][coloana - 1];
+        if (loc == 'X' || loc == 'o') {
+            cout << "Deja ai tras." << endl;
+            continue;
+        }
+        if (loc == 'N') {
+            hartaLui[randul - 1][coloana - 1] = 'X';
+            if (cateNave(hartaLui) == 0) {
+                cout << "Ai castigat." << endl;
+                break;
+            }
+            cout << "Mai are o nava." << endl;
+        } else {
+            hartaLui[randul - 1][coloana - 1] = 'o';
+            cout << "Rata!" << endl;
+        }
+        do {
+            randul = rand() % 5 + 1;
+            coloana = rand() % 5 + 1;
+            loc = hartaTa[randul - 1][coloana - 1];
+        } while (loc == 'X' || loc == 'o');
+        cout << "Calculatorul trage la " << randul << " " << coloana << endl;
+        if (loc == 'N') {
+            hartaTa[randul - 1][coloana - 1] = 'X';
+            cout << "Calculatorul: Lovit!" << endl;
+            if (cateNave(hartaTa) == 0) {
+                cout << "Calculatorul a scufundat flota." << endl;
+                break;
+            }
+        } else {
+            hartaTa[randul - 1][coloana - 1] = 'o';
+            cout << "Calculatorul: Rata!" << endl;
+        }
+    }
+    cout << "Harta ta" << endl;
+    arata(hartaTa);
+    cout << "Harta lui" << endl;
+    arata(hartaLui);
+    return 0;
+}
+```
+
+**Rulare** (tastezi `1`, apoi `1`, apoi `5`, apoi `5`):
+```
+Harta ta
+  1 2 3 4 5
+1 . . . . .
+2 . . . . .
+3 . . . . .
+4 . . . . .
+5 . . . . .
+Harta lui
+  1 2 3 4 5
+1 . . . . .
+2 . . . . .
+3 . . . . .
+4 . . . . .
+5 . . . . .
+Rand: 1
+Coloana: 1
+Mai are o nava.
+Calculatorul trage la 3 5
+Calculatorul: Rata!
+Harta ta
+  1 2 3 4 5
+1 . . . . .
+2 . . . . .
+3 . . . . o
+4 . . . . .
+5 . . . . .
+Harta lui
+  1 2 3 4 5
+1 X . . . .
+2 . . . . .
+3 . . . . .
+4 . . . . .
+5 . . . . .
+Rand: 5
+Coloana: 5
+Ai castigat.
+Harta ta
+  1 2 3 4 5
+1 . . . . .
+2 . . . . .
+3 . . . . o
+4 . . . . .
+5 . . . . .
+Harta lui
+  1 2 3 4 5
+1 X . . . .
+2 . . . . .
+3 . . . . .
+4 . . . . .
+5 . . . . X
+```
+
+La început ambele desene sunt numai puncte. `X` de pe rândul 1 apare pe harta lui. `o` de pe rândul 3 apare pe harta ta. A doua ta lovitură închide flota lui, iar el nu mai trage. Pe harta ta nu apare niciun `X`: navele tale au rămas în memorie, ascunse.
+
+Dacă începi cu `5` și `5`, apoi `1` și `1`, el tot trage o dată, tot la 3 și 5. Dacă tragi `2` și `3`, mesajul este `Rata!`: aceea este nava ta, pe cealaltă hartă. El tot ajunge la 3 și 5. `9` dă `Alege intre 1 si 5.` O literă dă `Scrie un numar.` Niciuna dintre ele nu îl pune pe el să tragă.
+
+**Încearcă tu (12 min)**  
+- [ ] Începi cu `5` și `5`, apoi închizi cu `1` și `1`  
+- [ ] Tragi `2` și `3` și cauți `X` pe harta ta: nu apare  
+- [ ] Repeți `1` și `1`, apoi scrii `9` și o literă  
 
 ---
 
-## Proiect / exerciții de finalizat AZI
+## De făcut azi — „Două hărți”
 
-### Exercițiul A — Joc_L46.cpp (obligatoriu)
-Scrie programul din Exemplul 12, pornind de la `Joc_L45.cpp`. Cumpără un scut și vezi dacă loviturile primite se micșorează. Încearcă să cumperi ceva ce nu poți plăti, să vinzi cheia și să alegi un număr greșit.
-
-### Exercițiul B — Produsele tale
-Schimbă produsele, prețurile și efectele după tema ta (de exemplu: „Hartă” în loc de „Scut”). Păstrează cel puțin 4 produse și verifică dacă prețurile sunt echilibrate față de monedele care se pot câștiga.
-
-### Exercițiul C — Negustorul vorbește
-Adaugă mesaje pentru negustor: o urare când intri („Bine ai venit!”), o replică la cumpărare și una la plecare.
-
-### Exercițiul D — Istoric de cumpărături *(Provocare, opțional)*
-Pornind de la Exemplul 10, ține un istoric al cumpărăturilor din joc și afișează totalul cheltuit când ieși din magazin.
-
-### Exercițiul E — Stoc limitat *(Provocare, opțional)*
-Fiecare produs are un stoc (de exemplu, 2 poțiuni). Când stocul ajunge la `0`, produsul nu mai poate fi cumpărat. Folosește un al treilea tablou paralel, `STOC`.
+| | Ce trebuie să ai |
+|---|---|
+| **Minim** | Doi vectori. O tragere a ta în `hartaLui` și o tragere a lui în `hartaTa`, cu `srand(1)` |
+| **Complet** | Minim + ture până când o flotă ajunge la 0. Dacă tu termini, `break` vine înainte de el. Navele sunt ascunse pe ambele desene |
 
 **Gata când:**
-- [ ] Programul compilează fără erori sau avertismente  
-- [ ] Magazinul se deschide doar în Sala Mare  
-- [ ] Nu poți cumpăra fără monede suficiente și nu poți vinde cheia  
-- [ ] Scutul și amuleta schimbă lupta (se vede în loviturile primite și date)  
-- [ ] Elixirul și poțiunea vindecă, dar nu peste viața maximă  
-- [ ] Ai salvat fișierul ca `Joc_L46.cpp`  
+- [ ] Programul compilează fără erori  
+- [ ] `srand(1)` este chemat o singură dată, înainte de `while`  
+- [ ] (Complet) După `1`, `1`, apoi `5`, `5`, el spune o singură dată rândul 3 și coloana 5  
+- [ ] (Complet) Mesajul final este `Ai castigat.`  
+- [ ] (Complet) Pe harta lui sunt două `X`. Pe harta ta este un `o`, fără `X`  
+- [ ] Fișierul programului se numește `Prenume_Nume_M5L6.cpp`
 
 ---
 
-## Bonus / Provocare (dacă ai terminat)
-- [ ] Adaugă un produs care nu poate fi cumpărat decât o singură dată (de exemplu, o armură)  
-- [ ] Fă prețurile să se schimbe în fiecare zi de joc, după o regulă a ta  
-- [ ] Adaugă un al doilea negustor într-o altă cameră, cu alte produse  
-- [ ] Adaugă o funcție `afiseazaMonede` care colorează sau desenează monedele  
+## Bonus ★★★ — Provocare: Câte semne
+*Doar dacă ai terminat Complet. Lucrezi în același fișier, pe aceleași două hărți.*
+
+Numeri semnele tale, semnele lui și navele tale de la final. Un semn se numără doar când pui `X` sau `o`. `continue` nu crește niciun număr.
+
+- [ ] Cu `1` și `1`, apoi `5` și `5`, ale tale sunt 2 și ale lui sunt 1  
+- [ ] Navele tale de la final sunt 2  
+- [ ] Linia de final este `Ai castigat.`  
+- [ ] Dacă el pune ultimul `X` pe harta ta, linia este `Calculatorul a scufundat flota.`  
+
+```cpp
+#include <iostream>
+#include <cstdlib>
+#include <string>
+#include <vector>
+using namespace std;
+
+int cateNave(vector<string> harta) {
+    int cate = 0;
+    for (int i = 0; i < (int)harta.size(); i++) {
+        for (int j = 0; j < (int)harta[i].size(); j++) {
+            if (harta[i][j] == 'N') {
+                cate = cate + 1;
+            }
+        }
+    }
+    return cate;
+}
+
+int main() {
+    vector<string> hartaTa;
+    vector<string> hartaLui;
+    for (int i = 0; i < 5; i++) {
+        hartaTa.push_back(".....");
+        hartaLui.push_back(".....");
+    }
+    hartaTa[1][2] = 'N';
+    hartaTa[3][4] = 'N';
+    hartaLui[0][0] = 'N';
+    hartaLui[4][4] = 'N';
+    vector<int> planRand;
+    vector<int> planCol;
+    planRand.push_back(1);
+    planCol.push_back(1);
+    planRand.push_back(5);
+    planCol.push_back(5);
+    srand(1);
+    int pas = 0;
+    int tale = 0;
+    int lui = 0;
+    while (cateNave(hartaLui) > 0 && cateNave(hartaTa) > 0) {
+        int randul = planRand[pas];
+        int coloana = planCol[pas];
+        pas = pas + 1;
+        char loc = hartaLui[randul - 1][coloana - 1];
+        if (loc == 'X' || loc == 'o') {
+            cout << "Deja ai tras." << endl;
+            continue;
+        }
+        if (loc == 'N') {
+            hartaLui[randul - 1][coloana - 1] = 'X';
+            tale = tale + 1;
+            if (cateNave(hartaLui) == 0) {
+                cout << "Ai castigat." << endl;
+                break;
+            }
+            cout << "Mai are o nava." << endl;
+        } else {
+            hartaLui[randul - 1][coloana - 1] = 'o';
+            tale = tale + 1;
+            cout << "Rata!" << endl;
+        }
+        do {
+            randul = rand() % 5 + 1;
+            coloana = rand() % 5 + 1;
+            loc = hartaTa[randul - 1][coloana - 1];
+        } while (loc == 'X' || loc == 'o');
+        lui = lui + 1;
+        cout << "Calculatorul trage la " << randul << " " << coloana << endl;
+        if (loc == 'N') {
+            hartaTa[randul - 1][coloana - 1] = 'X';
+            cout << "Calculatorul: Lovit!" << endl;
+            if (cateNave(hartaTa) == 0) {
+                cout << "Calculatorul a scufundat flota." << endl;
+                break;
+            }
+        } else {
+            hartaTa[randul - 1][coloana - 1] = 'o';
+            cout << "Calculatorul: Rata!" << endl;
+        }
+    }
+    cout << tale << endl;
+    cout << lui << endl;
+    cout << cateNave(hartaTa) << endl;
+    return 0;
+}
+```
+
+**Ieșire:**
+```
+Mai are o nava.
+Calculatorul trage la 3 5
+Calculatorul: Rata!
+Ai castigat.
+2
+1
+2
+```
+
+Prima cifră sunt semnele tale, ambele `X` pe harta lui. A doua sunt semnele lui: un `o` pe harta ta. A treia sunt navele tale rămase. Tot 2, pentru că el a ratat.
 
 ---
 
@@ -1502,43 +778,324 @@ Fiecare produs are un stoc (de exemplu, 2 poțiuni). Când stocul ajunge la `0`,
 
 | Ce vezi | Cauza | Corect |
 |---------|-------|--------|
-| Poți cumpăra și când nu ai monede | Lipsește verificarea | `if (j.monede < PRET[i]) { … return; }` |
-| Produsul greșit este cumpărat | Ai confundat numărul din meniu (de la 1) cu poziția (de la 0) | `cumpara(j, optiune - 1)` |
-| Monedele devin negative | Ai scăzut înainte să verifici | Verifici întâi, scazi apoi |
-| Cheia se vinde și jocul nu mai poate fi terminat | Lipsește regula pentru cheie | `if (nume == "Cheie") { … return; }` |
-| Se șterge alt obiect decât cel vândut | Indicele din `erase` este greșit | `erase(begin() + (nr - 1))` |
-| Scutul nu are efect | Uitat `- aparare(...)` în formula daunelor | `dauna = atac + zar - aparare(g.j)` și minimum `1` |
-| Magazinul funcționează în orice cameră | Lipsește verificarea camerei | `if (g.j.camera != CAMERA_SALA) { … return; }` |
+| `X` tău apare pe harta ta | Ai scris în `hartaTa` | Lovitura ta intră în `hartaLui` |
+| El mai trage după `Ai castigat.` | Lipsește `break` | `break` când `cateNave(hartaLui)` este 0 |
+| `Deja ai tras.` și totuși el trage | `continue` lipsește, sau te uiți la harta ta | `continue` după ce citești `hartaLui` |
+| La `2` și `3` spui că ai lovit | Acolo este nava ta | Navele lui sunt la 1 1 și la 5 5 |
+| El trage mereu la 3 și 5 | `srand(1)` este în `while` | O singură chemare, înainte de buclă |
+| `N` apare pe desen | `arata` nu înlocuiește litera | `if (c == 'N') c = '.';` pe ambele hărți |
 
 ---
 
 ## Recapitulare pe scurt
-
-- Produsele stau în tablouri paralele: `PRODUS[i]` și `PRET[i]`.
-- Cumpărarea: verifici monedele, scazi prețul, adaugi produsul în rucsac.
-- Vânzarea: calculezi prețul (jumătate), ștergi obiectul din rucsac, adaugi monedele; cheia nu se vinde.
-- Meniul magazinului este o buclă `do … while` cu citire sigură.
-- Obiectele care te ajută singure (sabia, amuleta, scutul) sunt verificate cu `pozitie(...) >= 0`.
-- Daunele primite: `atac + zar - aparare`, dar cel puțin `1`.
+- `hartaTa` și `hartaLui` sunt doi vectori.  
+- Tu scrii `X` sau `o` la el. El scrie `X` sau `o` la tine.  
+- `while` ține ture până când una dintre flote ajunge la 0.  
+- Cu `1` și `1`, apoi `5` și `5`, el ratează o dată la 3 și 5, iar tu câștigi. Navele tale rămân 2.  
+- Bonusul numără semnele: 2, 1 și încă 2 nave ale tale.  
 
 ---
 
 ## Quiz scurt
-- Cum păstrezi produsele și prețurile lor?  
-- Ce verifici înainte să cumperi un produs?  
-- La ce preț vinzi un obiect și ce obiect nu se poate vinde?  
-- Cum verifici dacă ai un obiect în rucsac?  
-- Cum se calculează daunele primite, cu cel puțin `1`?  
+- De ce sunt doi vectori?  
+- Unde se scrie tragerea ta și unde se scrie a lui?  
+- Ce se întâmplă la `1`, `1`, apoi `5`, `5`?  
+- De ce `2` și `3` este `Rata!`?  
+- Ce trei numere scrie bonusul la final?  
 
 ---
 
 ## Temă
-1. Termină Exercițiul A și joacă până când reușești să cumperi și să folosești fiecare produs.  
-2. Fă un tabel cu produsele jocului tău: preț de cumpărare, preț de vânzare, efect.  
-3. Gândește-te la **final**: ce trebuie să facă eroul ca să câștige? Ce îl face să piardă? Scrie 3–4 propoziții.  
-4. Salvează tot ca `Joc_L46.cpp`.
+1. Refă **Exemplele 1–6** pe calculatorul tău.  
+2. Joacă `1` și `1`, apoi `5` și `5`, și uită-te pe care hartă apare `X`.  
+3. Rulează bonusul și verifică 2, 1 și 2.  
+4. Salvează tot ca `Tema_M5L6_Prenume_Nume.cpp`.
+
+### Exemple pentru acasă
+Aceste exemple folosesc exact ce ai învățat azi.
+
+**Acasă 1 — Un semn nu trece dincolo**
+```cpp
+#include <iostream>
+#include <string>
+#include <vector>
+using namespace std;
+
+int cateNave(vector<string> harta) {
+    int cate = 0;
+    for (int i = 0; i < (int)harta.size(); i++) {
+        for (int j = 0; j < (int)harta[i].size(); j++) {
+            if (harta[i][j] == 'N') {
+                cate = cate + 1;
+            }
+        }
+    }
+    return cate;
+}
+
+int main() {
+    vector<string> hartaTa;
+    vector<string> hartaLui;
+    for (int i = 0; i < 5; i++) {
+        hartaTa.push_back(".....");
+        hartaLui.push_back(".....");
+    }
+    hartaTa[1][2] = 'N';
+    hartaLui[0][0] = 'N';
+    cout << cateNave(hartaTa) << endl;
+    cout << cateNave(hartaLui) << endl;
+    hartaLui[0][0] = 'X';
+    cout << cateNave(hartaTa) << endl;
+    cout << cateNave(hartaLui) << endl;
+    return 0;
+}
+```
+```
+1
+1
+1
+0
+```
+
+**Acasă 2 — Rândul 2 este nava ta**
+```cpp
+#include <iostream>
+#include <cstdlib>
+#include <string>
+#include <vector>
+using namespace std;
+
+int cateNave(vector<string> harta) {
+    int cate = 0;
+    for (int i = 0; i < (int)harta.size(); i++) {
+        for (int j = 0; j < (int)harta[i].size(); j++) {
+            if (harta[i][j] == 'N') {
+                cate = cate + 1;
+            }
+        }
+    }
+    return cate;
+}
+
+int main() {
+    vector<string> hartaTa;
+    vector<string> hartaLui;
+    for (int i = 0; i < 5; i++) {
+        hartaTa.push_back(".....");
+        hartaLui.push_back(".....");
+    }
+    hartaTa[1][2] = 'N';
+    hartaTa[3][4] = 'N';
+    hartaLui[0][0] = 'N';
+    hartaLui[4][4] = 'N';
+    srand(1);
+    int randul = 2;
+    int coloana = 3;
+    char loc = hartaLui[randul - 1][coloana - 1];
+    if (loc == 'N') {
+        hartaLui[randul - 1][coloana - 1] = 'X';
+        cout << "Mai are o nava." << endl;
+    } else {
+        hartaLui[randul - 1][coloana - 1] = 'o';
+        cout << "Rata!" << endl;
+    }
+    do {
+        randul = rand() % 5 + 1;
+        coloana = rand() % 5 + 1;
+        loc = hartaTa[randul - 1][coloana - 1];
+    } while (loc == 'X' || loc == 'o');
+    cout << "Calculatorul trage la " << randul << " " << coloana << endl;
+    if (loc == 'N') {
+        hartaTa[randul - 1][coloana - 1] = 'X';
+        cout << "Calculatorul: Lovit!" << endl;
+    } else {
+        hartaTa[randul - 1][coloana - 1] = 'o';
+        cout << "Calculatorul: Rata!" << endl;
+    }
+    cout << cateNave(hartaLui) << endl;
+    cout << cateNave(hartaTa) << endl;
+    return 0;
+}
+```
+```
+Rata!
+Calculatorul trage la 3 5
+Calculatorul: Rata!
+2
+2
+```
+
+**Acasă 3 — Navele tale rămân**
+```cpp
+#include <iostream>
+#include <cstdlib>
+#include <string>
+#include <vector>
+using namespace std;
+
+int cateNave(vector<string> harta) {
+    int cate = 0;
+    for (int i = 0; i < (int)harta.size(); i++) {
+        for (int j = 0; j < (int)harta[i].size(); j++) {
+            if (harta[i][j] == 'N') {
+                cate = cate + 1;
+            }
+        }
+    }
+    return cate;
+}
+
+int main() {
+    vector<string> hartaTa;
+    vector<string> hartaLui;
+    for (int i = 0; i < 5; i++) {
+        hartaTa.push_back(".....");
+        hartaLui.push_back(".....");
+    }
+    hartaTa[1][2] = 'N';
+    hartaTa[3][4] = 'N';
+    hartaLui[0][0] = 'N';
+    hartaLui[4][4] = 'N';
+    vector<int> planRand;
+    vector<int> planCol;
+    planRand.push_back(1);
+    planCol.push_back(1);
+    planRand.push_back(5);
+    planCol.push_back(5);
+    srand(1);
+    int pas = 0;
+    while (cateNave(hartaLui) > 0 && cateNave(hartaTa) > 0) {
+        int randul = planRand[pas];
+        int coloana = planCol[pas];
+        pas = pas + 1;
+        char loc = hartaLui[randul - 1][coloana - 1];
+        if (loc == 'N') {
+            hartaLui[randul - 1][coloana - 1] = 'X';
+            if (cateNave(hartaLui) == 0) {
+                cout << "Ai castigat." << endl;
+                break;
+            }
+            cout << "Mai are o nava." << endl;
+        } else {
+            hartaLui[randul - 1][coloana - 1] = 'o';
+            cout << "Rata!" << endl;
+        }
+        do {
+            randul = rand() % 5 + 1;
+            coloana = rand() % 5 + 1;
+            loc = hartaTa[randul - 1][coloana - 1];
+        } while (loc == 'X' || loc == 'o');
+        cout << "Calculatorul trage la " << randul << " " << coloana << endl;
+        if (loc == 'N') {
+            hartaTa[randul - 1][coloana - 1] = 'X';
+            cout << "Calculatorul: Lovit!" << endl;
+            if (cateNave(hartaTa) == 0) {
+                cout << "Calculatorul a scufundat flota." << endl;
+                break;
+            }
+        } else {
+            hartaTa[randul - 1][coloana - 1] = 'o';
+            cout << "Calculatorul: Rata!" << endl;
+        }
+    }
+    cout << cateNave(hartaLui) << endl;
+    cout << cateNave(hartaTa) << endl;
+    return 0;
+}
+```
+```
+Mai are o nava.
+Calculatorul trage la 3 5
+Calculatorul: Rata!
+Ai castigat.
+0
+2
+```
+
+**Acasă 4 — Două, unu, două**
+```cpp
+#include <iostream>
+#include <cstdlib>
+#include <string>
+#include <vector>
+using namespace std;
+
+int cateNave(vector<string> harta) {
+    int cate = 0;
+    for (int i = 0; i < (int)harta.size(); i++) {
+        for (int j = 0; j < (int)harta[i].size(); j++) {
+            if (harta[i][j] == 'N') {
+                cate = cate + 1;
+            }
+        }
+    }
+    return cate;
+}
+
+int main() {
+    vector<string> hartaTa;
+    vector<string> hartaLui;
+    for (int i = 0; i < 5; i++) {
+        hartaTa.push_back(".....");
+        hartaLui.push_back(".....");
+    }
+    hartaTa[1][2] = 'N';
+    hartaTa[3][4] = 'N';
+    hartaLui[0][0] = 'N';
+    hartaLui[4][4] = 'N';
+    vector<int> planRand;
+    vector<int> planCol;
+    planRand.push_back(1);
+    planCol.push_back(1);
+    planRand.push_back(5);
+    planCol.push_back(5);
+    srand(1);
+    int pas = 0;
+    int tale = 0;
+    int lui = 0;
+    while (cateNave(hartaLui) > 0 && cateNave(hartaTa) > 0) {
+        int randul = planRand[pas];
+        int coloana = planCol[pas];
+        pas = pas + 1;
+        char loc = hartaLui[randul - 1][coloana - 1];
+        if (loc == 'N') {
+            hartaLui[randul - 1][coloana - 1] = 'X';
+            tale = tale + 1;
+            if (cateNave(hartaLui) == 0) {
+                break;
+            }
+        } else {
+            hartaLui[randul - 1][coloana - 1] = 'o';
+            tale = tale + 1;
+        }
+        do {
+            randul = rand() % 5 + 1;
+            coloana = rand() % 5 + 1;
+            loc = hartaTa[randul - 1][coloana - 1];
+        } while (loc == 'X' || loc == 'o');
+        lui = lui + 1;
+        if (loc == 'N') {
+            hartaTa[randul - 1][coloana - 1] = 'X';
+            if (cateNave(hartaTa) == 0) {
+                break;
+            }
+        } else {
+            hartaTa[randul - 1][coloana - 1] = 'o';
+        }
+    }
+    cout << tale << endl;
+    cout << lui << endl;
+    cout << cateNave(hartaTa) << endl;
+    return 0;
+}
+```
+```
+2
+1
+2
+```
 
 ---
 
 ## Ce urmează — Lecția 7
-**Misiuni și condiții de câștig.** Până acum jocul nu are sfârșit. Adăugăm cufărul din turn, o listă de misiuni cu bife, o cheie care trebuie găsită și un ecran final cu scorul: poți câștiga, dar poți și pierde.
+Azi bătălia ține până la capăt, în memorie. Data viitoare scrii ambele hărți într-un fișier și le citești înapoi, ca să continui de unde ai rămas.

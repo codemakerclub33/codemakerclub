@@ -14,7 +14,7 @@ export const descriereModulParinte: Record<string, string> = {
   m2: 'Copilul învață să repete o acțiune de multe ori fără să o scrie de fiecare dată și să lucreze cu liste de numere: le parcurge, caută în ele și le sortează. Modulul se încheie cu o arcadă de jocuri cu meniu, făcută chiar de el.',
   m14: 'Copilul învață să împartă programul în bucăți mici cu nume (funcții), să lucreze cu text și să rezolve probleme cu numere, de la cifre și divizori până la numere prime. Învață și să caute și să repare greșelile din cod.',
   m15: 'Copilul face câte un proiect la fiecare lecție: un jurnal, o listă, o agendă, o bibliotecă, un animal virtual și un joc de X și 0. Învață să păstreze pe disc agenda, raftul de cărți și un jurnal care se deschide cu parolă.',
-  m34: 'Copilul construiește pas cu pas un joc de aventură în consolă, cu hartă, camere, obiecte, monștri, magazin și misiuni. Jocul se poate salva și reîncărca, iar la final copilul îl prezintă.',
+  m34: 'Copilul construiește pas cu pas un joc în consolă: bătălia spațială. Are două hărți, navele lui și ale sale. Trageți pe rând. Jocul se poate salva, iar la final copilul îl prezintă.',
 
   // Arduino
   m3: 'Copilul construiește primele circuite adevărate cu Arduino: aprinde LED-uri, face un semnalizator de bicicletă, o trecere de pietoni, o sonerie și chiar un pian cu patru clape. Învață cum se leagă firele și cum le comandă programul.',
