@@ -6,6 +6,25 @@ import { School } from 'lucide-react'
 import { adaugaScoalaAction, listScoliAction, type ScoalaLista } from '@/app/actions/scoli'
 import { isSupabaseConfiguredClient } from '@/lib/supabase/publicFlag'
 
+const CULORI_ICON = [
+  'bg-blue-100 text-blue-700',
+  'bg-violet-100 text-violet-700',
+  'bg-amber-100 text-amber-700',
+  'bg-rose-100 text-rose-700',
+  'bg-sky-100 text-sky-700',
+  'bg-orange-100 text-orange-700',
+  'bg-teal-100 text-teal-700',
+  'bg-fuchsia-100 text-fuchsia-700',
+  'bg-cyan-100 text-cyan-700',
+  'bg-indigo-100 text-indigo-700',
+]
+
+function culoareIcon(id: string) {
+  let n = 0
+  for (let i = 0; i < id.length; i++) n = (n * 31 + id.charCodeAt(i)) >>> 0
+  return CULORI_ICON[n % CULORI_ICON.length]
+}
+
 export default function ScoliPanel() {
   const [scoli, setScoli] = useState<ScoalaLista[]>([])
   const [loading, setLoading] = useState(true)
@@ -65,7 +84,7 @@ export default function ScoliPanel() {
                     href={`/scoli/${s.id}`}
                     className="flex items-center gap-3 p-4 rounded-xl bg-slate-50 hover:bg-slate-100"
                   >
-                    <div className="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center">
+                    <div className={`w-10 h-10 rounded-xl flex items-center justify-center ${culoareIcon(s.id)}`}>
                       <School size={18} />
                     </div>
                     <div className="min-w-0">
