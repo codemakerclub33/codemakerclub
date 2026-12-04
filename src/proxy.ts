@@ -4,6 +4,8 @@ import { NextResponse, type NextRequest } from 'next/server'
 const PREFIXE_PROTEJATE = [
   '/admin',
   '/profesori',
+  '/scoli',
+  '/grupe',
   '/cursanti',
   '/cursuri',
   '/abonamente',

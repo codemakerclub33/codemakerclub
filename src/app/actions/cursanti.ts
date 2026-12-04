@@ -328,6 +328,15 @@ export async function adaugaCursantAction(
       profesor_id: profesorId,
       cursant_id: cursant.id,
     })
+    const { data: prof } = await admin
+      .from('profile')
+      .select('scoala_id')
+      .eq('id', profesorId)
+      .eq('rol', 'profesor')
+      .maybeSingle()
+    if (prof?.scoala_id) {
+      await admin.from('cursanti').update({ scoala_id: prof.scoala_id }).eq('id', cursant.id)
+    }
   }
 
   return {

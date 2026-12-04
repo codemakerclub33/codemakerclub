@@ -12,6 +12,8 @@ export type CursantRow = {
   activ: boolean
   created_at: string
   creat_de: string | null
+  scoala_id?: string | null
+  grupa_id?: string | null
   termeni_acceptati_la?: string | null
   termeni_versiune?: string | null
   termeni_confirmat_de?: string | null
@@ -22,6 +24,7 @@ export type ProfileRow = {
   rol: RolDb
   cursant_id: string | null
   nume_afisat: string | null
+  scoala_id?: string | null
   created_at: string
   termeni_acceptati_la?: string | null
   termeni_versiune?: string | null
@@ -55,6 +58,8 @@ export type Database = {
           activ?: boolean
           created_at?: string
           creat_de?: string | null
+          scoala_id?: string | null
+          grupa_id?: string | null
           termeni_acceptati_la?: string | null
           termeni_versiune?: string | null
           termeni_confirmat_de?: string | null
@@ -69,12 +74,45 @@ export type Database = {
           rol: RolDb
           cursant_id?: string | null
           nume_afisat?: string | null
+          scoala_id?: string | null
           created_at?: string
           termeni_acceptati_la?: string | null
           termeni_versiune?: string | null
           permisiuni?: Record<string, boolean> | null
         }
         Update: Partial<Omit<Database['public']['Tables']['profile']['Insert'], 'id'>>
+        Relationships: []
+      }
+      scoli: {
+        Row: {
+          id: string
+          nume: string
+          created_at: string
+        }
+        Insert: {
+          id?: string
+          nume: string
+          created_at?: string
+        }
+        Update: Partial<Database['public']['Tables']['scoli']['Insert']>
+        Relationships: []
+      }
+      grupe: {
+        Row: {
+          id: string
+          scoala_id: string
+          nume: string
+          profesor_id: string | null
+          created_at: string
+        }
+        Insert: {
+          id?: string
+          scoala_id: string
+          nume: string
+          profesor_id?: string | null
+          created_at?: string
+        }
+        Update: Partial<Database['public']['Tables']['grupe']['Insert']>
         Relationships: []
       }
       cereri_contact: {

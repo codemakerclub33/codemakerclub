@@ -10,6 +10,8 @@ import {
   ChevronRight,
   LogOut,
   GraduationCap,
+  School,
+  Layers,
   Inbox,
   MessageSquareHeart,
   Rocket,
@@ -29,12 +31,14 @@ const navItems: {
 }[] = [
   { href: '/admin', label: 'Dashboard', icon: LayoutDashboard },
   { href: '/cursanti', label: 'Cursanți', icon: Users },
+  { href: '/grupe', label: 'Grupe', icon: Layers, roles: ['profesor'] },
   { href: '/cursuri', label: 'Lecții', icon: BookOpen },
   { href: '/autodidact', label: 'Autodidact', icon: Rocket, permisiune: 'vede_autodidact' },
   { href: '/abonamente', label: 'Abonamente & Plăți', icon: CreditCard },
   { href: '/cereri', label: 'Cereri', icon: Inbox, roles: ['admin'] },
   { href: '/feedback', label: 'Feedback', icon: MessageSquareHeart, roles: ['admin'] },
   { href: '/profesori', label: 'Profesori', icon: GraduationCap, roles: ['admin'] },
+  { href: '/scoli', label: 'Școli', icon: School, roles: ['admin'] },
 ]
 
 export default function Sidebar() {
