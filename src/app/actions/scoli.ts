@@ -121,6 +121,18 @@ export type DetaliuScoala = {
   grupe: GrupaScoala[]
   faraGrupa: CopilFaraGrupa[]
   copiiAtelier: CopilScoala[]
+  plati: PlataScoala[]
+}
+
+export type PlataScoala = {
+  id: string
+  cursant_id: string
+  suma: number
+  data_plata: string
+  metoda: 'cash' | 'transfer' | 'card'
+  nota: string | null
+  prenume: string
+  nume: string
 }
 
 export async function detaliuScoalaAction(scoalaId: string): Promise<
@@ -160,6 +172,29 @@ export async function detaliuScoalaAction(scoalaId: string): Promise<
   const profesorulCopilului = new Map<string, string>()
   for (const l of legaturi.data ?? []) profesorulCopilului.set(l.cursant_id, l.profesor_id)
 
+  let plati: PlataScoala[] = []
+  if (copii.length > 0) {
+    const { data: randuri, error: platiErr } = await admin
+      .from('plati')
+      .select('id, cursant_id, suma, data_plata, metoda, nota')
+      .in('cursant_id', copii.map(c => c.id))
+    if (platiErr) return { ok: false, error: mesajDb(platiErr.message) }
+    const copilDupaId = new Map(copii.map(c => [c.id, c]))
+    plati = (randuri ?? []).map(p => {
+      const c = copilDupaId.get(p.cursant_id)
+      return {
+        id: p.id,
+        cursant_id: p.cursant_id,
+        suma: Number(p.suma),
+        data_plata: p.data_plata,
+        metoda: p.metoda,
+        nota: p.nota,
+        prenume: c?.prenume ?? '',
+        nume: c?.nume ?? '',
+      }
+    })
+  }
+
   const grupeScoala = (grupe.data ?? []).map(g => ({
     id: g.id,
     nume: g.nume,
@@ -190,6 +225,7 @@ export async function detaliuScoalaAction(scoalaId: string): Promise<
           nume: numeCopil(c),
           profesor: numeProf.get(profesorulCopilului.get(c.id) ?? c.creat_de ?? '') || 'Fără profesor',
         })),
+      plati,
     },
   }
 }

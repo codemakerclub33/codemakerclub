@@ -76,6 +76,8 @@ export function descarcaPdfIncasari(opts: {
   an: number
   plati: PlataLike[]
   cursanti: CursantLike[]
+  /** Ex. numele școlii, ca PDF-ul să nu pară evidența întregului club. */
+  pentru?: string
 }) {
   const { total, peMetode } = totalSiPeMetode(opts.plati)
   const perioada = `${LUNI_RO[opts.luna]} ${opts.an}`
@@ -113,7 +115,7 @@ export function descarcaPdfIncasari(opts: {
   </style>
 </head>
 <body>
-  <h1>Code Maker Club — Încasări</h1>
+  <h1>Code Maker Club — Încasări${opts.pentru ? ` · ${esc(opts.pentru)}` : ''}</h1>
   <p class="sub">${perioada}</p>
   <div class="sum">
     <div>Total<br/><strong>${total} lei</strong></div>

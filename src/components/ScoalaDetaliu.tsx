@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react'
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
-import { ChevronDown, ChevronRight } from 'lucide-react'
+import { Banknote, ChevronDown, ChevronRight, Download, Users, UserRound } from 'lucide-react'
 import {
   adaugaGrupaAction,
   detaliuScoalaAction,
@@ -16,12 +16,31 @@ import {
   type DetaliuScoala,
 } from '@/app/actions/scoli'
 import ConfirmButton from '@/components/ConfirmButton'
+import {
+  LUNI_RO,
+  aniDisponibili,
+  descarcaPdfIncasari,
+  filtreazaPlatiPerioada,
+  totalSiPeMetode,
+} from '@/lib/incasari'
 
 const copiiText = (n: number) => (n === 1 ? '1 copil' : `${n} copii`)
 const grupeText = (n: number) => (n === 1 ? '1 grupă' : `${n} grupe`)
 const profesoriText = (n: number) => (n === 1 ? '1 profesor' : `${n} profesori`)
 
 const card = 'bg-white rounded-2xl shadow-sm border border-slate-100 p-6 mb-6'
+
+function lei(suma: number) {
+  const rotunjit = Math.round(suma * 100) / 100
+  const text = Number.isInteger(rotunjit)
+    ? String(rotunjit)
+    : rotunjit.toLocaleString('ro-RO', { minimumFractionDigits: 2, maximumFractionDigits: 2 })
+  return `${text} lei`
+}
+
+function platiText(n: number) {
+  return n === 1 ? '1 plată' : `${n} plăți`
+}
 
 export default function ScoalaDetaliu({ scoalaId }: { scoalaId: string }) {
   const router = useRouter()
@@ -32,6 +51,9 @@ export default function ScoalaDetaliu({ scoalaId }: { scoalaId: string }) {
   const [profesorId, setProfesorId] = useState('')
   const [grupaNume, setGrupaNume] = useState('')
   const [grupaProfesor, setGrupaProfesor] = useState('')
+  const acum = new Date()
+  const [luna, setLuna] = useState(acum.getMonth())
+  const [an, setAn] = useState(acum.getFullYear())
 
   const refresh = async () => {
     const r = await detaliuScoalaAction(scoalaId)
@@ -64,6 +86,10 @@ export default function ScoalaDetaliu({ scoalaId }: { scoalaId: string }) {
   if (!data) return <p className="text-sm text-red-600">{error || 'Școala nu a fost găsită.'}</p>
 
   const totalCopii = data.grupe.reduce((n, g) => n + g.copii.length, 0) + data.faraGrupa.length
+  const platiLuna = filtreazaPlatiPerioada(data.plati, luna, an)
+  const incasatLuna = totalSiPeMetode(platiLuna).total
+  const incasatTotal = data.plati.reduce((s, p) => s + p.suma, 0)
+  const ani = aniDisponibili(data.plati)
 
   return (
     <div>
@@ -91,6 +117,85 @@ export default function ScoalaDetaliu({ scoalaId }: { scoalaId: string }) {
       </div>
 
       {error ? <p className="text-sm text-red-600 mb-4">{error}</p> : null}
+
+      <div className="flex flex-wrap items-end justify-end gap-2 mb-4">
+        <label className="min-w-[140px]">
+          <span className="text-xs font-medium text-slate-500 mb-1 block">Lună</span>
+          <select
+            value={luna}
+            onChange={e => setLuna(Number(e.target.value))}
+            className="w-full px-3 py-2.5 rounded-xl border border-slate-200 text-sm bg-white"
+          >
+            {LUNI_RO.map((nume, i) => (
+              <option key={nume} value={i}>
+                {nume}
+              </option>
+            ))}
+          </select>
+        </label>
+        <label className="min-w-[100px]">
+          <span className="text-xs font-medium text-slate-500 mb-1 block">An</span>
+          <select
+            value={an}
+            onChange={e => setAn(Number(e.target.value))}
+            className="w-full px-3 py-2.5 rounded-xl border border-slate-200 text-sm bg-white"
+          >
+            {ani.map(y => (
+              <option key={y} value={y}>
+                {y}
+              </option>
+            ))}
+          </select>
+        </label>
+        <button
+          type="button"
+          onClick={() =>
+            descarcaPdfIncasari({
+              luna,
+              an,
+              plati: platiLuna,
+              cursanti: data.plati.map(p => ({ id: p.cursant_id, prenume: p.prenume, nume: p.nume })),
+              pentru: data.nume,
+            })
+          }
+          className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900 text-white text-sm font-medium hover:bg-slate-800"
+        >
+          <Download size={16} />
+          PDF {LUNI_RO[luna]}
+        </button>
+      </div>
+
+      <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
+        {(
+          [
+            { icon: Users, fond: 'bg-blue-50 text-blue-600', val: String(totalCopii), label: 'Copii', sub: 'în școală acum' },
+            { icon: UserRound, fond: 'bg-amber-50 text-amber-600', val: String(data.faraGrupa.length), label: 'Fără grupă', sub: 'de așezat' },
+            {
+              icon: Banknote,
+              fond: 'bg-emerald-50 text-emerald-600',
+              val: lei(incasatLuna),
+              label: 'Încasări luna',
+              sub: `${LUNI_RO[luna]} ${an} · ${platiText(platiLuna.length)}`,
+            },
+            {
+              icon: Banknote,
+              fond: 'bg-teal-50 text-teal-600',
+              val: lei(incasatTotal),
+              label: 'Încasări totale',
+              sub: platiText(data.plati.length),
+            },
+          ] as const
+        ).map(c => (
+          <div key={c.label} className="bg-white rounded-xl p-4 shadow-sm border border-slate-100">
+            <div className={`w-10 h-10 rounded-lg flex items-center justify-center mb-2.5 ${c.fond}`}>
+              <c.icon size={18} />
+            </div>
+            <p className="text-2xl font-bold text-slate-900">{c.val}</p>
+            <p className="text-slate-700 text-sm font-medium mt-0.5">{c.label}</p>
+            <p className="text-slate-400 text-xs mt-0.5">{c.sub}</p>
+          </div>
+        ))}
+      </div>
 
       <section className={card}>
         <h2 className="font-bold text-slate-900 text-lg mb-4">Profesori</h2>
