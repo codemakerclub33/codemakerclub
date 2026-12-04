@@ -187,3 +187,34 @@ export async function seteazaPermisiuniAction(
   }
   return { ok: true }
 }
+
+/**
+ * Șterge contul profesorului. Copiii rămân în școală, fără grupă.
+ * Grupele lui se șterg. Legăturile profesor–copil dispar odată cu profilul.
+ */
+export async function stergeProfesorAction(
+  profesorId: string,
+): Promise<{ ok: true } | { ok: false; error: string }> {
+  const gate = await requireAdmin()
+  if (!gate.ok) return gate
+  if (!/^[0-9a-f-]{36}$/i.test(profesorId)) return { ok: false, error: 'Profesor invalid.' }
+  if (profesorId === gate.userId) return { ok: false, error: 'Nu poți șterge contul cu care ești logat.' }
+
+  const admin = createAdminClient()
+  const { data: p } = await admin.from('profile').select('rol').eq('id', profesorId).maybeSingle()
+  if (p?.rol !== 'profesor') return { ok: false, error: 'Profesorul nu a fost găsit.' }
+
+  const { data: grupe, error: gRead } = await admin.from('grupe').select('id').eq('profesor_id', profesorId)
+  if (gRead) return { ok: false, error: gRead.message }
+  const grupaIds = (grupe ?? []).map(g => g.id)
+  if (grupaIds.length > 0) {
+    const { error: cErr } = await admin.from('cursanti').update({ grupa_id: null }).in('grupa_id', grupaIds)
+    if (cErr) return { ok: false, error: cErr.message }
+    const { error: gErr } = await admin.from('grupe').delete().eq('profesor_id', profesorId)
+    if (gErr) return { ok: false, error: gErr.message }
+  }
+
+  const { error } = await admin.auth.admin.deleteUser(profesorId)
+  if (error) return { ok: false, error: error.message }
+  return { ok: true }
+}

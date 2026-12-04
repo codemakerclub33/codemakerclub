@@ -7,8 +7,10 @@ import {
   adaugaProfesorAction,
   listStaffAction,
   seteazaPermisiuniAction,
+  stergeProfesorAction,
   type StaffMember,
 } from '@/app/actions/profesori'
+import ConfirmButton from '@/components/ConfirmButton'
 import { ETICHETE_PERMISIUNI, type PermisiuniProfesor } from '@/lib/permisiuni'
 import { getSession } from '@/lib/auth'
 import { genereazaParola } from '@/lib/authHelpers'
@@ -91,6 +93,18 @@ export default function ProfesoriPanel() {
     }
   }, [])
 
+  const sterge = async (id: string, numeProfesor: string) => {
+    setError(null)
+    setOkMsg(null)
+    const r = await stergeProfesorAction(id)
+    if (!r.ok) {
+      setError(r.error)
+      return
+    }
+    setOkMsg(`${numeProfesor} a fost șters. Copiii lui au rămas în școală, fără grupă.`)
+    await refresh()
+  }
+
   const onSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
     setError(null)
@@ -119,6 +133,12 @@ export default function ProfesoriPanel() {
       <div className="grid lg:grid-cols-2 gap-6">
         <div className="bg-white rounded-2xl shadow-sm border border-slate-100 p-6">
           <h2 className="font-bold text-slate-900 text-lg mb-4">Echipă</h2>
+          {error ? (
+            <p className="text-sm text-red-600 bg-red-50 border border-red-100 rounded-xl px-4 py-3 mb-3">{error}</p>
+          ) : null}
+          {okMsg ? (
+            <p className="text-sm text-emerald-700 bg-emerald-50 border border-emerald-100 rounded-xl px-4 py-3 mb-3">{okMsg}</p>
+          ) : null}
           {loadingList ? (
             <p className="text-sm text-slate-400">Se încarcă…</p>
           ) : staff.length === 0 ? (
@@ -166,6 +186,15 @@ export default function ProfesoriPanel() {
                   </div>
                   {m.rol === 'profesor' && isAdmin && m.permisiuni ? (
                     <PermisiuniEditor membru={m} onSaved={() => void refresh()} />
+                  ) : null}
+                  {m.rol === 'profesor' && isAdmin ? (
+                    <div className="mt-3 pt-3 border-t border-slate-200">
+                      <ConfirmButton
+                        label="Șterge profesorul"
+                        intrebare={`Ștergi ${m.nume}? Contul dispare. Copiii rămân în școală, fără grupă.`}
+                        onConfirm={() => void sterge(m.id, m.nume)}
+                      />
+                    </div>
                   ) : null}
                 </li>
               ))}
