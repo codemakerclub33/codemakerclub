@@ -9,6 +9,7 @@ import {
   profesorStergeGrupaAction,
   type GrupeleMele,
 } from '@/app/actions/scoli'
+import ConfirmButton from '@/components/ConfirmButton'
 
 const card = 'bg-white rounded-2xl shadow-sm border border-slate-100 p-6 mb-6'
 const copiiText = (n: number) => (n === 1 ? '1 copil' : `${n} copii`)
@@ -129,19 +130,18 @@ export default function GrupeleMele() {
                           </option>
                         ))}
                       </select>
-                      <button
-                        type="button"
-                        className="mt-3 text-xs text-slate-500 hover:text-red-600"
-                        onClick={() => {
-                          if (!window.confirm(`Ștergi grupa ${g.nume}? Copiii rămân la tine, fără grupă.`)) return
-                          void profesorStergeGrupaAction(g.id).then(async r => {
-                            if (!r.ok) setError(r.error)
-                            await refresh()
-                          })
-                        }}
-                      >
-                        Șterge grupa
-                      </button>
+                      <div className="mt-3">
+                        <ConfirmButton
+                          label="Șterge grupa"
+                          intrebare={`Ștergi ${g.nume}? Copiii rămân la tine, fără grupă.`}
+                          onConfirm={() => {
+                            void profesorStergeGrupaAction(g.id).then(async r => {
+                              if (!r.ok) setError(r.error)
+                              await refresh()
+                            })
+                          }}
+                        />
+                      </div>
                     </div>
                   ) : null}
                 </li>

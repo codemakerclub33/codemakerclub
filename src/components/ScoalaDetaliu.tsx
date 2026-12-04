@@ -15,6 +15,7 @@ import {
   stergeScoalaAction,
   type DetaliuScoala,
 } from '@/app/actions/scoli'
+import ConfirmButton from '@/components/ConfirmButton'
 
 const copiiText = (n: number) => (n === 1 ? '1 copil' : `${n} copii`)
 const grupeText = (n: number) => (n === 1 ? '1 grupă' : `${n} grupe`)
@@ -76,19 +77,17 @@ export default function ScoalaDetaliu({ scoalaId }: { scoalaId: string }) {
             {profesoriText(data.profesori.length)} · {grupeText(data.grupe.length)} · {copiiText(totalCopii)}
           </p>
         </div>
-        <button
-          type="button"
+        <ConfirmButton
+          label="Șterge școala"
+          intrebare="Ștergi școala? Copiii se întorc la atelier."
           className="text-sm text-red-600 hover:underline"
-          onClick={() => {
-            if (!window.confirm(`Ștergi școala ${data.nume}? Copiii se întorc la atelier.`)) return
+          onConfirm={() => {
             void stergeScoalaAction(data.id).then(rez => {
               if (!rez.ok) setError(rez.error)
               else router.push('/scoli')
             })
           }}
-        >
-          Șterge școala
-        </button>
+        />
       </div>
 
       {error ? <p className="text-sm text-red-600 mb-4">{error}</p> : null}
@@ -220,16 +219,13 @@ export default function ScoalaDetaliu({ scoalaId }: { scoalaId: string }) {
                           </option>
                         ))}
                       </select>
-                      <button
-                        type="button"
-                        className="mt-3 text-xs text-slate-500 hover:text-red-600"
-                        onClick={() => {
-                          if (!window.confirm(`Ștergi grupa ${g.nume}? Copiii rămân în școală și la profesor, fără grupă.`)) return
-                          void actiune(stergeGrupaAction(g.id))
-                        }}
-                      >
-                        Șterge grupa
-                      </button>
+                      <div className="mt-3">
+                        <ConfirmButton
+                          label="Șterge grupa"
+                          intrebare={`Ștergi ${g.nume}? Copiii rămân în școală și la profesor, fără grupă.`}
+                          onConfirm={() => void actiune(stergeGrupaAction(g.id))}
+                        />
+                      </div>
                     </div>
                   ) : null}
                 </li>
@@ -306,16 +302,12 @@ export default function ScoalaDetaliu({ scoalaId }: { scoalaId: string }) {
                       ))}
                     </select>
                   ) : null}
-                  <button
-                    type="button"
-                    className="text-xs text-slate-500 hover:text-red-600"
-                    onClick={() => {
-                      if (!window.confirm(`Scoți pe ${c.nume} din școală? Se întoarce la atelier.`)) return
-                      void actiune(scoateCopilDinScoalaAction(c.id))
-                    }}
-                  >
-                    Scoate din școală
-                  </button>
+                  <ConfirmButton
+                    label="Scoate din școală"
+                    intrebare={`Scoți pe ${c.nume}? Se întoarce la atelier.`}
+                    confirmLabel="Da, scoate"
+                    onConfirm={() => void actiune(scoateCopilDinScoalaAction(c.id))}
+                  />
                 </div>
               </li>
             ))}
