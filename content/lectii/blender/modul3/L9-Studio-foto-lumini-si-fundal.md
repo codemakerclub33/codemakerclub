@@ -1,19 +1,15 @@
-# Lecția 9 — Studio foto: lumini și fundal
+# LECȚIA 9 — Lanterna
+### Lumină
 **Modulul 3 · Modificatori și materiale**  
 **Code Maker Club · Modifier Maker**
 
-> Fotografii de produs nu pun doar „o lumină”. Folosesc **trei lumini** și un **fundal curbat**, care face obiectul să iasă în evidență. Azi îți construiești propriul **studio foto** virtual.  
-> Proiect: **„Studioul meu foto”** · `Prenume_Nume_B3_L09.blend` + `.png`
+> Flacăra se vede pentru că materialul are **Emission**. Masa se luminează pentru că lângă flacără stă o lumină **Point**. În Blender, una nu o înlocuiește pe cealaltă. Azi le pui într-o **lanternă** de sticlă.  
+> Proiect: **„Lanterna”** · `Prenume_Nume_B3_L09.blend`
 
 ---
 
-## Obiectiv
-La finalul orei ai un studio cu 3 lumini și un fundal curbat, în care fotografiezi un obiect de-al tău.  
-**Minim:** fundal curbat + o lumină principală + o cameră.  
-**Complet:** Minim + **3 lumini** (principală, de umplere, de contur) + **culoare de fundal** + randare cu **umbre moi**.
-
-## De ce contează
-Aceeași cană poate arăta banală sau spectaculoasă în funcție de lumini. Studioul îți dă control complet.
+## Ce facem azi
+La finalul orei ai o lanternă pe o masă, noaptea. Flacăra este portocalie și în **Material Preview**. În **Rendered**, masa de sub lanternă este luminoasă, iar restul scenei rămâne întunecat. Geamul este sticla de la lecția 7.
 
 ---
 
@@ -21,131 +17,146 @@ Aceeași cană poate arăta banală sau spectaculoasă în funcție de lumini. S
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–10 | Recap L8 |
-| 10–40 | Fundalul curbat |
-| 40–80 | Cele 3 lumini |
-| 80–105 | Obiectul, camera, randarea |
-| 105–120 | Recap, quiz, galerie |
+| 0–10 | Recap L8: IOR 1.5 și 1.33, Material Preview |
+| 10–35 | Noaptea și masa |
+| 35–70 | Flacăra și lumina Point |
+| 70–95 | Geamul și toarta |
+| 95–110 | Creezi tu |
+| 110–120 | Recap, quiz, galerie |
 
-**Ce ai nevoie:** Blender 4.2 · un obiect din lecțiile anterioare (cană, cufăr, vulpe)
+**Ce ai nevoie:** Blender 4.2 · fișier nou, General
+
+---
+
+## Instrucțiuni noi azi
+
+| Ce folosim | Ce face | Exemplu |
+|------------|---------|---------|
+| **Emission Strength** | Materialul strălucește singur | flacăra |
+| **Light → Point** | Luminează obiectele din jur | masa de sub lanternă |
+| **Power** | Cât de tare luminează Point | 40 |
+| **World → Strength** | Cât de luminoasă este camera goală | 0.05, ca noaptea |
+| **Z → Rendered** | Arată lumina pe obiecte | masa se aprinde |
+| *Recap:* **Transmission Weight** și **IOR 1.5** | Geamul lasă flacăra să se vadă | cilindrul din mijloc |
+
+În **Material Preview** vezi flacăra. În **Rendered** vezi dacă Point chiar luminează masa. Emission, singur, nu aprinde masa.
 
 ---
 
 ## Pas cu pas
 
-### 1) Fundalul curbat („ciclorama”)
-Un fundal fără colțuri, ca să nu vezi unde se termină podeaua și începe peretele.
+### 1) Noaptea și masa
+1. **File → New → General**. Șterge cubul și lumina din scenă.  
+2. La proprietățile **World** (iconița roșie): **Strength = 0.05**. Culoarea, albastru foarte închis.  
+3. **Shift + A → Mesh → Plane**. **S 4 Enter**. **F2**: `Masa`. Maro închis, **Roughness = 0.7**.  
+4. **Z → Rendered**. Masa abia se vede. Așa trebuie, înainte de lanternă.
 
-1. **Plane**, **S 10**.  
-2. **Tab**, vedere din dreapta (**Numpad 3**), modul **Edge** (**2**). Selectează **muchia din spate**.  
-3. **E Z 8 Enter** (extrudezi „peretele”).  
-4. Selectează **muchia colțului**, dintre podea și perete, și apasă **Ctrl + B**; cu **rotița** pune **8 segmente**, iar din mouse alege o rază mare (~3). Colțul devine o curbă lină.  
-5. **Tab**, **Shade Smooth**.
+**Încearcă tu — noaptea (3 min)**  
+- [ ] În Rendered scena este întunecată  
+- [ ] Pui Strength pe **1**: se face zi. Îl lași la **0.05**  
+- [ ] Masa este un singur plan, pe grilă  
 
-**Gata când:**  
-- [ ] Am făcut toți pașii din „Fundalul curbat („ciclorama”)”  
-- [ ] Ce văd în Blender seamănă cu descrierea  
+### 2) Flacăra și Point
+1. **Shift + A → Mesh → Cone**. **Radius 1 = 0.07**, **Depth = 0.2**. **G Z 0.45 Enter**. **F2**: `Flacara`.  
+2. Material nou. **Base Color** portocaliu. **Emission Color** portocaliu. **Emission Strength = 20**. În Material Preview conul strălucește.  
+3. **Shift + A → Light → Point**. **G Z 0.42 Enter**. **F2**: `Bec`.  
+4. Culoarea luminii: portocaliu. **Power = 40**. **Radius = 0.05**.  
+5. **Z → Rendered**. Masa capătă o pată caldă în jurul flăcării. Dacă pata lipsește, urci **Power** până apare, apoi îl lași cât vezi pata fără să albești toată masa.
 
-### 2) Obiectul de fotografiat
-Pune cana, cufărul sau vulpea în centrul curbei, deasupra podelei.
+**Încearcă tu — lumina (5 min)**  
+- [ ] În Material Preview flacăra strălucește  
+- [ ] În Rendered masa are o pată portocalie  
+- [ ] Oprești becul din ochiul lui, în listă: pata dispare, flacăra rămâne. Îl pornești la loc  
 
-### 3) Cele 3 lumini
-| Lumină | Rol | Poziție |
-|--------|-----|---------|
-| **Key** (principală) | luminează obiectul și dă umbrele | **Area**, mare, în față-stânga, puțin sus, **Power 600–1000 W** |
-| **Fill** (de umplere) | luminează umbrele, mai slabă | **Area**, în față-dreapta, **Power 200–300 W** |
-| **Rim** (de contur) | conturează marginile | **Area** sau **Spot**, în spate-sus, **Power 500 W** |
-
-**Cum le orientezi:** cel mai ușor e cu o constrângere. Selectează lumina → **Properties → tab-ul Object Constraints → Add Object Constraint → Track To → Target: obiectul tău**. Lumina „se uită” singură la obiect, oriunde o muți. (Dacă ținta pare greșită: **To: −Z**, **Up: Y**.)
-
-**Gata când:**  
-- [ ] Am făcut toți pașii din „Cele 3 lumini”  
-- [ ] Ce văd în Blender seamănă cu descrierea  
-
-### 4) Moliciunea umbrelor
-O lumină **Area mare** dă umbre **moi**; una mică dă umbre **dure**. Schimbă **Size** în **Properties → Light** și compară (de ex. 1 m și 4 m).
-
-### 5) Fundalul colorat
-- Culoare simplă pe fundal: **material cu Base Color** (albastru-pal, gri, roz).  
-- Culoare a „cerului” din jur: **Properties → World → Color** (negru pentru atmosferă dramatică).
+### 3) Geamul și toarta
+1. **Shift + A → Mesh → Cylinder**. **Vertices = 16**, **Radius = 0.28**, **Depth = 0.64**. **G Z 0.4 Enter**. **F2**: `Geam`.  
+2. Material `Sticla`: **Transmission Weight = 1**, **Roughness = 0.02**, **IOR = 1.5**, aproape alb. Shade Smooth.  
+3. Baza: un cilindru, **Radius = 0.36**, **Depth = 0.08**, **G Z 0.04**. **F2**: `Baza`. Metal gri închis, **Metallic = 1**, **Roughness = 0.4**.  
+4. Capacul: **Shift + D** pe bază, **G Z 0.72**. **F2**: `Capac`.  
+5. **Shift + A → Mesh → Torus**. **Major Radius = 0.16**, **Minor Radius = 0.02**. **R X 90 Enter**. **G Z 0.95 Enter**. **F2**: `Maner`. Același metal. Jumătatea de jos intră în capac: rămâne o toartă.
 
 **Gata când:**  
-- [ ] Am făcut toți pașii din „Fundalul colorat”  
-- [ ] Ce văd în Blender seamănă cu descrierea  
+- [ ] Prin geam se vede flacăra, în Rendered  
+- [ ] Masa este luminată doar lângă lanternă  
+- [ ] World a rămas întunecat  
+- [ ] Numele fișierului este `Prenume_Nume_B3_L09`  
 
-### 6) Camera
-- Lentilă **70–85 mm** (portrete și produse arată bine cu o lentilă mai lungă).  
-- Dacă vrei **fundal ușor încețoșat** (bokeh): **Camera → Depth of Field → Focus on Object**: alege obiectul; **F-Stop 2**.
-
-**Gata când:**  
-- [ ] Am făcut toți pașii din „Camera”  
-- [ ] Ce văd în Blender seamănă cu descrierea  
-
-### 7) Complet — randare și variante
-- Randează **trei variante**: fundal alb, fundal colorat, fundal negru.  
-- Salvează fiecare: `…_alb.png`, `…_color.png`, `…_negru.png`.
-
-**Gata când:**  
-- [ ] Am făcut toți pașii din „Complet — randare și variante”  
-- [ ] Ce văd în Blender seamănă cu descrierea  
-
-### Dacă ai terminat devreme
-- [ ] Un **reflector** (o foaie albă) care „întoarce” lumina  
-- [ ] Sau Bonusul de mai jos  
+### 4) Creează tu — flacăra ta
+Schimbă **Emission Strength** între **5** și **40**. Un coleg spune dacă flacăra pare un tăciune sau un foc. **Power** al becului îl lași pe valoarea la care masa se citește.
 
 ---
 
 ## Greșeli frecvente
-1. **Imaginea e prea întunecată** — Power-ul luminilor e mic.  
-2. **Umbre foarte dure** — lumina e prea mică; mărește Size.  
-3. **Reflexii ciudate** — lumina e prea aproape de obiect.  
-4. **Fundalul se vede ca o linie** — colțul nu e bevel-uit.  
-5. **Obiectul pare că plutește** — umbra lipsește sau obiectul nu atinge podeaua.
+
+| Ce vezi | Cauza | Corect |
+|---------|-------|--------|
+| Flacăra e portocalie, masa e neagră | Ai doar Emission, becul lipsește sau e oprit | Un **Point** lângă flacără, privit în **Rendered** |
+| Toată scena e zi | World Strength este mare | **Strength = 0.05** |
+| Masa e albă, fără pată | Power este prea mare | Coboară **Power** până pata are margine |
+| Nu se vede flacăra prin geam | Geamul nu are transmisie, sau ești în Solid | **Transmission Weight = 1**, **Rendered** |
+| Umbra e o linie tare | Radius al becului este 0 | **Radius = 0.05** |
+| Lanterna plutește | Baza nu stă pe plan | **G Z** până atinge masa |
 
 ---
 
-## De făcut azi — „Studioul meu foto”
+## De făcut azi — „Lanterna”
 
 ### Minim vs Complet
 
 | | Ce trebuie |
 |--|------------|
-| **Minim** | Fundal curbat + lumină principală + cameră |
-| **Complet** | Minim + 3 lumini + fundal colorat + 3 randări |
+| **Minim** | O flacără cu Emission și un Point care aprinde masa, într-o scenă întunecată |
+| **Complet** | Minim + geam de sticlă, bază, capac și toartă |
 
 ### Pasul 1 — Minim
-- [ ] Fundal curbat  
-- [ ] Lumină principală  
+- [ ] World este întunecat  
+- [ ] `Flacara` are **Emission Strength** mare  
+- [ ] `Bec` aprinde masa în Rendered  
 
-**→ Minim când:** un coleg recunoaște ce ai făcut, fără explicații.  
+**→ Minim când:** un coleg spune „lanternă”, fără explicații.
 
 ### Pasul 2 — Complet
-- [ ] Key, Fill, Rim  
-- [ ] Trei variante de fundal  
-- [ ] Numele `B3_L09` e corect
+- [ ] `Geam` are IOR **1.5** și flacăra se vede prin el  
+- [ ] `Baza` stă pe masă, `Maner` iese din capac  
+- [ ] Pata de lumină rămâne în jurul lanternei  
 
 ---
 
-## Bonus
-- [ ] Încearcă un **fundal cu gradient** (colorează World cu două culori, în Shader Editor)
+## Bonus ★★★ — Provocare: Fasciculul
+*Doar dacă ai terminat Complet. Lucrezi pe aceeași lanternă.*
 
-## Recapitulare rapidă
-1. Fundal curbat = fără colțuri vizibile  
-2. **Key + Fill + Rim**  
-3. Lumină mare = umbre moi  
-4. Lentilă lungă = obiect „frumos”
+1. Trei cartonașe albe. Fiecare este un **Plane**, **S 0.35**.  
+2. `CartonasFata`: **R X 90**, apoi **G Y −1.4**. Stă în fața lanternei. `CartonasStanga`: **R Y 90**, **G X −1.4**. `CartonasDreapta`: **R Y 90**, **G X 1.4**. **Roughness = 0.8**.  
+3. **Shift + A → Light → Spot**. **F2**: `Fascicul`. Îl pui la gura lanternei, în față, la înălțimea flăcării. **Power = 80**. Culoare galben cald.  
+4. **R X 90 Enter**. Dacă fasciculul pleacă în spate, **Ctrl + Z** și **R X −90**. **Spot Size = 25**. **Blend = 0.15**.  
+5. În Rendered, rotești `Fascicul` cu **R** până când **doar** cartonașul din față este aprins. Cele din lateral rămân în întuneric.  
+6. Dacă se aprind și lateralele, scazi **Spot Size**. Dacă fața rămâne neagră, mărești puțin **Spot Size** sau corectezi rotația. `Bec` rămâne slab, doar pentru masa de sub lanternă. Nu urca World.
 
-## Schema pe scurt *(pe foaie — doar dacă o printezi separat)*
+- [ ] Un singur cartonaș este luminat  
+- [ ] Celelalte două stau în întuneric  
+- [ ] Flacăra se vede în continuare prin geam  
+- [ ] World a rămas la **0.05**  
 
-`Fundalul curbat („ciclorama”)` → `Obiectul de fotografiat` → `Cele 3 lumini` → `Moliciunea umbrelor` → `Fundalul colorat` → `Camera` → `Complet — randare și variante`
+---
+
+## Recapitulare pe scurt
+1. **Emission** face obiectul să strălucească.  
+2. **Point** luminează ce este în jur.  
+3. **Rendered** este vederea în care verifici pata de pe masă.  
+4. **World** mic ține scena pe noapte.  
+5. **Spot** cu **Spot Size** mic aprinde un loc, nu toată camera.
 
 ## Mai departe *(opțional)*
-Fotografiază un obiect de pe birou cu lanterna telefonului din mai multe părți și vezi cum se schimbă umbrele.
+Stinge becul din ochiul lui și lasă doar Emission. Spune ce se vede la flacără și ce dispare de pe masă. Apoi aprinde becul la loc.
 
 ## Quiz scurt
-- Care sunt cele 3 lumini ale studioului?  
-- Ce face o lumină mare?  
-- De ce curbăm fundalul?
+- De ce flacăra strălucește, dar masa rămâne neagră?  
+- În ce vedere vezi pata de pe masă?  
+- Ce face Power?  
+- Ce face Spot Size?
 
 ## Temă
-Alege 3 obiecte și spune ce culoare de fundal ar fi cea mai potrivită pentru fiecare.
+Alege o lumânare din casă și **aprinde cu ea un obiect mic**, în Blender.
+- Desenează pe foaie lumânarea, obiectul și unde cade lumina. Marchează și umbra.  
+- Flacăra are **Emission**. Un **Point** portocaliu stă lângă ea. World rămâne întunecat. În **Rendered**, obiectul are o parte luminată și o parte în umbră.  
+- Dă fiecărei piese un nume (`F2`) și salvează fișierul `Prenume_Nume_B3_L09_Tema.blend`.

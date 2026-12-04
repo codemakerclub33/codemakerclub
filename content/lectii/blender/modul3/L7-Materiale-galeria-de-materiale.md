@@ -1,19 +1,15 @@
-# Lecția 7 — Materiale: galeria de materiale
+# LECȚIA 7 — Ochelarii
+### Sticlă
 **Modulul 3 · Modificatori și materiale**  
 **Code Maker Club · Modifier Maker**
 
-> Același obiect poate părea din **plastic**, **sticlă**, **aur**, **cauciuc** sau **lumină**. Azi înveți câteva „rețete” de materiale și faci o galerie cu 6 sfere.  
-> Proiect: **„Galeria de materiale”** · `Prenume_Nume_B3_L07.blend`
+> **Sticla** lasă lumina să treacă prin obiect. Azi faci **ochelari**: două rame, două lentile și brațele prinse de ele. Lentila nu este albă. Are **Transmission Weight**.  
+> Proiect: **„Ochelarii”** · `Prenume_Nume_B3_L07.blend`
 
 ---
 
-## Obiectiv
-La finalul orei ai 6 sfere cu materiale diferite, pe care le poți reutiliza.  
-**Minim:** 4 materiale: plastic, cauciuc, aur, sticlă.  
-**Complet:** Minim + material **luminos**, material **ceramic** + toate **denumite** și randate într-o galerie.
-
-## De ce contează
-Materialul decide dacă un model pare real. O sferă simplă poate fi o minge, o perlă, un bec sau o planetă, doar schimbând câteva valori.
+## Ce facem azi
+La finalul orei ai o pereche de ochelari. Ramele, podul și brațele sunt plastic. Lentilele sunt sticlă. Ca să vezi sticla, treci viewport-ul în **Material Preview** (tasta **Z**). Modificatorul Mirror rămâne în listă. Nu apeși **Apply**.
 
 ---
 
@@ -21,143 +17,147 @@ Materialul decide dacă un model pare real. O sferă simplă poate fi o minge, o
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–10 | Recap L6 |
-| 10–30 | Setările Principled BSDF |
-| 30–90 | Cele 6 rețete |
-| 90–110 | Galeria și randarea |
+| 0–10 | Recap L6: curbă, Bevel Object, Radius |
+| 10–35 | Ramele, cu Mirror |
+| 35–70 | Lentilele de sticlă |
+| 70–95 | Podul și brațele |
+| 95–110 | Creezi tu |
 | 110–120 | Recap, quiz, galerie |
 
-**Ce ai nevoie:** Blender 4.2 · scena de start
+**Ce ai nevoie:** Blender 4.2 · fișier nou, General
+
+---
+
+## Instrucțiuni noi azi
+
+| Ce folosim | Ce face | Exemplu |
+|------------|---------|---------|
+| **Transmission Weight = 1** | Obiectul lasă lumina să treacă | lentila |
+| **Roughness** mic | Suprafața rămâne lucioasă | 0.05 la sticlă |
+| **IOR** | Cât de tare se îndoaie lumina | 1.5 pentru sticlă |
+| **Z → Material Preview** | Arată materialul în viewport | fără el, sticla pare plastic |
+| *Recap:* **Mirror** | Dublează jumătatea | a doua ramă și al doilea braț |
+
+Originea obiectului rămâne în centrul scenei. Forma se mută în **Edit Mode**, ca la ceas. Altfel Mirror o dublează peste ea însăși.
 
 ---
 
 ## Pas cu pas
 
-### 1) Principled BSDF
-Materialul standard din Blender se numește **Principled BSDF**. Setările lui principale:
+### 1) Ramele
+1. **File → New → General**. Șterge cubul cu **X**.  
+2. **Shift + A → Mesh → Torus**. **Major Radius = 0.45**, **Minor Radius = 0.04**. **R X 90 Enter**. **F2**: `Rama`.  
+3. **Tab**. **G X −0.55 Enter**. **Tab**. Punctul portocaliu rămâne în centru. Rama stă în stânga.  
+4. **Modifiers → Add Modifier → Generate → Mirror**. Axa **X** este bifată. Apare rama din dreapta.  
+5. Click dreapta → **Shade Smooth**. Material negru, **Roughness = 0.35**. **Transmission Weight** rămâne **0**.
 
-| Setare | Ce schimbă |
-|--------|------------|
-| **Base Color** | culoarea |
-| **Metallic** | 0 = nemetal, 1 = metal |
-| **Roughness** | 0 = lucios, 1 = mat |
-| **Transmission** (Weight) | cât de transparent e (sticlă) |
-| **IOR** | cât „îndoaie” lumina (sticla ≈ 1.45) |
-| **Emission** | face materialul să strălucească |
+**Încearcă tu — ramele (4 min)**  
+- [ ] Sunt două rame, cu un gol între ele  
+- [ ] Originea este în centru, nu în rama stângă  
+- [ ] Ai încercat **G X** în Object Mode, ramele se strâng greșit. **Ctrl + Z**  
 
-**Gata când:**  
-- [ ] Am făcut toți pașii din „Principled BSDF”  
-- [ ] Ce văd în Blender seamănă cu descrierea  
+### 2) Lentilele de sticlă
+1. **Shift + A → Mesh → Cylinder**. **Vertices = 32**, **Radius = 0.4**, **Depth = 0.03**. **R X 90 Enter**. **F2**: `Lentila`.  
+2. **Tab**. **G X −0.55 Enter**. **Tab**.  
+3. **Mirror**, axa **X**.  
+4. Material nou. Numele lui: `Sticla`. **Base Color** aproape alb, cu puțin albastru. **Transmission Weight = 1**. **Roughness = 0.05**. **IOR = 1.5**.  
+5. **Z → Material Preview**. Prin lentilă se vede fundalul. În **Solid** lentila arată ca plasticul.
 
-### 2) Scena galeriei
-1. Un **Plane** mare ca podea (S 12), gri deschis.  
-2. 6 **UV Sphere** (Radius 1), în șir, **X = −7.5, −4.5, −1.5, 1.5, 4.5, 7.5**; **Shade Smooth**.  
-3. **Sun** + **Area**, cameră în față, **Rendered**.
+**Încearcă tu — sticla (4 min)**  
+- [ ] În Material Preview lentilele sunt transparente  
+- [ ] Pui **Transmission Weight** pe **0**: devin opace. Îl lași pe **1**  
+- [ ] Ramele rămân negre, fără transmisie  
 
-**Gata când:**  
-- [ ] Am făcut toți pașii din „Scena galeriei”  
-- [ ] Ce văd în Blender seamănă cu descrierea  
-
-### 3) Rețetele
-
-| # | Material | Setări |
-|---|----------|--------|
-| 1 | **Plastic roșu** | Color roșu · Metallic 0 · Roughness 0.25 |
-| 2 | **Cauciuc negru** | Color negru · Metallic 0 · Roughness 0.9 |
-| 3 | **Aur** | Color (1, 0.77, 0.3) · Metallic 1 · Roughness 0.2 |
-| 4 | **Sticlă** | Transmission 1 · Roughness 0 · IOR 1.45 |
-| 5 | **Bec / neon** | Color alb · **Emission Strength 5** |
-| 6 | **Ceramică albastră** | Color albastru · Metallic 0 · Roughness 0.1 |
-
-**Sticla:** dacă arată opacă, în **Properties → Render** activează **Raytracing** (EEVEE) sau folosește **Cycles**.
+### 3) Podul și brațele
+1. **Shift + A → Mesh → Cube**. **N**: **Dimensions X = 0.24**, **Y = 0.03**, **Z = 0.04**. **Ctrl + A → Scale**. **F2**: `Pod`. Stă în golul dintre rame. Același negru ca rama.  
+2. Încă un cub. **Dimensions X = 0.05**, **Y = 0.9**, **Z = 0.04**. **Ctrl + A → Scale**. **F2**: `Brat`.  
+3. **Tab**. **G X −1 Enter**. **G Y −0.45 Enter**. Un capăt atinge rama din stânga, restul merge în spate. **Tab**.  
+4. **Mirror**, axa **X**. Apare și brațul drept. Același material negru.
 
 **Gata când:**  
-- [ ] Am făcut toți pașii din „Rețetele”  
-- [ ] Ce văd în Blender seamănă cu descrierea  
+- [ ] Două lentile de sticlă stau în rame  
+- [ ] Podul leagă ramele, brațele pornesc din marginea exterioară  
+- [ ] În Material Preview se vede diferența dintre plastic și sticlă  
+- [ ] Numele fișierului este `Prenume_Nume_B3_L07`  
 
-### 4) Cum creezi fiecare
-1. Selectezi sfera.  
-2. **Properties → Material → New**.  
-3. **Numele** materialului (dublu click): `Plastic`, `Cauciuc`, `Aur`, `Sticla`, `Neon`, `Ceramica`.  
-4. Reglezi valorile din tabel.  
-5. Verifici în **Rendered**.
-
-> **Sfat:** denumirile bune te ajută să găsești materialele mai târziu: **Browse Material** (lângă nume) îți arată lista lor.
-
-**Gata când:**  
-- [ ] Am făcut toți pașii din „Cum creezi fiecare”  
-- [ ] Ce văd în Blender seamănă cu descrierea  
-
-### 5) Complet — galeria
-- Fiecare sferă are un **mic suport** (cilindru) sub ea.  
-- **Camera** privește de la nivelul podelei, ușor în sus.  
-- **Randare** 1920 × 1080: salvează `Prenume_Nume_B3_L07.png`.
-
-**Gata când:**  
-- [ ] Am făcut toți pașii din „Complet — galeria”  
-- [ ] Ce văd în Blender seamănă cu descrierea  
-
-### 6) Reutilizarea materialelor
-Materialele sunt salvate în fișier. În alt proiect: **File → Append → fișierul → Material → alege**. Așa îți construiești o **bibliotecă** proprie.
-
-### Dacă ai terminat devreme
-- [ ] **Lemn lăcuit** (maro, Roughness 0.3) și **piatră** (gri, Roughness 1)  
-- [ ] Sau Bonusul de mai jos  
+### 4) Creează tu — nuanța ta
+Fă o copie a materialului `Sticla` și schimbă puțin culoarea, spre gri sau spre verde. Pune-o pe lentile. Un coleg spune ce nuanță vede.
 
 ---
 
 ## Greșeli frecvente
-1. **Sticla arată ca plastic** — lipsește Raytracing sau Transmission.  
-2. **Metalul e negru** — lipsește ceva de reflectat; adaugă podea și lumini.  
-3. **Neonul nu luminează** — Strength prea mic, sau randare în Solid.  
-4. **Materialele se schimbă pe alte obiecte** — folosesc același material; fă materialul unic (butonul cu cifra).  
-5. **Culori șterse** — Roughness prea mare.
+
+| Ce vezi | Cauza | Corect |
+|---------|-------|--------|
+| O singură ramă, sau două una peste alta | Ai mutat torul în Object Mode | **Ctrl + Z**. Mutarea este în Edit Mode, originea rămâne în centru |
+| Lentila pare albă, ca plasticul | Ești în Solid, sau Transmission Weight este 0 | **Z → Material Preview**, **Transmission Weight = 1** |
+| Sticla e mată, lăptoasă | Roughness e mare | **Roughness = 0.05** |
+| Lentila iese din ramă | Raza e mai mare decât gura ramei | **Radius = 0.4**, rama are raza mare **0.45** |
+| Brațul nu atinge rama | E prea spre centru sau prea în față | **G X** și **G Y** în Edit Mode |
+| Nu mai poți schimba o jumătate | Ai apăsat **Apply** pe Mirror | **Ctrl + Z**. Mirror rămâne în listă |
 
 ---
 
-## De făcut azi — „Galeria de materiale”
+## De făcut azi — „Ochelarii”
 
 ### Minim vs Complet
 
 | | Ce trebuie |
 |--|------------|
-| **Minim** | 4 materiale: plastic, cauciuc, aur, sticlă |
-| **Complet** | Minim + neon + ceramică + nume + randare |
+| **Minim** | Două rame cu Mirror și două lentile cu **Transmission Weight = 1**, văzute în Material Preview |
+| **Complet** | Minim + podul dintre rame și două brațe prinse de marginea exterioară |
 
 ### Pasul 1 — Minim
-- [ ] 4 sfere cu materiale diferite  
-- [ ] Rendered mod  
+- [ ] `Rama` are Mirror pe X  
+- [ ] `Lentila` are materialul `Sticla`  
+- [ ] În Material Preview se vede prin lentile  
 
-**→ Minim când:** un coleg recunoaște ce ai făcut, fără explicații.  
+**→ Minim când:** un coleg spune „ochelari”, fără explicații.
 
 ### Pasul 2 — Complet
-- [ ] 6 sfere denumite  
-- [ ] Galerie cu suporturi  
-- [ ] Randare PNG  
-- [ ] Numele `B3_L07` e corect
+- [ ] `Pod` umple golul dintre rame  
+- [ ] `Brat` are Mirror și atinge ramele  
+- [ ] Plasticul are transmisia 0, sticla o are 1  
 
 ---
 
-## Bonus
-- [ ] Un material **semitransparent** (Alpha 0.5)
+## Bonus ★★★ — Provocare: Două nuanțe și un lanț
+*Doar dacă ai terminat Complet. Lucrezi pe aceeași pereche.*
 
-## Recapitulare rapidă
-1. **Principled BSDF**: culoare, metal, rugozitate  
-2. **Sticlă** = Transmission + IOR  
-3. **Emission** = lumină proprie  
-4. **Append** reutilizează materiale
+1. Selectează `Lentila`. **Shift + D**, click dreapta. **F2**: `LentilaDreapta`.  
+2. La `Lentila`, șterge modificatorul **Mirror** (butonul **X** de pe el). Rămâne doar lentila stângă, cu `Sticla`.  
+3. La `LentilaDreapta`, șterge și acolo **Mirror**. **Tab**, **A**, **G X 1.1 Enter**, **Tab**. Lentila ajunge în rama dreaptă.  
+4. Material nou pe `LentilaDreapta`: `SticlaFum`. **Base Color** gri închis. **Transmission Weight = 1**. **Roughness = 0.12**. **IOR = 1.5**. În Material Preview, una este limpede și una este fumurie.  
+5. Pe ambele lentile: **Solidify**, **Thickness = 0.02**, **Offset = 0**. Marginea prinde o dungă de lumină. Dacă lentila iese din ramă, scazi **Thickness** la **0.01**.  
+6. **Shift + A → Mesh → Torus**. **Major Radius = 0.08**, **Minor Radius = 0.015**. **R Y 90 Enter**. **F2**: `Inel`. **Tab**. **G X −1 Enter**. **G Y −0.9 Enter**. **Tab**. **Mirror** pe X. Inelele stau la capătul brațelor. Metal gri, **Metallic = 1**, **Roughness = 0.3**.  
+7. **Shift + A → Curve → Bezier**. **F2**: `Lant`. **Tab**. Așezi un punct prin inelul stâng și pe celălalt prin inelul drept. Click dreapta → **Subdivide**. Mijlocul: **G Z −0.6 Enter**. **Tab**.  
+8. La `Lant`: **Depth = 0.012**, **Resolution = 3**. Același metal. Șnurul trebuie să treacă prin ambele inele. Dacă le taie pe deasupra, muți punctele până intră în gaură.
 
-## Schema pe scurt *(pe foaie — doar dacă o printezi separat)*
+- [ ] Lentilele sunt două obiecte, cu materiale diferite  
+- [ ] Ambele au Solidify și rămân în rame  
+- [ ] Lanțul trece prin cele două inele, nu atârnă în aer  
+- [ ] Mirror a rămas pe rame și pe brațe, nu pe lentile  
 
-`Principled BSDF` → `Scena galeriei` → `Rețetele` → `Cum creezi fiecare` → `Complet — galeria` → `Reutilizarea materialelor`
+---
+
+## Recapitulare pe scurt
+1. **Transmission Weight = 1** face sticla.  
+2. **Roughness** mic o ține limpede. **IOR 1.5** este sticla obișnuită.  
+3. **Material Preview** este vederea în care se vede diferența.  
+4. Mirror dublează jumătatea doar dacă originea stă în centru.  
+5. **Apply** nu se apasă.
 
 ## Mai departe *(opțional)*
-Alege 5 obiecte din jur și scrie rețeta lor: ce Metallic, ce Roughness, ce culoare?
+Privește o fereastră și o lentilă de ochelari. Spune care ți se pare mai limpede și care prinde mai multă reflexie.
 
 ## Quiz scurt
-- Ce valoare are Metallic la plastic?  
-- Ce face Emission?  
-- Ce setări îți trebuie pentru sticlă?
+- Ce câmp face obiectul transparent?  
+- De ce nu se vede sticla în modul Solid?  
+- Ce valoare are Roughness la lentilă?  
+- De ce mutăm rama în Edit Mode?
 
 ## Temă
-Fă o „carte de rețete” cu 5 materiale: nume, culoare, Metallic, Roughness.
+Alege un obiect transparent din casă, altul decât ochelarii: o lupă, un glob de lampă sau o bilă de sticlă. **Refă-l în Blender**, cu sticlă.
+- Desenează-l pe foaie și marchează ce este sticlă și ce este opac.  
+- Pune **Transmission Weight = 1** și **Roughness** mic pe părțile de sticlă. Verifică în **Material Preview**.  
+- Dă fiecărei piese un nume (`F2`) și salvează fișierul `Prenume_Nume_B3_L07_Tema.blend`.

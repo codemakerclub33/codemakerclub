@@ -1,12 +1,12 @@
 # Blender — Modulul 3
 
-- Lecția 1 — Subdivision: fructe rotunde
-- Lecția 10 — Proiect: camera mea 3D
-- Lecția 2 — Solidify: coșul și fereastra
-- Lecția 3 — Array: gardul și scara
-- Lecția 4 — Bevel: cufărul cu comori
-- Lecția 5 — Boolean: brânza cu găuri
-- Lecția 6 — Curbe: țeava și șarpele
-- Lecția 7 — Materiale: galeria de materiale
-- Lecția 8 — Texturi simple: pământ și iarbă
-- Lecția 9 — Studio foto: lumini și fundal
+- Lecția 1 — Gogoașa
+- Lecția 10 — Dormitorul
+- Lecția 2 — Ghiveciul cu cactus
+- Lecția 3 — Ceasul de perete
+- Lecția 4 — Cufărul cu comori
+- Lecția 5 — Cheia veche
+- Lecția 6 — Bărcuța
+- Lecția 7 — Ochelarii
+- Lecția 8 — Acvariul
+- Lecția 9 — Lanterna

@@ -1,19 +1,17 @@
-# Lecția 10 — Proiect: camera mea 3D
+# LECȚIA 10 — Dormitorul
+### Proiect final Modulul 3
 **Modulul 3 · Modificatori și materiale**  
 **Code Maker Club · Modifier Maker**
 
-> Proiectul modulului: construiești **camera ta de vis** în 3D, cu pat, birou, raft, fereastră și lumini. Folosești modificatori, materiale și lumini, tot ce ai învățat în acest modul.  
-> Proiect: **„Camera mea 3D”** · `Prenume_Nume_B3_L10.blend` + `.png`
+> Gogoașa, ghiveciul, ceasul, cufărul, cheia, barca, ochelarii, acvariul și lanterna stau acum în fișiere separate. Azi le aduci într-un **dormitor**, noaptea, și lanterna luminează camera.  
+> Proiect: **„Dormitorul”** · `Prenume_Nume_B3_L10.blend` + `.png`
 
 ---
 
-## Obiectiv
-La finalul orei ai o cameră mobilată, colorată și luminată, randată într-o imagine.  
-**Minim:** podea, 2 pereți, pat, birou, o lumină, camera.  
-**Complet:** Minim + **fereastră tăiată** (Boolean) + **raft** (Array) + **pernă** (Subdivision) + **materiale cu texturi** + 3 lumini.
+## Ce facem azi
+La finalul orei ai o cameră cu pat, noptieră și cinci lucruri făcute în modul. Le aduci cu **Append**, nu le modelezi din nou. În **Rendered**, lanterna aprinde noptiera. Restul camerei rămâne întunecat. Salvezi și o poză.
 
-## De ce contează
-Modelele de interior se folosesc în arhitectură, jocuri și filme. Aici îți aplici toate modificatoarele într-o scenă coerentă.
+> Îți lipsește un fișier? Refaci repede varianta **Minim** din lecția respectivă.
 
 ---
 
@@ -21,172 +19,156 @@ Modelele de interior se folosesc în arhitectură, jocuri și filme. Aici îți 
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–10 | Recap modul · planul camerei |
-| 10–35 | Pereți, podea, fereastră |
-| 35–80 | Mobilier |
-| 80–105 | Materiale și lumini |
-| 105–120 | Randare, verificare modul, galerie |
+| 0–10 | Recap L9: Emission, Point, Rendered |
+| 10–30 | Camera: podea, pereți, pat, noptieră |
+| 30–60 | Append: cinci obiecte |
+| 60–85 | Mărime, așezare, lumina lanternei |
+| 85–105 | Cameră și randare |
+| 105–120 | Recapitularea modulului, galerie |
 
-**Ce ai nevoie:** Blender 4.2 · scena de start
+**Ce ai nevoie:** Blender 4.2 · fișierele tale din L2, L3, L4, L7 și L9
+
+---
+
+## Instrucțiuni noi azi
+
+| Ce folosim | Ce face | Exemplu |
+|------------|---------|---------|
+| **File → Append** | Aduce obiecte dintr-un alt `.blend` | ceasul din lecția 3 |
+| **N → Dimensions** | Controlezi cât de mari sunt | ceasul încape pe perete |
+| **Numpad 0** | Vezi prin cameră | cadrul pozei |
+| **F12** | Randează poza | imaginea dormitorului |
+| *Recap:* **World Strength** mic | Ține noaptea | lanterna rămâne sursa de lumină |
 
 ---
 
 ## Pas cu pas
 
-### 1) Planul
-Desenează pe hârtie camera văzută de sus: unde sunt patul, biroul, fereastra, ușa, raftul. Dimensiuni sugerate:
+### 1) Camera
+1. **File → New → General**. Șterge cubul și lumina din scenă.  
+2. **World → Strength = 0.08**. Culoare albastru închis.  
+3. **Plane**, **S 3 Enter**. **F2**: `Podea`. Gri închis, **Roughness = 0.8**.  
+4. Încă un **Plane**, **S 3**, **R X 90**, **G Y 3**, **G Z 3**. **F2**: `PereteSpate`.  
+5. Încă un **Plane**, **S 3**, **R Y 90**, **G X −3**, **G Z 3**. **F2**: `PereteStanga`. Aceeași culoare ca spatele.  
+6. Patul: un cub, **Dimensions X = 2**, **Y = 1.3**, **Z = 0.45**. **Location X = 0.4**, **Y = 1.6**, **Z = 0.22**. **Ctrl + A → Scale**. **F2**: `Pat`. Albastru închis.  
+7. Perna: un cub, **X = 0.7**, **Y = 0.35**, **Z = 0.12**, pe capătul patului dinspre perete. **F2**: `Perna`.  
+8. Noptiera: un cub, **X = 0.55**, **Y = 0.45**, **Z = 0.6**. **Location X = −1.15**, **Y = 1.5**, **Z = 0.3**. **F2**: `Noptiera`. Maro. **Bevel**, **Width = 0.02**, **Segments = 2**.
 
-| Element | Dimensiuni (X × Y × Z) |
-|---------|------------------------|
-| Camera | 5 × 4 × 2.7 |
-| Pat | 1 × 2 × 0.5 |
-| Birou | 1.2 × 0.6 × 0.75 |
-| Raft | 1 × 0.25 × 1.5 |
+**Încearcă tu — camera (4 min)**  
+- [ ] Din față vezi podea, doi pereți, pat și noptieră  
+- [ ] Patul și noptiera stau pe podea  
+- [ ] În Rendered camera este întunecată  
 
-**Gata când:**  
-- [ ] Am făcut toți pașii din „Planul”  
-- [ ] Ce văd în Blender seamănă cu descrierea  
+### 2) Append
+Pentru fiecare fișier: **File → Append**, deschizi `.blend`, intri în **Object**, selectezi piesele proiectului, **Append**.
 
-### 2) Pereții și podeaua
-- **Plane** pentru podea (Dimensions X 5, Y 4).  
-- Perete din spate: **Cube**, **Dimensions X 5, Y 0.1, Z 2.7**, la **Y = 2**, **Z = 1.35**.  
-- Perete din stânga: **Cube**, **Dimensions X 0.1, Y 4, Z 2.7**, la **X = −2.5**, **Z = 1.35**.  
-- **Fereastra:** un cub tăietor + **Boolean → Difference** (L5).
+Imediat după Append, piesele sunt selectate. Le muți cu **G** și le scalezi cu **S** înainte să dai click în gol.
 
-**Gata când:**  
-- [ ] Am făcut toți pașii din „Pereții și podeaua”  
-- [ ] Ce văd în Blender seamănă cu descrierea  
+| De unde | Ce aduci | Unde stă | Cât de mare |
+|---------|----------|----------|-------------|
+| L9 | lanterna, cu becul | pe noptieră | înălțime cam **0.45** |
+| L7 | ochelarii | pe noptieră, lângă lanternă | lățime cam **0.3** |
+| L3 | ceasul | pe peretele din spate, deasupra patului | cam **0.5** |
+| L2 | ghiveciul | pe podea, lângă peretele stâng | înălțime cam **0.5** |
+| L4 | cufărul | la picioarele patului | lungime cam **0.7** |
 
-### 3) Patul (modificatori)
-- **Cadru:** cub cu **Bevel**.  
-- **Saltea:** cub mai mic, **Bevel + Subdivision** (nivel 2).  
-- **Pernă:** cub, **Ctrl + 2** (Subdivision), puțin turtit; **Shade Smooth**.  
-- **Pătură:** plan cu **Subdivision**, ușor ondulat cu **Proportional Editing**.
+Verifici în **N → Dimensions**. Dacă un obiect vine uriaș, **S** până se așază pe mobilă, nu plutește și nu intră în perete.
 
-**Gata când:**  
-- [ ] Am făcut toți pașii din „Patul (modificatori)”  
-- [ ] Ce văd în Blender seamănă cu descrierea  
+**Încearcă tu — așezarea (5 min)**  
+- [ ] Cinci proiecte sunt în cameră  
+- [ ] Ochelarii și lanterna stau pe noptieră  
+- [ ] Nimic nu plutește  
 
-### 4) Biroul și scaunul
-- **Blat:** cub, **Bevel**.  
-- **Picioare:** 4 cilindri subțiri (un picior + **Array** sau **Mirror**).  
-- **Scaun:** un cub (șezut) + 4 picioare + spătar, cu **Bevel**.
-
-**Gata când:**  
-- [ ] Am făcut toți pașii din „Biroul și scaunul”  
-- [ ] Ce văd în Blender seamănă cu descrierea  
-
-### 5) Raftul (Array)
-- Un **plan** vertical, **Solidify** (grosime 0.03).  
-- O **placă** orizontală: **Array → Count 4 → Constant Offset Z 0.4** (4 rafturi).  
-- Pe raft: câteva cărți (cuburi colorate cu **Array**), o plantă (sferă + cilindru).
+### 3) Lumina și poza
+1. Becul lanternei rămâne **Point**, portocaliu. În **Rendered**, pata cade pe noptieră. Dacă toată camera se aprinde, cobori **Power**. Dacă noptiera e neagră, urci **Power** doar până se citește tăblia.  
+2. **View → Align View → Align Active Camera to View**, sau **Ctrl + Alt + Numpad 0**, când cadrul îți place. Verifici cu **Numpad 0**.  
+3. La **Output**: format **PNG**. **F12**. **Image → Save As** → `Prenume_Nume_B3_L10.png`.
 
 **Gata când:**  
-- [ ] Am făcut toți pașii din „Raftul (Array)”  
-- [ ] Ce văd în Blender seamănă cu descrierea  
+- [ ] Poza arată patul, noptiera și măcar trei obiecte  
+- [ ] Lanterna este lumina scenei  
+- [ ] Fișierul este `Prenume_Nume_B3_L10`  
 
-### 6) Materiale
-| Element | Material |
-|---------|----------|
-| Pereți | alb-cald, Roughness 0.9 |
-| Podea | **lemn** (Wave Texture + Color Ramp) sau Checker |
-| Pat | textil albastru (Roughness 1) |
-| Birou, raft | lemn deschis |
-| Fereastră | geam (Transmission) |
-| Lampă | **Emission** |
-
-**Gata când:**  
-- [ ] Am făcut toți pașii din „Materiale”  
-- [ ] Ce văd în Blender seamănă cu descrierea  
-
-### 7) Lumini
-- **Sun** prin fereastră (lumina de zi), culoare caldă, Strength 3.  
-- **Area** albastră deasupra, mică, ca umplere.  
-- **Point** (lampa de birou), galbenă, Power 200 W.
-
-**Gata când:**  
-- [ ] Am făcut toți pașii din „Lumini”  
-- [ ] Ce văd în Blender seamănă cu descrierea  
-
-### 8) Camera și randarea
-- Camera într-un colț, lentilă **24–28 mm** (camere interioare, cadrul larg).  
-- Verifică **regula treimilor**.  
-- **EEVEE**, 1920 × 1080, F12, `Prenume_Nume_B3_L10.png`.
-
-**Gata când:**  
-- [ ] Am făcut toți pașii din „Camera și randarea”  
-- [ ] Ce văd în Blender seamănă cu descrierea  
-
-### 9) Verificare finală Modul 3
-
-Bifează ce poți face **singur**:
-
-- [ ] folosesc **Subdivision**, **Solidify**, **Array**, **Bevel**
-- [ ] tai cu **Boolean**
-- [ ] fac țevi și cabluri din curbe
-- [ ] creez materiale cu **Principled BSDF**
-- [ ] fac o textură simplă cu noduri
-- [ ] luminez o scenă cu 3 lumini
-
-### Dacă ai terminat devreme
-- [ ] Un **covor** rotund, cu o textură  
-- [ ] Sau Bonusul de mai jos  
+### 4) Creează tu — colțul tău
+Mută ghiveciul sau cufărul într-un colț care se vede în cameră. Un coleg spune ce ai schimbat. Lumina rămâne pe noptieră.
 
 ---
 
 ## Greșeli frecvente
-1. **Mobila plutește** — verifică din lateral (**Numpad 3**) și coboară mobila la **Z = 0**.  
-2. **Dimensiuni nerealiste** — compară cu planul de sus (patul de 2 m, nu 5).  
-3. **Camera e prea întunecată** — adaugă lumină prin fereastră.  
-4. **Prea multe detalii, prea puțin timp** — termină întâi piesele mari.  
-5. **Modificatoare uitate** — verifică ochiul din listă la **Render**.
+
+| Ce vezi | Cauza | Corect |
+|---------|-------|--------|
+| După Append nu apare nimic | Ai intrat în Mesh, nu în Object | **Append → Object**, selectezi piesele |
+| Obiectul umple camera | A venit la scara lui veche | **S**, apoi verifici **Dimensions** |
+| Plutește sau intră în pat | L-ai lăsat în origine | **G** până stă pe mobilă sau pe podea |
+| Toată camera e zi | World e tare sau Power e prea mare | World **0.08**. Coboară **Power** |
+| Noptiera e neagră | Becul nu a venit odată cu lanterna | Append și la lumina **Point**, sau o pui din nou |
+| Poza e goală | Camera privește în altă parte | **Numpad 0**, apoi aliniezi camera la vedere |
 
 ---
 
-## De făcut azi — „Camera mea 3D”
+## De făcut azi — „Dormitorul”
 
 ### Minim vs Complet
 
 | | Ce trebuie |
 |--|------------|
-| **Minim** | Cameră + pat + birou + lumină + randare |
-| **Complet** | Minim + fereastră + raft + pernă + materiale + 3 lumini |
+| **Minim** | Podea, doi pereți, pat, noptieră și 3 obiecte aduse cu Append |
+| **Complet** | Minim + încă 2 obiecte, lanterna aprinde noptiera, poză PNG |
 
 ### Pasul 1 — Minim
-- [ ] Podea, 2 pereți  
-- [ ] Pat și birou  
+- [ ] Camera se recunoaște: pat și noptieră  
+- [ ] Trei proiecte din modul sunt în scenă  
+- [ ] Stau pe o suprafață  
 
-**→ Minim când:** un coleg recunoaște ce ai făcut, fără explicații.  
+**→ Minim când:** un coleg spune „dormitor”, fără explicații.
 
 ### Pasul 2 — Complet
-- [ ] Boolean, Array, Subdivision folosite  
-- [ ] Materiale cu texturi  
-- [ ] Randare finală  
-- [ ] Verificarea finală completată  
-- [ ] Numele `B3_L10` e corect
+- [ ] Sunt cinci proiecte: lanternă, ochelari, ceas, ghiveci, cufăr  
+- [ ] În Rendered, noptiera este luminată și camera rămâne noapte  
+- [ ] `Prenume_Nume_B3_L10.png` este salvat  
 
 ---
 
-## Bonus
-- [ ] Un **poster** pe perete (plan cu culori)
+## Bonus ★★★ — Provocare: Noptiera aprinsă
+*Doar dacă ai terminat Complet. Lucrezi în același dormitor.*
 
-## Recapitulare rapidă — tot Modulul 3
-1. Subdivision · Solidify · Array · Bevel · Boolean  
-2. Curbe pentru cabluri și țevi  
-3. Materiale și texturi cu noduri  
-4. Lumini de studio
+1. **Append** din L5: cheia, cu tăietorii dacă sunt în fișier. O așezi pe noptieră, lângă ochelari, culcată. Lățime cam **0.25**. Nu plutește.  
+2. **Shift + A → Light → Spot**. **F2**: `Fascicul`. Îl pui deasupra noptierei, puțin în față. **Power = 40**. **Spot Size = 20**. **Blend = 0.2**.  
+3. Îl rotești până când fasciculul cade pe tăblia noptierei. În **Rendered** se văd ochelarii și cheia.  
+4. Patul și cufărul rămân în întuneric. Dacă se aprind, scazi **Spot Size** și **Power**. Dacă tăblia e neagră, corectezi rotația, nu World.  
+5. Point-ul din lanternă rămâne slab, doar o pată mică. World rămâne **0.08**.
 
-## Schema pe scurt *(pe foaie — doar dacă o printezi separat)*
+- [ ] Cheia este pe noptieră, lângă ochelari  
+- [ ] Doar tăblia noptierei este în fascicul  
+- [ ] Patul și cufărul stau în umbră  
+- [ ] Poza nouă arată diferența. O salvezi tot ca PNG  
 
-`Planul` → `Pereții și podeaua` → `Patul (modificatori)` → `Biroul și scaunul` → `Raftul (Array)` → `Materiale` → `Lumini` → `Camera și randarea` → `Verificare finală Modul 3`
+---
+
+## Recapitulare pe scurt — tot Modulul 3
+1. **Subdivision** rotunjește o cușcă: gogoașa.  
+2. **Solidify** dă grosime: ghiveciul.  
+3. **Array** repetă în cerc: ceasul.  
+4. **Bevel** înmoaie muchiile: cufărul.  
+5. **Boolean** taie: cheia.  
+6. **Curbele** fac carena: barca.  
+7. **Transmission** face sticla: ochelarii.  
+8. **IOR** deosebește sticla de apă: acvariul.  
+9. **Emission** strălucește, **Point** și **Spot** luminează: lanterna.  
+10. **Append** aduce piesele într-o singură scenă: dormitorul.
 
 ## Mai departe *(opțional)*
-Compară camera ta 3D cu cea reală. Ce ai schimba în camera reală după ce ai văzut modelul în 3D?
+Alege un obiect din dormitorul tău. Cu ce unealtă din modul l-ai face?
 
 ## Quiz scurt
-- Ce modificator folosești pentru fereastră?  
-- Cum faci 4 rafturi identice?  
-- Ce lumină pui prin fereastră?
+- Cum aduci ceasul din fișierul lui?  
+- De ce un obiect poate umple toată camera după Append?  
+- Ce lumină aprinde doar noptiera?  
+- În ce vedere verifici că patul rămâne întunecat?
 
 ## Temă
-Desenează o altă cameră (bucătărie, atelier) și listează 5 obiecte și modificatorii pe care ai folosi.
+Alege noptiera din camera ta și **refă-o în Blender**, cu o lampă și un obiect mic de pe ea.
+- Desenează pe foaie noptiera, lampa și obiectul. Marchează unde cade lumina.  
+- Lampa are un **Point** sau un **Spot**. World rămâne întunecat. În **Rendered**, obiectul mic este luminat.  
+- Dă fiecărei piese un nume (`F2`). Salvează `Prenume_Nume_B3_L10_Tema.blend` și poza `Prenume_Nume_B3_L10_Tema.png`.

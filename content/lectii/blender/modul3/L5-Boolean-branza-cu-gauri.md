@@ -1,19 +1,15 @@
-# Lecția 5 — Boolean: brânza cu găuri
+# LECȚIA 5 — Cheia veche
+### Boolean
 **Modulul 3 · Modificatori și materiale**  
 **Code Maker Club · Modifier Maker**
 
-> Cu modificatorul **Boolean** poți **tăia** un obiect cu altul, ca și cum ai folosi un tăietor de biscuiți. Azi faci o **bucată de brânză** cu găuri și o **casă** cu ușă și fereastră tăiate.  
-> Proiect: **„Brânza și casa”** · `Prenume_Nume_B3_L05.blend`
+> **Boolean** taie un obiect cu alt obiect. Azi faci o **cheie veche**: tija și capul sunt o singură piesă, iar dinții și gaura sunt tăieturi.  
+> Proiect: **„Cheia veche”** · `Prenume_Nume_B3_L05.blend`
 
 ---
 
-## Obiectiv
-La finalul orei tai forme din obiecte folosind Boolean.  
-**Minim:** brânză cu 3 găuri făcute cu sfere.  
-**Complet:** Minim + **mai multe găuri dintr-o colecție** + o **casă** cu ușă și fereastră tăiate din pereți.
-
-## De ce contează
-Când vrei o gaură „perfectă” (fereastră, șurub, țeavă) într-un obiect, Boolean e cea mai rapidă metodă. E și foarte amuzant!
+## Ce facem azi
+La finalul orei ai o cheie de alamă, cu trei dinți și o gaură în cap. Tăietorii rămân în scenă, ascunși cu **H**. Modificatorul rămâne în listă: nu apeși **Apply**. Dacă muți un dinte, tăietura se mută după el.
 
 ---
 
@@ -21,146 +17,148 @@ Când vrei o gaură „perfectă” (fereastră, șurub, țeavă) într-un obiec
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–10 | Recap L4 |
-| 10–35 | Boolean pas cu pas |
-| 35–70 | Brânza |
-| 70–105 | Casa |
-| 105–120 | Recap, quiz, galerie |
+| 0–10 | Recap L4: Bevel, Ctrl+A Scale, fără Apply |
+| 10–35 | Tija și capul |
+| 35–70 | Boolean: dinții |
+| 70–95 | Gaura și alama |
+| 95–110 | Creezi tu |
+| 110–120 | Recap, quiz, galerie |
 
-**Ce ai nevoie:** Blender 4.2 · scena de start
+**Ce ai nevoie:** Blender 4.2 · fișier nou, General
+
+---
+
+## Instrucțiuni noi azi
+
+| Ce folosim | Ce face | Exemplu |
+|------------|---------|---------|
+| **Add Modifier → Generate → Boolean** | Taie sau unește două obiecte | dintele mușcă din tijă |
+| **Difference** | Scoate forma tăietorului | gaura din cap |
+| **Solver: Exact** | Tăietura iese curată | muchiile găurii se văd |
+| **H** | Ascunde tăietorul | gaura rămâne goală |
+| **Alt + H** | Aduce înapoi obiectele ascunse | ca să muți un dinte |
+| *Recap:* **Ctrl + A → Scale** | Scala revine la 1 | Boolean nu se strâmbă |
 
 ---
 
 ## Pas cu pas
 
-### 1) Cum merge Boolean
-- Ai **un obiect de tăiat** (brânza) și **un obiect-tăietor** (sfera).  
-- Modificatorul se pune **pe obiectul de tăiat** și i se spune cine e tăietorul.
+### 1) Tija și capul
+1. **File → New → General**. Cubul devine tija.  
+2. **N**: **Dimensions X = 0.35**, **Y = 1.8**, **Z = 0.08**. **Location Y = 0.4**. **Ctrl + A → Scale**. **F2**: `Cheie`.  
+3. **Shift + A → Mesh → Cylinder**. **Vertices = 32**, **Radius = 0.42**, **Depth = 0.08**. **G Y −0.55 Enter**. Capul se suprapune peste capătul tijei.  
+4. Selectează cilindrul, apoi **Shift + click** pe `Cheie`. **Ctrl + J**. Rămâne un singur obiect, `Cheie`.
 
-| Operație | Ce face |
-|----------|---------|
-| **Difference** | scade tăietorul din obiect (face gaura) |
-| **Union** | unește cele două |
-| **Intersect** | păstrează doar ce se suprapune |
+**Încearcă tu — forma (3 min)**  
+- [ ] Din față (**1**) vezi o tijă lungă și un cap rotund  
+- [ ] Capul intră puțin în tijă, nu plutește lângă ea  
+- [ ] În listă este un singur obiect, `Cheie`  
 
-**Gata când:**  
-- [ ] Am făcut toți pașii din „Cum merge Boolean”  
-- [ ] Ce văd în Blender seamănă cu descrierea  
+### 2) Dinții
+1. **Shift + A → Mesh → Cube**. **Dimensions X = 0.16**, **Y = 0.12**, **Z = 0.2**. **Location X = 0.2**, **Y = 0.3**. **Ctrl + A → Scale**. **F2**: `Dinti`.  
+2. **Shift + D**, **G Y 0.4 Enter**. **Shift + D**, **G Y 0.4 Enter**. Trei cuburi.  
+3. Selectează cele trei, **Ctrl + J**. Numele rămâne `Dinti`. Cuburile trebuie să intre în marginea tijei și să treacă prin ea, de sus până jos.  
+4. Selectează `Cheie`. **Modifiers → Add Modifier → Generate → Boolean**. **Operation = Difference**. **Solver = Exact**. **Object = Dinti**.  
+5. Selectează `Dinti` și apasă **H**.
 
-### 2) Brânza
-1. Un **Cylinder** ca o roată de brânză: **Vertices 32**, **Radius 1**, **Depth 0.8**, **Z = 0.4**.  
-2. **Shift + A → Mesh → UV Sphere**, **Radius 0.25**, așază sfera pe marginea de sus a brânzei, cu jumătate din sferă înăuntru.  
-3. Selectează **brânza** → **Add Modifier → Generate → Boolean**.  
-4. **Operation: Difference**. **Object**: alege sfera.  
-5. Apare o gaură! Mută sfera cu **G** și vezi cum gaura se mută.
+Apar trei crestături. Tăietorul este tot acolo, doar că nu se vede.
 
-**Gata când:**  
-- [ ] Am făcut toți pașii din „Brânza”  
-- [ ] Ce văd în Blender seamănă cu descrierea  
+**Încearcă tu — tăietura (4 min)**  
+- [ ] Sunt trei dinți, pe aceeași margine  
+- [ ] **Alt + H**, muți un cub cu **G Y**, tăietura se mută. **H** îl ascunde la loc  
+- [ ] Nu ai apăsat **Apply**  
 
-### 3) Ascundem tăietorul
-Sfera tăietor stă acolo și te încurcă. Îi poți schimba felul de afișare:
-
-- Selectează sfera, **Properties → Object → Viewport Display → Display As: Wire** (sau **Bounds**). Se vede doar contururile.  
-- Sau ascunde sfera cu **H** (și o readuci cu **Alt + H**).
-
-**Gata când:**  
-- [ ] Am făcut toți pașii din „Ascundem tăietorul”  
-- [ ] Ce văd în Blender seamănă cu descrierea  
-
-### 4) Mai multe găuri dintr-o dată
-Ar fi obositor să pui 10 modificatoare. Folosește o **colecție**:
-
-1. Fă 8 sfere de mărimi diferite pe brânză.  
-2. Selectează toate sferele (**Shift + click**), apasă **M → New Collection** și numește colecția `Gauri`.  
-3. Pe brânză, **Boolean → Operand Type: Collection → Collection: Gauri**.  
-4. Toate găurile apar deodată. Mută o sferă și gaura se mișcă.
+### 3) Gaura și alama
+1. **Shift + A → Mesh → Cylinder**. **Vertices = 24**, **Radius = 0.18**, **Depth = 0.25**. **G Y −0.55 Enter**. **F2**: `Gaura`.  
+2. Pe `Cheie`, încă un **Boolean**: **Difference**, **Exact**, **Object = Gaura**.  
+3. Selectează `Gaura`, **H**.  
+4. Material pe `Cheie`: galben închis, spre maro. **Metallic = 1**. **Roughness = 0.45**.
 
 **Gata când:**  
-- [ ] Am făcut toți pașii din „Mai multe găuri dintr-o dată”  
-- [ ] Ce văd în Blender seamănă cu descrierea  
+- [ ] Prin cap se vede o gaură, nu un cilindru  
+- [ ] `Dinti` și `Gaura` sunt ascunse, iar modificatorii stau în listă  
+- [ ] Numele fișierului este `Prenume_Nume_B3_L05`  
 
-### 5) Complet — „materialul brânzei”
-- Brânza: galben pal, **Roughness 0.5**.  
-- Poți face un șoricel (sfere + conuri) lângă ea.
-
-**Gata când:**  
-- [ ] Am făcut toți pașii din „Complet — „materialul brânzei””  
-- [ ] Ce văd în Blender seamănă cu descrierea  
-
-### 6) Casa cu ușă și fereastră
-1. **Cube** mare pentru perete (Dimensions X 4, Y 0.3, Z 3), la **Z = 1.5** (stă pe podea).  
-2. **Cube** pentru ușă (Dimensions X 0.9, Y 0.6, Z 2), poziționat în perete, la **Z = 0.9** (puțin sub podea, ca tăietura să iasă curată).  
-3. **Cube** pentru fereastră (Dimensions X 1, Y 0.6, Z 1), la **X = 1.2**, **Z = 1.6**.  
-4. Pune cuburile într-o colecție `Taieturi` (M → New Collection).  
-5. Pe perete: **Boolean → Difference → Collection: Taieturi**.  
-6. Ascunde tăietorii (**Display As: Wire** sau **H**). Peretele are ușă și fereastră!
-
-**Gata când:**  
-- [ ] Am făcut toți pașii din „Casa cu ușă și fereastră”  
-- [ ] Ce văd în Blender seamănă cu descrierea  
-
-### 7) Aplicăm modificatorul
-Când ești mulțumit, **Apply** (Ctrl + A pe modificator) ca peretele să devină un obiect normal. Atenție: nu mai poți muta găurile.
-
-### Dacă ai terminat devreme
-- [ ] O **cheie** care se potrivește într-o broască (Difference între cheie și o placă)  
-- [ ] Sau Bonusul de mai jos  
+### 4) Creează tu — dinții tăi
+Cu **Alt + H**, mută dinții mai sus sau mai jos pe tijă. Un coleg spune ce s-a schimbat la cheie. Apoi ascunde tăietorii la loc, cu **H**.
 
 ---
 
 ## Greșeli frecvente
-1. **Nu apare gaura** — tăietorul nu e în obiect, sau Operation e Union.  
-2. **Rezultate ciudate** — fețele se suprapun exact; mută puțin tăietorul.  
-3. **Tăietorul nu dispare** — e încă vizibil; Display As Wire sau H.  
-4. **Găurile nu se văd în randare** — modificatorul e oprit la **Render** (iconița cameră).  
-5. **Obiectul devine greu** — prea multe găuri; aplică modificatorul și curăță.
+
+| Ce vezi | Cauza | Corect |
+|---------|-------|--------|
+| Nu apare nicio tăietură | Cubul stă lângă tijă, nu în ea | **Alt + H**, **G X** până intră în margine |
+| Crestătura e o groapă, nu trece prin cheie | Tăietorul e prea scurt pe Z | **Dimensions Z = 0.2**, mai înalt decât tija |
+| Gaura e plină | Cilindrul `Gaura` este vizibil | Selectează-l și apasă **H** |
+| Tăietura e zdrențuită | Solver este Float | **Solver = Exact** |
+| Formele ies strâmb | Scala nu e aplicată | **Ctrl + A → Scale** pe cheie și pe tăietori, înainte de Boolean |
+| Nu mai poți muta dinții | Ai apăsat **Apply** | **Ctrl + Z**. Modificatorul rămâne în listă |
 
 ---
 
-## De făcut azi — „Brânza și casa”
+## De făcut azi — „Cheia veche”
 
 ### Minim vs Complet
 
 | | Ce trebuie |
 |--|------------|
-| **Minim** | Brânză cu 3 găuri |
-| **Complet** | Minim + găuri din colecție + perete cu ușă și fereastră |
+| **Minim** | O tijă cu cap rotund și 3 dinți tăiați cu Boolean, Difference |
+| **Complet** | Minim + gaură în cap, tăietori ascunși, material de alamă |
 
 ### Pasul 1 — Minim
-- [ ] Boolean cu Difference  
-- [ ] 3 găuri  
+- [ ] `Cheie` este un singur obiect  
+- [ ] Boolean are **Difference** și **Exact**  
+- [ ] Se văd trei crestături  
 
-**→ Minim când:** un coleg recunoaște ce ai făcut, fără explicații.  
+**→ Minim când:** un coleg spune „cheie”, fără explicații.
 
 ### Pasul 2 — Complet
-- [ ] Colecție de tăietori  
-- [ ] Perete cu ușă și fereastră  
-- [ ] Tăietorii ascunși  
-- [ ] Numele `B3_L05` e corect
+- [ ] Gaura trece prin cap  
+- [ ] `Dinti` și `Gaura` sunt ascunse cu **H**  
+- [ ] Alama are **Metallic = 1**  
 
 ---
 
-## Bonus
-- [ ] Un **dovleac de Halloween** cu fața tăiată
+## Bonus ★★★ — Provocare: Cheia și lacătul
+*Doar dacă ai terminat Complet. Lucrezi pe aceeași cheie.*
 
-## Recapitulare rapidă
-1. **Boolean** = tăiere cu un alt obiect  
-2. **Difference · Union · Intersect**  
-3. Colecție pentru mai mulți tăietori  
-4. **Display As: Wire** ascunde tăietorul
+1. **Alt + H**. Selectează `Dinti`, **Tab**. Cu mouse-ul pe un cub, apasă **L**: se selectează doar cubul acela. **G X 0.06 Enter**. Al doilea cub rămâne cum este. La al treilea, **L**, apoi **G X −0.04 Enter**. Un dinte e lung, unul mediu, unul scurt. Dacă unul dispare, **G X** înapoi până mușcă din tijă. **Tab**.  
+2. Cub pentru gaura de yală: **Dimensions X = 0.12**, **Y = 0.32**, **Z = 0.25**. **Location Y = −0.38**. **Ctrl + A → Scale**. Se suprapune peste partea de jos a cilindrului `Gaura` și iese spre tijă.  
+3. Selectează cubul, apoi **Shift + click** pe `Gaura`. **Ctrl + J**. Numele rămâne `Gaura`, iar Boolean-ul de pe cheie taie acum un cerc cu o fantă. **H**.  
+4. Selectează `Dinti` și `Gaura`, apoi **Shift + click** pe `Cheie`. **Ctrl + P → Object**. Tăietorii se lipesc de cheie. **H** pe tăietori.  
+5. Plăcuța: un cub, **Dimensions X = 1.2**, **Y = 0.08**, **Z = 1.2**, **Location Y = 1.55**. **Ctrl + A → Scale**. **F2**: `Placa`. Material gri închis, **Metallic = 1**, **Roughness = 0.4**.  
+6. **Alt + H**. Ascunde din nou `Dinti` cu **H**. Selectează `Gaura`, **Shift + D**, click dreapta. **F2**: `GauraPlaca`. **Alt + P → Clear Parent**: copia se desprinde de cheie. **G** până stă în mijlocul plăcuței. **Tab**, **S 3 Enter**, **Tab**. Fanta trebuie să fie mai lată decât tija.  
+7. Pe `Placa`, **Boolean**, **Difference**, **Exact**, **Object = GauraPlaca**. Ascunde `GauraPlaca` cu **H**.  
+8. Selectează `Cheie`. **G Y** până când vârful trece prin plăcuță, iar capul rămâne în afară. Dacă vârful nu intră, mărești `GauraPlaca` cu **S** în Edit Mode.  
+9. **Torus**, **Major Radius = 0.32**, **Minor Radius = 0.04**. **R X 90 Enter**. Mută-l cu **G** până trece prin gaura din cap și atârnă. **F2**: `Inel`. Alamă, ca cheia. Selectează `Inel`, **Shift + click** pe `Cheie`, **Ctrl + P → Object**.
 
-## Schema pe scurt *(pe foaie — doar dacă o printezi separat)*
+- [ ] Cei trei dinți au lungimi diferite  
+- [ ] Gaura din cap este un cerc cu fantă, nu doar un cerc  
+- [ ] Vârful cheii trece prin plăcuță, capul rămâne afară  
+- [ ] Inelul stă în gaura din cap  
+- [ ] Tăietorii sunt ascunși, iar Boolean nu este aplicat  
 
-`Cum merge Boolean` → `Brânza` → `Ascundem tăietorul` → `Mai multe găuri dintr-o dată` → `Complet — „materialul brânzei”` → `Casa cu ușă și fereastră` → `Aplicăm modificatorul`
+---
+
+## Recapitulare pe scurt
+1. **Boolean Difference** scoate un obiect din altul.  
+2. Tăietorul trebuie să intre în piesă și să treacă prin ea.  
+3. **Solver Exact** ține tăietura curată.  
+4. **H** ascunde tăietorul. Tăietura rămâne.  
+5. **Apply** nu se apasă: dinții se mai pot muta.
 
 ## Mai departe *(opțional)*
-Uită-te la un perete cu uși și ferestre: ai putea să le modelezi toate cu Boolean?
+Privește o cheie din casă și numără dinții de pe fiecare margine.
 
 ## Quiz scurt
 - Ce face Difference?  
-- Cum ascunzi tăietorul?  
-- La ce folosește colecția?
+- De ce tăietorul trebuie să treacă prin cheie?  
+- Ce face tasta H?  
+- De ce nu apăsăm Apply?
 
 ## Temă
-Desenează o formă cu 3 găuri și spune ce obiecte ai folosi ca tăietori.
+Alege o cheie din casă și **refă-o în Blender**, cu **Boolean**.
+- Desenează pe foaie capul, tija și dinții. Marchează ce este tăiat.  
+- Construiește cheia dintr-o tijă și un cap. Taie dinții și gaura cu **Difference** și **Solver Exact**.  
+- Dă fiecărei piese un nume (`F2`) și salvează fișierul `Prenume_Nume_B3_L05_Tema.blend`.

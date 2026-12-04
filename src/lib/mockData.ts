@@ -92,7 +92,7 @@ export const module = [
   // Blender
   { id: 'm5', curs_id: 'c3', nume: 'Modul 1 — Primii pași în Blender', ordine: 1, badge: 'Blender Starter', descriere: '10 lecții în care înveți să te miști în Blender și să construiești din forme simple: un omuleț de zăpadă, o rachetă, o căsuță. Apoi le dai culoare, lumină și faci prima imagine randată. La final: o mini-diorama, adică o scenă 3D în miniatură, în care aduni figurinele făcute în lecțiile trecute.' },
   { id: 'm37', curs_id: 'c3', nume: 'Modul 2 — Modelare în Edit Mode', ordine: 2, badge: 'Mesh Modeler', descriere: '10 lecții de modelare în Edit Mode: vârfuri, muchii și fețe, extrude, bevel, loop cut și simetrie. Faci un turn de castel, un robot, o cană, un fluture și o vulpe în stil low-poly. La final: un raft cu toate figurinele tale, randat ca într-o vitrină.' },
-  { id: 'm38', curs_id: 'c3', nume: 'Modul 3 — Modificatori și materiale', ordine: 3, badge: 'Modifier Maker', descriere: '10 lecții în care folosești modificatori și materiale: Subdivision, Solidify, Array, Bevel și Boolean. Faci fructe, un gard, un cufăr și brânza cu găuri, apoi texturi și lumini. La final: camera ta 3D.' },
+  { id: 'm38', curs_id: 'c3', nume: 'Modul 3 — Modificatori și materiale', ordine: 3, badge: 'Modifier Maker', descriere: '10 lecții cu modificatori și materiale: Subdivision, Solidify, Array, Bevel, Boolean, curbe, sticlă și lumină. Faci o gogoașă, un ghiveci, un ceas, un cufăr, o cheie, o barcă, ochelari, un acvariu și o lanternă. La final: dormitorul.' },
   { id: 'm39', curs_id: 'c3', nume: 'Modul 4 — Proiecte 3D complete', ordine: 4, badge: 'Blender Creator', descriere: '10 lecții pentru proiecte 3D complete: pornești de la idee și schiță, modelezi un personaj și o insulă plutitoare, adaugi lumini și atmosferă și exporți scena. La final: o expoziție cu lucrările tale.' },
   // Python
   { id: 'm6', curs_id: 'c4', nume: 'Modul 1 — Primii pași în Python', ordine: 1, badge: 'Python Starter', descriere: '10 lecții cu un mic proiect în fiecare: afișezi text, folosești variabile, citești date de la tastatură și faci programul să ia decizii cu if, and, or și not. Adaugi și puțin noroc cu random. La final: un meniu care adună proiectele din lecțiile trecute.' },
@@ -368,16 +368,16 @@ export const lectii = [
   ]),
   // Blender Modul 3 — Modificatori și materiale
   ...genLectii('m38', [
-    'Subdivision: fructe rotunde',
-    'Solidify: coșul și fereastra',
-    'Array: gardul și scara',
-    'Bevel: cufărul cu comori',
-    'Boolean: brânza cu găuri',
-    'Curbe: țeava și șarpele',
-    'Materiale: galeria de materiale',
-    'Texturi simple: pământ și iarbă',
-    'Studio foto: lumini și fundal',
-    'Proiect: camera mea 3D',
+    'Gogoașa',
+    'Ghiveciul cu cactus',
+    'Ceasul de perete',
+    'Cufărul cu comori',
+    'Cheia veche',
+    'Bărcuța',
+    'Ochelarii',
+    'Acvariul',
+    'Lanterna',
+    'Dormitorul',
   ]),
   // Blender Modul 4 — Proiecte complete
   ...genLectii('m39', [
