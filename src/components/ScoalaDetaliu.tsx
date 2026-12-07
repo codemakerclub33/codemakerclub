@@ -16,6 +16,7 @@ import {
   type DetaliuScoala,
 } from '@/app/actions/scoli'
 import ConfirmButton from '@/components/ConfirmButton'
+import { culoareSold } from '@/lib/soldSedinte'
 import {
   LUNI_RO,
   aniDisponibili,
@@ -40,6 +41,12 @@ function lei(suma: number) {
 
 function platiText(n: number) {
   return n === 1 ? '1 plată' : `${n} plăți`
+}
+
+function SedinteRamase({ n }: { n: number | null }) {
+  if (n == null) return <span className="text-xs text-slate-300">—</span>
+  const text = n === 1 ? '1 rămasă' : `${n} rămase`
+  return <span className={`text-xs font-semibold tabular-nums whitespace-nowrap ${culoareSold(n)}`}>{text}</span>
 }
 
 export default function ScoalaDetaliu({ scoalaId }: { scoalaId: string }) {
@@ -283,6 +290,7 @@ export default function ScoalaDetaliu({ scoalaId }: { scoalaId: string }) {
                             <li key={c.id} className="flex items-center gap-3 px-3 py-2">
                               <span className="w-5 text-xs font-semibold text-slate-400 tabular-nums">{i + 1}</span>
                               <span className="text-sm text-slate-900 min-w-0 flex-1">{c.nume}</span>
+                              <SedinteRamase n={c.ramase} />
                               <Link
                                 href={`/cursanti/${c.id}`}
                                 className="text-xs font-medium text-blue-600 hover:underline whitespace-nowrap"
@@ -395,6 +403,7 @@ export default function ScoalaDetaliu({ scoalaId }: { scoalaId: string }) {
                 <div className="flex items-center gap-3 min-w-0">
                   <span className="w-5 text-xs font-semibold text-slate-400 tabular-nums">{i + 1}</span>
                   <span className="text-sm font-medium text-slate-900">{c.nume}</span>
+                  <SedinteRamase n={c.ramase} />
                   <span className="text-xs text-slate-400">{c.profesor}</span>
                   <Link
                     href={`/cursanti/${c.id}`}

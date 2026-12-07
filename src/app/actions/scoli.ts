@@ -48,6 +48,35 @@ function mesajDb(message: string) {
   return message
 }
 
+/** Același sold ca în lista de cursanți: ședințe plătite minus cele consumate. */
+async function solduriRamase(
+  admin: ReturnType<typeof createAdminClient>,
+  ids: string[],
+): Promise<Map<string, number | null>> {
+  const sold = new Map<string, number | null>()
+  if (ids.length === 0) return sold
+  const [{ data: abonamente, error: aErr }, { data: sedinte, error: sErr }] = await Promise.all([
+    admin.from('abonamente').select('cursant_id, sedinte_incluse').in('cursant_id', ids),
+    admin.from('sedinte').select('cursant_id').in('cursant_id', ids).eq('consuma_sedinta', true),
+  ])
+  if (aErr) throw new Error(aErr.message)
+  if (sErr) throw new Error(sErr.message)
+  const plate = new Map<string, number>()
+  for (const ab of abonamente ?? []) {
+    plate.set(ab.cursant_id, (plate.get(ab.cursant_id) ?? 0) + ab.sedinte_incluse)
+  }
+  const consumate = new Map<string, number>()
+  for (const s of sedinte ?? []) {
+    consumate.set(s.cursant_id, (consumate.get(s.cursant_id) ?? 0) + 1)
+  }
+  for (const id of ids) {
+    const incluse = plate.get(id) ?? 0
+    const folosite = consumate.get(id) ?? 0
+    sold.set(id, incluse === 0 && folosite === 0 ? null : incluse - folosite)
+  }
+  return sold
+}
+
 export type ScoalaLista = {
   id: string
   nume: string
@@ -103,8 +132,8 @@ export async function adaugaScoalaAction(numeBrut: string): Promise<
 }
 
 export type ProfesorScoala = { id: string; nume: string; grupe: number; copii: number }
-export type CopilScoala = { id: string; nume: string }
-export type CopilFaraGrupa = { id: string; nume: string; profesor: string }
+export type CopilScoala = { id: string; nume: string; ramase: number | null }
+export type CopilFaraGrupa = { id: string; nume: string; profesor: string; ramase: number | null }
 export type GrupaScoala = {
   id: string
   nume: string
@@ -120,7 +149,7 @@ export type DetaliuScoala = {
   profesoriLiberi: { id: string; nume: string }[]
   grupe: GrupaScoala[]
   faraGrupa: CopilFaraGrupa[]
-  copiiAtelier: CopilScoala[]
+  copiiAtelier: { id: string; nume: string }[]
   plati: PlataScoala[]
 }
 
@@ -195,12 +224,21 @@ export async function detaliuScoalaAction(scoalaId: string): Promise<
     })
   }
 
+  let ramase = new Map<string, number | null>()
+  try {
+    ramase = await solduriRamase(admin, copii.map(c => c.id))
+  } catch (e) {
+    return { ok: false, error: mesajDb(e instanceof Error ? e.message : 'Nu am putut citi ședințele.') }
+  }
+
   const grupeScoala = (grupe.data ?? []).map(g => ({
     id: g.id,
     nume: g.nume,
     profesor_id: g.profesor_id,
     profesor: g.profesor_id ? numeProf.get(g.profesor_id) || 'Profesor' : 'Fără profesor',
-    copii: copii.filter(c => c.grupa_id === g.id).map(c => ({ id: c.id, nume: numeCopil(c) })),
+    copii: copii
+      .filter(c => c.grupa_id === g.id)
+      .map(c => ({ id: c.id, nume: numeCopil(c), ramase: ramase.get(c.id) ?? null })),
   }))
 
   return {
@@ -224,6 +262,7 @@ export async function detaliuScoalaAction(scoalaId: string): Promise<
           id: c.id,
           nume: numeCopil(c),
           profesor: numeProf.get(profesorulCopilului.get(c.id) ?? c.creat_de ?? '') || 'Fără profesor',
+          ramase: ramase.get(c.id) ?? null,
         })),
       plati,
     },
@@ -390,7 +429,7 @@ export async function stergeScoalaAction(scoalaId: string): Promise<{ ok: true }
 export type GrupeleMele = {
   scoalaNume: string
   grupe: { id: string; nume: string }[]
-  copii: { id: string; nume: string; grupa_id: string | null }[]
+  copii: { id: string; nume: string; grupa_id: string | null; ramase: number | null }[]
 }
 
 export async function grupeleMeleAction(): Promise<
@@ -426,15 +465,24 @@ export async function grupeleMeleAction(): Promise<
         .order('prenume')
     : { data: [] }
 
+  const randuri = copii.data ?? []
+  let ramase = new Map<string, number | null>()
+  try {
+    ramase = await solduriRamase(admin, randuri.map(c => c.id))
+  } catch (e) {
+    return { ok: false, error: mesajDb(e instanceof Error ? e.message : 'Nu am putut citi ședințele.') }
+  }
+
   return {
     ok: true,
     data: {
       scoalaNume: scoala?.nume || 'Școala ta',
       grupe: grupe ?? [],
-      copii: (copii.data ?? []).map(c => ({
+      copii: randuri.map(c => ({
         id: c.id,
         nume: `${c.prenume} ${c.nume}`.trim(),
         grupa_id: c.grupa_id ?? null,
+        ramase: ramase.get(c.id) ?? null,
       })),
     },
   }
