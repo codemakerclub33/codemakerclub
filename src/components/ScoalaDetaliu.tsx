@@ -211,13 +211,12 @@ export default function ScoalaDetaliu({ scoalaId }: { scoalaId: string }) {
                     {grupeText(p.grupe)} · {copiiText(p.copii)}
                   </p>
                 </div>
-                <button
-                  type="button"
-                  className="text-xs text-slate-500 hover:text-red-600"
-                  onClick={() => void actiune(scoateProfesorDinScoalaAction(data.id, p.id))}
-                >
-                  Scoate din școală
-                </button>
+                <ConfirmButton
+                  label="Scoate din școală"
+                  intrebare={`Scoți pe ${p.nume} din școală? Contul rămâne.`}
+                  confirmLabel="Da, scoate"
+                  onConfirm={() => void actiune(scoateProfesorDinScoalaAction(data.id, p.id))}
+                />
               </li>
             ))}
           </ul>

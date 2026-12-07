@@ -25,6 +25,10 @@ function culoareIcon(id: string) {
   return CULORI_ICON[n % CULORI_ICON.length]
 }
 
+const profesoriText = (n: number) => (n === 1 ? '1 profesor' : `${n} profesori`)
+const grupeText = (n: number) => (n === 1 ? '1 grupă' : `${n} grupe`)
+const copiiText = (n: number) => (n === 1 ? '1 copil' : `${n} copii`)
+
 export default function ScoliPanel() {
   const [scoli, setScoli] = useState<ScoalaLista[]>([])
   const [loading, setLoading] = useState(true)
@@ -90,7 +94,7 @@ export default function ScoliPanel() {
                     <div className="min-w-0">
                       <p className="font-semibold text-slate-900 truncate">{s.nume}</p>
                       <p className="text-xs text-slate-400">
-                        {s.profesori} profesori · {s.grupe} grupe · {s.copii} copii
+                        {profesoriText(s.profesori)} · {grupeText(s.grupe)} · {copiiText(s.copii)}
                       </p>
                     </div>
                   </Link>
