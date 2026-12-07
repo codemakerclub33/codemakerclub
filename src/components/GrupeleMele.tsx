@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect, useState } from 'react'
+import Link from 'next/link'
 import { ChevronDown, ChevronRight } from 'lucide-react'
 import {
   grupeleMeleAction,
@@ -85,9 +86,7 @@ export default function GrupeleMele() {
                       <ChevronRight size={16} className="text-slate-400" />
                     )}
                     <span className="text-sm font-semibold text-slate-900">{g.nume}</span>
-                    <span className="ml-auto text-xs font-medium text-slate-600">
-                      {copiiText(copiiGrupei.length)}
-                    </span>
+                    <span className="text-xs font-semibold text-slate-700">{copiiText(copiiGrupei.length)}</span>
                   </button>
                   {deschisa ? (
                     <div className="px-4 pb-4">
@@ -95,9 +94,16 @@ export default function GrupeleMele() {
                         <p className="text-sm text-slate-400">Niciun copil în grupa asta.</p>
                       ) : (
                         <ul className="divide-y divide-slate-200 rounded-xl bg-white border border-slate-100">
-                          {copiiGrupei.map(c => (
-                            <li key={c.id} className="flex items-center justify-between gap-3 px-3 py-2">
-                              <span className="text-sm text-slate-900">{c.nume}</span>
+                          {copiiGrupei.map((c, i) => (
+                            <li key={c.id} className="flex items-center gap-3 px-3 py-2">
+                              <span className="w-5 text-xs font-semibold text-slate-400 tabular-nums">{i + 1}</span>
+                              <span className="text-sm text-slate-900 min-w-0 flex-1">{c.nume}</span>
+                              <Link
+                                href={`/cursanti/${c.id}`}
+                                className="text-xs font-medium text-blue-600 hover:underline whitespace-nowrap"
+                              >
+                                Progres
+                              </Link>
                               <select
                                 value={g.id}
                                 onChange={e => void muta(c.id, e.target.value === '__fara' ? null : e.target.value)}
@@ -189,9 +195,18 @@ export default function GrupeleMele() {
           <h2 className="font-bold text-slate-900 text-lg mb-1">Fără grupă</h2>
           <p className="text-sm text-slate-400 mb-4">Copii adăugați de tine, încă neașezați pe grupe.</p>
           <ul className="divide-y divide-slate-100">
-            {faraGrupa.map(c => (
+            {faraGrupa.map((c, i) => (
               <li key={c.id} className="flex flex-wrap items-center justify-between gap-3 py-2">
-                <span className="text-sm font-medium text-slate-900">{c.nume}</span>
+                <div className="flex items-center gap-3 min-w-0">
+                  <span className="w-5 text-xs font-semibold text-slate-400 tabular-nums">{i + 1}</span>
+                  <span className="text-sm font-medium text-slate-900">{c.nume}</span>
+                  <Link
+                    href={`/cursanti/${c.id}`}
+                    className="text-xs font-medium text-blue-600 hover:underline whitespace-nowrap"
+                  >
+                    Progres
+                  </Link>
+                </div>
                 {data.grupe.length > 0 ? (
                   <select
                     value=""

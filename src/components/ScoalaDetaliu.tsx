@@ -271,8 +271,8 @@ export default function ScoalaDetaliu({ scoalaId }: { scoalaId: string }) {
                       <ChevronRight size={16} className="text-slate-400" />
                     )}
                     <span className="text-sm font-semibold text-slate-900">{g.nume}</span>
+                    <span className="text-xs font-semibold text-slate-700">{copiiText(g.copii.length)}</span>
                     <span className="text-xs text-slate-500">{g.profesor}</span>
-                    <span className="ml-auto text-xs font-medium text-slate-600">{copiiText(g.copii.length)}</span>
                   </button>
                   {deschisa ? (
                     <div className="px-4 pb-4">
@@ -280,9 +280,16 @@ export default function ScoalaDetaliu({ scoalaId }: { scoalaId: string }) {
                         <p className="text-sm text-slate-400">Niciun copil în grupa asta.</p>
                       ) : (
                         <ul className="divide-y divide-slate-200 rounded-xl bg-white border border-slate-100">
-                          {g.copii.map(c => (
-                            <li key={c.id} className="flex items-center justify-between gap-3 px-3 py-2">
-                              <span className="text-sm text-slate-900">{c.nume}</span>
+                          {g.copii.map((c, i) => (
+                            <li key={c.id} className="flex items-center gap-3 px-3 py-2">
+                              <span className="w-5 text-xs font-semibold text-slate-400 tabular-nums">{i + 1}</span>
+                              <span className="text-sm text-slate-900 min-w-0 flex-1">{c.nume}</span>
+                              <Link
+                                href={`/cursanti/${c.id}`}
+                                className="text-xs font-medium text-blue-600 hover:underline whitespace-nowrap"
+                              >
+                                Progres
+                              </Link>
                               <select
                                 value={g.id}
                                 onChange={e => {
@@ -384,11 +391,18 @@ export default function ScoalaDetaliu({ scoalaId }: { scoalaId: string }) {
           <h2 className="font-bold text-slate-900 text-lg mb-1">Fără grupă</h2>
           <p className="text-sm text-slate-400 mb-4">Copii adăugați de profesori, încă neașezați pe grupe.</p>
           <ul className="divide-y divide-slate-100">
-            {data.faraGrupa.map(c => (
+            {data.faraGrupa.map((c, i) => (
               <li key={c.id} className="flex flex-wrap items-center justify-between gap-3 py-2">
-                <div>
+                <div className="flex items-center gap-3 min-w-0">
+                  <span className="w-5 text-xs font-semibold text-slate-400 tabular-nums">{i + 1}</span>
                   <span className="text-sm font-medium text-slate-900">{c.nume}</span>
-                  <span className="text-xs text-slate-400 ml-2">{c.profesor}</span>
+                  <span className="text-xs text-slate-400">{c.profesor}</span>
+                  <Link
+                    href={`/cursanti/${c.id}`}
+                    className="text-xs font-medium text-blue-600 hover:underline whitespace-nowrap"
+                  >
+                    Progres
+                  </Link>
                 </div>
                 <div className="flex items-center gap-3">
                   {data.grupe.length > 0 ? (
