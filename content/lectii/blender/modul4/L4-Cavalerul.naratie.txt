@@ -1,0 +1,27 @@
+Lecția patru. Cavalerul. Părinte.
+
+Astăzi personajul se termină într-o singură oră: corp, cap, coif, brațe. Control plus P lipește coiful de cap. Muți capul, coiful vine după el. Proiectul se numește Cavalerul. Fișierul se numește: Prenume, linie jos, Nume, linie jos, B patru, linie jos, L zero patru, punct blend.
+
+Ce facem azi. La final ai un cavaler din forme simple, simetric, cu coif și o sabie scurtă în mână. Coiful este copilul capului. Culorile despart armura de haină.
+
+Instrucțiuni noi azi. Control plus P, Object: obiectul ales primul urmează obiectul activ. Alt plus P, Clear Parent, desface legătura. Outliner arată cine e copil. Din lecția trecută reții Mirror pe X: un braț desenat, două văzute.
+
+Primul pas. Corpul. Fișier nou, ștergi cubul. Cub cu numele Corp. Din față, cu unu, apeși Tab. Ca la sabie: Control plus R pe mijloc, ștergi vârfurile din stânga, iar fața din dreapta o muți cu G, X, minus zero virgulă optzeci și cinci. Mijlocul rămâne pe X zero. Ieși cu Tab. Mirror pe X, Clipping, Merge. Îl scalezi: S, Z, unu virgulă patru, S, X, zero virgulă șapte, S, Y, zero virgulă patruzeci și cinci, apoi Control plus A, Scale. În Edit Mode extrudezi fața de jos într-un picior, E, Z, minus zero virgulă șapte, și fața laterală într-un braț, E, X, zero virgulă cincisprezece, apoi E, Z, minus zero virgulă cincizeci și cinci. Mirror face și cealaltă parte. Ieși cu Tab și urci corpul cu G, Z până tălpile ating grila. Capul este o sferă scalată la zero virgulă treizeci și cinci, așezată pe gât, cu numele Cap. Încearcă tu: două picioare, două brațe, tălpile pe grilă, capul pe trunchi.
+
+Al doilea pas. Coiful și sabia. Copiezi capul cu Shift plus D, îl scalezi la unu virgulă zero opt și îl numești Coif. În Edit Mode ștergi fețele din față-jos, ca să rămână viziera. Shade Smooth. Selectezi întâi Coif, apoi Cap, și apeși Control plus P, Object. În Outliner, Coif stă sub Cap. Muți capul: coiful îl urmează. Revii cu Control plus Z până coiful e pe gât. Sabia scurtă este un cub subțire și lung, lipit de un braț, cu numele Sabie. Un cub mic la mâner, cu numele Garda. Încearcă tu: Coif e copilul lui Cap, viziera e deschisă, sabia atinge mâna.
+
+Al treilea pas. Brațul ridicat. Pe Corp, în Edit Mode, selectezi fețele brațului pe care l-ai extrudat. Selectezi muchia umărului și apeși Shift plus S, Cursor to Selected. Punct, apoi 3D Cursor. Rotești cu R, Y, minus șaptezeci. Dacă brațul nu se ridică, continui cu R, Y. Punct, înapoi la Median Point. Dacă sabia a rămas jos, o muți în mâna ridicată și o rotești în lungul brațului.
+
+Al patrulea pas. Culorile. Corpul e albastru închis. Capul e piersică. Coiful și sabia sunt gri, Metallic unu. Garda e aurie, Metallic unu.
+
+Pasul de creație. Schimbi culoarea hainei sau cât de sus stă brațul. Coiful rămâne copilul capului. Un coleg spune ce ai schimbat.
+
+Greșeli frecvente. Se mișcă doar jumătate de corp: Mirror pe X, cu Merge și Clipping. Coiful nu urmează capul: ai selectat invers. Întâi copilul, apoi părintele. Brațul se rotește din burtă: cursorul trebuie să fie pe umăr. Picioarele intră în grilă: ridici corpul cu G, Z. Ai doi coifuri: ștergi copia în plus.
+
+De făcut azi. Minim: corp cu Mirror, cap, coif legat cu Control plus P. Complet: minim, plus un braț ridicat, sabie în mână și culori de armură și haină.
+
+Provocare, trei stele. Pana de pe coif. Doar dacă ai terminat varianta completă. Un con subțire, rotit și pus în creștet, cu numele Pana. Îl selectezi, apoi selectezi Coif, Control plus P. Material roșu. Muți capul: pana și coiful vin împreună. Pana e copilul coifului, coiful e copilul capului.
+
+Recapitulare. Corpul se modelează pe jumătate. Întâi copilul, apoi părintele, Control plus P. Outliner arată legătura. Brațul se rotește în jurul umărului. Alt plus P desface o legătură greșită.
+
+Tema. Construiești un robot cu același parent. Fișier nou. Un cub-trunchi, două cilindri-picioare, două cilindri-brațe. Capul e un cub mai mic. Antena e un cilindru subțire și e copilul capului. Numele: Trunchi, Cap, Antena. Muți capul: antena îl urmează. Salvezi fișierul cu numele din lecție, plus Tema. Succes!

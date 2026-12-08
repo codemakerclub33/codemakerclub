@@ -91,6 +91,87 @@ export default async function CursDetaliuPage({ params }: { params: Promise<{ id
           </div>
         ))}
       </div>
+
+      {id === 'c5' ? (
+        <div className="mt-4 bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden">
+          <div className="p-5 border-b border-slate-50">
+            <h3 className="font-bold text-slate-900">Proiecte profesor</h3>
+            <p className="text-sm text-slate-500 mt-0.5">
+              Exemple gata, de deschis lângă lucrarea copilului. Nu sunt lecții.
+            </p>
+          </div>
+          <div className="p-3 space-y-1">
+            {[
+              ['/proiecte-profesor/clubul-animalelor/index.html', 'Clubul animalelor', 'Site-ul din modulul 5'],
+              ['/proiecte-profesor/vanatoare/index.html', 'Vânătoare de monștri', 'Modulul 6, lecția 1'],
+              ['/proiecte-profesor/clicker/index.html', 'Clicker', 'Modulul 6, lecția 2'],
+              ['/proiecte-profesor/simon/index.html', 'Simon spune', 'Modulul 6, lecția 3'],
+              ['/proiecte-profesor/cuvantul-zilei/index.html', 'Cuvântul zilei', 'Modulul 6, lecțiile 4 și 5'],
+              ['/proiecte-profesor/minge/index.html', 'Mingea care sare', 'Modulul 6, lecția 6'],
+              ['/proiecte-profesor/dino/index.html', 'Dino în deșert', 'Modulul 6, lecțiile 7 și 8'],
+              ['/proiecte-profesor/pasarica/index.html', 'Păsărica zburătoare', 'Modulul 6, lecția 9'],
+            ].map(([href, titlu, nota]) => (
+              <a
+                key={href}
+                href={href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-3 p-3 rounded-xl bg-slate-50 hover:bg-slate-100 transition-colors"
+              >
+                <span className="text-sm font-medium text-slate-700 flex-1">{titlu}</span>
+                <span className="hidden sm:inline text-[11px] text-slate-400">{nota}</span>
+                <ChevronRight size={16} className="text-slate-300" />
+              </a>
+            ))}
+          </div>
+        </div>
+      ) : null}
+
+      {id === 'c1' ? (
+        <div className="mt-4 bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden">
+          <div className="p-5 border-b border-slate-50">
+            <h3 className="font-bold text-slate-900">Proiecte profesor</h3>
+            <p className="text-sm text-slate-500 mt-0.5">
+              Exemplu gata, de compilat lângă programul copilului. Nu este lecție.
+            </p>
+          </div>
+          <div className="p-3">
+            <a
+              href="/proiecte-cpp/index.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-3 p-3 rounded-xl bg-slate-50 hover:bg-slate-100 transition-colors"
+            >
+              <span className="text-sm font-medium text-slate-700 flex-1">Bătălia spațială</span>
+              <span className="hidden sm:inline text-[11px] text-slate-400">Modulul 5</span>
+              <ChevronRight size={16} className="text-slate-300" />
+            </a>
+          </div>
+        </div>
+      ) : null}
+
+      {id === 'c4' ? (
+        <div className="mt-4 bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden">
+          <div className="p-5 border-b border-slate-50">
+            <h3 className="font-bold text-slate-900">Proiecte profesor</h3>
+            <p className="text-sm text-slate-500 mt-0.5">
+              Exemplu gata, de rulat lângă programul copilului. Nu este lecție.
+            </p>
+          </div>
+          <div className="p-3">
+            <a
+              href="/proiecte-python/index.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-3 p-3 rounded-xl bg-slate-50 hover:bg-slate-100 transition-colors"
+            >
+              <span className="text-sm font-medium text-slate-700 flex-1">Apărătorii galaxiei</span>
+              <span className="hidden sm:inline text-[11px] text-slate-400">Modulul 4</span>
+              <ChevronRight size={16} className="text-slate-300" />
+            </a>
+          </div>
+        </div>
+      ) : null}
     </div>
   )
 }

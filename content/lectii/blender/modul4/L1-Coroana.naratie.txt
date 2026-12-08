@@ -1,0 +1,27 @@
+Lecția unu. Coroana. Array în cerc.
+
+Astăzi repeți un obiect în jurul unui centru. La ceas, Array a pus semnele pe o linie. Azi un Empty rotește repetiția: opt pietre stau în cerc pe o coroană. Proiectul se numește Coroana. Fișierul se numește: Prenume, linie jos, Nume, linie jos, B patru, linie jos, L zero unu, punct blend.
+
+Ce facem azi. La final ai o coroană de aur, cu o bandă rotunjită și opt pietre verzi, așezate egal. Pietrele sunt un singur con, copiat de modificator. Rotești Empty-ul și se mișcă toate.
+
+Instrucțiuni noi azi. Shift plus A, Empty, Plain Axes face un punct care nu se randează: centrul coroanei. La Array, Object Offset repetă obiectul după rotația Empty-ului. Relative Offset se debifează, altfel pietrele fug într-un șir. Din lecțiile trecute reții Control plus B, care rotunjește muchia de aur.
+
+Primul pas. Banda. Fișier nou, General, ștergi cubul cu X. Adaugi un cilindru cu treizeci și două de vârfuri, raza unu și adâncimea zero virgulă douăzeci și opt. Îl ridici cu G, Z, zero virgulă paisprezece. Numele este Banda, cu F doi. Intri cu Tab, modul Edge cu tasta doi, Alt plus click pe muchia de sus, Control plus B, zero virgulă zero patru, Enter, două segmente. La fel pe muchia de jos. Încearcă tu: banda stă pe grilă, ambele margini sunt rotunjite și din față se vede un inel.
+
+Al doilea pas. Piatra și centrul. Adaugi un Empty, Plain Axes, cu numele Centru. Rămâne în origine. Adaugi un con cu opt vârfuri, raza de jos zero virgulă unu, raza de sus zero virgulă zero patru și adâncimea zero virgulă șaisprezece. Intri cu Tab și îl muți cu G, X, unu, apoi G, Z, zero virgulă treizeci și șase, apoi Tab. Conul stă pe margine, iar punctul portocaliu rămâne în centru. Mutarea în Object Mode ar strica cercul. Numele este Piatra. Încearcă tu: centrul e în mijloc, piatra stă pe bandă, iar din sus, cu șapte, piatra e pe cerc.
+
+Al treilea pas. Opt pietre. Cu Piatra selectată adaugi modificatorul Array. Count este opt. Debifezi Relative Offset. Bifezi Object Offset și alegi Centru. Selectezi Centru și apeși R, Z, patruzeci și cinci, Enter. Patruzeci și cinci de grade înmulțit cu opt face un cerc. Încearcă tu: sunt opt pietre, nu un șir, iar dacă rotești Centru se mișcă toate. Revii cu Control plus Z la patruzeci și cinci.
+
+Al patrulea pas. Culorile. Banda primește galben-auriu, Metallic unu, Roughness zero virgulă douăzeci și cinci. Piatra primește verde, Metallic zero, Roughness zero virgulă cincisprezece. Toate pietrele iau culoarea, pentru că sunt copii ale aceluiași obiect.
+
+Pasul de creație. Schimbi Count la șase sau la zece. La șase pietre rotești Empty-ul cu șaizeci de grade, pentru că trei sute șaizeci împărțit la șase este șaizeci. Un coleg spune câte pietre sunt.
+
+Greșeli frecvente. Pietrele pleacă într-un șir: Relative Offset a rămas bifat. Toate pietrele sunt în același loc: Empty-ul nu e rotit. Pietrele stau în aer: Tab, G, Z în jos, Tab. Originea rămâne în centru. Culoarea se schimbă doar la una: ai copiat piatra cu Shift plus D, în loc să lucrezi pe obiectul cu Array. Banda e un cilindru înalt: Depth trebuie să fie zero virgulă douăzeci și opt.
+
+De făcut azi. Minim: bandă pe grilă și opt pietre în cerc, prin Array și Empty. Complet: minim, plus margini teșite, aur metalic și pietre verzi.
+
+Provocare, trei stele. Al doilea rând. Doar dacă ai terminat varianta completă. Copiezi Piatra cu Shift plus D și o numești PiatraJos. Ștergi Array-ul de pe copie. Tab, G, Z, minus zero virgulă douăzeci și opt, Tab. Originea rămâne lângă Centru. Pui un Array nou, Count opt, doar Object Offset către Centru. Material roșu. Sunt două rânduri, opt plus opt, pe același centru.
+
+Recapitulare. Empty-ul stă în centru. Object Offset repetă după rotația lui. Relative Offset se oprește. Unghiul este trei sute șaizeci împărțit la numărul de copii. Culoarea se pune o dată.
+
+Tema. Construiești o brățară, același cerc, mai mic. Fișier nou. Cilindru cu douăzeci și patru de vârfuri, raza zero virgulă șapte, adâncimea zero virgulă doisprezece, ridicat cu G, Z, zero virgulă zero șase. Bevel zero virgulă zero doi pe ambele muchii. Empty Centru. Un con mic. Tab, G, X, zero virgulă șapte, G, Z, zero virgulă șaisprezece, Tab. Originea rămâne în centru. Array Count zece, doar Object Offset. Empty rotit cu R, Z, treizeci și șase. Aur pe bandă, albastru pe pietre. Salvezi fișierul cu numele din lecție, plus Tema. Succes!

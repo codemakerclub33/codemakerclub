@@ -1,0 +1,25 @@
+Lecția opt. Dragonul. Crease.
+
+Astăzi Subdivision rotunjește tot, iar crease ține o muchie ascuțită. Aripa rămâne aripă, nu o minge. Dragonul e întreg: cap, corp, aripi, coadă. Proiectul se numește Dragonul. Fișierul se numește: Prenume, linie jos, Nume, linie jos, B patru, linie jos, L zero opt, punct blend.
+
+Ce facem azi. La final ai un dragon mic, dintr-o singură jumătate oglindită. Corpul e neted. Muchia aripii rămâne tăioasă, pentru că are crease unu. Stă pe grilă, cu coada în spate.
+
+Instrucțiuni noi azi. Shift plus E, apoi unu, pune crease: muchia nu se rotunjește. Shift plus E, apoi zero, anulează crease. Control plus doi pune Subdivision la nivelul doi. Din lecțiile trecute reții Mirror pe X: o aripă desenată, două văzute.
+
+Primul pas. Corpul. Fișier nou, ștergi cubul. Cub cu numele Dragon. Din față, cu unu, apeși Tab. Ca la sabie: Control plus R pe mijloc, ștergi vârfurile din stânga, fața din dreapta cu G, X, minus zero virgulă optzeci și cinci. Mijlocul rămâne pe X zero. Ieși cu Tab. Mirror pe X, Clipping, Merge. Îl scalezi cu S, Y, zero virgulă șase, S, Z, zero virgulă șapte, S, X, zero virgulă opt, apoi Control plus A, Scale. În Edit Mode extrudezi fața din față: E, Y, minus zero virgulă treizeci și cinci, S, zero virgulă șapte, pentru gât, apoi încă o dată E, Y, minus zero virgulă douăzeci și cinci, S, zero virgulă șase, pentru cap. O creastă mică: E, Z, zero virgulă doisprezece pe fața de sus a capului. Coada: E, Y, zero virgulă cinci, S, zero virgulă patru, apoi încă E, Y, zero virgulă treizeci și cinci, S, zero virgulă cinci. Ieși cu Tab și urci dragonul cu G, Z până burta atinge grila. Încearcă tu: din lateral se văd cap, corp și coadă, iar în Object Mode dragonul e întreg.
+
+Al doilea pas. Aripa. În Edit Mode, pe jumătatea ta, selectezi fața de deasupra corpului. E, Z, zero virgulă zero cinci, apoi E, X, zero virgulă șapte. O subțiezi cu S, Z, zero virgulă cincisprezece. Muchia din spatele aripii: Shift plus E, unu, Enter. Muchia devine roz. Muchia din față: Shift plus E, zero virgulă patru, Enter. Ieși cu Tab. Control plus doi. Shade Smooth. Corpul se rotunjește. Muchia roz rămâne colț. Dacă toată aripa e o picătură, crease a rămas zero. Încearcă tu: două aripi, marginea din spate mai ascuțită decât corpul.
+
+Al treilea pas. Culorile. Un material verde, Roughness zero virgulă patruzeci și cinci. În Edit Mode selectezi fețele burții, adaugi un material crem și apeși Assign. Ochii sunt două sfere mici, scalate la zero virgulă zero cinci, galbene, pe cap, cu numele Ochi. Le selectezi, apoi selectezi Dragon, Control plus P.
+
+Pasul de creație. Mai extrudezi coada o dată sau schimbi crease între zero virgulă șase și unu. Un coleg spune dacă aripa e mai ascuțită sau mai moale.
+
+Greșeli frecvente. Aripa e o minge: crease unu pe muchia din spate. Doar o aripă: Mirror e oprit. Crease nu se vede: ai apăsat Apply pe Subdivision. Anulezi. Burta are aceeași culoare: ai uitat Assign. Dragonul e îngropat: îl ridici cu G, Z.
+
+De făcut azi. Minim: corp cu Mirror, două aripi, Control plus doi, crease unu pe muchia aripii. Complet: minim, plus coadă, creastă, burtă de altă culoare și ochi.
+
+Provocare, trei stele. Ghearele. Doar dacă ai terminat varianta completă. Un con mic, raza zero virgulă zero trei, adâncimea zero virgulă unu, cu vârful în jos, lângă grilă. Numele Gheara. Îl copiezi de încă două ori pe aceeași labă, apoi copiezi setul pe partea cealaltă. Le legi de Dragon cu Control plus P. Aripa își păstrează muchia ascuțită.
+
+Recapitulare. Mirror face a doua aripă. Control plus doi înmoaie corpul. Shift plus E, unu, ține muchia tare. Shift plus E, zero, o lasă moale. Al doilea material ajunge pe față doar cu Assign.
+
+Tema. Construiești o coadă de dragon, ca să exersezi crease. Fișier nou. Cub scalat cu S, X, zero virgulă trei, S, Y, zero virgulă opt, S, Z, zero virgulă doi. Extruzezi fața din față de trei ori, de fiecare dată cu S, zero virgulă șapte. Numele Coada. Muchiile de sus: Shift plus E, unu. Apoi Control plus doi și Shade Smooth. Verde. Salvezi fișierul cu numele din lecție, plus Tema. Succes!

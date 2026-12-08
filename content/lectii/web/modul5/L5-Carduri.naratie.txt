@@ -1,4 +1,4 @@
-Lecția a cincea din Modulul cinci. Carduri.
+Lecția a cincea din Modulul cinci. Cardurile. Grilă adaptivă.
 
 Un card este o căsuță cu o poză sau o pictogramă, un titlu și puțin text. Azi faci șase carduri și le așezi într-o grilă care se adaptează singură: trei pe rând pe calculator, două pe tabletă, unul pe telefon, fără nicio regulă media query.
 

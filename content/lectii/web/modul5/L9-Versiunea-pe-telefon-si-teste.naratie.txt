@@ -1,4 +1,4 @@
-Lecția a noua din Modulul cinci. Versiunea pe telefon și teste.
+Lecția a noua din Modulul cinci. Raportul de teste. Ecran, tastatură și reparații.
 
 Site-ul tău este gata, dar nu este terminat până nu este testat. Azi ești testerul: verifici site-ul pe ecrane de mărimi diferite, doar cu tastatura, cu unelte din browser și cu un coleg. Notezi ce găsești, repari și verifici din nou. Așa lucrează programatorii adevărați.
 

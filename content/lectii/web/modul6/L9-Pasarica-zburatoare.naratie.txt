@@ -1,27 +1,25 @@
-Lecția a noua din Modulul șase. Păsărica zburătoare.
+Lecția nouă din Modulul șase. Păsărica zburătoare. Un cerc și două dreptunghiuri.
 
-Azi facem un joc nou, folosind tot ce am învățat. O păsărică galbenă cade din cauza gravitației, iar tu o ajuți să bată din aripi. Trebuie să treacă prin spațiile dintre țevi. Fiecare țeavă depășită înseamnă un punct.
+Păsărica cade mereu. O bătaie de aripi o urcă. Prin dreptul ei vin țevi, cu un spațiu prin care trece. Atinge țeava, cerul sau iarba și jocul se oprește. Fiecare spațiu trecut adaugă un punct.
 
-Obiectivul. Minim: o păsărică care cade și urcă la apăsare, plus țevi. Complet: în plus țevi cu spații la înălțimi diferite, dar mereu posibil de trecut, scor, record, ciocnire corectă între cerc și dreptunghi și pauză după final.
+Ce facem azi. Țevile vin din dreapta, scorul crește o singură dată pe spațiu, iar recordul rămâne cu cheia record Pasăre.
 
-Siguranța. Spațiile sunt la fel de mari și nu sunt prea departe unul de altul, deci jocul se poate câștiga. Aripa se mișcă încet și este un detaliu mic. Faci pauze la douăzeci până la treizeci de minute.
+Siguranța. Păsărica doar se oprește. Spațiul are o sută șaizeci de pixeli. Mișcarea redusă pornește jocul oprit. Desenul este din forme.
 
-Primul pas: pagina și stilul, cu pânza înaltă, ca pe telefon.
+Instrucțiuni noi. Viteza de bătaie este negativă. Spațiul este gaura. Pentru ciocnire cauți punctul de pe dreptunghi cel mai apropiat de centrul cercului. Trecut oprește numărarea de două ori.
 
-Al doilea pas: setările și starea, cu gravitația, viteza de bătaie, spațiul și distanța dintre țevi.
+Primul pas: păsărica este un cerc. Gravitația îi schimbă viteza.
 
-Al treilea pas: desenarea. Țeava are o parte de sus și una de jos, iar între ele este spațiul. Păsărica este un cerc, cu aripă, ochi și cioc.
+Al doilea pas: fiecare apăsare pune aceeași viteză în sus, chiar dacă este în aer. Cerul și iarba opresc jocul.
 
-Al patrulea pas: bătaia de aripi și țevile. Prima apăsare pornește jocul și face prima bătaie. Spațiul fiecărei țevi se mută puțin față de cel de dinainte, ca să se poată trece.
+Al treilea pas: o țeavă are un centru. Deasupra și dedesubt sunt două dreptunghiuri. Gaura are mereu aceeași înălțime și rămâne în ecran. Filter scoate țevile ieșite.
 
-Al cincilea pas: ciocnirea cerc cu dreptunghi. Căutăm punctul din dreptunghi cel mai apropiat de centrul cercului, limitând coordonatele între margini. Dacă distanța până la el este mai mică decât raza, se ating. Comparăm pătratele, ca să nu folosim radicalul.
+Al patrulea pas: iei punctul de pe dreptunghi cel mai apropiat de cerc. Dacă pătratul distanței este mai mic decât raza ori raza, se ating. Scorul crește o singură dată, când țeava a trecut de păsărică. Cadrul este același ca la minge. Reluarea golește țevile.
 
-Al șaselea pas: mișcarea. Fiecare țeavă dă un singur punct, cu ajutorul unui semn care arată dacă a fost numărată.
+Greșeli frecvente. Viteză pozitivă la bătaie. Compari cu raza, nu cu raza ori raza. Scorul crește în fiecare cadru. Mesajul de final se scrie de multe ori.
 
-Al șaptelea pas: începutul, sfârșitul, bucla și controlul, ca la Dino.
+Întrebări de verificare. De ce minus? Ce punct folosim? De ce trecut? Care este cheia?
 
-Greșeli frecvente: uitat minusul la bătaia de aripi, min și max în ordine greșită și uitat semnul pentru țeava numărată.
+Temă. Dacă nimeni nu trece prima țeavă, mărești spațiul la o sută optzeci.
 
-Întrebări de verificare. Cum găsim cel mai apropiat punct? De ce comparăm pătratele? De ce are fiecare țeavă un semn?
-
-Urmează Lecția a zecea: proiectul final.
+Urmează Lecția zece: colecția de jocuri.

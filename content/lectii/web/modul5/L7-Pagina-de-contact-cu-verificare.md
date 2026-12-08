@@ -1,18 +1,16 @@
-# LECȚIA 7 — Pagina de contact cu verificare
-**Modulul 5 · Site complet: HTML + CSS + JavaScript · 2 ore**  
-**Code Maker Club · Web Builder**
+# LECȚIA 7 — Formularul
+### Verificare fără trimitere
+**Modulul 5 · Site complet · 2 ore**  
+**Code Maker Club · Web Designer**
 
 > Azi facem pagina `contact.html`: un formular în care vizitatorul scrie o poreclă, alege un animal și lasă un mesaj. JavaScript **verifică** ce a scris și arată mesaje clare dacă ceva nu este bine. Mai mult: formularul **oprește datele personale** (adresă de email sau număr de telefon). Formularul nu trimite nimic nicăieri: este un exercițiu.  
 > Proiect: **„Formularul meu”** · folder: `Prenume_Nume_W5` (continuăm în același folder)
 
 ---
 
-## Obiectiv
-La finalul orei, formularul verifică cele 3 câmpuri, arată erori în dreptul fiecărui câmp, numără literele din mesaj și, dacă totul este bine, arată un mesaj de mulțumire și se golește.  
-**Minim:** un formular cu 3 câmpuri, cu `label` pentru fiecare, și o verificare în JavaScript care arată un mesaj dacă porecla sau mesajul sunt prea scurte.  
-**Ținta orei (Complet):** + `<select>` verificat, mesaje de eroare sub fiecare câmp, câmp colorat cu `.invalid`, numărător de caractere, oprirea emailului și a numerelor de telefon, `preventDefault`, `reset`, mesaj de mulțumire cu `textContent`.
+## Ce facem azi
+La finalul orei, formularul verifică cele 3 câmpuri, arată erori în dreptul fiecărui câmp, numără literele din mesaj și, dacă totul este bine, arată un mesaj de mulțumire și se golește.
 
-## De ce contează
 Un formular care spune clar ce este greșit nu enervează oamenii. Iar un formular pentru copii **nu trebuie să adune date personale**: cu cât știm mai puține lucruri despre cei care scriu, cu atât sunt mai în siguranță.
 
 ---
@@ -319,7 +317,14 @@ Pe bucăți:
 
 ---
 
-## Proiect / exerciții de finalizat AZI
+## De făcut azi — „Formularul”
+
+### Minim vs Complet
+
+| | Ce trebuie |
+|--|------------|
+| **Minim** | un formular cu 3 câmpuri, cu `label` pentru fiecare, și o verificare în JavaScript care arată un mesaj dacă porecla sau mesajul sunt prea scurte. |
+| **Complet** | Minim + `<select>` verificat, mesaje de eroare sub fiecare câmp, câmp colorat cu `.invalid`, numărător de caractere, oprirea emailului și a numerelor de telefon, `preventDefault`, `reset`, mesaj de mulțumire cu `textContent`. |
 
 ### Exercițiul A — „Formularul meu” (obligatoriu)
 `contact.html` are formularul din lecție, adaptat subiectului tău, și toate punctele din Exemplul 5 sunt bifate.
@@ -348,7 +353,7 @@ formular.addEventListener("click", function (eveniment) {
 
 ---
 
-## Bonus / Provocare (dacă ai terminat)
+## Bonus ★★★ — Provocare
 - [ ] Șterge eroarea unui câmp imediat ce omul începe să îl corecteze (eveniment `input` pe câmp)  
 - [ ] Mută cursorul (`focus()`) pe primul câmp greșit după trimitere  
 - [ ] Adaugă un câmp cu bifă („Am citit regula: nu scriu date personale”) și cere să fie bifat  

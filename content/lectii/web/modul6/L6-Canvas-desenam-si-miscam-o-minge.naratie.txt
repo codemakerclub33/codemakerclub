@@ -1,27 +1,25 @@
-Lecția a șasea din Modulul șase. Canvas: desenăm și mișcăm o minge.
+Lecția șase din Modulul șase. Canvas. Desenăm și mișcăm o minge.
 
-Canvas este o pânză pe care desenezi cu JavaScript și pe care poți mișca desenele de șaizeci de ori pe secundă. Azi desenăm o scenă și facem o minge care cade, sare și se lovește de pereți.
+Azi desenezi pe o pânză. Mingea cade, sare și pierde puțină viteză. O poți opri, împinge în sus și îi schimbi culoarea.
 
-Obiectivul. Minim: o pânză cu cer, iarbă, soare și o minge. Complet: în plus gravitație, sărituri care pierd din viteză, ciocnire cu pereții, mișcare care nu depinde de calculator, butoane de pauză, de săritură și de culoare, mutarea mingii cu un clic și respectarea preferinței pentru mișcare redusă.
+Ce facem azi. Mingea se mișcă singură și se oprește când îi ceri. Dacă sistemul cere mișcare redusă, jocul pornește oprit.
 
-Siguranța. Mingea se mișcă lin, fără licăriri. Dacă cineva a cerut mișcare redusă, animația pornește oprită. Pânza are descriere, iar butoanele permit controlul fără mouse.
+Siguranța. Nu clipim culorile. Butonul Pornește este la vedere când mișcarea este oprită.
 
-Primul pas: coordonatele. Punctul zero zero este în colțul de sus din stânga, iar y crește în jos. Desenăm cu contextul: dreptunghiuri, cercuri, culori.
+Instrucțiuni noi. Canvas este pânza. Get context doi d este creionul. Request animation frame cere cadrul următor. dt este câte secunde au trecut.
 
-Al doilea pas: pagina și stilul. Mărimea desenului este în HTML, iar afișarea se adaptează în CSS.
+Primul pas: pânza are patru sute optzeci pe trei sute douăzeci în atribute, nu doar în C-S-S.
 
-Al treilea pas: fizica. Gravitația mărește viteza în jos. Poziția nouă este poziția veche plus viteza înmulțită cu timpul dt.
+Al doilea pas: un dreptunghi pentru cer, unul pentru iarbă și un cerc pentru minge. Cercul întreg are unghiul doi ori pi.
 
-Al patrulea pas: desenarea. Ștergem pânza, desenăm fundalul, apoi mingea. Ce desenezi mai târziu apare deasupra.
+Al treilea pas: gravitația mărește viteza în jos. Poziția crește cu viteza ori dt. Dacă dt este mai mare de cinci sutimi, îl tăiem. La podea pui mingea deasupra ierbii și întorci viteza, păstrând optzeci la sută. La margini, viteza pe orizontală își schimbă semnul.
 
-Al cincilea pas: mișcarea. Lovim pereții și inversăm viteza pe orizontală. La iarbă inversăm viteza pe verticală și o micșorăm cu douăzeci la sută.
+Al patrulea pas: cadrul calculează dt, mișcă dacă jocul rulează și desenează. Apoi cere cadrul următor, fără paranteze după numele funcției. Butonul oprește sau pornește și uită timpul anterior, ca să nu sară mingea. Butonul În sus pune o viteză negativă.
 
-Al șaselea pas: bucla. Funcția requestAnimationFrame ne dă un cadru nou, iar noi calculăm dt. Limităm dt la cinci sutimi de secundă. Scriem requestAnimationFrame cu numele funcției, fără paranteze.
+Greșeli frecvente. Uiți dt. Apelezi cadrul imediat. Uiți să resetezi timpul la pornire. Pânza este mărită doar din C-S-S.
 
-Al șaptelea pas: butoanele și clicul. Convertim poziția clicului din pixeli de ecran în pixeli de desen.
+Întrebări de verificare. În ce unitate este dt? De ce înmulțești viteza cu dt? Ce păstrează săritura? Când pornește jocul oprit?
 
-Greșeli frecvente: paranteze la requestAnimationFrame, uitat dt și semn greșit la săritură.
+Temă. Pe hârtie, trei cadre, și semnul vitezei.
 
-Întrebări de verificare. Unde este zero zero? De ce folosim dt? Ce face clearRect?
-
-Urmează Lecția a șaptea: Dino în deșert.
+Urmează Lecția șapte: personajul care sare.

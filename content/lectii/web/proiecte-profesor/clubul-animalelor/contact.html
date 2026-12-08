@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Scrie un mesaj Clubului animalelor. Formularul doar verifică textul.">
+  <title>Contact | Clubul animalelor</title>
+  <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+  <header class="antet">
+    <div class="container antet-rand">
+      <a class="logo" href="index.html">Clubul animalelor</a>
+      <button class="buton-meniu" id="butonMeniu" type="button" aria-expanded="false" aria-controls="meniu">Meniu</button>
+      <nav class="meniu" id="meniu" aria-label="Meniu principal">
+        <ul>
+          <li><a href="index.html">Acasă</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="buton-tema" id="butonTema" type="button" aria-pressed="false">Mod întunecat</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="container sectiune">
+      <h1>Scrie un mesaj clubului</h1>
+      <p>Spune clubului care este animalul tău preferat. <strong>Nu scrie date personale</strong> (nume complet, adresă, telefon, email).</p>
+
+      <form class="formular" id="formular" novalidate>
+        <div class="camp">
+          <label for="porecla">Porecla ta (nu numele real)</label>
+          <input type="text" id="porecla" name="porecla" maxlength="20" autocomplete="off">
+          <p class="eroare" id="eroarePorecla" aria-live="polite"></p>
+        </div>
+
+        <div class="camp">
+          <label for="animal">Animalul preferat</label>
+          <select id="animal" name="animal">
+            <option value="">Alege un animal</option>
+            <option value="pisica">Pisica</option>
+            <option value="catelul">Cățelul</option>
+            <option value="delfinul">Delfinul</option>
+            <option value="papagalul">Papagalul</option>
+            <option value="calul">Calul</option>
+            <option value="broasca">Broasca</option>
+          </select>
+          <p class="eroare" id="eroareAnimal" aria-live="polite"></p>
+        </div>
+
+        <div class="camp">
+          <label for="mesaj">Mesajul tău</label>
+          <textarea id="mesaj" name="mesaj" rows="4" maxlength="300"></textarea>
+          <p class="numarator" id="numarator">0 / 300</p>
+          <p class="eroare" id="eroareMesaj" aria-live="polite"></p>
+        </div>
+
+        <button class="buton-cta" type="submit">Trimite mesajul</button>
+        <p class="rezultat" id="rezultat" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="subsol">
+    <p>© <span id="an">2026</span> Clubul animalelor · site făcut la Code Maker Club</p>
+  </footer>
+
+  <button class="sus" id="butonSus" type="button" aria-label="Înapoi sus" hidden>↑</button>
+  <script src="script.js"></script>
+</body>
+</html>

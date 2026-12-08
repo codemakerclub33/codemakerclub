@@ -1,18 +1,16 @@
-# LECȚIA 1 — Alegem subiectul și facem planul
-**Modulul 5 · Site complet: HTML + CSS + JavaScript · 2 ore**  
-**Code Maker Club · Web Builder**
+# LECȚIA 1 — Planul site-ului
+### Harta și folderul
+**Modulul 5 · Site complet · 2 ore**  
+**Code Maker Club · Web Designer**
 
 > Până acum ai făcut pagini mici și jocuri mici. În acest modul construiești un **site adevărat**, din mai multe pagini, cu meniu, galerie de poze și formular care verifică ce scrie omul. Se construiește în 10 lecții, o bucată pe lecție. Azi nu scriem încă cod mult: **facem planul**, ca un arhitect înainte de casă.  
 > Proiect: **„Planul site-ului meu”** · folder: `Prenume_Nume_W5` (ex. `Ana_Pop_W5`), același folder în toate lecțiile modulului
 
 ---
 
-## Obiectiv
-La finalul orei ai ales subiectul, ai desenat harta site-ului, ai ales culorile, ai pregătit imaginile și ai folderul proiectului, cu un test care arată că browserul își găsește fișierele.  
-**Minim:** subiect ales, o hartă cu 3 pagini (Acasă, Galerie, Contact) și folderul proiectului creat.  
-**Ținta orei (Complet):** + desen al fiecărei pagini, paletă de 4 culori, lista cu cel puțin 6 imagini pregătite corect, lista de texte scrise și un fișier `index.html` de test care se deschide în browser.
+## Ce facem azi
+La finalul orei ai ales subiectul, ai desenat harta site-ului, ai ales culorile, ai pregătit imaginile și ai folderul proiectului, cu un test care arată că browserul își găsește fișierele.
 
-## De ce contează
 Cine începe să scrie cod fără plan ajunge să refacă totul. Cine are un plan știe ce are de făcut la fiecare oră și își poate verifica munca la final. Așa lucrează și echipele care fac site-uri.
 
 ---
@@ -229,7 +227,14 @@ Deschide pagina în browser (clic dreapta → *Open with Live Server*, sau dublu
 
 ---
 
-## Proiect / exerciții de finalizat AZI
+## De făcut azi — „Planul site-ului”
+
+### Minim vs Complet
+
+| | Ce trebuie |
+|--|------------|
+| **Minim** | subiect ales, o hartă cu 3 pagini (Acasă, Galerie, Contact) și folderul proiectului creat. |
+| **Complet** | Minim + desen al fiecărei pagini, paletă de 4 culori, lista cu cel puțin 6 imagini pregătite corect, lista de texte scrise și un fișier `index.html` de test care se deschide în browser. |
 
 ### Exercițiul A — „Planul site-ului meu” (obligatoriu)
 Fișierul de plan cu titlul, harta, cele 3 schițe, paleta și textele, plus folderul `Prenume_Nume_W5` cu structura din Exemplul 6.
@@ -256,7 +261,7 @@ Formular: cere numele, adresa și telefonul
 
 ---
 
-## Bonus / Provocare (dacă ai terminat)
+## Bonus ★★★ — Provocare
 - [ ] Adaugă și o a patra pagină (de exemplu „Despre club”) și scrie ce ar conține  
 - [ ] Alege un al doilea set de 4 culori, pentru varianta întunecată  
 - [ ] Caută pe un site cunoscut pentru copii meniul și spune câte pagini are

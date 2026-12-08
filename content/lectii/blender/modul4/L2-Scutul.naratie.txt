@@ -1,0 +1,27 @@
+Lecția doi. Scutul. Bevel pe muchiile ascuțite.
+
+Astăzi modificatorul Bevel caută singur muchiile ascuțite. La cufăr le teșeai una câte una cu Control plus B. Azi doar muchiile mai ascuțite decât un unghi se rotunjesc, ca la un scut de metal. Proiectul se numește Scutul. Fișierul se numește: Prenume, linie jos, Nume, linie jos, B patru, linie jos, L zero doi, punct blend.
+
+Ce facem azi. La final ai un scut rotund, cu o umflătură în mijloc, o cruce și un mâner pe spate. Marginile prinzătoare sunt rotunjite. Fețele mari rămân plate.
+
+Instrucțiuni noi azi. Bevel modifier, cu Limit Method Angle, teșește doar muchiile ascuțite. Angle treizeci este pragul, în grade. Tasta I face Inset, o față mai mică în interior. Din lecțiile trecute reții E, Extrude, pentru umflătură.
+
+Primul pas. Discul. Fișier nou, ștergi cubul. Cilindru cu treizeci și două de vârfuri, raza unu, adâncimea zero virgulă zero opt. Îl rotești cu R, X, nouăzeci și îl urci cu G, Z, unu. Stă în picioare, cu marginea de jos pe grilă. Numele este Scut. Click dreapta, Shade Auto Smooth. Încearcă tu: din față, cu unu, se vede un disc, numele e Scut.
+
+Al doilea pas. Mijlocul și crucea. Tab, modul Face cu tasta trei. Apeși unu și selectezi fața lată care te privește. I, zero virgulă treizeci și cinci, Enter. E, zero virgulă zero șase, Enter: umflătura iese în afară. Tab. Crucea e făcută din două cuburi, pentru că fața cilindrului e un singur poligon. Pui cursorul pe scut cu Shift plus S, Cursor to Selected. Cubul apare în centru. Îl scalezi cu S, X, zero virgulă zero opt, S, Y, zero virgulă zero patru, S, Z, zero virgulă cincizeci și cinci și îl lipești de umflătură cu G, Y. Numele Cruce. Îl copiezi cu Shift plus D și îl rotești cu R, Y, nouăzeci, ca să stea culcat. Îl lipești și pe el cu G, Y. Selectezi ambele cuburi, apoi Scut, și apeși Control plus J, ca să intre în același obiect. Încearcă tu: mijlocul iese din disc, crucea se citește din față, spatele rămâne plat.
+
+Al treilea pas. Bevel după unghi. În Object Mode adaugi modificatorul Bevel. Width zero virgulă zero cincisprezece. Segments doi. Limit Method Angle. Angle treizeci. Muchia discului și crucea se rotunjesc. Fața mare rămâne netedă. Dacă tot discul se umflă, Angle a rămas prea mare. Încearcă tu: marginea e rotunjită, mijlocul feței nu e bombat, modificatorul stă în listă fără Apply.
+
+Al patrulea pas. Mânerul și metalul. Cursorul pe scut, un cub subțire și înalt, mutat cu G, Y pe spatele scutului, cu numele Maner. Scutul primește gri-albastru, Metallic unu, Roughness zero virgulă trei. Mânerul primește maro, Roughness zero virgulă șase.
+
+Pasul de creație. Schimbi Width între zero virgulă zero zero opt și zero virgulă zero trei. Un coleg spune dacă muchiile sunt mai ascuțite sau mai moi.
+
+Greșeli frecvente. Tot scutul e umflat: Limit trebuie să fie Angle, la treizeci. Nu se rotunjește nimic: ești în Edit Mode sau Width e zero. Crucea plutește în fața discului: cuburile nu intră în umflătură, le lipești cu G și apoi Control plus J. Mânerul plutește: îl lipești cu G. Discul e înalt: Depth trebuie să fie zero virgulă zero opt.
+
+De făcut azi. Minim: disc subțire, umflătură, Bevel cu Angle treizeci. Complet: minim, plus cruce, mâner pe spate și metal.
+
+Provocare, trei stele. Niturile. Doar dacă ai terminat varianta completă. Cursorul pe scut. Un Empty, CentruNit. O sferă cu raza zero virgulă zero cinci, numele Nit. Tab, G, X, zero virgulă șaptezeci și cinci, apoi G, Y până iese pe față, Tab. Originea rămâne în centru. Array Count opt, doar Object Offset. Empty rotit cu R, Y, patruzeci și cinci, pentru că scutul stă în picioare. Auriu, Metallic unu. Opt nituri pe cerc, pe față, nu în metal.
+
+Recapitulare. Bevel cu Angle caută muchiile ascuțite. Angle treizeci lasă fețele plate. I face locul din mijloc, E îl scoate afară. Modificatorul rămâne în listă. Mânerul e un obiect separat, pe spate.
+
+Tema. Construiești o monedă cu același Bevel. Fișier nou. Cilindru cu treizeci și două de vârfuri, raza zero virgulă șase, adâncimea zero virgulă zero patru, ridicat cu G, Z, zero virgulă zero doi. Numele Moneda. Pe fața de sus: I zero virgulă cincisprezece, E zero virgulă zero unu. Bevel Width zero virgulă zero zero opt, Segments doi, Angle treizeci. Aur, Metallic unu. Salvezi fișierul cu numele din lecție, plus Tema. Succes!

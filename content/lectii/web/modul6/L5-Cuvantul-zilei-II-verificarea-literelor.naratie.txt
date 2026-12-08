@@ -1,23 +1,25 @@
-Lecția a cincea din Modulul șase. Cuvântul zilei, partea a doua: verificarea literelor.
+Lecția cinci din Modulul șase. Cuvântul zilei, partea doi. Două treceri: verde, apoi galben.
 
-Azi terminăm Cuvântul zilei. Jocul alege un cuvânt secret pentru fiecare zi, iar după fiecare încercare colorează literele: verde la locul potrivit, galben dacă litera este în cuvânt, dar în alt loc, gri dacă nu este în cuvânt.
+Continuăm tabla de ieri. Cuvântul se alege din lista ta, după dată. Verde înseamnă locul bun, galben înseamnă că litera este în cuvânt, gri înseamnă că lipsește.
 
-Obiectivul. Minim: litere colorate verde, galben sau gri. Complet: în plus cuvânt diferit în fiecare zi, verificare corectă și pentru literele care se repetă, taste colorate, mesaj de câștig sau de pierdere și semne în căsuțe, ca să nu ne bazăm doar pe culoare.
+Ce facem azi. Același cuvânt rămâne toată ziua. Dacă îl ghicești, jocul se oprește. După șase greșeli, pagina spune cuvântul.
 
-Siguranța. Lista are doar cuvinte potrivite pentru copii. Culorile nu sunt singura informație, pentru că fiecare căsuță are și un semn și o descriere. Faci pauze la douăzeci până la treizeci de minute.
+Siguranța. Lista este a ta, cu profesorul. Fără nume de persoane și fără cuvinte urâte. Toate cuvintele au cinci litere, fără diacritice. Nu salvăm ce scrii.
 
-Primul pas: lista de cuvinte, cu cinci litere, fără diacritice.
+Instrucțiuni noi. Index of caută o literă. Split taie cuvântul în litere. Class list add pune culoarea. Procentul ia restul împărțirii și alege cuvântul.
 
-Al doilea pas: cuvântul zilei. Calculăm din data de azi un număr și, cu restul împărțirii la lungimea listei, alegem un cuvânt. Toată ziua este același cuvânt.
+Primul pas: numeri ziua și iei restul împărțirii la lungimea listei. Verifici că fiecare cuvânt are cinci litere.
 
-Al treilea pas: algoritmul. Capcana sunt literele care se repetă. Facem două treceri. În prima marcăm literele verzi și le scoatem din cuvântul secret. În a doua, pentru fiecare literă rămasă, căutăm în ce a rămas din secret. Dacă o găsim, este galbenă și o consumăm, altfel este gri. Așa o literă nu este numărată de două ori.
+Al doilea pas: două treceri. Întâi marchezi verde literele de la locul lor și le scoți din literele rămase, punând null. Apoi, pentru celelalte, cauți în ce a rămas. Dacă găsești, este galben și consumi litera. Altfel este gri. Null oprește o literă dublă să se coloreze de două ori.
 
-Al patrulea pas: colorarea căsuțelor și a tastelor, apoi mesajul de câștig sau de pierdere.
+Al treilea pas: pui clasa pe căsuță și pe tastă. Verdele nu mai devine gri. Galbenul nu devine gri.
 
-Testăm algoritmul pe cazuri grele: lapte cu lelea, lapte cu lapte, carte cu terac și robot cu bobby.
+Al patrulea pas: dacă toate sunt verzi, ai câștigat. Dacă s-au terminat rândurile, spui cuvântul. Mesajul are role status.
 
-Greșeli frecvente: o singură trecere, litere care nu se consumă și condiții întoarse.
+Greșeli frecvente. O singură trecere. Uiți null. Cuvinte de lungime diferită. Acoperi tasta verde cu gri.
 
-Întrebări de verificare. De ce facem două treceri? Ce înseamnă să consumi o literă? Cum alegem cuvântul zilei?
+Întrebări de verificare. De ce numărul zilei? Ce dă index of când nu găsește? De ce verdele este primul? Ce mesaj apare la final?
 
-Urmează Lecția a șasea: canvas.
+Temă. Spune unui adult, înainte să verifici, ce culori ar avea un cuvânt.
+
+Urmează Lecția șase: mingea pe pânză.

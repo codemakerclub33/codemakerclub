@@ -1,18 +1,16 @@
-# LECȚIA 4 — Secțiunea de intrare (hero)
-**Modulul 5 · Site complet: HTML + CSS + JavaScript · 2 ore**  
-**Code Maker Club · Web Builder**
+# LECȚIA 4 — Secțiunea de intrare
+### Hero
+**Modulul 5 · Site complet · 2 ore**  
+**Code Maker Club · Web Designer**
 
 > Prima parte pe care o vede vizitatorul, fără să derulezi, se numește **hero** („secțiunea de intrare”). Are un titlu mare, o frază care spune despre ce este site-ul și un buton care duce undeva. Azi o construim cu un fundal degradat, text care se mărește odată cu ecranul și un buton frumos.  
 > Proiect: **„Secțiunea de intrare”** · folder: `Prenume_Nume_W5` (continuăm în același folder)
 
 ---
 
-## Obiectiv
-La finalul orei, pagina `index.html` are sub antet o secțiune colorată, cu titlu mare, o frază și un buton care te duce în galerie.  
-**Minim:** secțiune cu fundal colorat, titlu, o frază și un link-buton către `galerie.html`.  
-**Ținta orei (Complet):** + fundal degradat (`linear-gradient`), titlu cu mărime adaptivă (`clamp`), text centrat și lățime limitată, buton cu efect la `:hover` și `:focus`, text care se citește bine și pe telefon.
+## Ce facem azi
+La finalul orei, pagina `index.html` are sub antet o secțiune colorată, cu titlu mare, o frază și un buton care te duce în galerie.
 
-## De ce contează
 În câteva secunde, vizitatorul hotărăște dacă rămâne pe site. Titlul clar și butonul vizibil îl ajută să înțeleagă repede unde a ajuns și ce poate face.
 
 ---
@@ -71,8 +69,12 @@ Scrie textele pentru **subiectul tău**. Apoi, în secțiunea de mai jos, care a
 
 ```css
 /* ===== Hero ===== */
+:root {
+  --degradeu: #457b9d;
+}
+
 .hero {
-  background: linear-gradient(135deg, var(--principala), #457b9d);
+  background: linear-gradient(135deg, var(--principala), var(--degradeu));
   color: white;
   text-align: center;
   padding: 4rem 0;
@@ -91,7 +93,7 @@ Scrie textele pentru **subiectul tău**. Apoi, în secțiunea de mai jos, care a
 ```
 
 Pe rând:
-- `linear-gradient(135deg, culoare1, culoare2)`: trecere lină de la o culoare la alta, în diagonală. Prima culoare vine din variabila ta.  
+- `linear-gradient(135deg, culoare1, culoare2)`: trecere lină de la o culoare la alta, în diagonală. Ambele culori vin din variabile. Un al doilea bloc `:root` adaugă `--degradeu` lângă paleta din lecția 2; nu șterge variabilele vechi.  
 - `text-align: center`: tot textul din secțiune este la mijloc.  
 - `padding: 4rem 0`: spațiu mare sus și jos, zero în lateral (marginile le face `.container`).  
 - `clamp(1.8rem, 6vw, 3rem)` alege o mărime **între** un minim și un maxim, în funcție de lățimea ecranului. Ordinea este: **minim, preferat, maxim**.  
@@ -99,7 +101,7 @@ Pe rând:
 
 **Încearcă tu (20 min)**  
 - [ ] Pune regulile în `stil.css`  
-- [ ] Schimbă a doua culoare din degradé cu una potrivită paletei tale  
+- [ ] Schimbă `--degradeu` cu o culoare potrivită paletei tale  
 - [ ] Mărește și micșorează fereastra: titlul își schimbă mărimea?  
 - [ ] Verifică: se citește ușor textul alb pe fundal?
 
@@ -195,7 +197,14 @@ Atenție: regula merge **în interiorul** acoladelor `@media`, lângă celelalte
 
 ---
 
-## Proiect / exerciții de finalizat AZI
+## De făcut azi — „Secțiunea de intrare”
+
+### Minim vs Complet
+
+| | Ce trebuie |
+|--|------------|
+| **Minim** | secțiune cu fundal colorat, titlu, o frază și un link-buton către `galerie.html`. |
+| **Complet** | Minim + fundal degradat (`linear-gradient`), titlu cu mărime adaptivă (`clamp`), text centrat și lățime limitată, buton cu efect la `:hover` și `:focus`, text care se citește bine și pe telefon. |
 
 ### Exercițiul A — „Secțiunea de intrare” (obligatoriu)
 `index.html` are `hero` cu titlu, frază și buton, cu textele și culorile tale, iar lista din Exemplul 5 este bifată.
@@ -224,7 +233,7 @@ Găsește **3 greșeli** în codul de mai jos și repară greșelile:
 
 ---
 
-## Bonus / Provocare (dacă ai terminat)
+## Bonus ★★★ — Provocare
 - [ ] Pune o imagine de fundal în hero, cu un strat închis deasupra, ca textul să se citească:
 
 ```css

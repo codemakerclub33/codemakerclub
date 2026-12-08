@@ -1,0 +1,25 @@
+Lecția zece. Expoziția. Scena modulului.
+
+Astăzi aduni lucrările modulului într-o singură sală. Coroana, scutul, cavalerul, dragonul și castelul stau în fișiere separate. Le aduci cu Append, nu le modelezi din nou. Proiectul se numește Expoziția. Fișierul se numește: Prenume, linie jos, Nume, linie jos, B patru, linie jos, L unu zero, punct blend. Salvezi și un PNG.
+
+Ce facem azi. La final ai o sală cu trei postamente și cinci lucrări. O lumină de sală ține noaptea. Dacă îți lipsește un fișier, refaci repede varianta minimă din lecția respectivă.
+
+Instrucțiuni noi azi. File, Append, Object aduce piesele dintr-un alt blend. În panoul N, Dimensions, controlezi cât de mari sunt. Control plus Alt plus Numpad zero pune camera pe vederea ta. La Output alegi PNG, apoi F doisprezece randează poza.
+
+Primul pas. Sala. Fișier nou, ștergi cubul și lumina. World albastru închis, Strength zero virgulă zero opt. Un Plane scalat cu S, patru, numele Podea, gri închis, Roughness zero virgulă opt. Încă un Plane, scalat la fel, rotit cu R, X, nouăzeci, mutat cu G, Y, patru și G, Z, patru. Numele Perete. Postamentul este un cub cu dimensiunile zero virgulă șapte, zero virgulă șapte și zero virgulă opt, așezat la X minus unu virgulă șase și Z zero virgulă patru. Numele Postament1. Alt plus D, G, X, unu virgulă șase, pentru postul din centru. Încă o dată pentru postul din dreapta. Material de lemn închis, o singură dată, pentru că sunt legate. Încearcă tu: trei postamente egale, pe podea, iar în Rendered sala e întunecată. În Edit Mode, S pe un postament le schimbă pe toate. În Object Mode, S schimbă doar unul.
+
+Al doilea pas. Append. Pentru fiecare fișier: File, Append, deschizi blend-ul, intri în Object, selectezi piesele, Append. Imediat le muți cu G și le scalezi cu S. Cavalerul din lecția patru stă pe postamentul din centru, înălțime cam unu virgulă unu. Coroana din lecția unu stă pe postamentul din stânga, lățime cam zero virgulă patruzeci și cinci. Scutul din lecția doi stă pe același postament, rezemat, înălțime cam zero virgulă cinci. Dragonul din lecția opt stă pe postamentul din dreapta, lungime cam zero virgulă șapte. Castelul din lecția nouă stă pe podea, lângă perete, înălțime cam unu virgulă patru. Verifici Dimensions. Dacă uiți Empty-ul coroanei, pietrele își pierd cercul: îl aduci și pe el. Încearcă tu: cinci proiecte în sală, coroana și scutul pe stânga, cavalerul cu tălpile pe tăblia din centru.
+
+Al treilea pas. Luminile și poza. Un Point alb-cald, Power șaizeci, deasupra postamentului din centru. Numele SpotSala. Încă un Point, Power douăzeci și cinci, deasupra dragonului. Încadrezi sala, apoi Control plus Alt plus Numpad zero. Verifici cu Numpad zero. Output: o mie nouă sute douăzeci pe o mie optzeci, PNG. F doisprezece. Image, Save As, Prenume, linie jos, Nume, linie jos, B patru, linie jos, L unu zero, punct png.
+
+Pasul de creație. Mai aduci pălăria sau sabia pe un postament care se vede în cameră. Luminile rămân două. Un coleg spune ce ai adăugat.
+
+Greșeli frecvente. După Append nu apare nimic: ai intrat în Mesh, nu în Object. Pietrele coroanei au dispărut: adu și Empty-ul. Obiectul umple sala: îl scalezi și verifici Dimensions. Plutește: îl cobori pe tăblie. Toată sala e zi: World zero virgulă zero opt și Power mai mic. Poza e goală: Numpad zero, apoi aliniezi camera.
+
+De făcut azi. Minim: podea, perete, trei postamente și trei lucrări aduse cu Append. Complet: minim, plus încă două lucrări, două lumini și poza PNG.
+
+Provocare, trei stele. Focul din sală. Doar dacă ai terminat varianta completă. Append din lecția șapte: pietrele, buștenii, flăcările și lumina Jar. Le scalezi până vatra are cam zero virgulă șase lățime și o așezi pe podea, în fața cavalerului. Dacă toată sala se aprinde, cobori Power la Jar, nu la World. Salvezi poza din nou.
+
+Recapitulare. Append aduce Object, nu Mesh. Empty-urile vin odată cu obiectul care le folosește. Dimensions spune dacă lucrarea încape. World mic și două Point țin sala în noapte. F doisprezece salvează expoziția.
+
+Tema. Nu mai faci un obiect nou. Deschizi expoziția și aduci sabia din lecția trei, rezemată de postamentul cavalerului. Append la lamă, gardă, mâner și pom. Înălțime cam zero virgulă opt. Baza mânerului atinge tăblia. Salvezi din nou PNG-ul. Succes!

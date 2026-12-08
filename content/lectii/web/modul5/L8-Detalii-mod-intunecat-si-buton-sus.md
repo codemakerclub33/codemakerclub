@@ -1,18 +1,16 @@
-# LECȚIA 8 — Detalii care fac diferența: mod întunecat și buton „sus”
-**Modulul 5 · Site complet: HTML + CSS + JavaScript · 2 ore**  
-**Code Maker Club · Web Builder**
+# LECȚIA 8 — Modul întunecat
+### Temă, buton sus și an
+**Modulul 5 · Site complet · 2 ore**  
+**Code Maker Club · Web Designer**
 
 > Site-urile bune au mici detalii care le fac plăcute: un **mod întunecat** (pentru ochii obosiți seara), care se **ține minte** data viitoare, un buton **„înapoi sus”** care apare doar când derulezi, anul din subsol care se schimbă singur și o derulare lină care se oprește pentru cine nu vrea mișcare.  
 > Proiect: **„Detaliile site-ului”** · folder: `Prenume_Nume_W5` (continuăm în același folder)
 
 ---
 
-## Obiectiv
-La finalul orei, site-ul are un buton care schimbă între mod luminos și întunecat (și alegerea rămâne la reîncărcare), un buton „sus” care apare după ce derulezi și un an automat în subsol, pe toate paginile.  
-**Minim:** buton pentru modul întunecat, care schimbă culorile paginii.  
-**Ținta orei (Complet):** + variabile CSS pentru tema întunecată, `aria-pressed` pe buton, salvarea alegerii cu `localStorage` în `try … catch`, buton „sus” care apare și dispare, derulare lină cu respectarea `prefers-reduced-motion`, anul din subsol cu `new Date().getFullYear()`.
+## Ce facem azi
+La finalul orei, site-ul are un buton care schimbă între mod luminos și întunecat (și alegerea rămâne la reîncărcare), un buton „sus” care apare după ce derulezi și un an automat în subsol, pe toate paginile.
 
-## De ce contează
 Un mod întunecat poate ajuta pe cei care se uită mult la ecran sau care sunt sensibili la lumină. Iar un site care **respectă preferințele** oamenilor (de exemplu, mișcarea redusă) este mai prietenos pentru toți.
 
 ---
@@ -56,6 +54,7 @@ Un mod întunecat poate ajuta pe cei care se uită mult la ecran sau care sunt s
 ```css
 body.intunecat {
   --principala: #0b1b33;
+  --degradeu: #1a4a6e;
   --accent: #ff6b6b;
   --fundal: #121c2e;
   --text: #eef2f7;
@@ -66,9 +65,15 @@ body.intunecat {
 
 Dacă `<body>` are clasa `intunecat`, aceste variabile le **înlocuiesc** pe cele din `:root`. Pentru că **aproape toate** culorile paginii sunt scrise cu `var(--...)`, schimbăm tema cu o singură clasă. De aceea am pus culorile în variabile încă din lecția 2!
 
+Butonul de temă este al treilea lucru din rândul de antet. Fără o regulă în plus, meniul ajunge la mijloc. `margin-left: auto` pe `.meniu` împinge meniul și butonul de temă în dreapta. Logoul rămâne în stânga.
+
 Și stilul butonului, lângă butonul de meniu:
 
 ```css
+.meniu {
+  margin-left: auto;
+}
+
 .buton-tema {
   min-height: 44px;
   padding: 8px 14px;
@@ -305,7 +310,14 @@ Dacă omul a cerut mișcare redusă, **oprim** derularea lină și tranzițiile.
 
 ---
 
-## Proiect / exerciții de finalizat AZI
+## De făcut azi — „Modul întunecat”
+
+### Minim vs Complet
+
+| | Ce trebuie |
+|--|------------|
+| **Minim** | buton pentru modul întunecat, care schimbă culorile paginii. |
+| **Complet** | Minim + variabile CSS pentru tema întunecată, `aria-pressed` pe buton, salvarea alegerii cu `localStorage` în `try … catch`, buton „sus” care apare și dispare, derulare lină cu respectarea `prefers-reduced-motion`, anul din subsol cu `new Date().getFullYear()`. |
 
 ### Exercițiul A — „Detaliile site-ului” (obligatoriu)
 Cele 3 pagini au modul întunecat care se ține minte, buton „sus” și an automat, iar lista din Exemplul 6 este bifată.
@@ -336,7 +348,7 @@ window.addEventListener("scroll", function () {
 
 ---
 
-## Bonus / Provocare (dacă ai terminat)
+## Bonus ★★★ — Provocare
 - [ ] La prima vizită, alege tema după preferința calculatorului: `window.matchMedia("(prefers-color-scheme: dark)").matches`  
 - [ ] Adaugă un contor „Ai vizitat site-ul de N ori”, cu `localStorage` (doar un număr, fără nimic personal)  
 - [ ] Fă butonul „sus” să apară cu o mică animație de `opacity`
@@ -368,7 +380,7 @@ window.addEventListener("scroll", function () {
 Cere unui membru al familiei să încerce site-ul seara, în modul întunecat. Întreabă dacă toate textele se văd bine. Repară ce nu se vede. Salvează varianta în `Prenume_Nume_W5_L8`.
 
 ## Ce urmează — Lecția 9
-Testăm site-ul pe **telefon** și facem o verificare completă: linkuri, imagini, tastatură, erori.
+Ești testerul: **raportul de teste**. Verifici site-ul pe ecrane de mărimi diferite, doar cu tastatura, și repari ce găsești.
 
 ---
 

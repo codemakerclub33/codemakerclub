@@ -1,4 +1,4 @@
-Lecția a zecea din Modulul cinci. Publicare și prezentare.
+Lecția a zecea din Modulul cinci. Site-ul publicat. Dosar final și prezentare.
 
 Site-ul tău este făcut și testat. Azi facem ultimii pași: pregătim fișierele, aflăm ce înseamnă să pui un site pe internet și când este bine să o faci, exersăm o prezentare și facem bilanțul modulului. Publicarea se face numai cu un adult, după regulile de mai jos.
 
@@ -22,4 +22,4 @@ Greșeli frecvente: date personale rămase în subsol sau în alt, index într-u
 
 Temă. Arată familiei site-ul și păstrează folderul final în două locuri.
 
-Urmează Modulul șase: jocuri web.
+Urmează Modulul șase: jocuri web, câte un joc pe lecție, apoi colecția lor.

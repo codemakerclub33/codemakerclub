@@ -89,3 +89,20 @@ Mai greu decât M2. Un obiect pe lecție. Fără animație. M1 și M2 au deja om
 | 8 | 37 | Acvariul | Sticlă și apă | Un pește construit din nou și un borcan cu aer, complet sub apă, în același acvariu | Un borcan sau un castron din casă, cu apă și un obiect înăuntru |
 | 9 | 30 | Lanterna | Lumină | Un fascicul care aprinde un singur cartonaș, pe aceeași lanternă | O lumânare din casă, care luminează un obiect mic |
 | 10 | 41 | Dormitorul | Scenă | Cheia pe noptieră, iar fasciculul aprinde doar tăblia, în același dormitor | Noptiera din cameră, cu lampa și un obiect mic |
+
+## Propunere Modul 4
+
+Mai greu decât M3. Un proiect gata pe lecție. Fără animație. Personajul și insula sunt fiecare o singură lecție, nu mai multe părți. Lecția 10 le aduce cu Append, ca dormitorul.
+
+| Lecția | Din listă | Proiect | Unealtă | Provocare | Temă |
+|---|---|---|---|---|---|
+| 1 | 22 | Coroana | Array în cerc | Al doilea rând de pietre, pe aceeași coroană | O brățară, același cerc |
+| 2 | 24 | Scutul | Bevel cu Angle | Nituri în cerc, pe același scut | O monedă, același Bevel |
+| 3 | 18 | Sabia | Mirror | Șanț pe lamă, pe aceeași sabie | Un pumnal, aceeași oglindă |
+| 4 | 38 | Cavalerul | Părinte | Pană pe coif, pe același cavaler | Un robot cu antenă legată de cap |
+| 5 | 34 | Pălăria de vrăjitor | Lattice | Steluțe pe bor, pe aceeași pălărie | O pălărie de petrecere, con drept |
+| 6 | 23 | Insula plutitoare | Displace | Un pod, pe aceeași insulă | Un deal cu un copac |
+| 7 | 45 | Focul de tabără | World, noaptea | Scântei deasupra aceluiași foc | O lumânare, aceeași noapte |
+| 8 | 44 | Dragonul | Crease | Gheare, pe același dragon | O coadă cu muchia de sus ținută |
+| 9 | 47 | Castelul | Alt + D | Steaguri legate, pe același castel | Un turn de veghe, fără al doilea turn |
+| 10 | — | Expoziția | Append | Focul din L7, în aceeași sală | Sabia din L3, rezemată de postament |

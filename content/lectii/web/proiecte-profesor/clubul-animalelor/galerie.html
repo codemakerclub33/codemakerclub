@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Galeria Clubului animalelor: pozele noastre cu animale.">
+  <title>Galerie | Clubul animalelor</title>
+  <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+  <header class="antet">
+    <div class="container antet-rand">
+      <a class="logo" href="index.html">Clubul animalelor</a>
+      <button class="buton-meniu" id="butonMeniu" type="button" aria-expanded="false" aria-controls="meniu">Meniu</button>
+      <nav class="meniu" id="meniu" aria-label="Meniu principal">
+        <ul>
+          <li><a href="index.html">Acasă</a></li>
+          <li><a href="galerie.html" aria-current="page">Galerie</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="buton-tema" id="butonTema" type="button" aria-pressed="false">Mod întunecat</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="container sectiune">
+      <h1>Galeria noastră</h1>
+      <p>Apasă pe o poză ca să o vezi mai mare.</p>
+      <div class="galerie">
+        <button class="mini" type="button"><img src="imagini/g1.svg" alt="Pisică portocalie care doarme pe o pernă" loading="lazy"></button>
+        <button class="mini" type="button"><img src="imagini/g2.svg" alt="Cățel alb care aleargă prin iarbă" loading="lazy"></button>
+        <button class="mini" type="button"><img src="imagini/g3.svg" alt="Delfin care sare din apă" loading="lazy"></button>
+        <button class="mini" type="button"><img src="imagini/g4.svg" alt="Papagal colorat pe o creangă" loading="lazy"></button>
+        <button class="mini" type="button"><img src="imagini/g5.svg" alt="Cal maro pe un câmp verde" loading="lazy"></button>
+        <button class="mini" type="button"><img src="imagini/g6.svg" alt="Broască verde pe o frunză de nufăr" loading="lazy"></button>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Imagine mărită" hidden>
+    <button class="inchide" id="inchide" type="button" aria-label="Închide imaginea">×</button>
+    <img id="lightboxImg" alt="">
+  </div>
+
+  <footer class="subsol">
+    <p>© <span id="an">2026</span> Clubul animalelor · site făcut la Code Maker Club</p>
+  </footer>
+
+  <button class="sus" id="butonSus" type="button" aria-label="Înapoi sus" hidden>↑</button>
+  <script src="script.js"></script>
+</body>
+</html>

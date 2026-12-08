@@ -1,25 +1,25 @@
-Lecția a șaptea din Modulul șase. Dino în deșert, partea întâi: personaj și salt.
+Lecția șapte din Modulul șase. Dino în deșert, partea unu. Personaj și salt.
 
-Azi începem un joc cunoscut. Un dinozaur verde aleargă, iar tu îl faci să sară cu Spațiu, cu săgeata în sus, cu un clic pe pânză sau cu un buton. Desenăm dinozaurul din dreptunghiuri, îi dăm o săritură cu gravitație și facem solul să alerge pe sub el.
+Personajul stă pe nisip. La apăsare sare și revine jos. Solul se deplasează. Azi nu există obstacole.
 
-Obiectivul. Minim: un dinozaur desenat pe sol. Complet: în plus săritură cu gravitație, sărit doar de pe sol, sol care se mișcă, picioare care aleargă pe rând și comenzi de la tastatură, mouse și buton.
+Ce facem azi. Un salt la fiecare apăsare, fără salt din aer. Solul se mișcă doar când jocul este pornit.
 
-Siguranța. Mișcarea este lină. Jocul nu pornește singur. Există mai multe feluri de a juca. Faci pauze la douăzeci până la treizeci de minute.
+Siguranța. Personajul este prietenos. Poți desena un dinozaur, un cangur sau un robot, din forme simple. Mișcarea redusă pornește jocul oprit. Spațiul și butonul fac același salt.
 
-Primul pas: pagina și stilul. Un titlu, o pânză, un mesaj și butonul Sari.
+Instrucțiuni noi. Pe sol este adevărat doar jos. Viteza de salt este negativă, pentru că pe pânză în sus înseamnă minus. Gravitația trage înapoi. Restul împărțirii la patruzeci repetă dungile nisipului.
 
-Al doilea pas: constantele și starea. Solul este la o sută optzeci de pixeli. Starea poate fi așteptare sau joc.
+Primul pas: personajul este un dreptunghi cu picioarele pe linia solului.
 
-Al treilea pas: desenarea. Solul cu liniuțe care se mută, dinozaurul din corp, cap și coadă, și picioarele care se schimbă pe rând.
+Al doilea pas: desenezi cerul, nisipul și personajul. Dungile se mută cu distanța parcursă. Nu iei poze de pe internet.
 
-Al patrulea pas: săritura. Prima apăsare pornește jocul. Apoi, doar dacă dinozaurul stă pe sol, îi dăm o viteză negativă, adică în sus.
+Al treilea pas: sari doar dacă jocul aleargă și personajul este pe sol. Gravitația mărește viteza, viteza schimbă y, iar dt păstrează același salt. Când ajunge la sol, viteza devine zero și pe sol devine adevărat.
 
-Al cincilea pas: mișcarea. Gravitația schimbă viteza, viteza schimbă poziția, iar când dinozaurul atinge solul îl punem exact pe sol.
+Al patrulea pas: cadrul mișcă doar în starea aleargă. Spațiul nu are voie să deruleze pagina, deci oprești comportamentul lui obișnuit. Butonul Sari pornește jocul și sare.
 
-Al șaselea pas: bucla și controlul. Actualizăm lumea doar când jocul este pornit. Ascultăm Spațiu și săgeata în sus, iar preventDefault oprește derularea paginii. Dacă apăsarea vine de la un buton, o lăsăm în pace, ca să nu o numărăm de două ori.
+Greșeli frecvente. Viteză pozitivă la salt. Lipsește pe sol. Personajul se scufundă. Spațiul coboară pagina.
 
-Greșeli frecvente: egal în loc de mai mare sau egal, uitat minusul la săritură și poziția pusă greșit la aterizare.
+Întrebări de verificare. De ce minus la salt? Ce oprește saltul din aer? Ce face restul la patruzeci? De ce oprim Spațiul?
 
-Întrebări de verificare. De ce viteza este negativă când urcă? De ce verificăm dacă este pe sol? Ce face preventDefault?
+Temă. Compară un salt de șase sute cu unul de nouă sute, apoi lasă șapte sute cincizeci.
 
-Urmează Lecția a opta: obstacole, scor și game over.
+Urmează Lecția opt: cactușii. Copiezi folderul de azi.

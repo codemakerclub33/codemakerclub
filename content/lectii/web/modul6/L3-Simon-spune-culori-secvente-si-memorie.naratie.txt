@@ -1,27 +1,25 @@
-Lecția a treia din Modulul șase. Simon spune: culori, secvențe și memorie.
+Lecția trei din Modulul șase. Simon spune. O listă pe care o arăți pe rând.
 
-Simon spune este un joc de memorie. Jocul aprinde pe rând niște culori, iar tu apeși aceleași culori în aceeași ordine. După fiecare rundă secvența se lungește cu o culoare.
+Calculatorul aprinde patru culori pe rând. Tu le repeți în aceeași ordine. La fiecare rundă se adaugă o culoare.
 
-Obiectivul. Minim: patru butoane colorate care se aprind. Complet: în plus o secvență care crește, ordinea arătată pe rând, verificarea apăsărilor, mesaje clare, record salvat și butoane care au și nume, nu doar culoare.
+Ce facem azi. Patru butoane, o ordine care se lungește și recordul celei mai lungi ordini repetate. Culorile pot fi ale tale.
 
-Siguranța. Culorile se aprind rar, mai puțin de trei ori pe secundă, deci fără licăriri rapide. Fiecare buton are numele scris, ca să joace și cine nu deosebește culorile. Faci pauze la douăzeci până la treizeci de minute.
+Siguranța. Fiecare culoare stă aprinsă zero virgulă șase secunde. Fără licăriri. Recordul este un număr, cu cheia record Simon.
 
-Primul pas: pagina cu patru butoane mari, un mesaj și butonul de început.
+Instrucțiuni noi. O funcție async poate aștepta. Await pauză așteaptă, iar pagina rămâne vie. Push adaugă la listă. Class list add aprinde butonul.
 
-Al doilea pas: starea. Lista secvenței, poziția în ea și un semn care spune dacă jocul acceptă apăsări, ca să nu apeși când jocul arată ordinea.
+Primul pas: patru butoane mari, fiecare cu un nume pentru cititorul de ecran.
 
-Al treilea pas: pauza. Folosim async, await și o promisiune cu setTimeout, ca funcția să poată aștepta puțin înainte de pasul următor, fără intervale încurcate.
+Al doilea pas: lista secvență pornește goală. Funcția pauză anunță când au trecut milisecundele. Aprinde și stinge schimbă clasa aprins.
 
-Al patrulea pas: aprinderea unei culori. Adăugăm o clasă, așteptăm, o scoatem.
+Al treilea pas: adaugă pas pune un număr de la zero la trei în listă. Arată secvență oprește apăsările, aprinde fiecare culoare, așteaptă, o stinge, apoi spune Acum tu.
 
-Al cincilea pas: arătăm ordinea. Parcurgem secvența și aprindem fiecare culoare pe rând, cu pauze între ele.
+Al patrulea pas: compari apăsarea cu culoarea de la poziția curentă. Dacă este greșită, jocul se oprește și salvezi câte culori ai nimerit înainte. Dacă ai terminat lista, adaugi o culoare și o arăți din nou.
 
-Al șaselea pas: apăsările jucătorului. La fiecare apăsare comparăm cu locul corespunzător din secvență. Dacă este greșită, jocul se termină. Dacă ai terminat secvența, adăugăm o culoare nouă.
+Greșeli frecvente. Pauză fără await. Random fără floor. Uiți să blochezi apăsările în timpul demonstrației.
 
-Al șaptelea pas: începutul și sfârșitul, plus recordul salvat în localStorage.
+Întrebări de verificare. Ce face push? De ce await? Când nu primești apăsări? Ce număr este recordul?
 
-Greșeli frecvente: uitat await, apăsări în timp ce jocul arată ordinea și un record comparat greșit.
+Temă. Schimbă culoarea care se vede cel mai greu.
 
-Întrebări de verificare. Ce înseamnă await? De ce avem o stare? De ce butoanele au și nume?
-
-Urmează Lecția a patra: Cuvântul zilei, tabla de joc.
+Urmează Lecția patru: tabla Cuvântului zilei.

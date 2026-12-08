@@ -1,18 +1,16 @@
-# LECȚIA 9 — Versiunea pe telefon și teste
-**Modulul 5 · Site complet: HTML + CSS + JavaScript · 2 ore**  
-**Code Maker Club · Web Builder**
+# LECȚIA 9 — Raportul de teste
+### Ecran, tastatură și reparații
+**Modulul 5 · Site complet · 2 ore**  
+**Code Maker Club · Web Designer**
 
 > Site-ul tău este gata, dar **nu este terminat până nu este testat**. Azi ești **testerul**: verifici site-ul pe ecrane de mărimi diferite, doar cu tastatura, cu unelte din browser și cu un coleg. Notezi ce găsești, repari și verifici din nou. Așa lucrează programatorii adevărați.  
 > Proiect: **„Raportul meu de teste”** · folder: `Prenume_Nume_W5` (continuăm în același folder)
 
 ---
 
-## Obiectiv
-La finalul orei ai testat site-ul pe 4 lățimi de ecran, doar cu tastatura, cu verificatorul de HTML și cu raportul de accesibilitate din browser, ai notat problemele într-un raport și ai reparat cel puțin 5.  
-**Minim:** testul pe telefon (în DevTools) pe toate cele 3 pagini și un raport cu cel puțin 3 probleme reparate.  
-**Ținta orei (Complet):** + test pe 4 lățimi, test doar cu tastatura, verificare HTML, raport de accesibilitate (Lighthouse), test cu un coleg, raport scris cu „problemă / unde / cum am reparat”, și o a doua rundă de teste după reparații.
+## Ce facem azi
+La finalul orei ai testat site-ul pe 4 lățimi de ecran, doar cu tastatura, cu verificatorul de HTML și cu raportul de accesibilitate din browser, ai notat problemele într-un raport și ai reparat cel puțin 5.
 
-## De ce contează
 Nicio persoană care face un site nu găsește singură toate greșelile: cine a scris codul „vede” ce a vrut să scrie, nu ce a scris. De aceea testăm sistematic și cerem ajutor de la altcineva.
 
 ---
@@ -228,7 +226,14 @@ Cel care testează **nu cere ajutor** și spune cu voce tare ce gândește („n
 
 ---
 
-## Proiect / exerciții de finalizat AZI
+## De făcut azi — „Raportul de teste”
+
+### Minim vs Complet
+
+| | Ce trebuie |
+|--|------------|
+| **Minim** | testul pe telefon (în DevTools) pe toate cele 3 pagini și un raport cu cel puțin 3 probleme reparate. |
+| **Complet** | Minim + test pe 4 lățimi, test doar cu tastatura, verificare HTML, raport de accesibilitate (Lighthouse), test cu un coleg, raport scris cu „problemă / unde / cum am reparat”, și o a doua rundă de teste după reparații. |
 
 ### Exercițiul A — „Raportul meu de teste” (obligatoriu)
 Raportul din Exemplul 5, cu cel puțin 5 probleme reparate, și site-ul testat din nou după reparații.
@@ -254,7 +259,7 @@ Raportul de mai jos are **3 probleme**. Care sunt?
 
 ---
 
-## Bonus / Provocare (dacă ai terminat)
+## Bonus ★★★ — Provocare
 - [ ] Testează site-ul într-un al doilea browser (de exemplu Firefox, dacă îl ai) și notează diferențele  
 - [ ] Mărește textul din browser la 200% (`Ctrl` și `+`) și vezi dacă site-ul mai merge  
 - [ ] Fă o listă de 5 lucruri pe care le vei verifica la **fiecare** site pe care îl vei face de acum  

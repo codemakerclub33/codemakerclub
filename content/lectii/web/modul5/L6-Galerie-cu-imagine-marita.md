@@ -1,18 +1,16 @@
-# LECȚIA 6 — Galerie cu imagine mărită
-**Modulul 5 · Site complet: HTML + CSS + JavaScript · 2 ore**  
-**Code Maker Club · Web Builder**
+# LECȚIA 6 — Galeria
+### Imagine mărită
+**Modulul 5 · Site complet · 2 ore**  
+**Code Maker Club · Web Designer**
 
 > Azi construim pagina `galerie.html`: șase poze mici într-o grilă, iar când apeși una, ea apare **mare**, peste pagină, pe un fundal întunecat. Se închide cu un buton, cu clic în afara pozei sau cu tasta `Escape`. Folosim HTML, CSS (`position: fixed`, `object-fit`) și JavaScript (evenimente, `hidden`, `focus`).  
 > Proiect: **„Galeria mea”** · folder: `Prenume_Nume_W5` (continuăm în același folder)
 
 ---
 
-## Obiectiv
-La finalul orei, în `galerie.html` ai 6 imagini în grilă și o fereastră de imagine mărită care se deschide și se închide corect, și cu mouse-ul, și cu tastatura.  
-**Minim:** 6 imagini mici în grilă, cu `alt`, iar la clic apare imaginea mărită, care se poate închide cu un buton.  
-**Ținta orei (Complet):** + imaginile sunt în `<button>`, fereastra se închide și cu `Escape` și cu clic pe fundal, focusul se mută pe butonul de închidere și revine pe imaginea apăsată, `loading="lazy"`, `object-fit: cover`, efect blând la `:hover`.
+## Ce facem azi
+La finalul orei, în `galerie.html` ai 6 imagini în grilă și o fereastră de imagine mărită care se deschide și se închide corect, și cu mouse-ul, și cu tastatura.
 
-## De ce contează
 Galeriile se află pe aproape orice site. Dacă ai grijă ca ele să funcționeze și cu tastatura, le pot folosi toți oamenii, inclusiv cei care nu pot folosi mouse-ul.
 
 ---
@@ -287,7 +285,14 @@ Pe bucăți:
 
 ---
 
-## Proiect / exerciții de finalizat AZI
+## De făcut azi — „Galeria”
+
+### Minim vs Complet
+
+| | Ce trebuie |
+|--|------------|
+| **Minim** | 6 imagini mici în grilă, cu `alt`, iar la clic apare imaginea mărită, care se poate închide cu un buton. |
+| **Complet** | Minim + imaginile sunt în `<button>`, fereastra se închide și cu `Escape` și cu clic pe fundal, focusul se mută pe butonul de închidere și revine pe imaginea apăsată, `loading="lazy"`, `object-fit: cover`, efect blând la `:hover`. |
 
 ### Exercițiul A — „Galeria mea” (obligatoriu)
 `galerie.html` are 6 imagini în grilă și fereastra de imagine mărită, iar lista din Exemplul 5 este bifată.
@@ -318,7 +323,7 @@ for (const mini of miniaturi) {
 
 ---
 
-## Bonus / Provocare (dacă ai terminat)
+## Bonus ★★★ — Provocare
 - [ ] Adaugă butoane „Înapoi” și „Înainte” în fereastra mare, ca să treci prin poze (poți ține în JavaScript indicele pozei curente)  
 - [ ] Arată sub imaginea mărită textul alternativ, ca legendă (`<p id="legenda">` completat cu `textContent`)  
 - [ ] Adaugă o animație blândă de apariție a ferestrei (`opacity`), cu respectarea `prefers-reduced-motion`

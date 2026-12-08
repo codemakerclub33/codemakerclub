@@ -1,4 +1,4 @@
-Lecția a șaptea din Modulul cinci. Pagina de contact cu verificare.
+Lecția a șaptea din Modulul cinci. Formularul. Verificare fără trimitere.
 
 Azi facem pagina de contact: un formular în care vizitatorul scrie o poreclă, alege un animal și lasă un mesaj. JavaScript verifică ce a scris și arată mesaje clare dacă ceva nu este bine. Formularul oprește și datele personale, adică adresa de email și numărul de telefon. Important: formularul nu trimite nimic nicăieri, este un exercițiu.
 
@@ -18,7 +18,7 @@ Al cincilea pas: testele. Câmpuri goale dau trei erori. Un email sau un telefon
 
 Greșeli frecvente: uitat preventDefault, trim fără paranteze, click în loc de submit, innerHTML cu text de la vizitator și câmp fără label.
 
-Întrebări de verificare. Ce face trim? Ce face preventDefault? De ce nu cerem date personale? De ce prima opțiune are valoarea goală?
+Întrebări de verificare. Ce face trim? Ce înseamnă expresia cu d și acolade, șase cifre una după alta? Ce face preventDefault? De ce prima opțiune are valoarea goală?
 
 Temă. Cere unui adult să încerce să strice formularul și notează ce a încercat.
 

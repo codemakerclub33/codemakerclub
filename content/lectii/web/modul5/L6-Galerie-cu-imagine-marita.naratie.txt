@@ -1,4 +1,4 @@
-Lecția a șasea din Modulul cinci. Galerie cu imagine mărită.
+Lecția a șasea din Modulul cinci. Galeria. Imagine mărită.
 
 Azi construim pagina galerie: șase poze mici într-o grilă, iar când apeși una, ea apare mare, peste pagină, pe un fundal întunecat. Se închide cu un buton, cu clic pe fundal sau cu tasta Escape. Folosim HTML, CSS cu position fixed și object fit, și JavaScript cu evenimente, atributul hidden și focus.
 

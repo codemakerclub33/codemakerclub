@@ -1,4 +1,4 @@
-Lecția a doua din Modulul cinci. Scheletul site-ului.
+Lecția a doua din Modulul cinci. Scheletul site-ului. Trei pagini legate.
 
 Azi construim scheletul: cele trei pagini HTML, cu același antet, același subsol și un meniu care duce de la o pagină la alta. Adăugăm și fișierul stil punct css, cu paleta ta în variabile. Pagina încă nu arată frumos, dar are oasele la locul lor.
 

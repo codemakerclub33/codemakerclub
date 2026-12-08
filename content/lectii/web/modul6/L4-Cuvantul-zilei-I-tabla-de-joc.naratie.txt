@@ -1,27 +1,25 @@
-Lecția a patra din Modulul șase. Cuvântul zilei, partea întâi: tabla de joc.
+Lecția patru din Modulul șase. Cuvântul zilei, partea unu. Tabla de joc.
 
-Cuvântul zilei este un joc în care ghicești un cuvânt secret de cinci litere în cel mult șase încercări. Azi construim tabla și tastatura și învățăm să scriem și să ștergem litere.
+Azi faci tabla: șase rânduri a câte cinci căsuțe și o tastatură. Scrii litere, ștergi și treci la rândul următor. Mâine colorăm literele.
 
-Obiectivul. Minim: o tablă cu șase rânduri de cinci căsuțe. Complet: în plus o tastatură pe ecran, scriere de la tastatura calculatorului, ștergere, trecere la rândul următor și descrieri pentru cititorul de ecran.
+Ce facem azi. Poți scrie un cuvânt de cinci litere cu mouse-ul sau cu tastatura calculatorului.
 
-Siguranța. Jocul nu cere date personale. Se poate juca și fără mouse, și doar cu mouse. Faci pauze la douăzeci până la treizeci de minute.
+Siguranța. Cuvintele de mâine sunt lucruri, animale sau natură. Fără nume de persoane și fără cuvinte urâte. Cuvântul rămâne în pagină.
 
-Primul pas: pagina. Un titlu, tabla, un mesaj și tastatura.
+Instrucțiuni noi. Create element face un element nou. Text content pune text în siguranță. Key down află tasta apăsată pe calculator.
 
-Al doilea pas: setările și starea. Constante pentru lungimea cuvântului și numărul de încercări, rândul curent și litera curentă.
+Primul pas: cuvântul are cinci litere, fără diacritice, și ai șase încercări.
 
-Al treilea pas: tabla. Construim din JavaScript o listă bidimensională, adică o listă de rânduri, iar fiecare rând este o listă de căsuțe. Fiecare căsuță are o descriere pentru cititorul de ecran.
+Al doilea pas: două bucle fac treizeci de căsuțe. Le ții într-o listă de rânduri. Căsuța curentă este casute, rând, coloană.
 
-Al patrulea pas: tastatura. O creăm dintr-un șir de litere și o așezăm pe rânduri.
+Al treilea pas: butoane pentru A până la Z, Șterge și Gata. Fiecare buton de literă este păstrat într-un obiect, ca mâine să îl colorezi.
 
-Al cincilea pas: scrierea. O literă apăsată apare în prima căsuță liberă. Ștergerea scoate ultima literă.
+Al patrulea pas: scrii în căsuța curentă și crești coloana. Ștergerea scade coloana întâi, apoi golește. Enter trimite doar un rând plin. După șase rânduri, jocul se oprește. Tastatura calculatorului folosește aceleași funcții, cu Backspace și Enter.
 
-Al șaselea pas: tastele. Ascultăm tastatura calculatorului. Verificăm cu o expresie regulată că tasta este o literă, iar Enter trece la verificare.
+Greșeli frecvente. Inversezi rândul cu coloana. Ștergi căsuța greșită. Folosești inner H-T-M-L. Uiți să treci litera la majuscule.
 
-Verificarea literelor este deocamdată doar un început, o vom face în lecția următoare.
+Întrebări de verificare. Câte căsuțe sunt? Ce face Enter cu trei litere? De ce păstrăm tastele? De ce text content?
 
-Greșeli frecvente: rânduri care nu se opresc la cinci litere, ștergere care nu merge pe primul rând și taste care derulează pagina.
+Temă. Scrie pe hârtie opt cuvinte de cinci litere, fără diacritice și fără nume.
 
-Întrebări de verificare. Ce este o listă bidimensională? Ce face expresia regulată? De ce ascultăm și tastatura calculatorului?
-
-Urmează Lecția a cincea: verificarea literelor.
+Urmează Lecția cinci: verde, galben și gri.

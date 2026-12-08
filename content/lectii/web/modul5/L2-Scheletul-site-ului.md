@@ -1,18 +1,16 @@
 # LECȚIA 2 — Scheletul site-ului
-**Modulul 5 · Site complet: HTML + CSS + JavaScript · 2 ore**  
-**Code Maker Club · Web Builder**
+### Trei pagini legate
+**Modulul 5 · Site complet · 2 ore**  
+**Code Maker Club · Web Designer**
 
 > Azi construim **scheletul**: cele 3 pagini HTML cu același antet, același subsol și un meniu care duce de la o pagină la alta. Adăugăm și fișierul `stil.css`, cu paleta ta în variabile. Pagina încă nu arată frumos, dar are **oasele la locul lor**.  
 > Proiect: **„Scheletul site-ului”** · folder: `Prenume_Nume_W5` (continuăm în același folder)
 
 ---
 
-## Obiectiv
-La finalul orei ai 3 pagini care se deschid una din alta prin meniu, au aceeași structură (`header`, `nav`, `main`, `footer`) și sunt legate la `stil.css`.  
-**Minim:** `index.html` și `galerie.html` legate prin meniu, fiecare cu `header`, `main` și `footer`.  
-**Ținta orei (Complet):** + a treia pagină, `stil.css` cu variabile, titluri potrivite în fiecare `<title>`, `aria-current="page"` la linkul paginii curente, comentarii și o verificare a tuturor linkurilor.
+## Ce facem azi
+La finalul orei ai 3 pagini care se deschid una din alta prin meniu, au aceeași structură (`header`, `nav`, `main`, `footer`) și sunt legate la `stil.css`.
 
-## De ce contează
 Dacă toate paginile au aceeași structură, vizitatorul se simte acasă oriunde ajunge. Pentru cine folosește un cititor de ecran, etichetele `header`, `nav`, `main` și `footer` spun unde este fiecare parte a paginii.
 
 ---
@@ -261,7 +259,14 @@ img {
 
 ---
 
-## Proiect / exerciții de finalizat AZI
+## De făcut azi — „Scheletul site-ului”
+
+### Minim vs Complet
+
+| | Ce trebuie |
+|--|------------|
+| **Minim** | `index.html` și `galerie.html` legate prin meniu, fiecare cu `header`, `main` și `footer`. |
+| **Complet** | Minim + a treia pagină, `stil.css` cu variabile, titluri potrivite în fiecare `<title>`, `aria-current="page"` la linkul paginii curente, comentarii și o verificare a tuturor linkurilor. |
 
 ### Exercițiul A — „Scheletul site-ului” (obligatoriu)
 Folderul `Prenume_Nume_W5` are `index.html`, `galerie.html`, `contact.html` și `stil.css`, cu tot ce este în lista din Exemplul 5.
@@ -290,7 +295,7 @@ Găsește **3 greșeli** în codul de mai jos și repară greșelile:
 
 ---
 
-## Bonus / Provocare (dacă ai terminat)
+## Bonus ★★★ — Provocare
 - [ ] Adaugă în `<head>` o iconiță pentru filă (`favicon`) din pachetul media  
 - [ ] Adaugă un link „Sari la conținut” la începutul paginii, către `<main id="continut">`  
 - [ ] Schimbă toate culorile doar din `:root` și vezi cum se schimbă pagina

@@ -12,6 +12,9 @@ const PREFIXE_PROTEJATE = [
   '/autodidact',
   '/invata',
   '/parinte',
+  '/proiecte-profesor',
+  '/proiecte-cpp',
+  '/proiecte-python',
 ]
 
 /** API-uri cu conținut al cursurilor: fără sesiune → 401 (nu redirect). */

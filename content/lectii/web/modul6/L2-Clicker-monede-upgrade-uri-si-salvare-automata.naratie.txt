@@ -1,27 +1,27 @@
-Lecția a doua din Modulul șase. Clicker: monede, upgrade-uri și salvare automată.
+Lecția doi din Modulul șase. Clicker. Liste de obiecte și salvare.
 
-Un clicker este un joc în care apeși ca să strângi monede, iar cu monedele cumperi îmbunătățiri care te ajută să strângi mai repede. Azi faci unul și înveți cum se salvează un joc în browser.
+Apeși pe un obiect și câștigi puncte. Apoi cumperi ajutoare. Unele măresc câștigul la clic, altele lucrează singure, în fiecare secundă. Jocul se salvează în browser.
 
-Obiectivul. Minim: un buton care adaugă monede. Complet: în plus trei îmbunătățiri cu prețuri care cresc, monede automate în fiecare secundă, salvare automată, citire sigură a salvării și o discuție despre trucurile care fac jocurile greu de lăsat din mână.
+Ce facem azi. Un buton mare, trei îmbunătățiri cu preț care crește și o salvare care rămâne după ce închizi pagina. Obiectul și numele sunt ale tale.
 
-Siguranța. Monedele sunt doar în joc, nu se cumpără cu bani adevărați, iar jocul nu cere niciodată bani. Salvăm doar numere în browserul tău. Faci pauze la douăzeci până la treizeci de minute.
+Siguranța. Nu sunt bani adevărați. Nu cerem nume sau parolă. Salvarea este un număr și o listă scurtă, doar în browserul tău.
 
-Primul pas: îmbunătățirile. O listă de obiecte, fiecare cu nume, preț de început, câștig și câte ai cumpărat. Prețul fiecărei îmbunătățiri crește cu fiecare cumpărare, de exemplu de la zece la cincisprezece, apoi la douăzeci și trei.
+Instrucțiuni noi. Math punct pow face o putere, ca prețul să crească. JSON stringify transformă obiectul în text. JSON parse îl citește înapoi. Cheia se numește clicker Salvare.
 
-Al doilea pas: calculele. Câștigul pe clic și câștigul pe secundă nu se țin în variabile, ci se calculează din lista de îmbunătățiri. Așa nu pot apărea greșeli de socoteală.
+Primul pas: pagina arată monedele, câștigul pe clic, câștigul pe secundă, butonul mare și un loc gol pentru îmbunătățiri.
 
-Al treilea pas: afișarea. O singură funcție scrie monedele și actualizează butoanele. Un buton este oprit când nu ai destule monede.
+Al doilea pas: o listă de obiecte. Fiecare are nume, preț de start, creștere, tip clic sau secundă, valoare și de câte ori a fost cumpărat. Între obiecte pui virgulă.
 
-Al patrulea pas: butoanele. Fiecare cumpărare verifică mai întâi dacă ai destule monede, apoi scade prețul și mărește numărul cumpărat.
+Al treilea pas: prețul este prețul de start înmulțit cu creșterea la puterea cumpărăturilor. La zero cumpărături, puterea este unu, deci plătești prețul de start. Pe clic pornești de la unu și aduni îmbunătățirile de tip clic. Pe secundă pornești de la zero.
 
-Al cincilea pas: salvarea. Transformăm obiectul în text cu JSON stringify și îl punem în localStorage. La început îl citim cu JSON parse, într-un try și catch, și verificăm fiecare număr, pentru că nu avem încredere în ce citim din browser.
+Al patrulea pas: for each face un buton pentru fiecare obiect. Dacă nu ai destule monede, nu scazi nimic. Un ceas la o mie de milisecunde adaugă câștigul pe secundă.
 
-Al șaselea pas: timpul. Un interval de o secundă adaugă monedele automate și salvează jocul.
+Al cincilea pas: salvezi monedele și lista de cumpărături ca text. La pornire citești textul, dar numai dacă este un număr și o listă. Butonul Începe de la zero pune totul la zero și salvează din nou.
 
-Discuție. Unele jocuri folosesc trucuri ca să te țină mult timp. Vorbim despre ele și alegem să jucăm cu pauze.
+Greșeli frecvente. Virgulă lipsă. Prețul nu crește pentru că uiți să mărești cumpărate. Salvezi obiectul în loc de text. Citești o salvare care nu există.
 
-Greșeli frecvente: JSON parse în afara lui try, prețul care nu crește și butoane care rămân active fără bani.
+Întrebări de verificare. Ce dă puterea zero? De ce stringify? Ce se salvează? Ce se întâmplă dacă nu ai destule monede?
 
-Întrebări de verificare. De ce calculăm câștigul? De ce verificăm ce citim din localStorage? Ce face JSON stringify?
+Temă. Închide pagina și deschide-o din nou. Spune ce a rămas.
 
-Urmează Lecția a treia: Simon spune.
+Urmează Lecția trei: Simon spune, ordinea culorilor.

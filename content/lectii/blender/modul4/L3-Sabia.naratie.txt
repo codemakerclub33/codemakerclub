@@ -1,0 +1,25 @@
+Lecția trei. Sabia. Mirror.
+
+Astăzi modelezi o singură jumătate. Mirror o oglindește și lipește mijlocul. Jumătatea este o sabie: lamă, gardă și mâner. Proiectul se numește Sabia. Fișierul se numește: Prenume, linie jos, Nume, linie jos, B patru, linie jos, L zero trei, punct blend.
+
+Ce facem azi. La final ai o sabie dreaptă, simetrică. Lama pornește dintr-un cub tăiat pe jumătate. Garda și mânerul stau pe aceeași axă. Muchiile lamei sunt teșite.
+
+Instrucțiuni noi azi. Mirror pe axa X oglindește peste mijloc. Clipping nu lasă vârfurile să treacă de mijloc. Merge lipește vârfurile de pe axă, ca lama să nu aibă gaură. Din lecția trecută reții Bevel cu Angle, pentru tăiș.
+
+Primul pas. Jumătatea. Fișier nou, ștergi cubul și adaugi un cub, cu numele Lama. Din față, cu unu, apeși Tab și Control plus R. Linia galbenă desparte stânga de dreapta. Click, apoi Enter, fără să o muți din mijloc. Cu B selectezi vârfurile din stânga și le ștergi cu X, Vertices. Fața din dreapta o muți cu G, X, minus zero virgulă optzeci și cinci. Mijlocul rămâne pe X zero, iar lama are grosime. Ieși cu Tab. Adaugi Mirror pe axa X, cu Clipping și Merge. În Edit Mode lucrezi pe jumătatea din dreapta. În Object Mode sabia arată întreagă. Încearcă tu: vezi o jumătate în Edit Mode, sabia întreagă în Object Mode, iar Clipping și Merge sunt bifate.
+
+Al doilea pas. Lama, garda, mânerul. Pe Lama, Tab, S, Z, unu virgulă patru, apoi S, Y, zero virgulă doi. Nu apeși S, X: mijlocul ar pleca de pe oglindă. Selectezi fața de sus și apeși E, Z, zero virgulă treizeci și cinci, apoi S, zero virgulă doi: vârful se îngustează. Ieși cu Tab. Bevel: Width zero virgulă zero unu, Segments doi, Angle treizeci, sub Mirror. Garda este un cub turtit, mutat cu G, Z, minus unu virgulă patru, apoi lipit de baza lamei. Numele Garda. Mânerul este un cilindru cu doisprezece vârfuri, raza zero virgulă zero șase și adâncimea zero virgulă patruzeci și cinci, pus sub gardă. Numele Maner. Pomul este o sferă scalată la zero virgulă zero opt, la capătul mânerului. Încearcă tu: vârful e mai îngust, piesele sunt pe aceeași linie și nu plutesc.
+
+Al treilea pas. Culorile. Lama și garda: gri deschis, Metallic unu, Roughness zero virgulă doi. Mânerul: maro, Roughness zero virgulă șapte. Pomul: auriu, Metallic unu, Roughness zero virgulă douăzeci și cinci.
+
+Pasul de creație. Lungești vârful cu încă un extrude sau schimbi lățimea gărzii. Mirror rămâne pornit. Un coleg spune ce e diferit.
+
+Greșeli frecvente. Gol la mijloc: tăietura nu e pe X zero, sau ai scalat pe X. Reiei Control plus R pe mijloc și nu apeși S, X. Oglinda nu apare: ești în Edit Mode. Vârfurile sar peste mijloc: bifezi Clipping. Lama e un cub: ai uitat S, Z, unu virgulă patru și S, Y, zero virgulă doi. Garda plutește: o lipești cu G, Z.
+
+De făcut azi. Minim: lamă din jumătate, cu Mirror pe X, Clipping și Merge. Complet: minim, plus vârf îngust, gardă, mâner, pom și Bevel pe lamă.
+
+Provocare, trei stele. Șanțul lamei. Doar dacă ai terminat varianta completă. În Edit Mode, pe jumătatea ta, selectezi două fețe din mijlocul lamei. I, zero virgulă zero doi, apoi E, minus zero virgulă zero unu. Mirror copiază șanțul pe cealaltă față. Șanțul nu străpunge lama.
+
+Recapitulare. Control plus R lasă tăietura pe mijloc, iar jumătatea din stânga se șterge. Mirror pe X desenează cealaltă parte. Clipping și Merge închid cusătura. Vârful se face cu Extrude și Scale. Bevel stă sub Mirror, fără Apply.
+
+Tema. Construiești un pumnal, aceeași oglindă, mai scurt. Cub tăiat la fel: Control plus R pe mijloc, ștergi stânga, G, X, minus zero virgulă optzeci și cinci pe fața din dreapta. Mirror X, Clipping, Merge. S, Z, zero virgulă opt, S, Y, zero virgulă doisprezece, fără S, X. Vârf cu E, Z, zero virgulă doi și S, zero virgulă doi. Numele Pumnal. O gardă scurtă și un cilindru-mâner. Fără pom. Metal pe lamă, maro pe mâner. Salvezi fișierul cu numele din lecție, plus Tema. Succes!

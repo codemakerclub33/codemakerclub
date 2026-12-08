@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simon spune</title>
+  <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+  <main class="joc">
+    <h1>Simon spune</h1>
+    <p>Runda: <strong id="runda">0</strong> · Record: <strong id="record">0</strong></p>
+    <div class="culori">
+      <button class="culoare" type="button" data-numar="0" aria-label="Roșu"></button>
+      <button class="culoare" type="button" data-numar="1" aria-label="Verde"></button>
+      <button class="culoare" type="button" data-numar="2" aria-label="Albastru"></button>
+      <button class="culoare" type="button" data-numar="3" aria-label="Galben"></button>
+    </div>
+    <button id="start" type="button">Începe</button>
+    <p id="mesaj" role="status"></p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

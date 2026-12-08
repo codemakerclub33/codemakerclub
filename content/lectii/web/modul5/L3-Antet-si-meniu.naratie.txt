@@ -1,4 +1,4 @@
-Lecția a treia din Modulul cinci. Antet și meniu, inclusiv pe telefon.
+Lecția a treia din Modulul cinci. Antetul cu meniu. Meniu pe calculator și pe telefon.
 
 Azi antetul devine antet de site adevărat: rămâne sus când derulezi, are meniul pe orizontală, arată pe ce pagină ești și, pe telefon, meniul se strânge într-un buton care îl deschide și îl închide. Folosim Flexbox, media query și JavaScript.
 

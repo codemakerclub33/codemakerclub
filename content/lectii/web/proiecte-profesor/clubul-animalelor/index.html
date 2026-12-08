@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Clubul animalelor: un site despre animalele noastre preferate.">
+  <title>Clubul animalelor</title>
+  <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+  <header class="antet">
+    <div class="container antet-rand">
+      <a class="logo" href="index.html">Clubul animalelor</a>
+      <button class="buton-meniu" id="butonMeniu" type="button" aria-expanded="false" aria-controls="meniu">Meniu</button>
+      <nav class="meniu" id="meniu" aria-label="Meniu principal">
+        <ul>
+          <li><a href="index.html" aria-current="page">Acasă</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="buton-tema" id="butonTema" type="button" aria-pressed="false">Mod întunecat</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Bine ai venit în Clubul animalelor!</h1>
+        <p>Aici descoperim animalele noastre preferate, ne uităm la poze și ne spunem părerea.</p>
+        <a class="buton-cta" href="galerie.html">Vezi galeria</a>
+      </div>
+    </section>
+
+    <section class="container sectiune">
+      <h2>Animalele noastre</h2>
+      <div class="carduri">
+        <article class="card">
+          <div class="card-poza" aria-hidden="true">🐱</div>
+          <h3>Pisica</h3>
+          <p>Doarme mult și vânează seara. Are mustăți care o ajută să simtă ce este în jur.</p>
+        </article>
+        <article class="card">
+          <div class="card-poza" aria-hidden="true">🐶</div>
+          <h3>Cățelul</h3>
+          <p>Aleargă prin curte și își face repede prieteni. Are un miros foarte bun.</p>
+        </article>
+        <article class="card">
+          <div class="card-poza" aria-hidden="true">🐬</div>
+          <h3>Delfinul</h3>
+          <p>Înoată în grup și sare deasupra apei. Vorbește cu ceilalți prin sunete.</p>
+        </article>
+        <article class="card">
+          <div class="card-poza" aria-hidden="true">🦜</div>
+          <h3>Papagalul</h3>
+          <p>Are pene colorate și repetă sunetele pe care le aude des.</p>
+        </article>
+        <article class="card">
+          <div class="card-poza" aria-hidden="true">🐴</div>
+          <h3>Calul</h3>
+          <p>Aleargă pe câmp și recunoaște oamenii după voce.</p>
+        </article>
+        <article class="card">
+          <div class="card-poza" aria-hidden="true">🐸</div>
+          <h3>Broasca</h3>
+          <p>Stă lângă apă și sare cu picioarele din spate.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="subsol">
+    <p>© <span id="an">2026</span> Clubul animalelor · site făcut la Code Maker Club</p>
+  </footer>
+
+  <button class="sus" id="butonSus" type="button" aria-label="Înapoi sus" hidden>↑</button>
+  <script src="script.js"></script>
+</body>
+</html>

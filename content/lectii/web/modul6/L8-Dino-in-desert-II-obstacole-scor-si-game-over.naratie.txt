@@ -1,25 +1,25 @@
-Lecția a opta din Modulul șase. Dino în deșert, partea a doua: obstacole, scor și game over.
+Lecția opt din Modulul șase. Dino în deșert, partea doi. Obstacole, scor și sfârșit.
 
-Dinozaurul nostru știe să sară, dar nu are peste ce. Azi adăugăm cactuși, un scor care crește, o viteză care crește încet și un Game over când dinozaurul se lovește. Recordul se salvează în browser.
+Continuăm alergătorul. Vin cactuși. Dacă dreptunghiul personajului atinge un cactus, jocul se oprește. Scorul este distanța. Recordul se salvează.
 
-Obiectivul. Minim: cactuși care vin și o ciocnire care oprește jocul. Complet: în plus scor, record, viteză care crește până la un maxim, distanțe diferite între cactuși, ciocnire corectă cu o mică iertare și o pauză după Game over.
+Ce facem azi. Sari peste cactuși. La atingere apare mesajul, iar dacă scorul este mai mare, un record nou. Poți începe din nou.
 
-Siguranța. Jocul trebuie să fie corect. Cactușii vin la distanțe care permit săritura, iar ciocnirea iartă câțiva pixeli. După Game over jocul așteaptă o clipă. Mesajele sunt prietenoase. Faci pauze la douăzeci până la treizeci de minute.
+Siguranța. Cactușii sunt obstacole. Personajul doar se oprește. Viteza crește încet și are o limită. Cheia recordului este record Dino.
 
-Primul pas: pagina cu panoul de scor și record.
+Instrucțiuni noi. Push adaugă un cactus. Patru comparații legate cu și spun dacă două dreptunghiuri se ating. Floor din distanță face scorul. Starea gata oprește jocul.
 
-Al doilea pas: starea. Acum are trei valori: așteptare, joc și terminat. Lista de cactuși ține toți cactușii de pe ecran.
+Primul pas: copiezi folderul de ieri.
 
-Al treilea pas: cactușii. Sunt înalți sau scunzi, la întâmplare, și apar la marginea din dreapta. Distanța până la următorul crește odată cu viteza.
+Al doilea pas: cactușii intră din dreapta. Distanța până la următorul scade cu viteza ori dt. Când ajunge la zero, adaugi unul și alegi o pauză nouă. Filter aruncă cactușii ieșiți prin stânga.
 
-Al patrulea pas: ciocnirea. Două dreptunghiuri se ating dacă se suprapun și pe orizontală, și pe verticală. Sunt patru condiții legate cu și. Dacă măcar una este falsă, nu se ating.
+Al treilea pas: se ating doar dacă dreapta unuia trece de stânga celuilalt și invers, și la fel pe verticală. O margine de câțiva pixeli iartă colțul. Dacă sari deasupra, condiția de jos este falsă.
 
-Al cincilea pas: mișcarea. Mutăm cactușii, ștergem pe cei ieșiți din ecran, mărim scorul și verificăm ciocnirea.
+Al patrulea pas: scorul este distanța împărțită la douăzeci, tăiată la întreg. Viteza crește cu opt pe secundă, dar nu trece de cinci sute douăzeci. La atingere, starea devine gata și salvezi recordul. Reluarea golește lista, pune personajul pe sol și pornește din nou.
 
-Al șaselea pas: începutul și sfârșitul. Pornirea resetează totul. La final salvăm recordul dacă este nou, iar după șase sute de milisecunde permitem reîncepere.
+Greșeli frecvente. Sau în loc de și. Uiți să golești lista. Viteza fără limită. Scor cu zecimale.
 
-Greșeli frecvente: sau în loc de și la ciocnire, listă care nu se curăță și record comparat greșit.
+Întrebări de verificare. Când ești lângă cactus, dar nu te atingi? Ce face filter? De ce limităm viteza? Care este cheia?
 
-Întrebări de verificare. Când se ating două dreptunghiuri? De ce curățăm lista? De ce așteptăm după Game over?
+Temă. Trei încercări. Dacă nu este loc de salt, mărești pauza dintre cactuși.
 
-Urmează Lecția a noua: Păsărica zburătoare.
+Urmează Lecția nouă: păsărica.

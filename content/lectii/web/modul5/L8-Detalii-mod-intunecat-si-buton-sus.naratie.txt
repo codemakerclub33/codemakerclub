@@ -1,4 +1,4 @@
-Lecția a opta din Modulul cinci. Detalii care fac diferența: mod întunecat și buton sus.
+Lecția a opta din Modulul cinci. Modul întunecat. Temă, buton sus și an.
 
 Site-urile bune au mici detalii care le fac plăcute: un mod întunecat, care se ține minte data viitoare, un buton înapoi sus care apare doar când derulezi, anul din subsol care se schimbă singur și o derulare lină care se oprește pentru cine nu vrea mișcare.
 
@@ -6,7 +6,7 @@ Obiectivul. Minim: un buton pentru modul întunecat, care schimbă culorile pagi
 
 Siguranța. LocalStorage păstrează date doar în browserul de pe acel calculator. Salvăm doar tema, luminos sau întunecat, nimic personal. Unele browsere pot bloca salvarea, de aceea folosim try catch. Derularea lină nu se aplică celui care a cerut mișcare redusă. Butoanele sunt elemente button și se pot folosi cu tastatura.
 
-Primul pas: tema întunecată în HTML și CSS. Adaugi în antet un buton cu aria pressed false. În CSS scrii o a doua paletă pentru body cu clasa intunecat, care înlocuiește variabilele din root. Pentru că aproape toate culorile sunt scrise cu var, schimbăm tema cu o singură clasă.
+Primul pas: tema întunecată în HTML și CSS. Adaugi în antet un buton cu aria pressed false. În CSS scrii o a doua paletă pentru body cu clasa intunecat, care înlocuiește variabilele din root, inclusiv culoarea a doua din hero, variabila degradeu. Meniul primește margin left auto, ca să rămână în dreapta, lângă butonul de temă. Pentru că culorile sunt scrise cu var, schimbăm tema cu o singură clasă.
 
 Al doilea pas: JavaScript. O funcție setează tema: classList toggle cu al doilea argument pune sau scoate clasa, iar operatorul cu semnul întrebării și două puncte alege textul butonului. LocalStorage get item citește tema salvată, iar set item o salvează. Totul este într-un try catch. La încărcare aplici tema salvată, iar la clic inversezi tema și o salvezi.
 
@@ -22,4 +22,4 @@ Greșeli frecvente: punct în toggle, set item fără valoare, scroll Y comparat
 
 Temă. Cere unui membru al familiei să încerce site-ul seara, în modul întunecat, și repară ce nu se vede bine.
 
-Urmează Lecția nouă: versiunea pe telefon și teste.
+Urmează Lecția nouă: raportul de teste.

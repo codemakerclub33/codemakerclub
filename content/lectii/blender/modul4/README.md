@@ -1,12 +1,14 @@
 # Blender — Modulul 4
 
-- Lecția 1 — De la idee la schiță
-- Lecția 10 — Expoziția + verificare finală
-- Lecția 2 — Personajul I: corpul
-- Lecția 3 — Personajul II: față și membre
-- Lecția 4 — Personajul III: culori și poziție
-- Lecția 5 — Insula plutitoare I: terenul
-- Lecția 6 — Insula plutitoare II: detalii
-- Lecția 7 — Lumini și atmosferă
-- Lecția 8 — Scenă ordonată și export
-- Lecția 9 — Proiect final: construcția
+Un proiect gata în fiecare lecție. În expoziție intră coroana, scutul, cavalerul, dragonul și castelul.
+
+- Lecția 1 — Coroana
+- Lecția 2 — Scutul
+- Lecția 3 — Sabia
+- Lecția 4 — Cavalerul
+- Lecția 5 — Pălăria de vrăjitor
+- Lecția 6 — Insula plutitoare
+- Lecția 7 — Focul de tabără
+- Lecția 8 — Dragonul
+- Lecția 9 — Castelul
+- Lecția 10 — Expoziția

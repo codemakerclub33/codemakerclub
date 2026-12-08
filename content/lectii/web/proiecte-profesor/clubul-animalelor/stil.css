@@ -1,0 +1,402 @@
+/* ===== Variabile și bază ===== */
+:root {
+  --principala: #1d3557;
+  --degradeu: #457b9d;
+  --accent: #e63946;
+  --fundal: #f1faee;
+  --text: #1d2d3a;
+  --card: #ffffff;
+  --linie: #a8dadc;
+}
+
+body.intunecat {
+  --principala: #0b1b33;
+  --degradeu: #1a4a6e;
+  --accent: #ff6b6b;
+  --fundal: #121c2e;
+  --text: #eef2f7;
+  --card: #1d2b45;
+  --linie: #3a5a80;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  background-color: var(--fundal);
+  color: var(--text);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.sectiune {
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+/* ===== Antet și meniu ===== */
+.antet {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: var(--principala);
+  color: white;
+}
+
+.antet-rand {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.logo {
+  color: white;
+  font-size: 1.3rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.meniu {
+  margin-left: auto;
+}
+
+.meniu ul {
+  display: flex;
+  gap: 10px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.meniu a {
+  display: block;
+  padding: 10px 14px;
+  color: white;
+  text-decoration: none;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+
+.meniu a:hover,
+.meniu a:focus {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.meniu a[aria-current="page"] {
+  border-color: white;
+}
+
+.buton-meniu,
+.buton-tema {
+  min-height: 44px;
+  padding: 8px 14px;
+  background-color: transparent;
+  color: white;
+  border: 2px solid white;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.buton-meniu {
+  display: none;
+}
+
+.buton-tema:hover,
+.buton-meniu:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.subsol {
+  padding: 1rem;
+  background-color: var(--principala);
+  color: white;
+  text-align: center;
+}
+
+.subsol p {
+  margin: 0;
+}
+
+/* ===== Hero ===== */
+.hero {
+  background: linear-gradient(135deg, var(--principala), var(--degradeu));
+  color: white;
+  text-align: center;
+  padding: 4rem 0;
+}
+
+.hero h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(1.8rem, 6vw, 3rem);
+}
+
+.hero p {
+  max-width: 600px;
+  margin: 0 auto 1.5rem;
+  font-size: 1.1rem;
+}
+
+.buton-cta {
+  display: inline-block;
+  min-height: 44px;
+  padding: 12px 24px;
+  background-color: var(--accent);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.buton-cta:hover,
+.buton-cta:focus {
+  transform: translateY(-3px);
+}
+
+/* ===== Carduri ===== */
+.carduri {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background-color: var(--card);
+  border: 2px solid var(--linie);
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+}
+
+.card-poza {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 120px;
+  margin-bottom: 0.5rem;
+  font-size: 4rem;
+  background-color: var(--fundal);
+  border-radius: 8px;
+}
+
+.card h3 {
+  margin: 0 0 0.5rem;
+  color: var(--accent);
+}
+
+.card p {
+  margin: 0;
+}
+
+/* ===== Galerie ===== */
+.galerie {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px;
+}
+
+.mini {
+  padding: 0;
+  background: none;
+  border: 3px solid var(--linie);
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.mini img {
+  display: block;
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.mini:hover img,
+.mini:focus img {
+  transform: scale(1.1);
+}
+
+/* ===== Imaginea mărită ===== */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background-color: rgba(0, 0, 0, 0.85);
+}
+
+.lightbox[hidden] {
+  display: none;
+}
+
+.lightbox img {
+  max-width: 100%;
+  max-height: 85vh;
+  border-radius: 8px;
+}
+
+.inchide {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  width: 44px;
+  height: 44px;
+  font-size: 2rem;
+  line-height: 1;
+  color: white;
+  background-color: var(--accent);
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/* ===== Formular ===== */
+.formular {
+  max-width: 500px;
+}
+
+.camp {
+  margin-bottom: 1rem;
+}
+
+.camp label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: bold;
+}
+
+.camp input,
+.camp select,
+.camp textarea {
+  width: 100%;
+  padding: 10px;
+  font-size: 1rem;
+  font-family: inherit;
+  color: var(--text);
+  background-color: var(--card);
+  border: 2px solid var(--linie);
+  border-radius: 8px;
+}
+
+.camp input.invalid,
+.camp select.invalid,
+.camp textarea.invalid {
+  border-color: var(--accent);
+}
+
+.eroare {
+  min-height: 1.4em;
+  margin: 4px 0 0;
+  color: var(--accent);
+  font-weight: bold;
+}
+
+.numarator {
+  margin: 4px 0 0;
+  font-size: 0.9rem;
+  text-align: right;
+}
+
+.rezultat {
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+/* ===== Butonul „sus” ===== */
+.sus {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  width: 48px;
+  height: 48px;
+  font-size: 1.5rem;
+  color: white;
+  background-color: var(--accent);
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+.sus[hidden] {
+  display: none;
+}
+
+/* ===== Pe telefon ===== */
+@media (max-width: 700px) {
+  .buton-meniu {
+    display: block;
+  }
+
+  .antet-rand {
+    flex-wrap: wrap;
+  }
+
+  .meniu {
+    display: none;
+    order: 3;
+    width: 100%;
+  }
+
+  .meniu.deschis {
+    display: block;
+  }
+
+  .meniu ul {
+    flex-direction: column;
+  }
+
+  .hero {
+    padding: 2.5rem 0;
+  }
+}
+
+/* ===== Pentru cine a cerut mișcare redusă ===== */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .card,
+  .buton-cta,
+  .mini img,
+  .meniu a {
+    transition: none;
+  }
+}

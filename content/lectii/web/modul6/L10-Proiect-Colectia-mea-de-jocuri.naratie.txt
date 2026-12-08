@@ -1,25 +1,23 @@
-Lecția a zecea din Modulul șase. Proiect: Colecția mea de jocuri.
+Lecția zece din Modulul șase. Colecția mea de jocuri.
 
-Ai făcut șapte jocuri. Azi le punem într-o singură colecție: o pagină principală cu un cartonaș pentru fiecare joc, un buton Joacă și recordul tău citit din browser. Fiecare joc primește și un link de întoarcere. La final prezinți colecția.
+Ai făcut șapte jocuri. Azi le pui într-o colecție: un cartonaș, un buton Joacă și recordul citit din browser. La final o prezinți.
 
-Obiectivul. Minim: pagina cu cartonașe către cel puțin trei jocuri care merg. Complet: în plus toate cele șapte jocuri, recorduri citite în siguranță, un rezumat, link de întoarcere în fiecare joc și o prezentare de două minute.
+Ce facem azi. Cartonașele se fac dintr-o listă. Din fiecare joc te întorci la colecție. Recordurile sunt numerele din lecțiile trecute.
 
-Siguranța. Pagina arată doar numere citite din browser. La Făcut de scrii numele tău sau o poreclă, fără alte date personale. Publicarea pe internet se face doar cu un adult și cu acord scris al părintelui. Textele se scriu cu textContent, nu cu innerHTML.
+Siguranța. Colecția rămâne pe calculator. Nu publicăm azi. Fără nume, vârstă sau școală. Un joc neterminat spune în lucru, nu are un link stricat.
 
-Primul pas: adunăm jocurile într-un folder, în subfoldere cu nume scurte. Verifici că fiecare joc merge din noul loc.
+Primul pas: copiezi jocurile gata în subfoldere: monștri, clicker, simon, cuvântul colorat, mingea, dinozaurul cu cactuși și păsărica. Lecția patru și lecția șapte au fost pașii dinainte.
 
-Al doilea pas: pagina și stilul. Grila adaptivă pune cartonașele în coloane.
+Al doilea pas: pagina are un singur h1 și un loc gol pentru cartonașe. Grila se adaptează, ca în modulul cinci.
 
-Al treilea pas: lista de jocuri. Fiecare joc este un obiect cu nume, descriere, folder și cheia recordului. Cheile trebuie să fie exact cele din jocuri.
+Al treilea pas: fiecare joc este un obiect, cu nume, descriere, folder și cheia recordului. Cheile sunt aceleași ca în jocuri: record Monștri, record Simon, record Dino, record Pasăre. Citirea trece textul prin Number. Dacă lipsește sau nu este număr, arăți zero. Clickerul a salvat un obiect, deci citești monedele separat și te aperi de un text stricat.
 
-Al patrulea pas: citirea recordurilor. O citim din localStorage, verificăm că este un număr normal și pozitiv, totul într-un try și catch. Clicker-ul are o salvare în format JSON, din care citim doar monedele.
+Al patrulea pas: o funcție face un articol cu titlu, descriere, record și link către folder, bară, index. În fiecare joc pui Înapoi către indexul colecției.
 
-Al cincilea pas: cartonașele. Creăm elemente din JavaScript, cu createElement, append și textContent. Evenimentul pageshow actualizează recordurile când te întorci în pagină.
+Greșeli frecvente. Link către nume, nu către folder. Cheie scrisă altfel. JSON parse pe nimic. Lipsește Înapoi. Date personale în descriere.
 
-Al șaselea pas: linkul înapoi, cu adresa care urcă un folder.
+Întrebări de verificare. De ce nu punem și tabla simplă, și cuvântul gata? Ce face is N-a-N? Unde duce Înapoi? Ce avem voie să salvăm?
 
-Greșeli frecvente: foldere cu alt nume, chei diferite, adresa fără bară și JSON parse în afara lui try.
+Temă. Arată colecția familiei și spune o regulă scrisă de tine.
 
-Întrebări de verificare. De ce folosim o listă de obiecte? Ce face textContent cu șirul gol? Ce înseamnă punct punct bară?
-
-Felicitări! Ai terminat ultimul modul al cursului Web.
+Modulul șase, Jocuri web, este gata.

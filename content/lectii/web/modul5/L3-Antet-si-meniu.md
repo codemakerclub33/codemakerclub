@@ -1,18 +1,16 @@
-# LECȚIA 3 — Antet și meniu (inclusiv pe telefon)
-**Modulul 5 · Site complet: HTML + CSS + JavaScript · 2 ore**  
-**Code Maker Club · Web Builder**
+# LECȚIA 3 — Antetul cu meniu
+### Meniu pe calculator și pe telefon
+**Modulul 5 · Site complet · 2 ore**  
+**Code Maker Club · Web Designer**
 
 > Azi antetul devine **antet de site adevărat**: rămâne sus când derulezi, are meniul pe orizontală, arată pe ce pagină ești și, pe telefon, meniul se strânge într-un buton care îl deschide și îl închide. Folosim Flexbox (CSS), `@media` și JavaScript.  
 > Proiect: **„Antetul cu meniu”** · folder: `Prenume_Nume_W5` (continuăm în același folder)
 
 ---
 
-## Obiectiv
-La finalul orei, pe calculator meniul este pe un rând, iar pe telefon apare un buton „Meniu” care deschide și închide lista de linkuri.  
-**Minim:** antet cu logo în stânga și meniu pe orizontală în dreapta, cu efect `:hover`, pe toate cele 3 pagini.  
-**Ținta orei (Complet):** + antet care rămâne sus (`position: sticky`), linkul paginii curente marcat, buton „Meniu” pentru telefon cu JavaScript, `aria-expanded` actualizat, test cu tasta Tab.
+## Ce facem azi
+La finalul orei, pe calculator meniul este pe un rând, iar pe telefon apare un buton „Meniu” care deschide și închide lista de linkuri.
 
-## De ce contează
 Meniul este lucrul pe care vizitatorul îl folosește cel mai des. Dacă nu merge pe telefon, mulți oameni nu mai găsesc restul site-ului.
 
 ---
@@ -278,7 +276,14 @@ Pe rând:
 
 ---
 
-## Proiect / exerciții de finalizat AZI
+## De făcut azi — „Antetul cu meniu”
+
+### Minim vs Complet
+
+| | Ce trebuie |
+|--|------------|
+| **Minim** | antet cu logo în stânga și meniu pe orizontală în dreapta, cu efect `:hover`, pe toate cele 3 pagini. |
+| **Complet** | Minim + antet care rămâne sus (`position: sticky`), linkul paginii curente marcat, buton „Meniu” pentru telefon cu JavaScript, `aria-expanded` actualizat, test cu tasta Tab. |
 
 ### Exercițiul A — „Antetul cu meniu” (obligatoriu)
 Antetul din Exemplul 1–4 funcționează pe cele 3 pagini, cu culorile tale, și toate punctele din Exemplul 5 sunt bifate.
@@ -312,7 +317,7 @@ butonMeniu.addEventListener("click", function () {
 
 ---
 
-## Bonus / Provocare (dacă ai terminat)
+## Bonus ★★★ — Provocare
 - [ ] Închide meniul și când apeși un link din el  
 - [ ] Închide meniul când apeși tasta `Escape`  
 - [ ] Ce se întâmplă pe telefon dacă JavaScript nu se încarcă? Meniul rămâne ascuns. Cum ai putea face meniul vizibil în acest caz?

@@ -1,18 +1,16 @@
-# LECȚIA 10 — Publicare și prezentare
-**Modulul 5 · Site complet: HTML + CSS + JavaScript · 2 ore**  
-**Code Maker Club · Web Builder**
+# LECȚIA 10 — Site-ul publicat
+### Dosar final și prezentare
+**Modulul 5 · Site complet · 2 ore**  
+**Code Maker Club · Web Designer**
 
 > Site-ul tău este făcut și testat. Azi facem ultimii pași: **pregătim fișierele**, aflăm ce înseamnă să pui un site **pe internet** (și când este bine să o faci), exersăm o **prezentare** și facem **bilanțul** modulului. Publicarea se face **numai cu un adult**, după regulile de mai jos.  
 > Proiect: **„Site-ul meu, gata de arătat”** · folder: `Prenume_Nume_W5` (varianta finală)
 
 ---
 
-## Obiectiv
-La finalul orei ai folderul final curat și verificat, ai citit și înțeles regulile publicării în siguranță, ai o prezentare de 3 minute și ai făcut bilanțul modulului.  
-**Minim:** folderul final verificat cu lista „înainte de publicare” și o prezentare scurtă a site-ului în fața unui coleg.  
-**Ținta orei (Complet):** + folder final cu structura corectă, discuție despre ce înseamnă „public”, decizie luată **împreună cu un adult** (publicăm sau arătăm doar local), prezentare de 3 minute cu demonstrație, feedback de la colegi, autoevaluare pe lista de criterii, plan pentru Modulul 6.
+## Ce facem azi
+La finalul orei ai folderul final curat și verificat, ai citit și înțeles regulile publicării în siguranță, ai o prezentare de 3 minute și ai făcut bilanțul modulului.
 
-## De ce contează
 Un site este făcut ca să fie **văzut**. Dar odată ce este pe internet, îl poate vedea oricine din lume și nu mai ai control complet asupra lui. De aceea învățăm nu doar **cum**, ci și **când** și **cu cine** publici.
 
 ---
@@ -213,7 +211,14 @@ Pentru fiecare „PARȚIAL” sau „NU” scrie un pas concret ca să devină �
 
 ---
 
-## Proiect / exerciții de finalizat AZI
+## De făcut azi — „Site-ul publicat”
+
+### Minim vs Complet
+
+| | Ce trebuie |
+|--|------------|
+| **Minim** | folderul final verificat cu lista „înainte de publicare” și o prezentare scurtă a site-ului în fața unui coleg. |
+| **Complet** | Minim + folder final cu structura corectă, discuție despre ce înseamnă „public”, decizie luată **împreună cu un adult** (publicăm sau arătăm doar local), prezentare de 3 minute cu demonstrație, feedback de la colegi, autoevaluare pe lista de criterii, plan pentru Modulul 6. |
 
 ### Exercițiul A — „Site-ul meu, gata de arătat” (obligatoriu)
 Folderul `Prenume_Nume_W5` final, cu structura din Exemplul 1, lista din Exemplul 2 bifată și prezentarea făcută.
@@ -233,7 +238,7 @@ Un coleg spune: „Am pus în subsol numele școlii, imaginile sunt luate de pe 
 
 ---
 
-## Bonus / Provocare (dacă ai terminat)
+## Bonus ★★★ — Provocare
 - [ ] Scrie un fișier `citeste-ma.txt` (în afara folderului site-ului, pentru tine) cu: ce face site-ul, ce pagini are, cum îl testezi  
 - [ ] Fă o variantă a site-ului pentru un alt subiect, schimbând doar textele, imaginile și culorile din `:root`  
 - [ ] Găsește o idee de site pentru un club sau pentru clasa ta: ce pagini ar avea?
@@ -265,7 +270,7 @@ Un coleg spune: „Am pus în subsol numele școlii, imaginile sunt luate de pe 
 Arată familiei site-ul tău, pe calculator sau pe telefon, și povestește familiei ce ai învățat în acest modul. Întreabă familia care parte a fost cea mai reușită. Păstrează folderul final în două locuri (de exemplu, calculator și stick USB), ca să nu îl pierzi.
 
 ## Ce urmează — Modulul 6
-**Jocuri web**: folosim tot ce ai învățat (HTML, CSS, JavaScript) ca să construim jocuri care se joacă în browser: un joc cu monștri, un clicker, un joc de memorie cu secvențe și un joc de cuvinte.
+**Jocuri web**: un joc pe lecție, făcut de tine. Vânătoare de monștri, clicker, Simon spune, Cuvântul zilei, mingea pe canvas, dinozaurul, păsărica, apoi colecția lor.
 
 ---
 

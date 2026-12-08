@@ -1,0 +1,27 @@
+Lecția șase. Insula plutitoare. Displace.
+
+Astăzi un plan rămâne plat până îl umflă un nor. Displace mută vârfurile după o textură: ies dealuri și o vale. Insula se termină într-o oră: pământ, iarbă, un copac și apă dedesubt. Proiectul se numește Insula plutitoare. Fișierul se numește: Prenume, linie jos, Nume, linie jos, B patru, linie jos, L zero șase, punct blend.
+
+Ce facem azi. La final ai o insulă care plutește. Relieful vine dintr-un modificator, nu din sculptură. Sub ea stă un vârf de stâncă. Copacul e pe cel mai înalt loc. Apa e un plan albastru, mai jos.
+
+Instrucțiuni noi azi. Subdivide, cu Number of Cuts treizeci, pune destule vârfuri. Displace mută vârfurile după o textură. Texture, Clouds, este norul care dă forma. Strength spune cât de înalte sunt dealurile. Midlevel zero virgulă cinci ține solul în jurul grilei.
+
+Primul pas. Relieful. Fișier nou, ștergi cubul. Adaugi un Plane, îl scalezi cu S, trei, apoi Control plus A, Scale. Tab, click dreapta, Subdivide, Number of Cuts treizeci. Numele Sol. Adaugi modificatorul Displace, Strength zero virgulă patruzeci și cinci, Midlevel zero virgulă cinci. La Texture apeși New. Treci la tabul cu tabla de șah și pui Type Clouds, Size zero virgulă cincizeci și cinci. Shade Smooth. Din lateral vezi dealuri. Dacă solul e plat, Strength e prea mic. Dacă un vârf sare foarte sus, îl cobori spre zero virgulă trei. Încearcă tu: planul are multe pătrate, se văd denivelări, modificatorul e fără Apply.
+
+Al doilea pas. Stânca și iarba. Un con cu opt vârfuri, raza de jos unu virgulă patru, raza de sus zero virgulă cincisprezece, adâncimea unu virgulă șase. Îl rotești cu R, X, o sută optzeci, ca vârful să privească în jos. Îl cobori cu G, Z, minus zero virgulă trei, ca baza lată să intre puțin în sol. Numele Stanca. Solul e verde închis, Roughness zero virgulă optzeci și cinci. Stânca e gri-maro, Roughness zero virgulă nouă. Încearcă tu: stânca iese sub insulă, fără gol între ea și sol.
+
+Al treilea pas. Copacul. Un cilindru cu opt vârfuri, raza zero virgulă doisprezece, adâncimea zero virgulă șapte, pus pe cel mai înalt deal, cu baza în pământ. Numele Trunchi, maro. Un con deasupra, raza zero virgulă patruzeci și cinci, adâncimea zero virgulă nouă, numele Coroana, verde mai deschis. Îl copiezi, îl urci cu G, Z, zero virgulă treizeci și cinci și îl scalezi la zero virgulă șaptezeci și cinci. Numele Varf. Dacă piciorul plutește, îl cobori până intră în deal.
+
+Al patrulea pas. Apa. Un Plane scalat cu S, opt, coborât cu G, Z, minus unu virgulă trei. Numele Apa. Albastru, Roughness zero virgulă zero cinci. Insula rămâne deasupra apei.
+
+Pasul de creație. Schimbi Size la nori între zero virgulă trei și zero virgulă nouă. Spui dacă dealurile sunt mai multe sau mai line. Copacul rămâne pe un vârf.
+
+Greșeli frecvente. Solul rămâne plat: ai uitat Subdivide sau Strength e zero. Un singur țep uriaș: Strength e prea mare. Textura nu se schimbă: ești pe material, nu pe tabul cu tabla de șah. Copacul plutește: îl cobori în deal. Apa taie insula: planul de apă e prea sus.
+
+De făcut azi. Minim: sol cu treizeci de tăieturi, Displace Clouds, stâncă cu vârful în jos. Complet: minim, plus copac cu două coroane pe un deal și apă dedesubt.
+
+Provocare, trei stele. Podul de piatră. Doar dacă ai terminat varianta completă. Un cub lung și subțire, numele Pod, așezat între două dealuri sau de pe margine spre exterior, la înălțimea ierbii. Material gri. Îl copiezi și continui podul. Capetele ating pământul. Displace rămâne în listă.
+
+Recapitulare. Displace are nevoie de multe vârfuri. Clouds dă dealuri neregulate. Midlevel zero virgulă cinci ține solul în jurul grilei. Stânca de sub insulă arată că plutește. Copacul se așază după relief.
+
+Tema. Construiești un deal simplu, același Displace, fără apă. Fișier nou. Plane scalat cu S, doi, Control plus A, Scale, apoi Subdivide cu douăzeci de tăieturi. Displace Strength zero virgulă trei, Midlevel zero virgulă cinci, Clouds Size zero virgulă șapte. Numele Deal. Un cilindru și un con, verde și maro. Salvezi fișierul cu numele din lecție, plus Tema. Succes!

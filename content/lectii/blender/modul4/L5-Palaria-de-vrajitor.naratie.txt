@@ -1,0 +1,27 @@
+Lecția cinci. Pălăria de vrăjitor. Lattice.
+
+Astăzi un con rămâne drept până pui o cușcă pe el. Lattice îi îndoaie vârful, fără să muți fiecare vârf al conului. Pălăria are bor, bandă și un vârf aplecat. Proiectul se numește Pălăria de vrăjitor. Fișierul se numește: Prenume, linie jos, Nume, linie jos, B patru, linie jos, L zero cinci, punct blend.
+
+Ce facem azi. La final ai o pălărie violet, cu bor lat, bandă de aur și vârful îndoit într-o parte. Îndoirea stă în cușcă. Muți un punct din cușcă și vârful se mută.
+
+Instrucțiuni noi azi. Shift plus A, Lattice face o cușcă de puncte. Modifierul Lattice leagă conul de cușcă. Resolution U, V și W pe trei îți dă destule puncte ca să îndoi doar vârful. Din lecția trecută reții Control plus P: steaua urmează pălăria.
+
+Primul pas. Conul și borul. Fișier nou, ștergi cubul. Con cu douăzeci și patru de vârfuri, raza de jos zero virgulă șapte, raza de sus zero virgulă zero patru, adâncimea unu virgulă opt. Îl ridici cu G, Z, zero virgulă nouă. Numele Palaria. Shade Smooth. Borul este un cilindru cu treizeci și două de vârfuri, raza unu virgulă cincisprezece, adâncimea zero virgulă zero șase, ridicat cu G, Z, zero virgulă zero trei. Numele Bor. Bevel pe bor: Width zero virgulă zero unu, Segments doi, Angle treizeci. Încearcă tu: conul stă cu baza pe bor, borul e mai lat, din lateral pălăria e încă dreaptă.
+
+Al doilea pas. Vârful îndoit. Adaugi un Lattice cu numele Cusca. Resolution U, V și W sunt trei. O scalezi mică pe X și pe Y, zero virgulă cinci, și pe Z zero virgulă șapte. O urci cu G, Z, unu virgulă șapte, ca să acopere doar treimea de sus. Control plus A, Scale. Pe Palaria adaugi modificatorul Lattice și alegi obiectul Cusca. Intri pe cușcă cu Tab, selectezi punctele de sus și apeși G, X, zero virgulă patruzeci și cinci. Vârful se apleacă. Borul rămâne pe grilă. Dacă se îndoaie toată pălăria, cușca e prea mare. Încearcă tu: doar vârful e aplecat, borul e orizontal, modificatorul e fără Apply.
+
+Al treilea pas. Banda și steaua. Un torus cu raza mare zero virgulă cincizeci și cinci și raza mică zero virgulă zero șase, urcat cu G, Z, zero virgulă treizeci și cinci, până atinge conul. Numele Banda. Dacă e prea larg, îl scalezi cu S. O sferă mică, scalată la zero virgulă zero opt, pe vârful aplecat, cu numele Stea. Selectezi Stea, apoi Palaria, Control plus P, Object.
+
+Al patrulea pas. Culorile. Pălăria și borul sunt violet, Roughness zero virgulă patruzeci și cinci. Banda e aurie, Metallic unu. Steaua e galbenă.
+
+Pasul de creație. Muți punctele de sus ale cuștii și pe Y, nu doar pe X. Steaua e legată de pălărie, nu de vârful îndoit. Dacă rămâne în urmă, o lipești din nou cu G. Un coleg spune în ce parte cade vârful.
+
+Greșeli frecvente. Conul nu se îndoaie: la modifier, Object trebuie să fie Cusca. Se îndoaie și borul: cușca acoperă doar treimea de sus. Steaua rămâne în aer când muți pălăria: îi lipsește parentul. Banda plutește: o scalezi până atinge conul.
+
+De făcut azi. Minim: con pe un bor, cu vârful îndoit de Lattice. Complet: minim, plus bandă de aur și stea pe vârf, legată de pălărie.
+
+Provocare, trei stele. Steluțe pe bor. Doar dacă ai terminat varianta completă. Un cilindru cu cinci vârfuri, raza zero virgulă zero cinci, adâncimea zero virgulă zero doi, lipit de bor, cu numele Steluta. Un Empty în centrul borului, CentruBor. Array Count șase, doar Object Offset, Empty rotit cu R, Z, șaizeci. Șase steluțe pe bor. Vârful rămâne aplecat.
+
+Recapitulare. Lattice este o cușcă, nu o pălărie. Modifierul spune care cușcă îndoaie conul. Cușca acoperă doar zona pe care vrei să o schimbi. Muți punctele cuștii, nu vârfurile conului. Steaua e copilul pălăriei.
+
+Tema. Construiești o pălărie de petrecere: con drept, fără lattice. Fișier nou. Con cu raza de jos zero virgulă patruzeci și cinci, raza de sus zero virgulă zero doi, adâncimea unu virgulă doi, șaisprezece vârfuri, ridicat cu G, Z, zero virgulă șase. Numele Petrecere. O bandă subțire la bază. Fără bor lat și fără cușcă. Salvezi fișierul cu numele din lecție, plus Tema. Succes!

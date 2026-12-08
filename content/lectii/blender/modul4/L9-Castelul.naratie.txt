@@ -1,0 +1,27 @@
+Lecția nouă. Castelul. Duplicat legat.
+
+Astăzi Alt plus D face un duplicat legat. Schimbi un turn și se schimbă și celălalt. Shift plus D face o copie independentă. Castelul are două turnuri legate, o poartă și creneluri, văzute noaptea. Proiectul se numește Castelul. Fișierul se numește: Prenume, linie jos, Nume, linie jos, B patru, linie jos, L zero nouă, punct blend.
+
+Ce facem azi. La final ai un castel. Două turnuri sunt aceeași formă, în două locuri. Între ele e un zid cu poartă. În ferestre stă o lumină caldă. Cerul rămâne întunecat.
+
+Instrucțiuni noi azi. Alt plus D copiază legat. În Outliner vezi Turn și Turn punct zero zero unu. Shift plus D rămâne pentru piesele care trebuie să fie diferite, cum e zidul. Din lecția focului reții World pe zero virgulă zero cinci.
+
+Primul pas. Turnul. Fișier nou, ștergi cubul și lumina implicită. Cilindru cu doisprezece vârfuri, raza zero virgulă șase, adâncimea doi virgulă doi, ridicat cu G, Z, unu virgulă unu. Numele Turn. Un Empty urcat cu G, Z, doi virgulă doi, pe axa turnului, la vârf. Numele CentruTurn. Un cub urcat la fel, cu G, Z, doi virgulă doi, scalat la zero virgulă doisprezece, apoi Control plus A, Scale. Numele Crenel. Originea lui rămâne lângă Empty. Tab, G, X, zero virgulă patruzeci și cinci, Tab: crenelul iese pe margine. Array Count opt, Relative Offset oprit, Object Offset către CentruTurn. Rotești Empty-ul cu R, Z, patruzeci și cinci. Piatră gri, Roughness zero virgulă optzeci și cinci. Încearcă tu: turnul stă pe grilă și opt creneluri stau pe vârf, nu lângă turn.
+
+Al doilea pas. Al doilea turn. Selectezi CentruTurn, Alt plus D, G, X, doi virgulă patru. Îl numești CentruTurn2. Rotația de patruzeci și cinci de grade vine odată cu el. Selectezi Turn și Crenel, Alt plus D, G, X, doi virgulă patru. În Outliner apar Turn punct zero zero unu și Crenel punct zero zero unu. La Array-ul crenelului nou, Object Offset îl treci pe CentruTurn2. Proba: pe primul turn, Tab, S, X, unu virgulă unu, Tab. Se îngroașă ambele. Control plus Z, ca să le lași egale. Încearcă tu: două turnuri legate, creneluri pe fiecare.
+
+Al treilea pas. Zidul și poarta. Un cub nou: S, X, zero virgulă șapte, S, Y, zero virgulă optsprezece, S, Z, zero virgulă opt. G, X, unu virgulă doi și G, Z, zero virgulă opt. Numele Zid. Stă între turnuri, cu baza pe grilă, și nu e legat de ele. Gaura: S, X, zero virgulă treizeci și cinci, S, Y, zero virgulă douăzeci și cinci, S, Z, zero virgulă patruzeci și cinci, apoi G, X, unu virgulă doi și G, Z, zero virgulă patruzeci și cinci. Numele Gaura. Pe zid: Boolean, Difference, Object egal Gaura. În Outliner stingi ochiul și camera la gaură. H o ascunde doar în viewport, iar la F doisprezece cubul ar mai apărea. Dacă zidul dispare, Boolean a rămas pe Intersect.
+
+Al patrulea pas. Ferestrele și noaptea. World albastru închis, Strength zero virgulă zero cinci. Un cub mic pe fața unui turn, Emission portocaliu, Strength patru. Numele Fereastra. Alt plus D și G, Z, zero virgulă patru pentru a doua fereastră. Încă un Alt plus D pe celălalt turn. Un Point portocaliu, Power patruzeci, în poartă. Numele LuminaPortii. În Rendered, ferestrele se văd și zidul nu e zi.
+
+Pasul de creație. Adaugi încă o fereastră cu Alt plus D sau schimbi înălțimea turnului. Pentru că sunt legate, măsori o dată. Un coleg spune câte ferestre luminoase vede.
+
+Greșeli frecvente. Al doilea turn nu se schimbă odată cu primul: ai folosit Shift plus D. Anulezi și folosești Alt plus D. Crenelurile stau între turnuri: fiecare turn are Empty-ul lui. Zidul dispare: Difference, iar gaura trebuie să intre în zid. Poarta e un cub vizibil: în Outliner stingi ochiul și camera la gaură. Scena e zi: World pe zero virgulă zero cinci.
+
+De făcut azi. Minim: un turn cu opt creneluri și al doilea turn făcut cu Alt plus D. Complet: minim, plus zid, poartă Boolean, două ferestre Emission și noapte.
+
+Provocare, trei stele. Steagul. Doar dacă ai terminat varianta completă. Un cilindru subțire pe un crenel, numele Catarg. Un plane mic, rotit pe X cu nouăzeci, lângă catarg, roșu, numele Steag. Steagul e copilul catargului, cu Control plus P. Alt plus D pe amândouă, mutate cu G, X, doi virgulă patru, pe al doilea turn. Schimbi culoarea unuia: se schimbă și celălalt.
+
+Recapitulare. Alt plus D leagă forma. Shift plus D o desparte. Crenelurile folosesc Array în cerc. Fiecare turn are Empty-ul lui. Boolean Difference sapă poarta, iar tăietorul se ascunde. Ferestrele sunt Emission, World rămâne noapte.
+
+Tema. Construiești un turn de veghe: un singur turn, aceleași creneluri. Fișier nou. Cilindru cu raza zero virgulă cinci, adâncimea doi virgulă șase, doisprezece vârfuri, ridicat cu G, Z, unu virgulă trei. Șase creneluri. Empty și cubul au originea pe axa turnului, la vârf. În Edit Mode muți cubul spre margine. Array, doar Object Offset, rotit cu R, Z, șaizeci. O fereastră Emission. World zero virgulă zero cinci. Fără al doilea turn. Salvezi fișierul cu numele din lecție, plus Tema. Succes!

@@ -1,18 +1,16 @@
-# LECȚIA 5 — Carduri
-**Modulul 5 · Site complet: HTML + CSS + JavaScript · 2 ore**  
-**Code Maker Club · Web Builder**
+# LECȚIA 5 — Cardurile
+### Grilă adaptivă
+**Modulul 5 · Site complet · 2 ore**  
+**Code Maker Club · Web Designer**
 
 > Un **card** este o căsuță cu o poză (sau o pictogramă), un titlu și puțin text. Azi faci 6 carduri și le așezi într-o grilă care **se adaptează singură**: 3 pe rând pe calculator, 2 pe tabletă, 1 pe telefon, fără să scrii nicio regulă `@media`.  
 > Proiect: **„Cardurile mele”** · folder: `Prenume_Nume_W5` (continuăm în același folder)
 
 ---
 
-## Obiectiv
-La finalul orei, pe `index.html` ai o secțiune cu 6 carduri, fiecare cu pictogramă, titlu și text, așezate într-o grilă adaptivă, cu efect la `:hover`.  
-**Minim:** 6 carduri cu titlu și text, cu chenar și colțuri rotunjite, într-o grilă.  
-**Ținta orei (Complet):** + grilă cu `repeat(auto-fit, minmax(240px, 1fr))`, umbră și efect la `:hover` cu `transition`, `<article>` ca etichetă, pictograme ascunse cititoarelor de ecran (`aria-hidden`) și texte scrise corect.
+## Ce facem azi
+La finalul orei, pe `index.html` ai o secțiune cu 6 carduri, fiecare cu pictogramă, titlu și text, așezate într-o grilă adaptivă, cu efect la `:hover`.
 
-## De ce contează
 Cardurile apar pe aproape orice site: produse, știri, profiluri. Dacă știi să le faci, poți construi rapid multe tipuri de pagini.
 
 ---
@@ -196,7 +194,14 @@ Cum se citește linia cu `grid-template-columns`:
 
 ---
 
-## Proiect / exerciții de finalizat AZI
+## De făcut azi — „Cardurile”
+
+### Minim vs Complet
+
+| | Ce trebuie |
+|--|------------|
+| **Minim** | 6 carduri cu titlu și text, cu chenar și colțuri rotunjite, într-o grilă. |
+| **Complet** | Minim + grilă cu `repeat(auto-fit, minmax(240px, 1fr))`, umbră și efect la `:hover` cu `transition`, `<article>` ca etichetă, pictograme ascunse cititoarelor de ecran (`aria-hidden`) și texte scrise corect. |
 
 ### Exercițiul A — „Cardurile mele” (obligatoriu)
 `index.html` are 6 carduri despre subiectul tău, într-o grilă adaptivă, cu toate punctele din Exemplul 5 bifate.
@@ -227,7 +232,7 @@ Găsește **3 greșeli** în codul de mai jos și repară greșelile:
 
 ---
 
-## Bonus / Provocare (dacă ai terminat)
+## Bonus ★★★ — Provocare
 - [ ] Înlocuiește pictograma unui card cu o imagine din folderul `imagini` (`<img src="imagini/g1.jpg" alt="...">`), cu `object-fit: cover;` și `height: 120px; width: 100%;`  
 - [ ] Adaugă la fiecare card o etichetă mică („Mamifer”, „Pasăre”) cu `<span>` și stil de insignă  
 - [ ] Adaugă un al șaptelea card și vezi cum se rearanjează grila
