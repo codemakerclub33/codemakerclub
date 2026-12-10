@@ -36,6 +36,18 @@ Mulțumim!
 Code Maker Club Focșani`
 }
 
+/**
+ * Text pentru linkul „Deschide WhatsApp”.
+ * Pagina WhatsApp (Open app) înlocuiește emoji-urile din parametrul ?text= cu „�”.
+ * Copy-paste păstrează emoji-urile, de aceea mesajul copiat rămâne neschimbat.
+ */
+export function textLinkWhatsApp(mesaj: string): string {
+  return mesaj
+    .replace(/[✅🚀🏆🎁]/gu, '')
+    .replace(/^[ \t]+/gm, '')
+    .replace(/\n{3,}/g, '\n\n')
+}
+
 /** Mesaj scurt politică / înscriere — email + WhatsApp */
 export function mesajPoliticaPrezenta(): string {
   return `Bună ziua!

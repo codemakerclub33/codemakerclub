@@ -9,7 +9,7 @@ import {
   type BifareResult,
 } from '@/lib/mockStore'
 import { numarWhatsApp } from '@/lib/authHelpers'
-import { mesajSedinteEpuizate } from '@/lib/notificari'
+import { mesajSedinteEpuizate, textLinkWhatsApp } from '@/lib/notificari'
 import { isSupabaseConfiguredClient } from '@/lib/supabase/publicFlag'
 
 interface Props {
@@ -83,11 +83,11 @@ export default function AbonamentNotificariPanel({
 
   const openWhatsApp = () => {
     const phone = numarWhatsApp(telefonParinte)
-    const text = encodeURIComponent(mesaj)
+    const text = encodeURIComponent(textLinkWhatsApp(mesaj))
     const url = phone
       ? `https://wa.me/${phone}?text=${text}`
       : `https://wa.me/?text=${text}`
-    window.open(url, '_blank')
+    window.open(url, '_blank', 'noopener,noreferrer')
   }
 
   return (
