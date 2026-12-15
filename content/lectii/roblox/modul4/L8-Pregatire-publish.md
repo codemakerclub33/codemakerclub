@@ -1,4 +1,5 @@
-# Lecția 8 — Pregătirea pentru publicare
+# LECȚIA 8 — Gata de publicat
+### Nume, descriere, fără date personale
 **Modulul 4 · Game Creator**  
 **Code Maker Club · Roblox Studio**
 
@@ -25,15 +26,29 @@ La finalul orei jocul tău are **informațiile și setările pregătite** pentru
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–10 | Obiectiv + reguli de siguranță |
-| 10–30 | Nume și descriere (**Încearcă tu**) |
-| 30–55 | Setările jocului (Game Settings) |
-| 55–75 | Restaurăm datele, curățăm jocul |
-| 75–95 | Iconiță/miniatură + lista de verificare |
-| 95–115 | Publicare privată + test *(dacă e permis)* |
-| 115–120 | Recap, salvare |
+| 0–15 | Regulile: publici doar cu acord |
+| 15–45 | Numele jocului și descrierea |
+| 45–75 | **Proiectul 1** · setările și lista de verificare |
+| 75–105 | **Proiectul 2** · curățenie, apoi publicare privată dacă e permis |
+| 105–120 | Recap, salvare · **Bonus ★★★** pentru cine termină devreme |
 
-**Azi folosim:** **Game Settings** · **File → Save/Publish** *(prin meniu; profesorul arată)* · `Srv_Salvare` · lista de verificare.
+## Instrucțiuni noi azi
+
+| Ce verifici | De ce |
+|-------------|--------|
+| Fără nume, școală, telefon | Descrierea o pot citi și alții |
+| Un singur Spawn | Altfel reapar în locuri ciudate |
+| Caietul DataStore are un singur nume | Două nume înseamnă două memorii |
+| Privat, până spune profesorul | Publicul vine după acord |
+
+## Schița — fișa de pe copertă
+
+```
+Nume joc: _______________
+O propoziție: Sari pe 9 etape, strângi monede, treci de paznic.
+Vârstă: 12+
+Public: nu, până la acord
+```
 
 ---
 
@@ -215,17 +230,13 @@ Cei rapizi: Complet, apoi Bonus.
 
 ---
 
-## Bonus (dacă ai terminat Complet)
-- [ ] Faci **două variante** de descriere și alegi cu un coleg care e mai clară  
-- [ ] Creezi un **tutorial scurt** în joc (un mesaj la început)  
-- [ ] Scrii o **listă de „noutăți"** pentru o versiune viitoare (v2)  
-- [ ] Faci o captură ca „coperta" jocului și o explici
+## Bonus ★★★ — Provocare: Două descrieri
+*Doar dacă ai terminat lista de verificare.*
 
-## Provocare Pro (opțional, după Complet)
-- [ ] **Caută în tot jocul:** cauți numele caietului DataStore în **toate** scripturile (Find All în editor, dacă există în versiunea ta) ca să fii sigur că e unul singur  
-- [ ] **Note de versiune:** scrii „v1.0" cu 3 rânduri: ce are jocul și ce lipsește  
-- [ ] **Audit de confidențialitate:** un coleg citește numele, descrierea și iconița și caută date personale  
-- [ ] **Două descrieri:** scrii două variante și alegi, cu un coleg, care e mai clară  
+- [ ] Scrii două descrieri și un coleg alege pe cea mai clară  
+- [ ] Un mesaj scurt la start: ce ai de făcut în joc  
+- [ ] Trei rânduri „v1.0”: ce are jocul și ce lipsește  
+- [ ] O captură pe care o poți arăta ca pe o copertă
 
 ## Recapitulare rapidă
 1. **Nume și descriere** clare, **fără date personale**  
@@ -242,12 +253,10 @@ Cei rapizi: Complet, apoi Bonus.
 ## Exemplu / referință (opțional, la final)
 *(Încearcă întâi singur.)*
 
-Verificarea numelui în `Mod_Salvare`:
+În `Mod_Salvare` schimbi **doar textul** dintre ghilimele. Variabila rămâne `magazin`, ca restul modulului să o găsească:
+
 ```lua
--- LA ÎNCEPUTUL scriptului:
-local DataStoreService = game:GetService("DataStoreService")
-local NUME_CAIET = "Obby_Monede"   -- numele FINAL (nu "test1")
-local caiet = DataStoreService:GetDataStore(NUME_CAIET)
+local magazin = DataStoreService:GetDataStore("Obby_Monede_v4")
 ```
 
 Idei pentru nume:

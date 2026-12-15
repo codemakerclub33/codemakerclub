@@ -1,4 +1,5 @@
-# Lecția 4 — Magazinul din joc (și serverul care verifică plata)
+# LECȚIA 4 — Taraba cu preț
+### Serverul verifică plata
 **Modulul 4 · Game Creator**  
 **Code Maker Club · Roblox Studio**
 
@@ -29,12 +30,31 @@ Regula din M3 L4: **clientul cere, serverul hotărăște.** La un magazin asta �
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–15 | Obiectiv + regulile unui magazin sigur |
-| 15–55 | Pas cu pas: modulul + serverul (**Încearcă tu**) |
-| 55–105 | Proiectul „Magazinul meu" (vezi **Minim vs Complet**) |
-| 105–120 | Recap, bonus, salvare |
+| 0–15 | Ce vinde taraba și cine decide prețul |
+| 15–45 | `Mod_Magazin` și butonul de pe ecran |
+| 45–75 | **Proiectul 1** · cumperi viteza cu 10 monede |
+| 75–105 | **Proiectul 2** · al doilea articol, tot pe server |
+| 105–120 | Recap, quiz, salvare · **Bonus ★★★** pentru cine termină devreme |
 
-**Azi folosim:** `ModuleScript` (L1) · tabele în tabele · funcții care întorc **două** valori · `RemoteEvent` · `Attribute` · `WalkSpeed` · `Humanoid`.
+## Instrucțiuni noi azi
+
+| Ce folosim | Ce face | Unde |
+|------------|---------|------|
+| **`Ev_Cumpara`** | Butonul trimite **numele**, nu prețul | ReplicatedStorage |
+| **`Mod_Magazin`** | Verifică articolul, banii și dublura | ServerScriptService |
+| **Attribute `Are_Viteza`** | Ține minte că ai cumpărat | pe jucător |
+
+Prețul stă în modul, ca la M3. Butonul nu poate spune „costă 0”.
+
+## Schița — taraba lângă casă
+
+```
+Etapa2_Casa
+  panou pe ecran:  [ Viteză — 10 ]   [ Salt — 15 ]
+                         │
+                         ▼
+                    serverul scade monedele
+```
 
 ---
 
@@ -290,9 +310,13 @@ end)
 ```lua
         player:SetAttribute("Are_Viteza", date.Viteza == true)
         player:SetAttribute("Are_Salt", date.Salt == true)
+        local Magazin = require(ServerScriptService:WaitForChild("Mod_Magazin"))
+        Magazin.aplica(player)
 ```
 
-- schimbi caietul în `GetDataStore("Obby_Monede_v4")` (format nou → caiet nou)
+Personajul se naște **înainte** să se citească caietul. Fără `aplica` aici, viteza apare abia după Reset.
+
+- schimbi caietul în `GetDataStore("Obby_Monede_v4")` (format nou → caiet nou; monedele de test din `v3` nu vin singure)
 
 **Încearcă tu — Complet (12–15 min)**  
 - [ ] `Salt` se cumpără și merge  
@@ -350,18 +374,13 @@ Cei rapizi: Complet, apoi Bonus.
 
 ---
 
-## Bonus (dacă ai terminat Complet)
-- [ ] Un al treilea articol (ex. `Scut`: +1 viață dacă ai `Vieti`)  
-- [ ] **Inventar:** un `Folder` `Inventar` pe jucător cu câte un `BoolValue` pe articol, în loc de `Attribute`  
-- [ ] Butonul **arată** „Cumpărat ✓" și se dezactivează după achiziție (server → client prin `Ev_Mesaj` sau `Attribute`)  
-- [ ] Panou de magazin care **se deschide / se închide** dintr-un buton `Btn_Magazin` (`Visible = not Visible`)  
-- [ ] Notezi 3 lucruri pe care un magazin **nu** trebuie să le facă (ex. să ia bani fără acord)
+## Bonus ★★★ — Provocare: Încă un articol
+*Doar dacă ai terminat Complet. Același magazin, un buton în plus.*
 
-## Provocare Pro (opțional, după Complet)
-- [ ] **A treia opțiune:** un articol `Viata` care dă +1 la `Vieti` *(dacă ai statistica din M3)*, cu preț și verificări ca la celelalte  
-- [ ] **Jurnal de cumpărări:** serverul scrie un `print` cu `jucător – articol – rezultat`  
-- [ ] **Trei „păcăleli":** încerci în propriul joc trei cereri false (articol inexistent, text în loc de nume, cerere repetată) și completezi un tabel cu ce a răspuns serverul  
-- [ ] **De ce nu în client?:** explici de ce prețul nu se verifică doar în butonul de pe ecran  
+- [ ] Articolul `Scut` costă 8 monede. În `ARTICOLE`: `Scut = {pret = 8, nume = "Scut"}`. În `cumpara`, după ce scazi banii: `if articol == "Scut" then Statistici.adauga(player, "Vieti", 1) end` — doar dacă ai statistica `Vieti`  
+- [ ] Butonul scrie „Cumpărat” și nu se mai poate apăsa a doua oară  
+- [ ] `Btn_Magazin` arată și ascunde panoul: `Visible = not Visible`  
+- [ ] Pe foaie, trei lucruri pe care taraba nu le face: nu crede prețul de pe buton, nu dă articolul de două ori, nu ia bani dacă nu ajung
 
 ## Recapitulare rapidă
 1. Clientul trimite **doar numele**; **prețul** e pe server  

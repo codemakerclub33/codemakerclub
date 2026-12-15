@@ -1,4 +1,5 @@
-# Lecția 10 — Publicare, prezentare și insigna Roblox Creator
+# LECȚIA 10 — Obby-ul publicat + insignă Roblox Creator
+### Arăți jocul și spui ce ai făcut
 **Modulul 4 · Game Creator**  
 **Code Maker Club · Roblox Studio**
 
@@ -23,14 +24,29 @@ A construi un joc e o pasiune; a-l **explica** altora e o abilitate. Programator
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–10 | Obiectiv + lista finală |
-| 10–30 | Publicare (dacă e permis) + test în Player |
-| 30–50 | Pregătirea ultimelor detalii de prezentare |
-| 50–95 | **Prezentările** |
-| 95–110 | Reflecție M1–M4 |
-| 110–120 | Insigne, „ce urmează" |
+| 0–15 | Lista finală și regulile de publicare |
+| 15–45 | Publicare privată, dacă e permis, și un test în Player |
+| 45–75 | **Proiectul 1** · îți repeți prezentarea, cu cronometru |
+| 75–105 | **Proiectul 2** · prezentările în fața grupei |
+| 105–120 | Insigna, ce urmează, salvare |
 
-**Azi folosim:** `Prenume_Nume_FINAL` · fișa proiectului · lista din L8.
+## Instrucțiuni noi azi
+
+| În prezentare | Un minut |
+|---------------|----------|
+| Jocul, pe scurt | Ce face jucătorul |
+| Un script | Trusa, caietul sau taraba |
+| O greșeală | Ce ai reparat după testul cu colegul |
+| Publicarea | Doar dacă ai acord; altfel arăți fișa |
+
+## Schița — ordinea pe scenă
+
+```
+1. Deschizi jocul
+2. Arăți o monedă, paznicul și taraba
+3. Arăți un rând din Output, fără eroare roșie
+4. Spui insigna: Roblox Creator
+```
 
 ---
 
@@ -169,17 +185,13 @@ La finalul modulului primești **insigna Roblox Creator** dacă:
 
 ---
 
-## Bonus (dacă ai terminat Complet)
-- [ ] Scrii un **post-mortem**: 3 lucruri bune, 3 lucruri de îmbunătățit  
-- [ ] Faci un **tutorial** de 5 pași pentru un coleg  
-- [ ] Alegi **proiectul următor** și scrii primul pas  
-- [ ] Ajuți un coleg care a rămas în urmă
+## Bonus ★★★ — Provocare: Trei lucruri bune
+*Doar dacă ți-ai terminat prezentarea.*
 
-## Provocare Pro (opțional, după Complet)
-- [ ] **Prezentare înregistrată:** te filmezi (cu acord) sau te cronometrezi și îți îmbunătățești prezentarea  
-- [ ] **Mentor:** ajuți un coleg începător să-și rezolve un bug, cu metoda în 5 pași din L7  
-- [ ] **Portofoliu:** o pagină cu nume, captură, descriere și 3 lucruri învățate  
-- [ ] **Următorul proiect:** scrii numele, scopul și primii 3 pași  
+- [ ] Trei lucruri care au mers și trei pe care le-ai face altfel  
+- [ ] Cinci pași scriși pentru un coleg care reia trusa de scor  
+- [ ] Numele proiectului următor și primul pas  
+- [ ] Ajuți un coleg rămas la publicare, fără să-i rescrii jocul
 
 ## Recapitulare rapidă
 1. **Prezentarea:** demo → script → securitate → DataStore → bug  

@@ -1,4 +1,4 @@
-Lecția zece din Modulul patru. Publicare, prezentare și insigna Roblox Creator.
+Lecția zece din Modulul patru. Obby-ul publicat și insigna Roblox Creator.
 
 Astăzi îți prezinți jocul și, dacă este permis, îl publici. Lucrezi pe Prenume, linie jos, Nume, linie jos, Final.
 
@@ -14,12 +14,12 @@ Al patrulea pas. Când asculți. Aplauzi. Pregătești o întrebare sau un compl
 
 Al cincilea pas. Reflecția, de la Modulul unu la patru: ce ai învățat, ce a fost cel mai greu și de ce ești cel mai mândru.
 
-Al șaselea pas. Ce urmează? Mai multe niveluri, multiplayer, interfețe mai avansate, un joc cu poveste, alt limbaj, de exemplu Python sau C plus plus, sau modele 3D. Cele mai bune reguli: proiecte mici, pe care le termini, și învățat din greșeli.
+Al șaselea pas. Ce urmează? Mai multe niveluri, multiplayer, interfețe mai avansate, un joc cu poveste, alt limbaj, de exemplu Python sau C plus plus, sau modele tridimensionale. Cele mai bune reguli: proiecte mici, pe care le termini, și învățat din greșeli.
 
 Insigna Roblox Creator. O primești dacă ai un joc final jucabil, folosești un ModuleScript sau DataStore, ai prezentat proiectul și ai respectat regulile de siguranță.
 
 Greșeli frecvente. Prezentare neexersată. Citești codul rând cu rând. Publici fără acord. Nu testezi în Player. Uiți numele final al DataStore-ului.
 
-Provocare Pro, opțională. Îți înregistrezi prezentarea, cu acord, sau o cronometrezi. Ajuți un coleg începător, cu metoda din lecția șapte. Faci o pagină de portofoliu cu captură, descriere și trei lucruri învățate. Și scrii numele, scopul și primii trei pași ai următorului proiect.
+Provocare, dacă ți-ai terminat prezentarea. Trei lucruri bune și trei pe care le-ai face altfel. Cinci pași pentru un coleg. Numele proiectului următor și primul pas. Și ajuți un coleg la publicare, fără să-i rescrii jocul.
 
 Recapitulare. Un joc terminat este un început. Felicitări pentru tot drumul parcurs, de la primul Part până la un joc cu server, salvare și magazin.

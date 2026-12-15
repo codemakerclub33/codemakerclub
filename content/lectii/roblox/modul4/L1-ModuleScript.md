@@ -1,4 +1,5 @@
-# Lecția 1 — ModuleScript: o trusă de scule pentru cod
+# LECȚIA 1 — Trusa de scor
+### Aceeași rețetă, în mai multe scripturi
 **Modulul 4 · Game Creator**  
 **Code Maker Club · Roblox Studio**
 
@@ -26,12 +27,33 @@ Programatorii buni fac așa: scriu **o dată**, într-un loc, și **refolosesc**
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–15 | Obiectiv + copia `_M4` + numele din lume |
-| 15–50 | Pas cu pas: tabele + primul modul (**Încearcă tu**) |
-| 50–105 | Proiectul „Trusa de scor" (vezi **Minim vs Complet**) |
-| 105–120 | Recap, bonus, salvare |
+| 0–15 | Copia `_M4` · Obby-ul din M3 se joacă |
+| 15–45 | Tabele și `Mod_Statistici` |
+| 45–75 | **Proiectul 1** · moneda folosește trusa |
+| 75–105 | **Proiectul 2** · aceeași trusă în bonus și la Finish |
+| 105–120 | Recap, quiz, salvare · **Bonus ★★★** pentru cine termină devreme |
 
-**Azi folosim:** `ModuleScript` · `require` · **tabele** (liste și „dicționare") · funcții într-o tabelă · `return`.
+## Instrucțiuni noi azi
+
+| Ce folosim | Ce face | Unde |
+|------------|---------|------|
+| **ModuleScript** | Nu rulează singur. Dă unelte altor scripturi | ServerScriptService → `Mod_Statistici` |
+| **`return`** | Închide trusa | ultima linie a modulului |
+| **`require`** | Ia trusa, o dată, sus în script | `Srv_Monede`, apoi bonus și Finish |
+| **tabelă** | Mai multe valori sub un nume | `VALORI.MonedaMare` |
+
+În M3 fiecare script își schimba singur scorul. Azi o fac toate prin aceeași funcție.
+
+## Schița — o trusă, trei uși
+
+```
+ServerScriptService
+└─ Mod_Statistici
+     adauga(jucător, "Monede", cât)
+        ▲            ▲            ▲
+   Srv_Monede    Srv_Bonus    Srv_Finish
+   pe pod        butonul      etapa 9
+```
 
 ---
 
@@ -57,11 +79,13 @@ Verifică lista cu ce există din M3 (nume exacte):
 - [ ] Output curat înainte să schimbăm ceva
 
 ### 2) Problema: același cod, în mai multe locuri
-Cauți în scripturile tale linia:
+Cauți în scripturile tale linia care mărește monedele. În Obby-ul din Modulul 3 arată așa:
 
 ```lua
-player.leaderstats.Monede.Value += 1
+monede.Value += 1
 ```
+
+Dacă la tine e încă forma lungă, `player.leaderstats.Monede.Value += 1`, o înlocuiești pe aceea.
 
 Probleme:
 - apare în **mai multe** scripturi (monede, bonus, finish)  
@@ -169,7 +193,7 @@ local Statistici = require(ServerScriptService:WaitForChild("Mod_Statistici"))
 …și **înlocuiești** linia:
 
 ```lua
-        player.leaderstats.Monede.Value += 1
+        monede.Value += 1
 ```
 
 cu:
@@ -290,17 +314,13 @@ Cei rapizi: Complet, apoi Bonus.
 
 ---
 
-## Bonus (dacă ai terminat Complet)
-- [ ] O funcție `Statistici.exista(player, numeStat)` care întoarce `true` / `false`  
-- [ ] Un modul `Mod_Mesaje` cu o funcție `catre(player, text)` care apelează `Ev_Mesaj:FireClient(player, text)` — le folosești în loc să repeți `FireClient`  
-- [ ] Afișezi în Output, cu `print`, **toate** monedele fiecărui jucător când cineva termină Obby-ul  
-- [ ] Explici colegului, în 3 propoziții, ce e un modul
+## Bonus ★★★ — Provocare: Funcția care scade
+*Doar dacă ai terminat Complet. Aceeași trusă, încă o unealtă.*
 
-## Provocare Pro (opțional, după Complet)
-- [ ] **`scade` fără minus:** adaugi în `Mod_Statistici` o funcție `scade(player, numeStat, cantitate)` care nu coboară sub 0 (cu `math.max`)  
-- [ ] **Modul de configurare:** un `Mod_Config` cu constantele jocului (de ex. `DURATA`, `VALORI`), folosit de mai multe scripturi  
-- [ ] **Raport:** o funcție care întoarce un text cu toate statisticile unui jucător și o afișezi în Output  
-- [ ] **O singură dată:** explici de ce un `ModuleScript` rulează o singură dată, iar toate scripturile primesc **aceeași** tabelă de la `require`  
+- [ ] `Statistici.scade(player, numeStat, cantitate)` folosește `math.max`, ca scorul să nu coboare sub 0  
+- [ ] O folosești la cădere, în locul liniei care scade o monedă  
+- [ ] `Mod_Mesaje` cu `catre(player, text)` înlocuiește un `FireClient` repetat  
+- [ ] Spui în trei propoziții de ce modulul stă pe server
 
 ## Recapitulare rapidă
 1. **ModuleScript** = trusă de funcții care nu rulează singură; se termină cu **`return`**  

@@ -1,4 +1,5 @@
-# Lecția 5 — Polish: lumini, sunete și interfață
+# LECȚIA 5 — Lumini și sunete
+### Obby-ul arată a joc
 **Modulul 4 · Game Creator**  
 **Code Maker Club · Roblox Studio**
 
@@ -23,12 +24,30 @@ Aspectul face jucătorul să **înțeleagă** jocul fără cuvinte: lumina arat�
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–10 | Obiectiv + tema și paleta de culori |
-| 10–50 | Pas cu pas: lumină + sunet (**Încearcă tu**) |
-| 50–105 | Interfață + proiectul „Obby cu atmosferă" (vezi **Minim vs Complet**) |
-| 105–120 | Recap, bonus, salvare |
+| 0–15 | Tema zilei și trei culori |
+| 15–45 | Lumina de pe Finish și un sunet la monedă |
+| 45–75 | **Proiectul 1** · lumină + sunet pe hartă |
+| 75–105 | **Proiectul 2** · panoul de scor, colțuri rotunde |
+| 105–120 | Recap, quiz, salvare · **Bonus ★★★** pentru cine termină devreme |
 
-**Azi folosim:** `Lighting` · `Atmosphere` · `BloomEffect` · `ColorCorrectionEffect` · `PointLight` · `Sound` · `UICorner` / `UIStroke` · `TweenService`.
+## Instrucțiuni noi azi
+
+| Ce folosim | Ce face | Unde |
+|------------|---------|------|
+| **PointLight** | O lampă pe Finish | în piesa de finish |
+| **Sound** | Un sunet scurt la monedă | în moneda sau în script |
+| **UICorner** | Colțuri rotunde la panou | pe `Txt_Monede` |
+
+Nu schimbi regulile jocului. Doar cum se vede și se aude.
+
+## Schița — lumină la finish
+
+```
+Etapa9_NumeTema
+  Finish  ★  PointLight galben
+  moneda de pe pod  ♪  sunet scurt
+  ecranul: panoul de monede, colțuri rotunde
+```
 
 ---
 
@@ -248,18 +267,13 @@ Cei rapizi: Complet, apoi Bonus.
 
 ---
 
-## Bonus (dacă ai terminat Complet)
-- [ ] **Cicluri de zi**: `ClockTime` crește încet în timpul jocului (un script pe server cu `while true do Lighting.ClockTime += 0.05 task.wait(0.2) end`) — cu grijă la viteză  
-- [ ] **Particule**: un `ParticleEmitter` la `Finish` (confetti) — cu `Rate` mic  
-- [ ] **Sunet diferit** la checkpoint și la Finish  
-- [ ] **Buton de mute** pentru muzică, în interfață (`Muzica.Volume = 0` din LocalScript — doar pentru tine)  
-- [ ] Un **ecran de titlu** cu numele jocului și tema
+## Bonus ★★★ — Provocare: Seara și confetti
+*Doar dacă ai terminat Complet. Jocul tot se joacă la fel.*
 
-## Provocare Pro (opțional, după Complet)
-- [ ] **Zi → seară:** cu `TweenService` muți încet `Lighting.ClockTime` (de ex. de la 14 la 18, în 60 de secunde)  
-- [ ] **Buton „mut":** un buton care oprește sau pornește muzica doar pentru jucătorul respectiv  
-- [ ] **Paletă:** folosești maximum 3 culori principale în tot jocul și poți explica de ce  
-- [ ] **Lizibilitate:** verifici că textele se citesc pe fundal și pe un ecran mai mic  
+- [ ] Un `ParticleEmitter` pe Finish, cu `Rate` mic  
+- [ ] Sunet diferit la checkpoint și la Finish  
+- [ ] Un buton care pune muzica pe `Volume = 0`, doar pentru tine  
+- [ ] Un ecran de titlu cu numele jocului, vizibil 4 secunde la start
 
 ## Recapitulare rapidă
 1. **Temă + paletă** = baza unui joc care arată bine  

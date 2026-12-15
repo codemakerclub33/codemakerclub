@@ -1,4 +1,4 @@
-Lecția nouă din Modulul patru. Proiect final: Obby-ul tău, gata de joc.
+Lecția nouă din Modulul patru. Obby-ul gata. Nu mai adaugi, doar termini.
 
 Astăzi închei jocul. Nu mai adaugi nimic nou, doar finisezi. Lucrezi pe Prenume, linie jos, Nume, linie jos, M patru, apoi faci o copie numită Prenume, linie jos, Nume, linie jos, Final.
 
@@ -20,6 +20,6 @@ Al șaptelea pas. Pregătești prezentarea: demo, un script, o regulă de securi
 
 Greșeli frecvente. Încă o funcție, și strici ce merge. Nu testezi după ultima modificare. Ajuți colegul în timpul testului. Nu faci copia Final. Lași valori de test.
 
-Provocare Pro, opțională. Faci un mesaj de întâmpinare pentru jucătorii noi. Scrii cinci finisaje mici, în ordinea valorii. Pregătești un demo de șaizeci de secunde. Și scrii un plan pentru versiunea doi, cu cinci idei.
+Provocare, dacă ai terminat drumul. Un mesaj pentru cine intră prima dată. O captură lângă fișă. Cinci idei pentru data viitoare. Și ajuți un coleg la o singură greșeală.
 
 Recapitulare. Nu adaugi, finisezi. Un coleg testează fără ajutor. Final este versiunea de prezentat. Succes cu jocul tău.

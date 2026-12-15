@@ -1,4 +1,5 @@
-# Lecția 6 — Playtest cu colegii
+# LECȚIA 6 — Colegul joacă
+### Tu taci, el trece Obby-ul
 **Modulul 4 · Game Creator**  
 **Code Maker Club · Roblox Studio**
 
@@ -23,14 +24,29 @@ Playtestul nu e „un examen pentru tine". E **cel mai ieftin mod** de a afla ce
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–10 | Obiectiv + reguli de playtest + roluri |
-| 10–30 | Pregătirea jocului pentru test (**checklist**) |
-| 30–60 | **Runda 1:** un coleg joacă jocul tău · tu observi |
-| 60–90 | **Runda 2:** alt coleg (Complet) · schimbi rolurile |
-| 90–115 | Lista de probleme: ordonare + primele 3 |
-| 115–120 | Recap + salvare |
+| 0–15 | Roluri: cine joacă, cine notează |
+| 15–40 | Pregătești jocul și foaia |
+| 40–70 | **Runda 1** · un coleg joacă, tu taci |
+| 70–100 | **Runda 2** · schimbați rolurile |
+| 100–120 | Lista de probleme, primele 3 · **Bonus ★★★** dacă a mai rămas timp |
 
-**Azi folosim:** Studio **Play** · fereastra **Output** · foaia de observații.
+## Instrucțiuni noi azi
+
+| Ce faci | Cum |
+|---------|-----|
+| **Nu ajuți** | Colegul nu primește indicații în timpul rundei |
+| **Notezi** | Unde a căzut, ce nu a înțeles, ce eroare a apărut |
+| **Un singur lucru** | După rundă schimbi o singură greșeală, apoi retestezi |
+
+## Schița — foaia de pe masă
+
+```
+Numele colegului: ________
+Etapa unde a căzut: 1 2 3 4 5 6 7 8 9
+A înțeles taraba?  da / nu
+A înțeles paznicul? da / nu
+O propoziție: „Mi-a plăcut… Aș schimba…"
+```
 
 ---
 
@@ -182,17 +198,13 @@ Cei rapizi: Complet, apoi Bonus.
 
 ---
 
-## Bonus (dacă ai terminat Complet / după runde)
-- [ ] **Testul „fără voce"**: un coleg îți joacă Obby-ul **fără să-i spui nimic**, nici la început  
-- [ ] Un **sondaj de 3 întrebări** pe un `TextLabel` din lume (dacă ai ecran la Spawn)  
-- [ ] **Joacă tu** jocul unui coleg și scrie **feedback după formula** „Mi-a plăcut…, aș schimba…"  
-- [ ] Numără **câte încercări** i-au trebuit colegului până la Finish — e un indicator bun de dificultate
+## Bonus ★★★ — Provocare: Fără voce
+*Doar dacă ai terminat ambele runde.*
 
-## Provocare Pro (opțional, după Complet)
-- [ ] **Al treilea tester:** cineva din afara grupei (un adult sau un frate/soră, cu acord), care nu a mai văzut jocul  
-- [ ] **Harta căderilor:** marchezi pe o schiță locurile unde cad cei mai mulți testeri  
-- [ ] **O schimbare, un retest:** schimbi **un singur lucru** (de ex. un gol mai mic) și refaci testul ca să vezi diferența  
-- [ ] **Raport de bug:** pentru cel mai grav bug scrii: *Ce am făcut / Ce s-a întâmplat / Ce mă așteptam / Cât de grav*  
+- [ ] Un coleg joacă **fără** să-i spui nimic, nici la start  
+- [ ] Numeri câte încercări i-au trebuit până la Finish  
+- [ ] Tu joci jocul lui și scrii „Mi-a plăcut…, aș schimba…"  
+- [ ] Marchezi pe schița de 9 etape locul unde a căzut de cele mai multe ori
 
 ## Recapitulare rapidă
 1. **Creatorul știe prea multe** → ai nevoie de ochi noi  

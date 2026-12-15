@@ -1,4 +1,4 @@
-Lecția doi din Modulul patru. DataStore: jocul își amintește.
+Lecția doi din Modulul patru. Monedele de mâine. Jocul își amintește scorul.
 
 Astăzi înveți să salvezi datele jucătorului, ca să le găsească și a doua zi. Lucrezi pe Prenume, linie jos, Nume, linie jos, M patru.
 
@@ -20,6 +20,6 @@ Al șaptelea pas. Două valori într-un tabel și autosalvare la șaizeci de sec
 
 Greșeli frecvente. Accesul API neactivat. Salvezi fără protecție la încărcarea eșuată. Nu salvezi la ieșire. Cheia de salvare diferă între citire și scriere. Încerci să salvezi un lucru care nu se poate salva.
 
-Provocare Pro, opțională. Adaugi în datele salvate un număr de versiune. Salvezi ora ultimei vizite și afișezi cât a trecut. Simulezi o încărcare eșuată și verifici că datele nu sunt șterse. Și scrii pe hârtie ce salvezi și ce nu.
+Provocare, dacă ai terminat. La intrare, un mesaj spune bine ai revenit și câte monede ai. În aceeași tabelă salvezi și căderile. Pe foaie scrii ce salvezi și ce nu. Schimbi numele caietului doar pentru un test, apoi îl pui la loc.
 
 Recapitulare. DataStore este un caiet. Pcall protejează jocul. Nu scrii peste date dacă încărcarea a eșuat. Succes cu salvarea.

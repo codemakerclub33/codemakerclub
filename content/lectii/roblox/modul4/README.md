@@ -7,16 +7,16 @@
 
 | # | Fișier | Titlu |
 |---|--------|--------|
-| 1 | L1-ModuleScript.md | ModuleScript (cod reutilizabil) |
-| 2 | L2-DataStore-minim.md | DataStore Minim (salvezi un număr) |
-| 3 | L3-NPC-simplu.md | NPC / inamic simplu |
-| 4 | L4-Inventar-sau-shop.md | Inventar **sau** shop (Minim) + securitate ca M3 L4 |
-| 5 | L5-Polish-vizual.md | Polish: lumini, sunete, UI |
-| 6 | L6-Test-cu-colegi.md | Playtest cu colegii |
-| 7 | L7-Bugfix.md | Depanare + listă de bug-uri |
-| 8 | L8-Pregatire-publish.md | Setări Place + publish |
-| 9 | L9-Proiect-final.md | Proiect final jucabil (Obby-ul tău) |
-| 10 | L10-Publish-prezentare-insigna.md | Publish + prezentare + insignă |
+| 1 | L1-ModuleScript.md | Trusa de scor |
+| 2 | L2-DataStore-minim.md | Monedele de mâine |
+| 3 | L3-NPC-simplu.md | Paznicul de pe drum |
+| 4 | L4-Inventar-sau-shop.md | Taraba cu preț |
+| 5 | L5-Polish-vizual.md | Lumini și sunete |
+| 6 | L6-Test-cu-colegi.md | Colegul joacă |
+| 7 | L7-Bugfix.md | Lista de greșeli |
+| 8 | L8-Pregatire-publish.md | Gata de publicat |
+| 9 | L9-Proiect-final.md | Obby-ul gata |
+| 10 | L10-Publish-prezentare-insigna.md | Obby-ul publicat + insignă Roblox Creator |
 
 ---
 
@@ -26,7 +26,7 @@
 |---------|------|------|
 | ModuleScript | L1 | Întâi organizezi codul — apoi DataStore în modul |
 | DataStore | L2 | **Minim** = 1 valoare (ex. monede max); logica preferabil într-un ModuleScript |
-| NPC simplu | L3 | Mișcare sau atingere → −1 viață |
+| NPC simplu | L3 | Un paznic dus-întors; al doilea e o copie. Urmăritorul e extra |
 | Inventar **sau** shop | L4 | **Reluare M3 L4:** serverul verifică plata / achiziția, nu crede clientul oarbă |
 | Polish + playtest + debug | L5–L7 | |
 | Publish pe Roblox | L8–L10 | Cont / permisiuni: verifică politica școlii |

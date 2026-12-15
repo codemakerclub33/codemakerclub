@@ -1,4 +1,4 @@
-Lecția șase din Modulul patru. Playtest cu colegii.
+Lecția șase din Modulul patru. Colegul joacă. Tu taci, el trece Obby-ul.
 
 Astăzi afli ce spun alții despre jocul tău. Lucrezi pe Prenume, linie jos, Nume, linie jos, M patru.
 
@@ -6,7 +6,7 @@ Obiectivul. Minim: un playtest, în care un coleg joacă, iar tu observi, cu cel
 
 Primul pas. Trei roluri: jucătorul, observatorul, care tace, și scribul, care notează.
 
-Al doilea pas. Pregătim jocul. Verifici că jocul pornește curat. Pentru test, schimbi temporar numele caietului DataStore, ca să nu strici datele reale. Îți notezi asta pe hârtie, ca să îl pui la loc la L8.
+Al doilea pas. Pregătim jocul. Verifici că jocul pornește curat. Pentru test, schimbi temporar numele caietului DataStore, ca să nu strici datele reale. Îți notezi asta pe hârtie, ca să îl pui la loc la lecția opt.
 
 Al treilea pas. Testul celor treizeci de secunde. Colegul se uită la joc fără explicații. Vezi ce înțelege singur.
 
@@ -22,6 +22,6 @@ Al optulea pas. Erorile din Output. Notezi scriptul și linia.
 
 Greșeli frecvente. Explici jocul în timpul testului. Te aperi când primești critici. Nu notezi nimic. Repari totul odată. Uiți să pui numele final la DataStore, mai târziu.
 
-Provocare Pro, opțională. Găsești un al treilea tester, din afara grupei, cu acord. Marchezi pe o schiță locurile unde cad cei mai mulți. Schimbi un singur lucru și refaci testul. Și scrii un raport pentru cel mai grav bug.
+Provocare, dacă ai terminat rundele. Un coleg joacă fără să-i spui nimic. Numeri încercările până la finish. Tu joci jocul lui și scrii ce ți-a plăcut și ce ai schimba. Marchezi pe schiță unde a căzut cel mai des.
 
 Recapitulare. Observi, nu explici. Notezi, apoi ordonezi. Alegi primele trei lucruri. Succes cu testele.

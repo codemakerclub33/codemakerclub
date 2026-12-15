@@ -1,4 +1,4 @@
-Lecția patru din Modulul patru. Magazinul din joc.
+Lecția patru din Modulul patru. Taraba cu preț. Serverul verifică plata.
 
 Astăzi faci un magazin în care jucătorul cheltuiește monedele. Atenție mare la siguranță: serverul verifică plata. Lucrezi pe Prenume, linie jos, Nume, linie jos, M patru.
 
@@ -22,6 +22,6 @@ Al optulea pas. Articol nou, pauză și salvare. Cu o pauză între cereri și c
 
 Greșeli frecvente. Prețul vine de la client. Nu verifici dacă ai deja articolul. Efectul dispare la reapariție. Nu există mesaje pentru jucător. Uiți să salvezi puterile.
 
-Provocare Pro, opțională. Adaugi un articol, Viata, care dă o viață în plus. Serverul scrie un jurnal al cumpărăturilor. Încerci trei cereri false și notezi răspunsurile. Și explici de ce prețul nu se verifică doar în butonul de pe ecran.
+Provocare, dacă ai terminat. Articolul scut costă opt monede și dă o viață, dacă ai vieți. Butonul scrie cumpărat. Un alt buton arată și ascunde panoul. Pe foaie scrii trei lucruri pe care taraba nu le face.
 
 Recapitulare. Clientul cere, serverul verifică și plătește. Succes cu magazinul.

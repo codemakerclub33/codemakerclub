@@ -1,8 +1,9 @@
-# Lecția 3 — Inamic simplu (NPC)
+# LECȚIA 3 — Paznicul de pe drum
+### Merge dus-întors și te atinge
 **Modulul 4 · Game Creator**  
 **Code Maker Club · Roblox Studio**
 
-> Un Obby devine mai viu când are **ceva care se mișcă**. Azi faci un **inamic** care patrulează pe traseu și te **rănește** la atingere — iar cei rapizi construiesc unul care **te urmărește**.  
+> Pe o platformă lată stă un cub care merge și se întoarce. Dacă te atinge, îți ia din viață. Apoi pui un al doilea paznic, pe altă etapă. Cel care aleargă după tine rămâne pentru cine termină devreme.  
 > Place: `Prenume_Nume_M4` (ex. `Ana_Pop_M4`)
 
 ---
@@ -10,7 +11,7 @@
 ## Obiectiv
 La finalul orei ai în Obby un inamic care se mișcă singur și îți ia viață când îl atingi, cu reguli **corecte** (o pauză între lovituri, Obby-ul rămâne terminabil).  
 **Minimum:** un Part `Inamic` care **patrulează** între două puncte (animație cu `TweenService`) + un `Srv_Inamic` care îi dă jucătorului **34 de viață** (cu `TakeDamage`) la atingere, cu **pauză** între lovituri · **0 erori**.  
-**Ținta orei (Complet):** Minim + un **al doilea inamic** (un personaj `Inamic_Urmaritor`, cu `Humanoid`) care **urmărește** cel mai apropiat jucător, din apropiere.
+**Ținta orei (Complet):** Minim + un **al doilea paznic** `Inamic2`, același script copiat, care merge pe cealaltă săgeată.
 
 ## De ce contează
 Inamicul adaugă **risc** și **ritm**: trebuie să cronometrezi săritura. Dar un inamic prost făcut e **nedrept**: te lovește fără să poți face nimic, sau te blochează pe loc.  
@@ -24,12 +25,32 @@ Azi înveți să faci un NPC **corect** (jucătorul poate câștiga) și să-l *
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–10 | Obiectiv + ce înseamnă un inamic „corect" |
-| 10–50 | Pas cu pas: patrulare + lovitură (**Încearcă tu**) |
-| 50–105 | Proiectul „Inamicul din Obby" (vezi **Minim vs Complet**) |
-| 105–120 | Recap, bonus, salvare |
+| 0–15 | Unde stă paznicul pe hartă |
+| 15–45 | Un cub care merge dus-întors |
+| 45–75 | **Proiectul 1** · te atinge și îți ia din viață |
+| 75–105 | **Proiectul 2** · al doilea paznic, pe altă etapă |
+| 105–120 | Recap, quiz, salvare · **Bonus ★★★** pentru cine termină devreme |
 
-**Azi folosim:** `TweenService` · `TweenInfo` · `TakeDamage` · `Humanoid:MoveTo` · `Rig Builder` · `SetNetworkOwner` · distanță (`Magnitude`).
+## Instrucțiuni noi azi
+
+| Ce folosim | Ce face | Unde |
+|------------|---------|------|
+| **TweenService** | Mută piesa singur, dus și întors | `Srv_Inamic` |
+| **TakeDamage** | Ia o bucată din viață, nu toată | la atingere |
+| **`liber`** | O lovitură, apoi pauză | același script |
+
+## Schița — paznicul pe parcare
+
+```
+Etapa4_Parcare
+  platformă lată
+  Inamic  ←—— 20 studs ——→     săgeata roșie, stânga–dreapta
+  Inamic2 │
+          16 studs               săgeata albastră, față–spate
+          │
+```
+
+<span style="color:#D62828">**Roșu**</span> = X · <span style="color:#1F6FEB">**Albastru**</span> = Z.
 
 ---
 
@@ -144,7 +165,25 @@ inamic.Touched:Connect(cuAtins)
 - [ ] La a treia lovitură te resetezi și reapari la checkpoint  
 - [ ] Output curat
 
-### 5) Inamicul urmăritor *(Complet)*
+### 4b) Al doilea paznic *(Complet)*
+1. Duplici piesa `Inamic` și o numești **`Inamic2`**. O pui pe o platformă lată, tot pe parcare, lângă primul.  
+2. Duplici scriptul `Srv_Inamic` și îl numești **`Srv_Inamic2`**.  
+3. În copia nouă schimbi **două** cuvinte:
+
+```lua
+local inamic = workspace:WaitForChild("Inamic2")
+local capat = start + Vector3.new(0, 0, 16)
+```
+
+Restul rămâne la fel: 3 secunde, lovitura de 34, pauza. Primul paznic merge stânga–dreapta. Al doilea merge față–spate.
+
+**Încearcă tu — doi paznici (10–12 min)**  
+- [ ] Fiecare se mișcă pe platforma lui  
+- [ ] Fiecare te lovește o dată, apoi așteaptă  
+- [ ] Poți trece dacă sari la timp  
+- [ ] Output curat
+
+### 5) Inamicul urmăritor *(doar dacă ai terminat al doilea paznic)*
 Acum un NPC cu **`Humanoid`**, care **merge** către jucător.
 
 **a) Construcția.** În Studio: tab **Avatar** → **Rig Builder** → **Block Rig** (R15). Apare un personaj. Redenumește-l **`Inamic_Urmaritor`**, pune-l pe o platformă lată și dă-i culori vii (în **Properties** ale pieselor). El **nu** trebuie ancorat.
@@ -252,10 +291,10 @@ Salvat: `Prenume_Nume_M4`
 | | Ce trebuie |
 |--|------------|
 | **Minim („am reușit")** | `Inamic` care **patrulează** (Tween) + **lovitură** cu `TakeDamage` și pauză + Obby terminabil · **0 erori** |
-| **Complet (ținta orei)** | Minim + `Inamic_Urmaritor` (Rig + `MoveTo`) mai lent decât jucătorul |
+| **Complet (ținta orei)** | Minim + `Inamic2`, același script copiat, pe cealaltă săgeată |
 
 Dacă rămâi în urmă: salvează la **Minim**.  
-Cei rapizi: Complet, apoi Bonus.
+Cei rapizi: Complet, apoi Bonus. Urmăritorul din pasul 5 e extra, nu ținta orei.
 
 ### Pasul 1 — Corp și platformă
 - [ ] `Inamic`, ancorat, pe o platformă lată  
@@ -267,28 +306,23 @@ Cei rapizi: Complet, apoi Bonus.
 
 **→ Minim când:** poți trece de inamic **cronometrând** săritura.
 
-### Pasul 3 — Urmăritorul *(Complet)*
-- [ ] `Inamic_Urmaritor` + `Srv_Urmaritor`  
-- [ ] Mai lent decât jucătorul  
+### Pasul 3 — Al doilea paznic *(Complet)*
+- [ ] `Inamic2` + `Srv_Inamic2`  
+- [ ] Merge pe săgeata albastră, nu pe cea roșie  
 - [ ] Obby-ul rămâne terminabil  
 - [ ] Salvat  
 
-**Gata Complet când:** un coleg nu ajunge la Finish fără să fie urmărit, **dar** poate scăpa de inamic.
+**Gata Complet când:** sunt doi paznici, iar tu treci de amândoi dacă sari la timp.
 
 ---
 
-## Bonus (dacă ai terminat Complet)
-- [ ] Inamicul **își schimbă culoarea** când te lovește (apoi revine; ca la M2 L6)  
-- [ ] Un **sunet** la lovitură (`Sound` în `Inamic`, `inamic.Sound:Play()`)  
-- [ ] Inamic care patrulează pe **două axe** (alt `Tween` după primul: `tween.Completed:Wait()`)  
-- [ ] Inamicul **moare** dacă sari pe el (verifici dacă `hit` e deasupra) — cercetează și întreabă  
-- [ ] `PAUZA` **per jucător** (cu un `Attribute`, ca la M3 L8), ca un jucător să nu „acopere" lovitura altuia
+## Bonus ★★★ — Provocare: Culoare și sunet
+*Doar dacă ai terminat al doilea paznic. Nu schimbi felul în care merge.*
 
-## Provocare Pro (opțional, după Complet)
-- [ ] **Trei puncte:** inamicul patrulează între **3** puncte, nu doar între două  
-- [ ] **Inamici diferiți:** un tabel cu viteză și daună pentru fiecare tip de inamic (ușor, mediu, greu)  
-- [ ] **Semnal:** inamicul își schimbă scurt culoarea când lovește  
-- [ ] **Matematica loviturii:** calculezi cu cât a murit un jucător: cu 34 de daună, câte lovituri pot fi primite din 100 de viață?  
+- [ ] La lovitură salvezi culoarea, o faci roșie, iar **după** `task.wait(PAUZA)` o pui înapoi: `inamic.Color = culoare`. Nu adaugi un al doilea `wait`  
+- [ ] Un `Sound` în `Inamic` pornește cu `inamic.Sound:Play()`  
+- [ ] În `Srv_Inamic2` schimbi `3` în `5`, treci mai ușor, apoi îl pui înapoi la `3`  
+- [ ] Numeri pe foaie: din 100 de viață, cu 34, câte lovituri până la reset (trei)
 
 ## Recapitulare rapidă
 1. **NPC** = personaj sau obiect controlat de joc, **pe server**  

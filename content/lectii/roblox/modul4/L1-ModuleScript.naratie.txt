@@ -1,4 +1,4 @@
-Lecția unu din Modulul patru, Game Creator. ModuleScript: o trusă de scule pentru cod.
+Lecția unu din Modulul patru. Trusa de scor. Aceeași rețetă, în mai multe scripturi.
 
 Astăzi înveți să-ți aduni codul într-un loc, ca să nu-l mai copiezi peste tot. Începi Modulul patru cu o copie a Place-ului, numită: Prenume, linie jos, Nume, linie jos, M patru, făcută cu Save As.
 
@@ -16,10 +16,10 @@ Al cincilea pas. Folosești modulul cu require. În scriptul tău scrii require,
 
 Al șaselea pas. Mai multe unelte. Funcția ia citește o valoare, iar seteaza o stabilește.
 
-Al șaptelea pas. Valorile monedelor într-un tabel. Mică, mare, specială, fiecare cu valoarea ei.
+Al șaptelea pas. Valorile monedelor într-un tabel. Moneda dă unu, moneda mare dă cinci. Dacă numele nu e în tabel, tot unu.
 
 Greșeli frecvente. Uiți return la sfârșitul modulului. Scrii greșit numele din require. Pui modulul într-un loc pe care scriptul nu îl vede. Schimbi numele modulului și scripturile nu îl mai găsesc.
 
-Provocare Pro, opțională. Faci o funcție scade, care nu coboară sub zero. Faci un modul de configurare cu constantele jocului. Faci o funcție care întoarce un raport cu toate statisticile. Și explici de ce un modul rulează o singură dată, iar toate scripturile primesc același tabel.
+Provocare, dacă ai terminat. Funcția scade nu coboară sub zero. O folosești la cădere. Un modul de mesaje înlocuiește un apel repetat. Și spui de ce trusa stă pe server.
 
 Recapitulare. Un ModuleScript este o trusă de scule. Îl chemi cu require. Succes cu prima ta trusă.

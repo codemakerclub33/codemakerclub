@@ -1,4 +1,5 @@
-# Lecția 9 — Proiect final: Obby-ul tău, gata de joc
+# LECȚIA 9 — Obby-ul gata
+### Nu mai adaugi, doar termini
 **Modulul 4 · Game Creator**  
 **Code Maker Club · Roblox Studio**
 
@@ -21,14 +22,28 @@ Cel mai mare pericol la final: „încă o idee!" și strici ce merge. Azi **nu 
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–10 | Obiectiv + *feature freeze* |
-| 10–25 | Lista finală de verificare (**Încearcă tu**) |
-| 25–65 | Reparații și finisări (fără funcții noi) |
-| 65–85 | Test cu un coleg, fără ajutor |
-| 85–105 | Fișa proiectului + copia `_FINAL` |
-| 105–120 | Pregătirea prezentării, salvare |
+| 0–15 | Lista: ce mai lipsește, fără idei noi |
+| 15–45 | Reparații mici, din lista de ieri |
+| 45–75 | **Proiectul 1** · un drum întreg, tu singur |
+| 75–105 | **Proiectul 2** · un coleg joacă, fără ajutorul tău |
+| 105–120 | Fișa, copia `_FINAL`, salvare |
 
-**Azi folosim:** lista din L7 · lista din L8 · **Save As** · fișa proiectului.
+## Instrucțiuni noi azi
+
+| Regulă | Ce înseamnă |
+|--------|-------------|
+| **Fără funcții noi** | Nu mai pui magazin, paznic sau salvare nouă |
+| **Un bug, o reparație** | Apoi joci din nou același loc |
+| **Copia `_FINAL`** | Place-ul de prezentat, separat de cel de lucru |
+
+## Schița — drumul de verificat
+
+```
+1 Pod → 2 Casă → 3 Castel → 4 Parcare → 5 Pădure
+→ 6 Labirint → 7 Zgârie → 8 Joacă → 9 Nume → Finish
+```
+
+Pe drum bifezi: monedă, paznic, tarabă, checkpoint, finish.
 
 ---
 
@@ -183,17 +198,13 @@ Cei rapizi: Complet, apoi Bonus.
 
 ---
 
-## Bonus (dacă ai terminat Complet)
-- [ ] Creezi un **mesaj de întâmpinare** pentru jucători noi  
-- [ ] Faci o **captură-copertă**  
-- [ ] Scrii un **plan v2** cu 5 idei ordonate  
-- [ ] Ajuți un coleg (acum chiar poți!) să-și repare un bug
+## Bonus ★★★ — Provocare: Mesajul de la start
+*Doar dacă ai terminat drumul și testul cu colegul.*
 
-## Provocare Pro (opțional, după Complet)
-- [ ] **Mesaj de întâmpinare:** jucătorul nou vede o dată un mesaj scurt de ajutor  
-- [ ] **Lista de finisaje:** 5 lucruri mici care fac jocul să arate „gata", în ordinea valorii  
-- [ ] **Demo de 60 de secunde:** un traseu scurt prin joc pe care îl poți arăta rapid  
-- [ ] **Plan v2:** 5 idei ordonate, cu cât timp crezi că ar lua fiecare  
+- [ ] Un mesaj scurt pentru cine intră prima dată  
+- [ ] O captură pe care o pui lângă fișă  
+- [ ] Cinci idei pentru data viitoare, în ordinea în care le-ai face  
+- [ ] Ajuți un coleg la o singură greșeală, cu cei cinci pași
 
 ## Recapitulare rapidă
 1. **Feature freeze:** nu mai adaugi, finisezi  

@@ -1,4 +1,4 @@
-Lecția opt din Modulul patru. Pregătirea pentru publicare.
+Lecția opt din Modulul patru. Gata de publicat. Nume, descriere, fără date personale.
 
 Astăzi pregătești jocul să fie văzut de alții. Lucrezi pe Prenume, linie jos, Nume, linie jos, M patru.
 
@@ -26,6 +26,6 @@ Al zecelea pas. Lista de verificare finală.
 
 Greșeli frecvente. Uiți numele de test al DataStore-ului. Dai drumul public fără să testezi. Pui date personale. Lași valori de test. Confunzi salvarea cu publicarea.
 
-Provocare Pro, opțională. Cauți numele caietului în toate scripturile, ca să fii sigur că este unul singur. Scrii note de versiune. Un coleg verifică dacă ai date personale. Și scrii două descrieri, apoi o alegi pe cea mai clară.
+Provocare, dacă ai terminat lista. Două descrieri, colegul alege. Un mesaj scurt la start. Trei rânduri pentru versiunea unu. Și o captură pe care o arăți ca pe o copertă.
 
 Recapitulare. Nume clar, descriere sigură, date corecte, curățenie. Publici doar cu acord. Succes la pregătire.

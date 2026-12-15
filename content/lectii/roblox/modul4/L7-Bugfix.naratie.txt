@@ -1,4 +1,4 @@
-Lecția șapte din Modulul patru. Depanare: cum vânezi un bug.
+Lecția șapte din Modulul patru. Lista de greșeli. Cinci pași, apoi repari.
 
 Astăzi înveți o metodă pentru a găsi și a repara greșelile din cod. Lucrezi pe Prenume, linie jos, Nume, linie jos, M patru.
 
@@ -20,6 +20,6 @@ Al șaptelea pas. Actualizezi lista: rezolvat, amânat sau nu e bug.
 
 Greșeli frecvente. Schimbi mai multe lucruri odată. Nu citești Output-ul. Ștergi codul care nu merge. Lași print-urile de test. Nu retestezi tot.
 
-Provocare Pro, opțională. Faci o funcție care scrie avertismente cu numele scriptului. Colecționezi cele mai ciudate trei bug-uri ale tale. Găsești un bug la un coleg și îl raportezi cu pașii. Și, cu profesorul, oprești scriptul la o linie și citești valorile.
+Provocare, dacă ai terminat reparațiile. Scrii un raport scurt. Faci o copie, strici un singur lucru și o dai colegului. Notezi cinci greșeli care ți se repetă. Cu profesorul, oprești scriptul pe o linie și citești o valoare.
 
 Recapitulare. Reproduc, citesc, izolez, repar un singur lucru, retestez. Succes la vânătoare.

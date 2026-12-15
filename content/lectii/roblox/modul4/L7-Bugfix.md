@@ -1,4 +1,5 @@
-# Lecția 7 — Depanare: cum vânezi un bug
+# LECȚIA 7 — Lista de greșeli
+### Cinci pași, apoi repari
 **Modulul 4 · Game Creator**  
 **Code Maker Club · Roblox Studio**
 
@@ -23,13 +24,30 @@ Un programator începător, când ceva nu merge, schimbă 10 lucruri și speră.
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–10 | Obiectiv + metoda în 5 pași |
-| 10–35 | Cum citim un mesaj de eroare (**Încearcă tu**) |
-| 35–75 | **Vânătoarea de bug-uri** (6 exerciții) |
-| 75–110 | Repari bug-urile **tale** din lista L6 |
-| 110–120 | Test complet, recap, salvare |
+| 0–15 | Metoda în cinci pași, pe un exemplu |
+| 15–45 | Citești trei mesaje din Output |
+| 45–75 | **Proiectul 1** · vânătoarea de pe foaie |
+| 75–105 | **Proiectul 2** · repari trei greșeli din lista de ieri |
+| 105–120 | Un drum întreg prin Obby, recap, salvare |
 
-**Azi folosim:** **Output** · `print` / `warn` · **breakpoint** (profesorul arată) · lista ta de la L6.
+## Instrucțiuni noi azi
+
+| Pas | Ce faci |
+|-----|---------|
+| 1 | Ce ai vrut să se întâmple |
+| 2 | Ce s-a întâmplat |
+| 3 | Citești rândul roșu, nu îl sări |
+| 4 | Schimbi **un** lucru |
+| 5 | Joci din nou, de la același loc |
+
+## Schița — un rând din listă
+
+```
+Unde: Etapa4, paznicul
+Ce am făcut: am sărit lângă el
+Ce s-a întâmplat: m-a lovit de două ori dintr-o dată
+Ce mă așteptam: o lovitură, apoi pauză
+```
 
 ---
 
@@ -143,7 +161,8 @@ monede.Value += 100
 ```
 *(Indiciu: crește scorul „pe bune"? Ce vede serverul?)*
 
-**Încearcă tu — vânătoarea (30–35 min)**  
+**Încearcă tu — vânătoarea (25 min)**  
+*La bug-ul 4 oprești Play imediat ce apare mesajul de timp depășit. Nu lași bucla în joc.*  
 - [ ] Ai rezolvat **cel puțin 3** din 6 (Minim)  
 - [ ] Ai rezolvat **toate 6** (Complet)  
 - [ ] Pentru fiecare: ai spus **ce mesaj** ai primit și **ce ai schimbat**
@@ -157,7 +176,7 @@ Deschide lista ta de la L6, **primele 3** (Blocant → Important). Pentru **fiec
 | 2 | | | | | ☐ |
 | 3 | | | | | ☐ |
 
-**Încearcă tu — repari (30–35 min)**  
+**Încearcă tu — repari (25 min)**  
 - [ ] Cel puțin **3** bug-uri rezolvate (din exercițiu **sau** din lista ta)  
 - [ ] Fiecare: **retestat**  
 - [ ] Output curat
@@ -235,17 +254,13 @@ Cei rapizi: Complet, apoi Bonus.
 
 ---
 
-## Bonus (dacă ai terminat Complet)
-- [ ] Creezi **un bug** într-o copie a jocului și îl dai unui coleg să-l găsească  
-- [ ] Scrii un **raport de bug** (Ce am făcut / Ce s-a întâmplat / Ce mă așteptam / Cât de grav)  
-- [ ] Folosești un **breakpoint** (cu profesorul) și citești valorile variabilelor  
-- [ ] Faci o **listă a celor mai frecvente 5 bug-uri** ale tale, cu cum le recunoști
+## Bonus ★★★ — Provocare: Raportul
+*Doar dacă ai terminat cele trei reparații.*
 
-## Provocare Pro (opțional, după Complet)
-- [ ] **Funcția `jurnal`:** o mică funcție care scrie `warn` cu numele scriptului și un mesaj, ca să găsești repede de unde vine  
-- [ ] **Muzeul tău:** colecția celor mai ciudate 3 bug-uri **ale tale**, cu cauza fiecăruia  
-- [ ] **Vânător la colegi:** găsești și raportezi un bug în jocul unui coleg, cu pașii de reproducere  
-- [ ] **Breakpoint:** cu profesorul, oprești scriptul la o linie și citești valorile variabilelor  
+- [ ] Scrii un raport: Ce am făcut / Ce s-a întâmplat / Ce mă așteptam / Cât de grav  
+- [ ] Faci o copie a jocului, strici un singur lucru mic și o dai colegului  
+- [ ] Lista ta de 5 greșeli care ți se repetă, cu cum le recunoști  
+- [ ] Cu profesorul, oprești scriptul pe o linie și citești o valoare
 
 ## Recapitulare rapidă
 1. **Metoda:** Reproduc → Citesc → Izolez → Repar (**un lucru odată**) → Retestez  

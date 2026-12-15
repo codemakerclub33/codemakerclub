@@ -1,4 +1,5 @@
-# Lecția 2 — DataStore: jocul își amintește
+# LECȚIA 2 — Monedele de mâine
+### Jocul își amintește scorul
 **Modulul 4 · Game Creator**  
 **Code Maker Club · Roblox Studio**
 
@@ -23,12 +24,29 @@ Un joc în care **nu rămâne nimic** nu te face să revii. Salvarea e ceea ce t
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–15 | Obiectiv + ce e un DataStore + setările Studio |
-| 15–55 | Pas cu pas: `pcall` + modulul de salvare (**Încearcă tu**) |
-| 55–105 | Proiectul „Monede care rămân" (vezi **Minim vs Complet**) |
-| 105–120 | Recap, bonus, salvare |
+| 0–15 | Pornești accesul la caiet, în Studio |
+| 15–45 | `Mod_Salvare` citește monedele |
+| 45–75 | **Proiectul 1** · ieși și revii cu aceleași monede |
+| 75–105 | **Proiectul 2** · salvezi și victoriile, în același caiet |
+| 105–120 | Recap, quiz, salvare · **Bonus ★★★** pentru cine termină devreme |
 
-**Azi folosim:** `DataStoreService` · `GetAsync` / `SetAsync` · `pcall` · `UserId` · `PlayerRemoving` · `BindToClose` · `task.spawn`.
+## Instrucțiuni noi azi
+
+| Ce folosim | Ce face | Unde |
+|------------|---------|------|
+| **DataStore** | Caietul din cloud, doar pe server | `Mod_Salvare` |
+| **GetAsync / SetAsync** | Citește / scrie un număr | la intrare și la ieșire |
+| **pcall** | Dacă rețeaua pică, jocul nu se oprește | în jurul citirii și scrierii |
+| **DateIncarcate** | Nu scrie 0 peste monedele bune | înainte de `salveaza` |
+
+## Schița — același pod, scorul rămâne
+
+```
+Play 1: iei 3 monede pe Etapa1_Pod → Stop → Output: Salvat
+Play 2: intri din nou → ecranul arată 3, înainte să atingi o monedă
+```
+
+Cheia e `"Jucator_" .. UserId`. Fiecare copil are rândul lui.
 
 ---
 
@@ -213,7 +231,13 @@ local magazin = DataStoreService:GetDataStore("Obby_Monede_v2")   -- caiet nou, 
 - [ ] Schimbi `v1` în `v2`, rulezi și vezi că începi de la 0 monede
 
 ### 7) Două valori într-o tabelă + autosalvare *(Complet)*
-**a) Tabela.** Salvăm `Monede` **și** `Victorii` împreună. În `Mod_Salvare`, înlocuiește funcțiile:
+**a) Tabela.** Salvăm `Monede` **și** `Victorii` împreună. Întâi schimbi caietul, ca un număr vechi să nu fie citit ca o tabelă (altfel apare eroare roșie la `date.Monede`):
+
+```lua
+local magazin = DataStoreService:GetDataStore("Obby_Monede_v3")
+```
+
+Apoi, în `Mod_Salvare`, înlocuiește funcțiile:
 
 ```lua
 function Salvare.incarca(player)
@@ -324,17 +348,13 @@ Cei rapizi: Complet, apoi Bonus.
 
 ---
 
-## Bonus (dacă ai terminat Complet)
-- [ ] La intrare, un mesaj pe ecran: „Bine ai revenit! Ai N monede" (cu `Ev_Mesaj`)  
-- [ ] Salvezi și `Caderi` (cele mai puține căderi într-o terminare)  
-- [ ] Un caiet pentru **cel mai bun timp** (dacă ai timer)  
-- [ ] Citești despre `UpdateAsync` (varianta „mai sigură" la scrieri simultane) și explici diferența față de `SetAsync`
+## Bonus ★★★ — Provocare: Bine ai revenit
+*Doar dacă ai terminat Complet. Încă un lucru de salvat, nu un caiet nou.*
 
-## Provocare Pro (opțional, după Complet)
-- [ ] **Versiunea datelor:** pui în tabela salvată un câmp `versiune = 1` și îl verifici la încărcare  
-- [ ] **Ultima vizită:** salvezi `os.time()` și, la intrare, afișezi în Output cât a trecut de la ultima vizită  
-- [ ] **Test de eșec:** simulezi o încărcare eșuată (cu un steag de test) și verifici că protecția `DateIncarcate` **nu** suprascrie datele cu 0  
-- [ ] **Planul datelor:** pe hârtie, o listă cu ce **salvezi** și ce **nu** (de ce nu salvezi, de ex., poziția jucătorului)  
+- [ ] La intrare, `Ev_Mesaj` spune „Bine ai revenit! Ai N monede”  
+- [ ] În aceeași tabelă salvezi și `Caderi`  
+- [ ] Pe foaie: ce salvezi (monede, victorii, căderi) și ce nu (poziția pe hartă)  
+- [ ] Schimbi caietul la `v3` doar pentru test, apoi îl pui înapoi pe numele final
 
 ## Recapitulare rapidă
 1. **DataStore** = caiet în cloud; **doar serverul** îl poate folosi  

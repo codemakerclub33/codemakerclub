@@ -1,8 +1,8 @@
-Lecția trei din Modulul patru. Inamic simplu, un NPC.
+Lecția trei din Modulul patru. Paznicul de pe drum. Merge dus-întors și te atinge.
 
 Astăzi adaugi în joc un inamic. Lucrezi pe Prenume, linie jos, Nume, linie jos, M patru.
 
-Obiectivul. Minim: un Part numit Inamic, care patrulează între două puncte, cu TweenService, și un script, Srv, linie jos, Inamic, care îi ia jucătorului treizeci și patru de viață, cu TakeDamage, cu pauză între lovituri, fără erori. Complet: minim, plus un al doilea inamic, Inamic, linie jos, Urmaritor, un personaj cu Humanoid, care urmărește cel mai apropiat jucător.
+Obiectivul. Minim: un Part numit Inamic, care patrulează între două puncte, cu TweenService, și un script, Srv, linie jos, Inamic, care îi ia jucătorului treizeci și patru de viață, cu TakeDamage, cu pauză între lovituri, fără erori. Complet: același paznic, copiat. Îl numești Inamic doi și îl pui să meargă pe cealaltă săgeată.
 
 Primul pas. Un inamic corect. Nu trebuie să fie nedrept: lovește rar, vizibil, și cu o pauză.
 
@@ -12,10 +12,10 @@ Al treilea pas. Patrulare cu TweenService. Un Tween mută Part-ul lin între dou
 
 Al patrulea pas. Lovitura. La atingere, dacă este un jucător, serverul îi ia treizeci și patru de viață, cu TakeDamage. O variabilă liber oprește loviturile repetate, apoi se deschide din nou după puțin timp.
 
-Al cincilea pas. Inamicul urmăritor. Este un personaj cu Humanoid, făcut cu Rig Builder. Script-ul caută cel mai apropiat jucător, calculând distanța, și îl mută spre el cu MoveTo. Serverul rămâne responsabil de mișcare, ca să nu apară sacadări. Verifici ca lovitura să vină doar de la propriul inamic.
+Al cincilea pas. Al doilea paznic. Copiezi piesa și scriptul. În copie schimbi numele în Inamic doi și direcția: zero, zero, șaisprezece. Primul merge stânga-dreapta. Al doilea merge față-spate. Dacă mai ai timp, personajul care aleargă după tine rămâne extra: e mai lent decât jucătorul, ca să poți scăpa.
 
 Greșeli frecvente. Inamicul nu este ancorat. Lovitura se repetă: lipsește pauza. Inamicul blochează traseul. Prea multă daună: jocul devine nedrept. Urmăritorul cade de pe hartă.
 
-Provocare Pro, opțională. Faci patrula între trei puncte. Faci un tabel cu viteza și dauna pentru fiecare tip de inamic. Schimbi scurt culoarea inamicului când lovește. Și calculezi câte lovituri poate primi un jucător, dacă fiecare ia treizeci și patru din o sută.
+Provocare, dacă ai terminat al doilea paznic. La lovitură se face roșu o secundă. Un sunet pornește. La al doilea paznic schimbi trei secunde în cinci, treci mai ușor, apoi pui trei înapoi. Și numeri: din o sută de viață, cu treizeci și patru, trei lovituri ajung.
 
 Recapitulare. Tween mută lin. TakeDamage scade viața. Pauza face inamicul corect. Succes cu inamicii.

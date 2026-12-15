@@ -732,16 +732,16 @@ export const lectii = [
   ]),
   // Roblox Modul 4 — Game Creator
   ...genLectii('m27', [
-    'ModuleScript',
-    'DataStore Minim',
-    'NPC / inamic simplu',
-    'Inventar sau shop (Minim) + securitate ca M3',
-    'Polish: lumini, sunete, UI',
-    'Playtest cu colegii',
-    'Depanare + listă de bug-uri',
-    'Pregătire publish',
-    'Proiect final jucabil (Obby-ul tău)',
-    'Publish + prezentare + insignă Roblox Creator',
+    'Trusa de scor',
+    'Monedele de mâine',
+    'Paznicul de pe drum',
+    'Taraba cu preț',
+    'Lumini și sunete',
+    'Colegul joacă',
+    'Lista de greșeli',
+    'Gata de publicat',
+    'Obby-ul gata',
+    'Obby-ul publicat + insignă Roblox Creator',
   ]),
   // Tinkercad Modul 1 — Shape Starter
   ...genLectii('m29', [

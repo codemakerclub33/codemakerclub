@@ -1,4 +1,4 @@
-Lecția cinci din Modulul patru. Polish: lumini, sunete și interfață.
+Lecția cinci din Modulul patru. Lumini și sunete. Obby-ul arată a joc.
 
 Astăzi dai jocului o atmosferă. Lucrezi pe Prenume, linie jos, Nume, linie jos, M patru.
 
@@ -22,6 +22,6 @@ Al optulea pas. Controlul de confort. Volum rezonabil și fără lumini care cli
 
 Greșeli frecvente. Prea multe efecte. Volum prea mare. Lumini care clipesc. Culori care nu se citesc. Sunete din surse necunoscute.
 
-Provocare Pro, opțională. Muți încet ora din zi, de la după-amiază spre seară, cu TweenService. Faci un buton care oprește muzica, doar pentru jucător. Folosești cel mult trei culori principale. Și verifici că textele se citesc pe un ecran mic.
+Provocare, dacă ai terminat. Confetti pe finish, cu puține particule. Sunet diferit la checkpoint și la finish. Un buton oprește muzica doar pentru tine. Și un ecran cu numele jocului, patru secunde.
 
-Recapitulare. Atmosfera vine din lumină, sunet și interfață, dar cu măsură. Confortul jucătorului contează. Succes cu polish-ul.
+Recapitulare. Atmosfera vine din lumină, sunet și interfață, dar cu măsură. Confortul jucătorului contează. Succes cu luminile și sunetele.

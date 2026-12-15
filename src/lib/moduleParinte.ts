@@ -69,5 +69,5 @@ export const descriereModulParinte: Record<string, string> = {
   m24: 'Copilul învață să construiască în Roblox Studio: forme, materiale, culori, un punct de start și un final. Creează o lume de tip Obby, cu platforme și puncte de control, fără cod încă.',
   m25: 'Copilul scrie primele scripturi pe lumea construită în Modulul 1: schițe, două proiecte pe lecție, iar mecanismele (atingere, clic, ușă, monedă) stau pe etapele deja făcute. E mai greu decât construcția: codul trebuie să meargă la Play, fără eroare.',
   m26: 'Copilul trece de la un mecanism la un joc: scorul fiecăruia, cifrele de pe ecran, un buton care cere voie serverului, puncte de salvare și cădere. E un pas peste Modulul 2, pe aceeași lume, cu schițe.',
-  m27: 'Copilul termină un joc Roblox complet: salvează date, adaugă inamici sau un magazin, lumini, sunete și interfață. Îl testează cu colegii, repară greșelile și îl pregătește de publicare, apoi îl prezintă.',
+  m27: 'Copilul încheie același Obby: pune rețetele într-un singur loc, păstrează monedele pentru data viitoare, adaugă un paznic și o tarabă, apoi lumini și sunete. Îl testează cu colegii, repară greșelile și îl pregătește de publicare. E un pas peste Modulul 3, cu mai multe de făcut, nu cu enigme noi.',
 }
