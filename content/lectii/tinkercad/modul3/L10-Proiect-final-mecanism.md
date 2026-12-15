@@ -238,4 +238,4 @@ Dacă rămâi în urmă: **oprește-te la Minim**. Nu e eșec, e baza pentru Mod
 - Dacă ai terminat și Bonusul: opțional, acasă, într-un proiect nou `T3_L10_D`, o **cutie sau un suport** care ține împreună ambele mecanisme, cu joc de `0,5` mm pe parte.  
 
 ## Ce urmează
-Ai terminat **Modulul 3**! În **Modulul 4** construim **orașul nostru**.
+Ai terminat **Modulul 3**! În **Modulul 4**, insula din Modulul 1 devine **orașul nostru**: aceeași scară pentru toți, iar podul, morișca, caruselul și mașina își găsesc locul în cartier.

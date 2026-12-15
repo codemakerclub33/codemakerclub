@@ -7,7 +7,7 @@
 
 | # | Lecție | Obiectiv | Pași principali (nucleu) |
 |---|--------|----------|---------------------------|
-| 1 | Precizie în modelare | Mărimi exacte | Cote tastate; Ruler; plăcuță cu 2 găuri și fișă de cote |
+| 1 | Precizie în modelare | Mărimi exacte | Cote tastate; Ruler; plăcuță cu 2 găuri. Bonus: plăcuța primăriei, 6 trepte |
 | 2 | Import SVG | 2D → 3D | Simbol SVG făcut 3D pe un breloc; gaură de breloc |
 | 3 | Toleranțe pentru print | Piese realizabile | Test de potrivire (găuri Ø6,2–6,6); pereți ≥ 1,2; jocuri · **fără imprimantă în oră** |
 | 4 | Piese care se îmbină | Îmbinări tehnice | Gaură-cheie și bolț cu cap; piese separate; asamblare |

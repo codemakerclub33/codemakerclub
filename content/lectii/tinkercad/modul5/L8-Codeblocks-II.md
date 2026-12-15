@@ -3,7 +3,7 @@
 **Code Maker Club · Design Pro**  
 **Public:** recomandat **10+** · lecție **opțională** pentru cei sub 12 ani *(au varianta fără cod)*
 
-> Azi construiești un **turn parametric**: schimbi un număr (`etaje`) și obții un turn mai mic sau mai mare — aceeași idee, mai multe obiecte.  
+> Blocul înalt și blocul scund din oraș erau două modele. Azi e **un** turn: schimbi `etaje` și obții pe celălalt.  
 > Proiect: **„Turnul parametric”** · `Prenume_Nume_T5_L08`
 
 ---
@@ -28,10 +28,11 @@ Așa se fac produsele care vin în mai multe mărimi: vase, suporturi, turnuri.
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–15 | Recap L7 · ce e un parametru? Privim planul turnului |
-| 15–55 | Pas cu pas: etajele · variabile · rularea cu 5 etaje |
-| 55–100 | Minim → Complet (a doua variantă, al doilea parametru) |
-| 100–120 | Compararea celor două turnuri, recap, salvare |
+| 0–10 | Recap L7 · ce e un parametru? Privim planul turnului |
+| 10–45 | Etajele · variabile · rularea cu 5 etaje |
+| 45–80 | Complet: a doua variantă și parametrul L |
+| 80–105 | **Bonus ★★★** — trei înălțimi, 6 trepte |
+| 105–120 | Compararea celor două turnuri, recap, salvare |
 
 **Unelte azi:** **Codeblocks** · **Run** · variabile · bucle · **View Cube** · **Align** (**L**) · **Box** *(varianta manuală)*
 
@@ -150,10 +151,15 @@ La 8 etaje: ultimul are lățimea 20 − 14 = **6** și începe la **42**.
 
 ---
 
-## Bonus (extra — după Complet)
-- [ ] Turnul din **cilindri** în loc de cuburi  
-- [ ] Un acoperiș con deasupra: **Cone** pe ultimul etaj  
-- [ ] Un vas: același program, dar etajele devin tot mai late spre mijloc
+## Bonus ★★★ — Provocare: Trei înălțimi
+*Doar dacă ai terminat Complet. Același program, trei numere. Nu desenezi al doilea turn cu mouse-ul.*
+
+- [ ] **Treapta 1 — Cilindrii.** Etajele sunt cilindri, nu cuburi. `etaje` rămâne cel din Complet.  
+- [ ] **Treapta 2 — Acoperișul.** Un `Cone` pe ultimul etaj, după buclă, nu înăuntrul ei.  
+- [ ] **Treapta 3 — Șase etaje.** Rulezi cu `etaje = 6`. Numeri etajele pe ecran.  
+- [ ] **Treapta 4 — Trei etaje.** Aceeași rulare, `etaje = 3`. Acoperișul tot stă pe ultimul, nu pe al șaselea care nu mai există.  
+- [ ] **Treapta 5 — Vasul.** Etajele se lățesc până la jumătate, apoi se îngustează. Un turn nu mai e o cutie dreaptă.  
+- [ ] **Treapta 6 — Două lângă alta.** Doi parametri, două rulări, exportate sau lăsate în două proiecte: turnul scund și turnul înalt, ca în centrul orașului.
 
 ## Recapitulare rapidă
 1. **Parametru** = număr care schimbă obiectul  

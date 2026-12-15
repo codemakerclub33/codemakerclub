@@ -1,22 +1,24 @@
 # Lecția 4 — Clădiri publice
+### Școala, spitalul și treptele
 **Modulul 4 · Orașul nostru**  
-**Code Maker Club · City Builder**  
+**Code Maker Club · City Builder**
 
-> Azi construiești **școala orașului**: clădire mai lată, cu trepte, ușă, ferestre și steag.  
-> Proiect: pe placa ta · `Prenume_Nume_T4_L04`
+> Zona bej, dreapta-față, era goală. Azi primește două clădiri pe care le recunoști fără să citești un nume: **școala**, cu trepte și steag, și **spitalul**, cu crucea. Treptele sunt mai grele decât un acoperiș: fiecare e mai îngustă decât cea de dedesubt și omul la scară trebuie să aibă loc pe cea de jos.  
+> Proiect: **„Școala și spitalul”**  
+> Fișier: `Prenume_Nume_T4_L04` și `Prenume_Nume_T4_L04_B` (spitalul, făcut întâi separat)
 
 ---
 
 ## Obiectiv
-La finalul orei ai **o școală** pe zona de clădiri publice, recunoscută după trepte, ușă și steag.  
-**Minim:** corp **40 × 20 × 16** (20 m × 10 m × 8 m) + ușă **6·4·10** + 2 ferestre **6·4·5** + **2 trepte** + **steag** (stâlp + pânză) · ridicată la **4 mm** pe zona de clădiri publice.  
-**Complet:** Minim + **acoperiș cu margine** + **4 coloane** la intrare + **a doua clădire** (spital: corp **30·18·24** cu **cruce** roșie din 2 Box-uri).
+La finalul orei ai **două clădiri publice** pe zona bej.  
+**Minim:** **Obiectul 1:** școală `40 × 20 × 16` (20 m × 10 m × 8 m), ușă `6 · 4 · 10`, 2 ferestre `6 · 4 · 5`, **2 trepte**, steag (stâlp + pânză), la înălțimea **4**. **Obiectul 2:** spital `30 × 18 × 24`, cu o **cruce** roșie din două Box-uri. Cel puțin **8 unelte diferite**.  
+**Ținta orei (Complet):** acoperiș cu streașină la școală și **4 coloane** la intrare.
 
 ## De ce contează
-Casa are ușă și ferestre mici. O clădire publică se **recunoaște**: trepte mari, o intrare clară, un semn (steag, cruce, coloane).  
-Fără semn, un cub gri poate fi orice.
+O clădire publică se cunoaște după intrare. Treptele și coloanele spun „aici se intră”, crucea spune „spital”, steagul spune „școală”.  
+Omul din bonusul lecției 1 are `3` mm. Treapta de jos trebuie să fie mai lată decât atât, altfel intrarea e doar decor.
 
-**Notă:** imprimanta 3D **nu** e folosită la oră — doar design.
+**Notă:** imprimanta nu e la oră. Copia plăcii din L3. Zona bej nu se suprapune cu centrul gri.
 
 ---
 
@@ -24,129 +26,154 @@ Fără semn, un cub gri poate fi orice.
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–10 | Recap L3 · ce clădiri publice are orașul tău? |
-| 10–45 | Pas cu pas: corp · ușă și ferestre · trepte · steag |
-| 45–100 | Minim → Complet (acoperiș, coloane, spital) → Bonus |
-| 100–120 | Tur „ghici ce e”, recap, salvare |
+| 0–10 | Recap blocurile · zona bej e dreapta-față |
+| 10–42 | **Obiectul 1** — școala, treptele, steagul |
+| 42–72 | **Obiectul 2** — spitalul și crucea |
+| 72–85 | **Complet** — streașină și 4 coloane |
+| 85–110 | **Bonus ★★★** — primăria cu ceas |
+| 110–120 | Recap, quiz, salvare |
 
-**Unelte azi:** **Box** · **Cylinder** · **Hole** · **Align** (**L**, inclusiv marginile) · **Ctrl+D** · **conul negru** · **Ctrl+G** · **View Cube** · **Color**
+**Încearcă tu, adunate:** obiectul 1 = 23 min (în 32), obiectul 2 = 14 min (în 30), Complet = 13 min (în 13).
+
+**Unelte:** <span style="color:#1E90FF;font-weight:700">Box</span> · <span style="color:#1E90FF;font-weight:700">Cylinder</span> · <span style="color:#00A600;font-weight:700">Hole</span> · <span style="color:#E65722;font-weight:700">Align (L)</span> · <span style="color:#DC143C;font-weight:700">Ctrl+D</span> · <span style="color:#DC143C;font-weight:700">Ctrl+G</span> · <span style="color:#E65722;font-weight:700">conul negru</span> · <span style="color:#00A600;font-weight:700">Color</span> · <span style="color:#D400D4;font-weight:700">Front</span>
 
 ---
 
 ## Pas cu pas
 
-### 1) Proiect nou
-1. Copia proiectului `Prenume_Nume_T4_L03` (**Duplicate**), redenumită `Prenume_Nume_T4_L04` *(sau placa refăcută rapid)*  
-2. Snap Grid: **1.0 mm**
+**Obiectul 1 — Școala**
 
-**Gata când:**  
-- [ ] Proiectul e creat și redenumit `Prenume_Nume_T4_L04`  
+### 1) Copia orașului
+1. Duplicate `T4_L03` → `Prenume_Nume_T4_L04`  
+2. Snap Grid **1.0 mm**
+
+**Încearcă tu — Copia (3 min)**  
+- [ ] Blocurile și casele sunt pe placă, numele e `T4_L04`  
 
 ### 2) Corpul, ușa, ferestrele
-1. **Box** → **40 · 20 · 16** *(în afara plăcii, deocamdată)*  
-2. **Box** → **6 · 4 · 10** → **Hole** *(ușa)*: **L** cu corpul → mijloc stânga–dreapta, punctul de **jos**, punctul din **față**; apoi **2 mm spre față**  
-3. **Box** → **6 · 4 · 5** → **Hole** *(fereastra)*: **L** cu corpul → punctul din **față**; **2 mm spre față**; **15 mm spre stânga** de mijloc; ridicată la **6 mm**  
-4. **Ctrl+D** → copia **30 mm spre dreapta** — fereastra din dreapta  
-5. Selectezi corpul, ușa și ferestrele → **Ctrl+G**
+1. <span style="color:#1E90FF;font-weight:700">Box</span> **40 · 20 · 16**, lângă placă  
+2. Ușă Hole **6 · 4 · 10**, jos, la mijlocul feței, intrată **2 mm**  
+3. Două ferestre Hole **6 · 4 · 5**, la înălțimea **8**, la **12 mm** stânga și dreapta de mijloc, intrate **2 mm**  
+4. <span style="color:#DC143C;font-weight:700">Ctrl+G</span>
 
-> **Ordinea contează:** dăm **Ctrl+G** acum, **înainte** de trepte și coloane, ca Hole-urile să taie doar corpul.
+**Încearcă tu — Corpul (8 min)**  
+- [ ] Școala are **40 · 20 · 16**, o ușă și **2** ferestre  
 
-**Gata când:**  
-- [ ] Corpul (**40 · 20 · 16**) are ușă (**6 · 4 · 10**) și **2** ferestre, la **30 mm** una de alta  
-- [ ] Corpul, ușa și ferestrele sunt grupate  
+### 3) Două trepte
+1. Treapta de jos: `Box` **16 · 6 · 1**. O lipești de fața cu ușa, jos, la mijloc. Iese **6 mm** în afara zidului  
+2. Treapta de sus: `Box` **12 · 4 · 1**, pe cea de jos, mai aproape de ușă, tot centrată  
+3. Le grupezi cu școala. Din <span style="color:#D400D4;font-weight:700">Front</span> se văd două praguri, cel de jos mai lat
 
-### 3) Treptele
-1. **Box** **14 · 6 · 1** *(treapta de jos)*: **L** cu corpul → mijloc stânga–dreapta, punctul de **jos**, punctul din **față** → o muți **6 mm spre față** *(se lipește de perete)*  
-2. **Box** **14 · 3 · 2** *(treapta de sus)*: aceleași aliniări → o muți **3 mm spre față**  
-3. Din **Right**: două trepte, ca o scară mică spre ușă
-
-**Gata când:**  
-- [ ] Ai **2** trepte, ca o scară mică spre ușă (din **Right**)  
+**Încearcă tu — Treptele (6 min)**  
+- [ ] Treapta de jos e **16 · 6 · 1**, cea de sus **12 · 4 · 1**  
+- [ ] Cea de jos e mai lată  
 
 ### 4) Steagul
-1. **Cylinder** **1 · 1 · 14** *(stâlpul)*, ridicat la **16 mm** (pe acoperiș), într-un colț al clădirii  
-2. **Box** **6 · 0,5 · 4** *(pânza)*, lipită de stâlp, sus, ridicată la **26 mm** *(vârful stâlpului: 30 − 4)*  
-3. Culori: pânza roșie sau albastră
+1. Stâlp: `Cylinder` **1 · 1 · 10**, pe un colț al acoperișului (fața de sus a corpului)  
+2. Pânză: `Box` **6 · 0,4 · 3**, prinsă de stâlp, sub vârf  
+3. <span style="color:#00A600;font-weight:700">Color</span> pe pânză, alta decât zidul  
+4. Grupezi tot. Muți școala pe zona **bej**, la înălțimea **4**. Treptele nu intră în strada de 16 mm: dacă ies, rotești clădirea sau o tragi mai în interiorul zonei
 
-**Gata când:**  
-- [ ] Steagul are stâlp (la **16 mm**) și pânză (la **26 mm**), roșie sau albastră  
+**Încearcă tu — Pe zonă (6 min)**  
+- [ ] Școala e la **4** pe bej, cu steag, și treptele stau pe zonă  
 
-### 5) Pe placă
-1. Selectezi tot (corpul grupat, treptele, stâlpul și pânza) cu Shift+click  
-2. Ridici la **4 mm** și muți pe zona de **clădiri publice** *(dreapta-față)*  
-3. **Color**: pereți o culoare deschisă, treptele gri  
-4. Dacă faci **doar Minim**: cu tot ce ai selectat → **Ctrl+G**. Dacă mergi la **Complet**, **nu grupa încă** (ai nevoie să te aliniezi la corp) — grupezi la sfârșitul pasului 6
+**Obiectul 2 — Spitalul**
 
-**Gata când:**  
-- [ ] Clădirea stă pe zona de clădiri publice, la **4 mm**  
-- [ ] Pereții au culoare deschisă, treptele gri  
+### 5) Corpul
+1. Proiect `Prenume_Nume_T4_L04_B`  
+2. `Box` **30 · 18 · 24**  
+3. Ușă Hole **6 · 4 · 8**, jos, la mijloc, intrată 2 mm  
+4. Group
 
-### 6) Complet — acoperiș, coloane, spital
-1. **Acoperiș:** **Box** **42 · 26 · 1,5**, **L** cu corpul (mijloc pe ambele axe), ridicat la **20 mm** *(16 mm cât e corpul + 4 mm de la placă; iese 1 mm pe laterale și 3 mm în față și în spate)*  
-2. **Coloane:** **Cylinder** **3 · 3 · 16**: **L** cu corpul → mijloc stânga–dreapta, punctul din față și punctul de jos (cel de la 4 mm); o muți **3 mm spre față** și **13 mm spre stânga** de mijloc *(rămâne în afara treptelor)*  
-   **Ctrl+D** → **4 mm spre dreapta** (a doua coloană) → selectezi ambele → **Ctrl+D** → **22 mm spre dreapta** — **4 coloane** simetrice *(la −13, −9, +9, +13 mm de mijloc)*  
-   *(Mutări mari: Snap Grid 2.0 mm.)*  
-3. **Spital:** **Box** **30 · 18 · 24** + **Hole** ușă **6·4·8** *(ca la școală: aliniată pe față, mutată 2 mm spre față, **Ctrl+G**)*, pe aceeași zonă, în spatele școlii *(școala + trepte are 26 mm adâncime, spitalul 18 → încap în 67)*, la **4 mm**  
-4. **Crucea:** două Box-uri roșii **8·1·2** și **2·1·8** → le grupezi (**Ctrl+G**) → **L** cu spitalul: mijloc stânga–dreapta, **mijloc sus–jos** *(înălțime)* și punctul din **față**; apoi o muți **1 mm spre față** *(se lipește de fațadă)*
-5. **Grupezi** (**Ctrl+G**) școala cu tot ce ține de ea: corp, trepte, steag, acoperiș, coloane. Spitalul rămâne separat
+**Încearcă tu — Spitalul (6 min)**  
+- [ ] Corpul are **30 · 18 · 24** și ușa e jos  
 
-**Gata când:**  
-- [ ] Acoperișul (**42 · 26 · 1,5**) e la **20 mm**  
-- [ ] Ai **4** coloane  
-- [ ] Spitalul (**30 · 18 · 24**) are ușă și cruce roșie  
-- [ ] Școala e grupată cu tot ce ține de ea, iar spitalul rămâne separat  
+### 6) Crucea
+1. Două `Box` roșii: **8 · 1 · 2** și **2 · 1 · 8**  
+2. Le încrucișezi pe fața din față, deasupra ușii, ieșite **1 mm** din perete, ca să se vadă  
+3. Le grupezi cu spitalul  
+4. Copiezi spitalul în `T4_L04`, pe zona bej, la **4**, la cel puțin **4 mm** de școală. Școala are `40` mm pe o latură: `40 + 4 + 30 = 74`, mai mult decât zona de `67`. Spitalul stă **în spatele** școlii, nu pe același rând cu ea. Treptele (ies `6` mm) rămân pe bej, nu în strada de `16` mm
+
+**Încearcă tu — Crucea (8 min)**  
+- [ ] Crucea e roșie, deasupra ușii, și spitalul nu atinge școala  
+
+**Complet**
+
+### 7) Streașină și coloane
+1. La școală: `Box` **44 · 24 · 1** pe fața de sus, iese `2` mm pe fiecare latură  
+2. Patru coloane `Cylinder` **2 · 2 · 10**, în fața ușii, două de o parte și două de alta, pe treapta de jos  
+3. Coloanele nu astupă ușa: între ele rămâne un gol de cel puțin **6 mm**  
+4. Le grupezi cu școala. Înălțimea rămâne **4** la baza corpului; treptele și coloanele stau pe zonă, nu sub ea
+
+**Încearcă tu — Complet (13 min)**  
+- [ ] Streașina e **44 · 24 · 1**  
+- [ ] **4** coloane, ușa se vede printre cele din mijloc  
 
 ---
 
 ## Greșeli frecvente
-1. **Ușa nu se vede** — ai dat Ctrl+G după ce ai adăugat treptele, iar Hole-ul a tăiat și treptele.  
-2. **Treptele sunt în perete** — nu ai mutat treptele spre față cu 6 mm / 3 mm.  
-3. **Steagul stă în aer** — stâlpul nu e ridicat la 16 mm.  
-4. **Coloanele nu sunt simetrice** — mută prima coloană, apoi doar Ctrl+D.  
-5. **Prea mare pentru zonă** — școala de 40 mm lățime și spitalul se așază unul în spatele celuilalt (nu unul lângă altul: 40 + 30 > 67).  
-6. **Identică cu casa** — fără trepte și semn nu se recunoaște.  
-7. **Scara greșită** — 20 m = 40 mm.
+1. **Treptele intră în clădire** — le lipești de față și le lași să iasă în afară, nu le centrezi prin tot corpul.  
+2. **Steagul iese din placă** — îl pui pe colțul dinspre interiorul zonei.  
+3. **Crucea e în perete** — iese `1` mm în afară.  
+4. **Școala și spitalul stau pe centru** — bej, nu gri.  
+5. **Coloana astupă ușa** — o muți lateral până golul din mijloc are `6` mm.
 
 ---
 
-## De făcut azi — „Școala mea”
-
-### Minim vs Complet
+## De făcut azi — „Școala și spitalul”
 
 | | Ce trebuie |
 |--|------------|
-| **Minim** | Corp 40·20·16 · ușă · 2 ferestre · 2 trepte · steag · pe zona de clădiri publice |
-| **Complet** | + acoperiș · 4 coloane · spital cu cruce |
+| **Minim** | Pașii **1–6** — școală cu 2 trepte și steag, spital cu cruce, ambele la `4` pe bej |
+| **Complet** | Minim + pasul **7** — streașină și 4 coloane |
 
-### Pasul 1 — Minim
-- [ ] Corp **40·20·16**, ușă **6·4·10**, 2 ferestre  
-- [ ] **Ctrl+G** pe corp și găuri  
-- [ ] 2 trepte  
-- [ ] Steag  
-- [ ] Ridicată la 4 mm, pe zona albastră  
+### Pasul 1 — Școala *(Minim)*
+- [ ] **40 · 20 · 16**, ușă, 2 ferestre, 2 trepte, steag, la **4**  
 
-### Pasul 2 — Complet
-- [ ] Acoperiș cu margine  
-- [ ] 4 coloane  
-- [ ] Spital cu cruce  
-- [ ] **Color** · numele `T4_L04` e corect  
+### Pasul 2 — Spitalul *(Minim)*
+- [ ] **30 · 18 · 24**, cruce roșie, la **4**, separat de școală  
+
+**→ Ai Minim când:** un coleg spune care e școala și care e spitalul fără să îl întrebi.
+
+### Pasul 3 — Complet
+- [ ] Streașină **44 · 24 · 1** · **4** coloane · ușa liberă  
+
+**Gata Complet când:** spui de ce treapta de jos e mai lată decât cea de sus.
 
 ---
 
-## Bonus (extra — după Complet)
-- [ ] **Text** `SCOALA` pe fațadă, așezat în picioare *(dacă literele stau culcate, rotește-le cu săgeata de rotire)*  
-- [ ] Curte cu gard în jurul școlii  
-- [ ] Parcare cu 4 locuri (Box-uri subțiri)
+## Bonus ★★★ — Provocare: Primăria cu ceas
+*Doar dacă ai terminat Complet. În `T4_L04`, pe zona bej, dacă mai ai loc. Dacă nu, o faci lângă placă și o lași acolo, la înălțimea 4, fără să calci strada.*
+
+- [ ] **Treapta 1 — Corpul.** `Box` `16 · 16 · 28`. Ușă Hole `4 · 4 · 6`, jos. La `4` pe bej sau lângă placă.  
+- [ ] **Treapta 2 — Trei trepte.** Lățimi `14`, `11`, `8`, toate cu adâncimea `3` și grosimea `1`, cea mai lată jos.  
+- [ ] **Treapta 3 — Ceasul.** Un `Cylinder` `6 · 6 · 1` pe fața de sus a turnului, ieșit `1` mm.  
+- [ ] **Treapta 4 — Acele.** Două `Box` `0,4 · 2 · 0,4` și `0,4 · 1,2 · 0,4`, pe ceas, unul spre sus și unul spre dreapta.  
+- [ ] **Treapta 5 — Steagul mic.** Stâlp `0,6 · 0,6 · 4` și pânză `3 · 0,3 · 1,5` pe acoperiș.  
+- [ ] **Treapta 6 — Omul.** Un `Cylinder` `1 · 1 · 3` pe treapta de jos. Treapta e mai lată decât omul. Cu `Ruler` confirmi că omul are `3` mm.  
+
+**Verificare:** colegul vede ceasul, două ace și omul pe treapta cea mai lată.
+
+---
 
 ## Recapitulare rapidă
-1. Public = **trepte + intrare + semn**  
-2. **Ctrl+G** pe corp și găuri **înainte** de trepte  
-3. Coloanele: prima la loc, restul cu **Ctrl+D**
+1. Școala se cunoaște după trepte și steag  
+2. Spitalul se cunoaște după cruce  
+3. Treapta de jos e mai lată decât cea de sus  
+4. Ambele stau pe zona bej, la `4`  
+5. Coloanele lasă ușa liberă
 
-**Quiz scurt:**  
-- Cum recunoști o școală față de o casă?  
-- De ce dăm Ctrl+G înainte de trepte?  
-- Câți metri are școala ta în lățime? *(20)*
+## Quiz scurt
+1. Câți metri are școala de 16 mm înălțime?  
+2. De ce crucea iese din perete?  
+3. Care treaptă e mai lată și de ce?  
+4. Ce culoare are zona clădirilor publice?  
+5. Cât loc lași între coloanele din mijloc?
 
-## Temă
-Opțional, acasă, într-un proiect nou `T4_L04_B`: o clădire publică care ar mai trebui în cartier (bibliotecă? poliție?), cu semnul ei.
+## Temă (opțional)
+- Dacă ai doar Minim: acasă adaugi streașina.  
+- Dacă ai Complet: scrii pe foaie ce mai lipsește unei școli (curte, gard). Gardul îl poți pune în lecția 7, la parc, nu aici.  
+- Dacă ai terminat și Bonusul: schimbi ora de pe ceas, doar rotind acele.
+
+## Ce urmează
+În lecția 5 turnăm **străzile** în golul de 16 mm: asfalt, treceri de pietoni și trotuare.

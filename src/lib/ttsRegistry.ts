@@ -7,7 +7,7 @@ import { SCRATCH_M6_MODUL_ID } from '@/lib/scratchM6'
 import { arduinoModulNumar, arduinoTtsApiUrl, isArduinoLesson } from '@/lib/arduino'
 import { isPythonLesson, pythonModulNumar, pythonTtsApiUrl } from '@/lib/python'
 import { isRobloxLesson, robloxModulNumar, robloxTtsApiUrl } from '@/lib/roblox'
-import { isRoboticaLesson, roboticaModulNumar, roboticaTtsApiUrl } from '@/lib/robotica'
+import { areNaratieRobotica, roboticaModulNumar, roboticaTtsApiUrl } from '@/lib/robotica'
 import { cppModulNumar, cppTtsApiUrl, isCppLesson } from '@/lib/cpp'
 import { aiModulNumar, aiTtsApiUrl, isAiLesson } from '@/lib/ai'
 import { webModulNumar, webTtsApiUrl, isWebLesson } from '@/lib/web'
@@ -81,7 +81,7 @@ export function getAscultaConfig(modulId: string, ordine: number): AscultaConfig
   }
 
   const rob = roboticaModulNumar(modulId)
-  if (rob !== null && isRoboticaLesson(ordine)) {
+  if (rob !== null && areNaratieRobotica(rob, ordine)) {
     return { apiUrl: o => roboticaTtsApiUrl(rob, o), logLabel: `AscultaRoboticaM${rob}` }
   }
 

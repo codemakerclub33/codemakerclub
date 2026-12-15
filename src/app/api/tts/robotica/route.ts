@@ -3,7 +3,7 @@ import { getRoboticaSpeech, speechJsonResponse } from '@/lib/roboticaTts'
 
 export const maxDuration = 180
 
-/** Robotică WeDo · ?m=1 & ?l=1…10 */
+/** Robotică WeDo · ?m=1…2 & ?l=1…10, doar lecțiile cu narație */
 export async function GET(request: Request) {
   const refuz = await refuzAccesTts(request)
   if (refuz) return refuz

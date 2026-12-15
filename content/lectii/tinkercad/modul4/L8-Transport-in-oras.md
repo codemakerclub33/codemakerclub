@@ -1,23 +1,24 @@
 # Lecția 8 — Transport în oraș
+### Mașina, autobuzul și stația
 **Modulul 4 · Orașul nostru**  
-**Code Maker Club · City Builder**  
+**Code Maker Club · City Builder**
 
-> Azi faci o **mașină**, un **autobuz** și o **stație**, la aceeași scară ca restul orașului.  
-> Proiect: pe placa ta · `Prenume_Nume_T4_L08`
+> În Modulul 3, mașinuța era mare, ca să i se vadă axul. Azi aceeași idee stă **pe stradă**, la scara orașului: o mașină de câțiva milimetri, un autobuz cu ferestre și o stație lângă trotuar. Roțile rămân piese separate doar la bonus, unde remorca se cuplează cu joc, ca în lecția cu mașinuța.  
+> Proiect: **„Transportul”**  
+> Fișier: `Prenume_Nume_T4_L08` și `Prenume_Nume_T4_L08_B` (stația)
 
 ---
 
 ## Obiectiv
-La finalul orei ai pe stradă **o mașină și un autobuz**, fiecare pe banda lui, plus o **stație**.  
-**Minim:** mașină **10·4·2** + cabină **5·3,6·1,5** + **4 roți** **Ø3·0,8** · autobuz **24·5·8** cu **5 ferestre** și **4 roți Ø4·1** · stație (acoperiș **10·3·0,6** + 2 stâlpi **0,8·0,8·6**) · totul pe stradă / lângă ea, la scară.  
-**Complet:** Minim + **3 mașini** în culori diferite + un vehicul pe **cealaltă bandă** + semn de stație (stâlp + placă).
+La finalul orei pe asfalt se vede **trafic**, iar lângă trotuar o **stație**.  
+**Minim:** **Obiectul 1:** mașină (corp `10 · 4 · 2`, cabină `5 · 3,6 · 1,5`, **4 roți** `Ø3 · 0,8`) și autobuz (`24 · 5 · 8`, **5 ferestre**, **4 roți** `Ø4 · 1`), ambele pe asfalt, la înălțimea **4**. **Obiectul 2:** stație (acoperiș `10 · 3 · 0,6`, doi stâlpi `0,8 · 0,8 · 6`) lângă trotuar, nu pe bandă. Cel puțin **8 unelte diferite**.  
+**Ținta orei (Complet):** **3 mașini** de culori diferite, una pe cealaltă bandă, și un semn de stație (stâlp + placă).
 
 ## De ce contează
-Un vehicul prea mare nu încape pe stradă. Strada ta are **12 mm** lățime (două benzi de câte **6 mm**), deci:  
-mașina (**4 mm**) și autobuzul (**5 mm**) încap fiecare pe banda lui.  
-Mașina de **10 mm** înseamnă **5 m** în realitate — exact cât o mașină adevărată.
+O mașină de `4,5` m are cam `9–10` mm. Dacă o faci cât casa (`24` mm), nu mai e la scară și nu încape pe asfaltul de `12` mm.  
+Autobuzul de `24` mm lungime înseamnă `12` m. E lung cât o casă, dar îngust: `5` mm, ca să rămână pe stradă.
 
-**Notă:** imprimanta 3D **nu** e folosită la oră — doar design.
+**Notă:** imprimanta nu e la oră. Copia din L7. Vehiculele stau pe asfalt (fața la `4`). Trotuarul are doar `2` mm lățime, iar acoperișul stației are `3` mm adâncime, deci stația stă pe **zona** de lângă trotuar (fața la `4`), nu pe fâșie.
 
 ---
 
@@ -25,128 +26,150 @@ Mașina de **10 mm** înseamnă **5 m** în realitate — exact cât o mașină 
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–10 | Recap L7 · cât de lată e strada? cât de lungă e o mașină reală? |
-| 10–45 | Pas cu pas: mașina · autobuzul |
-| 45–100 | Stația · Minim → Complet → Bonus |
-| 100–120 | Recap, quiz, salvare |
+| 0–10 | Recap asfaltul de 12 mm · cât de lată are voie să fie o mașină? |
+| 10–42 | **Obiectul 1** — mașina și autobuzul |
+| 42–70 | **Obiectul 2** — stația |
+| 70–85 | **Complet** — încă două mașini și semnul |
+| 85–110 | **Bonus ★★★** — remorca cu cârlig |
+| 110–120 | Recap, quiz, salvare |
 
-**Unelte azi:** **Box** · **Cylinder** · **Hole** · **Align** (**L**) · **rotire (săgeata curbă, 90° = 4 pași de 22,5°)** · **Ctrl+D** · **Ctrl+G** · **View Cube** (Front, Top) · **Color**
+**Încearcă tu, adunate:** obiectul 1 = 23 min (în 32), obiectul 2 = 11 min (în 28), Complet = 12 min (în 15).
+
+**Unelte:** <span style="color:#1E90FF;font-weight:700">Box</span> · <span style="color:#1E90FF;font-weight:700">Cylinder</span> · <span style="color:#00A600;font-weight:700">Hole</span> · <span style="color:#E65722;font-weight:700">Align (L)</span> · <span style="color:#DC143C;font-weight:700">Ctrl+D</span> · <span style="color:#DC143C;font-weight:700">Ctrl+G</span> · <span style="color:#E65722;font-weight:700">conul negru</span> · <span style="color:#00A600;font-weight:700">Color</span> · <span style="color:#D400D4;font-weight:700">Front</span> · <span style="color:#D400D4;font-weight:700">Top</span>
 
 ---
 
 ## Pas cu pas
 
-### 1) Proiect nou
-1. Copia proiectului `Prenume_Nume_T4_L07` (**Duplicate**), redenumită `Prenume_Nume_T4_L08`  
-2. Snap Grid: **0.5 mm** *(avem piese mici)*
+**Obiectul 1 — Două vehicule**
 
-**Gata când:**  
-- [ ] Proiectul e creat și redenumit `Prenume_Nume_T4_L08`  
+### 1) Copia orașului
+1. Duplicate `T4_L07` → `Prenume_Nume_T4_L08`  
+2. Snap Grid **1.0 mm**. Pentru roți poți trece la **0.5 mm**
+
+**Încearcă tu — Copia (3 min)**  
+- [ ] Parcul și străzile sunt pe placă, numele e `T4_L08`  
 
 ### 2) Mașina
-Toate înălțimile sunt socotite **de la suprafața asfaltului (4 mm)**.
-1. **Cylinder** **3 · 3 · 0,8** *(roata)* → o rotești cu **4 pași** (90°) ca să stea **culcată**: din **Front** trebuie să vezi un **cerc**; o ridici la **4 mm** *(atinge asfaltul)*  
-2. **Box** **10 · 4 · 2** *(caroseria)* → ridicată la **5 mm** *(1 mm deasupra drumului — roțile o țin)*  
-3. **Box** **5 · 3,6 · 1,5** *(cabina)* → ridicată la **7 mm** *(pe caroserie)*; **L** cu caroseria: mijloc pe față–spate și mijloc pe stânga–dreapta  
-4. Roata: **L** cu caroseria → mijloc pe față–spate și pe stânga–dreapta; apoi o muți **3 mm spre stânga** și **2 mm spre față** *(centrul roții e pe marginea caroseriei, iese 0,4 mm afară)*  
-5. Roata → **Ctrl+D** → **6 mm spre dreapta** → selectezi ambele roți → **Ctrl+D** → **4 mm spre spate** → **4 roți**  
-6. Selectezi toate piesele → **Ctrl+G** → **Color**
+1. Corp `Box` **10 · 4 · 2**  
+2. Cabină `Box` **5 · 3,6 · 1,5** pe jumătatea din față a corpului  
+3. Roată `Cylinder` **3 · 3 · 0,8**, culcată (rotită 90° ca să stea ca o roată, nu ca un turn)  
+4. <span style="color:#DC143C;font-weight:700">Ctrl+D</span> până ai **4** roți, două pe fiecare latură, câte una spre fiecare capăt  
+5. <span style="color:#DC143C;font-weight:700">Ctrl+G</span> · o culoare pe caroserie  
+6. O pui pe asfalt, la **4**, pe o bandă, nu pe trecerea de pietoni și nu pe giratoriu
 
-**Gata când:**  
-- [ ] Mașina are caroserie, cabină și **4** roți  
-- [ ] Mașina e grupată și colorată  
+**Încearcă tu — Mașina (10 min)**  
+- [ ] Corp **10 · 4 · 2**, cabină, **4** roți  
+- [ ] Stă pe asfalt, la **4**, și e mai îngustă decât strada  
 
-### 3) Mașina pe stradă
-1. Mașina e deja la înălțimea corectă (roțile pe asfalt)  
-2. O pui pe **banda din față** a străzii orizontale *(centrul mașinii la 3 mm spre față de mijlocul străzii)*, cu lungimea de-a lungul străzii, **departe de trecerea de pietoni**  
-3. Din **Top**: mașina se vede între marginile străzii
+### 3) Autobuzul
+1. Corp `Box` **24 · 5 · 8**  
+2. Fereastră Hole **3 · 2 · 2**, intrată `1` mm în laterală, la înălțimea `4` față de baza corpului  
+3. <span style="color:#DC143C;font-weight:700">Ctrl+D</span> de **4** ori, pas **4 mm**: **5 ferestre**  
+4. Patru roți `Cylinder` **4 · 4 · 1**, culcate  
+5. Group. Îl pui pe cealaltă porțiune de asfalt, la **4**, fără să acopere o trecere
 
-**Gata când:**  
-- [ ] Mașina stă pe banda din față a străzii, între marginile ei (din **Top**)  
+**Încearcă tu — Autobuzul (10 min)**  
+- [ ] **24 · 5 · 8**, **5** ferestre, **4** roți, pe asfalt  
 
-### 4) Autobuzul
-1. **Box** **24 · 5 · 8** → galben, ridicat la **5 mm**  
-2. **Box** **3 · 6 · 3** → **Hole** *(fereastră care taie prin ambii pereți)*; **L** cu corpul: mijloc pe stânga–dreapta și pe față–spate; ridicată la **8 mm** *(3 mm deasupra bazei corpului)*; o muți **9 mm spre stânga** de mijloc  
-3. **Ctrl+D** → **4,5 mm spre dreapta** → **Ctrl+D** de încă 3 ori → **5 ferestre**  
-4. Selectezi corpul și ferestrele → **Ctrl+G**  
-5. Roata: **Cylinder** **4 · 4 · 1** culcat (4 pași de rotire) → **L** cu corpul: mijloc pe stânga–dreapta și pe față–spate; apoi o muți **8 mm** spre stânga de mijloc și **2,5 mm** spre față; ridicată la **4 mm** *(corpul autobuzului e la 5 mm)*; **Ctrl+D** → **16 mm spre dreapta** → selectezi ambele → **Ctrl+D** → **5 mm spre spate** → **4 roți**  
-6. Selectezi corpul autobuzului și roțile → **Ctrl+G**  
-7. Autobuzul (cu tot cu roți) → pe strada orizontală, pe **banda din spate**, cu fața în direcția contrară mașinii *(mașina merge spre dreapta, autobuzul spre stânga)*
+**Obiectul 2 — Stația**
 
-**Gata când:**  
-- [ ] Autobuzul (**24 · 5 · 8**) are **5** ferestre și roți  
-- [ ] Stă pe banda din spate, cu fața în direcția contrară mașinii  
+### 4) Doi stâlpi și un acoperiș
+1. Proiect `Prenume_Nume_T4_L08_B`  
+2. Doi stâlpi `Box` **0,8 · 0,8 · 6**, la `8` mm unul de altul  
+3. Acoperiș `Box` **10 · 3 · 0,6** pe ei  
+4. Group
 
-### 5) Stația
-1. **Box** **10 · 3 · 0,6** *(acoperișul)*, **2** stâlpi **Box** **0,8 · 0,8 · 6** la capetele din spate  
-2. Primul stâlp: **L** cu acoperișul → marginea din **stânga** și marginea din **spate**; ridicat la **4 mm**. **Ctrl+D** → copia → **L** cu acoperișul → marginea din **dreapta** *(al doilea stâlp, la celălalt capăt)*  
-3. Acoperișul: ridicat la **10 mm** *(4 + 6)*, deasupra stâlpilor  
-4. **Ctrl+G** → stația. O așezi pe **zona de clădiri publice**, la marginea dinspre strada orizontală, la **4 mm** *(nu pe trotuar)*
+**Încearcă tu — Stația (6 min)**  
+- [ ] Acoperiș **10 · 3 · 0,6** pe doi stâlpi de **6** mm  
 
-**Gata când:**  
-- [ ] Stația are acoperiș și **2** stâlpi  
-- [ ] Stă pe zona de clădiri publice, la **4 mm**  
+### 5) Lângă trotuar
+1. Copiezi stația în oraș, pe **zona** lipită de trotuar, cu baza la **4**. Fâșia de trotuar are `2` mm, acoperișul are `3` mm: pe fâșie nu încape  
+2. Nu o pui pe asfalt și nu o lași să iasă în bandă  
+3. Autobuzul poate sta în dreptul ei, pe stradă
 
-### 6) Complet
-1. **Mașini în plus:** mașina → **Ctrl+D** → mută-o în urma ei, cu spațiu între ele; schimbă culoarea fiecăreia (3 mașini)  
-2. **Un vehicul pe cealaltă bandă:** o mașină → **Ctrl+D** → rotită 180° (8 pași) → pe banda din spate  
-3. **Semn de stație:** **Cylinder** **0,6 · 0,6 · 10** *(stâlpul)* la **4 mm** și **Box** **3 · 0,3 · 3** *(placa albastră)*, **L** cu stâlpul (mijloc pe ambele axe), ridicată la **11 mm** *(sus pe stâlp)*
+**Încearcă tu — Locul (5 min)**  
+- [ ] Stația e pe zona de lângă trotuar, autobuzul pe asfalt, în dreptul ei  
 
-**Gata când:**  
-- [ ] Ai mai multe mașini, de culori diferite  
-- [ ] Ai un vehicul pe cealaltă bandă  
-- [ ] Ai un semn de stație  
+**Complet**
+
+### 6) Încă două mașini și semnul
+1. <span style="color:#DC143C;font-weight:700">Ctrl+D</span> pe mașină, de două ori. Culori diferite. Le așezi una în spatele alteia, cu **4 mm** între ele, pe aceeași bandă  
+2. Una dintre ele o muți pe **cealaltă bandă**, cu fața în sens opus: o rotești `180°`  
+3. Semn de stație: stâlp `Cylinder` `Ø0,6 · 7` și placă `Box` `3 · 0,3 · 2`, lângă stație. Stâlpul încape pe trotuar (are `0,6` mm). Placa are grosimea `0,3` spre stradă, ca să nu iasă de pe fâșia de `2` mm  
+4. Niciun vehicul nu stă pe dungile albe
+
+**Încearcă tu — Complet (12 min)**  
+- [ ] **3** mașini, culori diferite, una pe sensul celălalt  
+- [ ] Semn de stație lângă acoperiș  
 
 ---
 
 ## Greșeli frecvente
-1. **Roțile nu sunt culcate** — din Front nu se vede un cerc. Rotește cu 4 pași.  
-2. **Mașina stă pe jos, nu pe asfalt** — roțile trebuie ridicate la 4 mm.  
-3. **Mașina atinge drumul cu caroseria** — roțile la 4 mm, caroseria la 5 mm.  
-4. **Autobuzul iese din bandă** — are 5 mm, banda 6 mm; ține-l în mijlocul benzii.  
-5. **Ferestrele nu taie** — nu sunt Hole sau lipsește Ctrl+G.  
-6. **Stația nu atinge solul** — stâlpii sunt la 4 mm, nu în aer.  
-7. **Scara greșită** — mașina de 5 m = 10 mm.
+1. **Mașina e mai lată decât strada** — lățimea e `4`, strada are `12`. Dacă ai inversat `10` cu `4`, o rotești.  
+2. **Roțile stau ca niște turnuri** — cilindrul se culcă `90°`.  
+3. **Vehiculul stă pe iarbă** — îl muți pe fâșia gri de asfalt.  
+4. **Stația e în bandă** — stă pe zona de lângă trotuar, baza la `4`, nu pe asfalt.  
+5. **Ferestrele autobuzului trec prin tot corpul** — gaura intră `1` mm, pe o singură latură.
 
 ---
 
-## De făcut azi — „Transportul meu”
-
-### Minim vs Complet
+## De făcut azi — „Transportul”
 
 | | Ce trebuie |
 |--|------------|
-| **Minim** | Mașină (caroserie + cabină + 4 roți) · autobuz cu 5 ferestre și 4 roți · stație · toate pe stradă / lângă ea |
-| **Complet** | + 3 mașini în culori diferite + vehicul pe cealaltă bandă + semn de stație |
+| **Minim** | Pașii **1–5** — o mașină, un autobuz, o stație |
+| **Complet** | Minim + pasul **6** — 3 mașini, un semn |
 
-### Pasul 1 — Minim
-- [ ] Mașină cu 4 roți culcate, pe banda din față  
-- [ ] Autobuz cu 5 ferestre egale, 4 roți, pe banda din spate  
-- [ ] Stație cu acoperiș și 2 stâlpi  
+### Pasul 1 — Vehicule *(Minim)*
+- [ ] Mașină **10 · 4 · 2** + cabină + 4 roți  
+- [ ] Autobuz **24 · 5 · 8**, 5 ferestre, 4 roți  
+- [ ] Ambele pe asfalt, la **4**  
 
-### Pasul 2 — Complet
-- [ ] 3 mașini, culori diferite  
-- [ ] Vehicul pe cealaltă bandă  
-- [ ] Semn de stație  
-- [ ] **Color** · numele `T4_L08` e corect  
+### Pasul 2 — Stația *(Minim)*
+- [ ] Acoperiș **10 · 3 · 0,6**, stâlpi de **6**, pe zona de lângă trotuar  
+
+**→ Ai Minim când:** din Top, mașina și autobuzul sunt pe gri, stația pe zona de lângă trotuar.
+
+### Pasul 3 — Complet
+- [ ] 3 mașini, culori diferite, una întoarsă · semn de stație  
+
+**Gata Complet când:** spui câți metri are autobuzul (`12`) și de ce nu are voie să stea pe trecere.
 
 ---
 
-## Bonus (extra — după Complet)
-- [ ] Un biciclist: două Cylinder mici culcate + un Box pentru cadru  
-- [ ] Un camion: caroserie + remorcă  
-- [ ] O parcare: patru dreptunghiuri albe pe marginea străzii
+## Bonus ★★★ — Provocare: Remorca
+*Doar dacă ai terminat Complet. În `T4_L08`, în spatele unei mașini. Cârligul are joc, ca la mașinuța din Modulul 3.*
+
+- [ ] **Treapta 1 — Lada.** `Box` `8 · 4 · 2`, la `4`, pe aceeași bandă, la `6` mm în spatele mașinii.  
+- [ ] **Treapta 2 — Două roți.** Doi `Cylinder` `Ø3 · 0,8`, culcați, pe laturile lăzii. Grupate cu lada.  
+- [ ] **Treapta 3 — Proțapul.** Un `Box` `6 · 1 · 0,6` din fața lăzii spre mașină. La capăt, o gaură Hole `Ø2`.  
+- [ ] **Treapta 4 — Cârligul.** Pe spatele mașinii, un `Cylinder` `Ø1,2 · 2`, vertical. E mai subțire decât gaura. **Nu** grupezi remorca cu mașina.  
+- [ ] **Treapta 5 — Cuplarea.** Așezi gaura peste cârlig. Rămâne aer în gaură.  
+- [ ] **Treapta 6 — Proba.** Muți remorca `2` mm în lateral și o aduci la loc. Mașina nu se mișcă odată cu ea. Cu `Ruler`, între ele ai lăsat locul proțapului.  
+
+**Verificare:** colegul ridică remorca de pe cârlig și o pune la loc. Mașina rămâne pe bandă.
+
+---
 
 ## Recapitulare rapidă
-1. Mașina reală de 5 m = **10 mm** în model  
-2. Strada are două benzi de **6 mm**  
-3. Roțile: **cilindru culcat** (4 pași de rotire)  
-4. Ferestrele autobuzului: o gaură, copiată cu **Ctrl+D**
+1. La scara orașului, mașina are câțiva milimetri și încape pe asfalt  
+2. Autobuzul e lung, dar tot pe stradă  
+3. Stația stă pe zona de lângă trotuar, baza la `4`  
+4. Trecerea de pietoni rămâne liberă  
+5. Remorca se cuplează cu joc și rămâne o piesă separată
 
-**Quiz scurt:**  
-- Cât de lungă e o mașină de 6 m în model? *(12 mm)*  
-- De ce roțile se rotesc 90°?  
-- Încape autobuzul pe o bandă? De ce?
+## Quiz scurt
+1. De ce mașina din oraș e mai mică decât mașinuța din Modulul 3?  
+2. Cât e lățimea mașinii și cât e strada?  
+3. Unde stă stația?  
+4. Câte ferestre are autobuzul?  
+5. De ce remorca nu se grupează cu mașina?
 
-## Temă
-Opțional: află cât de lung e autobuzul din orașul tău (aprox. 12 m). Câți mm are în modelul nostru?
+## Temă (opțional)
+- Dacă ai doar Minim: acasă schimbi culoarea mașinii și o muți `10` mm mai în față, tot pe asfalt.  
+- Dacă ai Complet: numeri roțile de pe stradă.  
+- Dacă ai terminat și Bonusul: a doua remorcă, cu același cârlig, în șir.
+
+## Ce urmează
+În lecția 9 adăugăm **felinare**, **semafor** și **indicatoare**, mici și repetate pe același pas.

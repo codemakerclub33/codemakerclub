@@ -28,4 +28,6 @@ Minim cu cod înseamnă: buclă cu etaje de la douăzeci la doisprezece și dou�
 
 Recapitulare. Parametrul este un număr care schimbă obiectul. Bucla pune etajele, variabilele le schimbă mărimea. Două rulări dau două variante din aceeași idee. Fără cod, aceeași idee se face cu Box-uri.
 
+Provocarea cu trei stele are șase trepte: etaje cilindrice, acoperișul după buclă, șase etaje, trei etaje cu acoperișul tot pe ultimul, vasul care se lățește și două rulări, scund și înalt. Sunt cele două blocuri din centru, dintr-un singur program.
+
 Succes la turnul tău parametric.

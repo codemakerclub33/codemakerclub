@@ -1,7 +1,7 @@
 import { readFileSync, readdirSync, existsSync } from 'fs'
 import path from 'path'
 import { createHash } from 'crypto'
-import { ROBOTICA_LESSON_COUNT } from '@/lib/robotica'
+import { areNaratieRobotica, ROBOTICA_LESSON_COUNT, ROBOTICA_MODUL_IDS } from '@/lib/robotica'
 import { speechJsonResponse, type ScratchM1SpeechResult } from '@/lib/scratchM1Tts'
 import { getCachedUrl, saveAudio, synthesize } from '@/lib/tinkercadTts'
 
@@ -17,13 +17,16 @@ function naratiePath(modul: number, lesson: number): string | null {
 
 export type RoboticaSpeechResult = ScratchM1SpeechResult
 
-/** Resolve or generate TTS for Robotică WeDo modul 1, lecția 1–10. */
+/** Resolve or generate TTS for Robotică WeDo, doar lecțiile care au narație. */
 export async function getRoboticaSpeech(modul: number, lesson: number): Promise<RoboticaSpeechResult> {
-  if (!Number.isInteger(modul) || modul !== 1) {
-    return { ok: false, status: 400, error: 'Parametru m invalid. Folosește ?m=1.' }
+  if (!Number.isInteger(modul) || !(modul in ROBOTICA_MODUL_IDS)) {
+    return { ok: false, status: 400, error: 'Parametru m invalid. Folosește ?m=1 sau ?m=2.' }
   }
   if (!Number.isInteger(lesson) || lesson < 1 || lesson > ROBOTICA_LESSON_COUNT) {
     return { ok: false, status: 400, error: `Parametru l invalid. Folosește ?l=1 … ?l=${ROBOTICA_LESSON_COUNT}.` }
+  }
+  if (!areNaratieRobotica(modul, lesson)) {
+    return { ok: false, status: 404, error: `Narația M${modul} L${lesson} lipsește.` }
   }
   const file = naratiePath(modul, lesson)
   if (!file) return { ok: false, status: 404, error: `Narația M${modul} L${lesson} lipsește.` }

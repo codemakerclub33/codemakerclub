@@ -5,9 +5,9 @@
 
 | # | Fișier | Focus |
 |---|--------|--------|
-| 1 | [L1-Recap-misiune.md](./L1-Recap-misiune.md) | Recap + prototip |
-| 2 | [L2-Proiect-Brat.md](./L2-Proiect-Brat.md) | Braț / ridicător |
-| 3 | [L3-Proiect-Bariera.md](./L3-Proiect-Bariera.md) | Bariera automată |
+| 1 | [L1-Recap-misiune.md](./L1-Recap-misiune.md) | Brațul lui Milo |
+| 2 | [L2-Proiect-Brat.md](./L2-Proiect-Brat.md) | Cleștele |
+| 3 | [L3-Proiect-Bariera.md](./L3-Proiect-Bariera.md) | Alarma vulcanului |
 | 4 | [L4-Proiect-Alarma.md](./L4-Proiect-Alarma.md) | Alarmă / paznic |
 | 5 | [L5-Proiect-Impingator.md](./L5-Proiect-Impingator.md) | Împingător / sortare |
 | 6 | [L6-Doi-senzori.md](./L6-Doi-senzori.md) | Logică 2 senzori |

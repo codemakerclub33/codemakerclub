@@ -1,24 +1,31 @@
 # Lecția 1 — Planul orașului
+### Scara, placa și cele patru zone
 **Modulul 4 · Orașul nostru**  
-**Code Maker Club · City Builder**  
+**Code Maker Club · City Builder**
 
-> Azi stabilim **scara** și **placa** pe care construiești tot modulul: un cartier mic al orașului nostru.  
-> Proiect: **„Cartierul meu”** · `Prenume_Nume_T4_L01` (poți adăuga zona: `_Nord`, `_Est`, `_Sud`, `_Vest`)
+> Insula din Modulul 1 crește. Azi pui **planul cartierului**: o placă pe care, lecție de lecție, se ridică orașul întreg. Toți colegii folosesc **aceeași placă și aceeași scară**, ca la final plăcile să se lipească una de alta.  
+> Proiect: **„Cartierul meu”**  
+> Fișier: `Prenume_Nume_T4_L01` (placa) și `Prenume_Nume_T4_L01_B` (legenda)
 
 ---
 
 ## Obiectiv
-La finalul orei ai o **placă de 150 × 150 mm** cu **4 zone** colorate și **scara** scrisă pe ea: **1 m real = 2 mm în model**.  
-**Minim:** placă **150·150·3** · scara scrisă cu Text (`1 m = 2 mm`) · **4 zone** de **67·67·1** (în colțuri, cu un gol de 16 mm între ele): locuințe, parc, centru, clădiri publice, fiecare de altă culoare.  
-**Complet:** Minim + **legenda** (4 pătrățele colorate + nume) + **numele cartierului** + o **săgeată N** pentru nord.
+La finalul orei ai **două piese**: **Placa cartierului** și **Legenda**.  
+**Minim:** **Obiectul 1:** placă `150 × 150 × 3`, textul scării `1 m = 2 mm`, **4 zone** `67 × 67 × 1` în colțuri, cu un gol de `16` mm între ele, fiecare de altă culoare, așezate la înălțimea `3`. **Obiectul 2:** o plăcuță-legendă `60 × 36 × 2`, cu 4 pătrățele și numele zonelor. Cel puțin **8 unelte diferite**.  
+**Ținta orei (Complet):** numele cartierului pe placă, săgeata **N** și distanțele verificate cu <span style="color:#E65722;font-weight:700">Ruler</span>.
 
 ## De ce contează
-Toți elevii folosesc **aceeași placă și aceeași scară**, ca plăcile să se potrivească la sfârșit într-un oraș mare.  
-Scara te ajută să știi cât de mare e o casă, o stradă sau o mașină față de realitate.
+Fără o scară comună, casa ta și casa colegului nu au aceeași mărime, iar străzile nu se întâlnesc.  
+**1 m real = 2 mm** în model. Placa de `150` mm înseamnă `75` m în oraș. Golul de `16` mm dintre zone este strada: `8` m lățime.
 
-**Scara:** 1 m real = **2 mm** în model. O casă de 10 m lungime are 20 mm. O stradă de 8 m lățime are 16 mm.
+| Colț, privit de sus | Zonă | Culoare |
+|---------------------|------|---------|
+| Stânga-spate | Locuințe | verde |
+| Dreapta-spate | Parc | verde deschis |
+| Stânga-față | Centru | gri |
+| Dreapta-față | Clădiri publice | bej |
 
-**Notă:** imprimanta 3D **nu** e folosită la oră — doar design.
+**Notă:** imprimanta 3D **nu** e folosită la oră — doar design. Piesele noi le faci **lângă** placă, pe plan. Dacă le scapi pe placă, se așază la `3` mm.
 
 ---
 
@@ -26,118 +33,186 @@ Scara te ajută să știi cât de mare e o casă, o stradă sau o mașină faț�
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–15 | Ce e o scară? Calculăm: o casă de 10 m, o mașină de 4 m, o stradă de 8 m → câți mm? |
-| 15–45 | Pas cu pas: placa · zonele în colțuri · culori |
-| 45–100 | Minim → Complet (text, legendă, săgeată N) → Bonus |
-| 100–120 | Tur rapid al planurilor, recap, salvare |
+| 0–10 | Recap insula din M1 · calcul: casa de 12 m, strada de 8 m, placa de 150 mm |
+| 10–42 | **Obiectul 1** — placa și cele 4 zone (Minim) |
+| 42–72 | **Obiectul 2** — legenda (Minim) |
+| 72–85 | **Complet** — numele cartierului, săgeata N, Ruler |
+| 85–110 | **Bonus ★★★** — poarta și grila, pe trepte |
+| 110–120 | Recap, quiz, salvare |
 
-**Unelte azi:** **Box** · **Text** · **Align** (**L**, inclusiv marginile) · mărimi cu numere · **Ctrl+D** · **conul negru** · **Color** · **View Cube**
+**Încearcă tu, adunate:** obiectul 1 = 26 min (în 32), obiectul 2 = 15 min (în 30), Complet = 13 min (în 13).
+
+**Uneltele de azi:**
+
+| Unealtă | Ce face |
+|---------|---------|
+| <span style="color:#1E90FF;font-weight:700">Box</span>, <span style="color:#1E90FF;font-weight:700">Text</span>, <span style="color:#1E90FF;font-weight:700">Wedge</span> | placa, scrisul, săgeata |
+| <span style="color:#E65722;font-weight:700">mărimi cu numere</span> | scrii `150`, `67`, `16` în pătrățelul alb |
+| <span style="color:#E65722;font-weight:700">Align (L)</span> | lipește zonele de colțurile plăcii |
+| <span style="color:#E65722;font-weight:700">conul negru</span> | ridică zona la `3` mm, ca să stea pe placă |
+| <span style="color:#DC143C;font-weight:700">Ctrl+D</span> | copiază o zonă |
+| <span style="color:#00A600;font-weight:700">Color</span> | o culoare pe zonă |
+| <span style="color:#D400D4;font-weight:700">Top</span> | vezi golul de 16 mm |
+| <span style="color:#E65722;font-weight:700">Ruler</span> | măsoară golul și placa |
 
 ---
 
 ## Pas cu pas
 
-### 1) Proiect nou și calculul scării
-1. **Create new design** · nume `Prenume_Nume_T4_L01`  
-2. Calculezi (în minte sau cu calculatorul): **1 m = 2 mm** → o casă de 10 m = **__ mm** · o mașină de 4 m = **__ mm** · o stradă de 8 m = **__ mm** *(20 · 8 · 16)*  
-3. Snap Grid: **1.0 mm**
+**Obiectul 1 — Placa cartierului**
 
-**Gata când:**  
-- [ ] Ai calculat mărimile pentru scara **1 m = 2 mm**  
+### 1) Proiect nou și scara
+1. **Create new design** · nume `Prenume_Nume_T4_L01`  
+2. <span style="color:#E65722;font-weight:700">Snap Grid</span>: **1.0 mm**  
+3. Pe o foaie: `12 m × 2 = 24 mm` (casa), `8 m × 2 = 16 mm` (strada), `150 ÷ 2 = 75 m` (placa)
+
+**Încearcă tu — Proiect nou (4 min)**  
+- [ ] Proiectul se numește `Prenume_Nume_T4_L01`  
+- [ ] Ai scris cele trei calcule  
 
 ### 2) Placa
-1. **Box** → **150 · 150 · 3** *(un pătrat de 75 m × 75 m în realitate)*  
-2. Culoare neutră (gri deschis)
+1. <span style="color:#1E90FF;font-weight:700">Box</span> → **150 · 150 · 3**  
+2. <span style="color:#00A600;font-weight:700">Color</span>: gri închis  
+3. <span style="color:#E65722;font-weight:700">D</span> — stă pe plan  
 
-**Gata când:**  
-- [ ] Placa are **150 · 150 · 3** și o culoare neutră  
+**Încearcă tu — Placa (3 min)**  
+- [ ] Placa are **150 · 150 · 3** și stă pe plan  
 
-### 3) Cele 4 zone
-1. **Box** → **67 · 67 · 1** → **L** cu placa → punctul din **stânga** și punctul din **spate** *(colțul din stânga-spate)*  
-2. Îl ridici cu conul negru la **3 mm** — stă pe placă  
-3. **Ctrl+D** → copia → **L** cu placa → punctul din **dreapta** și punctul din **spate**  
-4. **Ctrl+D** → alta → **L** → **stânga** și **față**  
-5. **Ctrl+D** → ultima → **L** → **dreapta** și **față**  
-6. Între zone rămâne un gol de **16 mm** — acolo vor veni străzile  
-7. **Color** pe zone: **stânga-spate** = locuințe (galben), **dreapta-spate** = parc (verde), **stânga-față** = centru (portocaliu), **dreapta-față** = clădiri publice (albastru)
+### 3) Prima zonă, în colț
+1. <span style="color:#1E90FF;font-weight:700">Box</span> → **67 · 67 · 1**, **lângă** placă  
+2. O tragi peste colțul **stânga-spate** al plăcii → <span style="color:#E65722;font-weight:700">L</span> → punctul din **stânga** și punctul din **spate**  
+3. <span style="color:#E65722;font-weight:700">conul negru</span> → **3** — zona stă pe placă, fața de sus e la `4` mm  
+4. <span style="color:#00A600;font-weight:700">Color</span>: verde. Aceasta e zona de **locuințe**
 
-**Gata când:**  
-- [ ] Ai **4** zone (**67 · 67 · 1**), la **3 mm** înălțime  
-- [ ] Între zone sunt **16 mm** (pentru străzi)  
-- [ ] Zonele au culori diferite (locuințe, parc, centru, clădiri publice)  
+**Încearcă tu — Prima zonă (6 min)**  
+- [ ] Zona are **67 · 67 · 1**, e în colțul stânga-spate și e ridicată la **3**  
 
-### 4) Scara pe placă
-1. **Text** (din Basic Shapes) → scrii `1 m = 2 mm`; înălțime (Height) **1 mm**; îl tragi de pătratele albe până are cam **30 mm** lungime  
-2. Îl pui **pe zona de locuințe**, lângă marginea plăcii, ridicat la **4 mm** *(NU în golurile dintre zone: în L5 acolo vin străzile și ți-ar acoperi textul)*  
-3. Verifici din **Top** că se citește
+### 4) Celelalte trei zone
+1. <span style="color:#DC143C;font-weight:700">Ctrl+D</span> pe zonă. O aliniezi în colțul **dreapta-spate** (dreapta + spate). Culoare verde deschis: **parcul**  
+2. Încă o copie, colțul **stânga-față**: gri, **centrul**  
+3. Încă o copie, colțul **dreapta-față**: bej, **clădiri publice**  
+4. <span style="color:#D400D4;font-weight:700">Top</span>: între zone se vede un gol în cruce, de **16 mm**
 
-**Gata când:**  
-- [ ] Textul `1 m = 2 mm` e pe zona de locuințe, la **4 mm**  
-- [ ] Se citește din **Top**  
+**Încearcă tu — Patru zone (8 min)**  
+- [ ] Sunt **4** zone, câte una în fiecare colț, culori diferite  
+- [ ] Golul dintre ele e o cruce de **16 mm**  
 
-### 5) Complet — legenda, numele, săgeata
-1. **Legenda:** 4 pătrățele **5 · 5 · 1** în culorile zonelor, într-un rând pe **zona de parc**, lângă marginea din spate a plăcii, ridicate la **4 mm**, cu câte un **Text** mic lângă fiecare *(„Locuințe”, „Parc”…; poți scrie doar „Loc.”, „Parc”, „Centru”, „Publ.”)*  
-2. **Numele cartierului:** **Text** ex. `Cartierul Nord`, pe **zona de centru**, lângă marginea plăcii, ridicat la **4 mm**  
-3. **Săgeata N:** un **Wedge** sau un **Cone** mic (6 mm) + litera `N`, pe **zona de locuințe**, lângă marginea din spate, la **4 mm**
+### 5) Textul scării
+1. <span style="color:#1E90FF;font-weight:700">Text</span> → `1 m = 2 mm` · înălțime **4** · lungime cam **40**  
+2. Îl pui pe zona de centru, ridicat la **4** (stă pe fața zonei)  
+3. Din <span style="color:#D400D4;font-weight:700">Top</span> citești textul: nu e în oglindă  
 
-*(Tot ce scrii rămâne la marginea zonelor, ca să fie loc pentru clădiri. În golurile dintre zone vin străzile.)*
+**Încearcă tu — Textul scării (5 min)**  
+- [ ] Pe centru scrie `1 m = 2 mm` și se citește normal  
 
-**Gata când:**  
-- [ ] Legenda are **4** pătrățele în culorile zonelor  
-- [ ] Numele cartierului e scris pe zona de centru  
-- [ ] Săgeata **N** e pe zona de locuințe  
+**Obiectul 2 — Legenda**
+
+### 6) Plăcuța
+1. **Create new design** · `Prenume_Nume_T4_L01_B` · Snap Grid **1.0 mm**  
+2. <span style="color:#1E90FF;font-weight:700">Box</span> → **60 · 36 · 2**  
+
+**Încearcă tu — Plăcuța (3 min)**  
+- [ ] Legenda are **60 · 36 · 2**  
+
+### 7) Patru pătrățele
+1. <span style="color:#1E90FF;font-weight:700">Box</span> → **8 · 8 · 1**, ridicat la **2**  
+2. <span style="color:#DC143C;font-weight:700">Ctrl+D</span> de **3** ori. Le așezi într-o coloană, la **8 mm** una de alta (Snap Grid **1.0**, săgeți)  
+3. Aceleași 4 culori ca zonele: verde, verde deschis, gri, bej  
+
+**Încearcă tu — Pătrățele (6 min)**  
+- [ ] Sunt **4** pătrățele **8 · 8 · 1**, la **8 mm** una de alta, pe plăcuță  
+
+### 8) Numele zonelor
+1. Patru <span style="color:#1E90FF;font-weight:700">Text</span>, înălțime **3**: `Case`, `Parc`, `Centru`, `Public`  
+2. Fiecare text stă în dreptul pătrățelului lui, ridicat la **2**  
+3. <span style="color:#DC143C;font-weight:700">Ctrl+A</span> → <span style="color:#DC143C;font-weight:700">Ctrl+G</span>
+
+**Încearcă tu — Numele (6 min)**  
+- [ ] Fiecare pătrățel are numele lui și legenda e grupată  
+
+**Complet**
+
+### 9) Numele cartierului și nordul
+*Deschizi din nou `Prenume_Nume_T4_L01`.*
+
+1. <span style="color:#1E90FF;font-weight:700">Text</span> cu numele cartierului tău, înălțime **6**, pe zona de locuințe, la **4**  
+2. Săgeata N: <span style="color:#1E90FF;font-weight:700">Wedge</span> **8 · 4 · 1**, vârful spre **spate** (acela e nordul), pe zona de parc, la **4**. Lângă ea, textul `N`  
+3. <span style="color:#E65722;font-weight:700">Ruler</span>: placa `150`, golul dintre două zone `16`, o zonă `67`
+
+**Încearcă tu — Complet (13 min)**  
+- [ ] Numele cartierului se citește de sus  
+- [ ] Săgeata arată spre spate și are litera **N**  
+- [ ] Ruler confirmă **150**, **16** și **67**  
 
 ---
 
 ## Greșeli frecvente
-1. **Scara schimbată** — toate piesele din modul trebuie să respecte 1 m = 2 mm. Calculează înainte să tragi.  
-2. **Zonele se ating** — nu ai lăsat golul de 16 mm. Fiecare zonă se lipește de **colț**, cu **L**.  
-3. **Zonele sunt în aer** — ai uitat să le ridici la 3 mm.  
-4. **Textul nu se vede** — e prea mic sau pe aceeași culoare cu placa. Mărește-l, schimbă culoarea.  
-5. **Placa nu e 150** — verifică numerele; plăcile trebuie să fie **identice** pentru toți.  
-6. **Textul e îngropat în placă sau în zonă** — ridică-l la 4 mm, pe zonă.
+1. **Zona a intrat în placă** — ai uitat conul negru la `3`. Ridic-o.  
+2. **Golul nu e 16 mm** — zona nu e lipită de colț. Refă <span style="color:#E65722;font-weight:700">L</span> pe colț.  
+3. **Textul e în oglindă** — rotește-l `180°` pe săgeata curbă de pe plan.  
+4. **Zonele au culori amestecate** — verifică tabelul înainte de a construi pe ele.  
+5. **Ai grupat zona cu placa** — <span style="color:#DC143C;font-weight:700">Ctrl+Shift+G</span>. Placa rămâne separată, ca să o măsori.
 
 ---
 
 ## De făcut azi — „Cartierul meu”
 
-### Minim vs Complet
-
 | | Ce trebuie |
 |--|------------|
-| **Minim** | Placă 150·150·3 · scara scrisă · 4 zone 67·67·1 în colțuri, culori diferite |
-| **Complet** | + legenda + numele cartierului + săgeata N |
+| **Minim** | **Pașii 1–8** — placa, 4 zone, textul scării și legenda, cu cel puțin **8 unelte diferite** |
+| **Complet** | Minim + **Pasul 9** — numele, săgeata N, Ruler |
 
-### Pasul 1 — Minim
-- [ ] Calculul scării făcut  
-- [ ] Placă **150·150·3**  
-- [ ] 4 zone **67·67·1**, câte una în fiecare colț, ridicate la 3 mm  
-- [ ] Culori diferite, golul de 16 mm între zone  
-- [ ] Text cu scara pe placă  
+Dacă rămâi în urmă: **oprește-te la Minim**. Placa asta e baza pentru tot modulul.
 
-### Pasul 2 — Complet
-- [ ] Legendă cu 4 culori + nume  
-- [ ] Numele cartierului  
-- [ ] Săgeată **N**  
-- [ ] Numele `T4_L01` e corect  
+### Pasul 1 — Placa *(Minim)*
+- [ ] **150 · 150 · 3**  
+- [ ] 4 zone **67 · 67 · 1** în colțuri, la înălțimea **3**, culori diferite  
+- [ ] Gol de **16 mm** · text `1 m = 2 mm`  
+
+### Pasul 2 — Legenda *(Minim)*
+- [ ] Plăcuță **60 · 36 · 2**, 4 pătrățele, 4 nume, grupată  
+
+**→ Ai Minim când:** un coleg spune, doar uitându-se, care colț e parcul și cât de lată e strada.
+
+### Pasul 3 — Complet
+- [ ] Numele cartierului · săgeata **N** · Ruler pe **150**, **16**, **67**  
+
+**Gata Complet când:** spui câți metri reali are placa (`75`) și strada (`8`).
 
 ---
 
-## Bonus (extra — după Complet)
-- [ ] Grila: linii subțiri (Box 150·0,3·0,3) din 25 în 25 mm, ridicate la 4 mm, ca pe o hartă  
-- [ ] O poartă a orașului la marginea plăcii  
-- [ ] Calculează: cât de lungă e placa în realitate? *(150 mm = 75 m)*
+## Bonus ★★★ — Provocare: Poarta cartierului
+*Doar dacă ai terminat Complet. Lucrezi în `Prenume_Nume_T4_L01`, pe trepte. Treapta următoare începe după ce ai încheiat-o pe cea dinainte.*
+
+- [ ] **Treapta 1 — Grila.** Două <span style="color:#1E90FF;font-weight:700">Box</span> `150 · 0,4 · 0,4`, ridicate la `4`, una pe mijlocul lung și una pe mijlocul lat. Din `Top` se încrucișează în centrul străzii.  
+- [ ] **Treapta 2 — Doi stâlpi.** Doi <span style="color:#1E90FF;font-weight:700">Box</span> `4 · 4 · 12`, de o parte și de alta a străzii de pe marginea din **față**, la `2` mm de asfaltul viitor (golul de 16 mm). Ridicați la `3`.  
+- [ ] **Treapta 3 — Buiandrugul.** Un `Box` `24 · 4 · 3` pe cei doi stâlpi, la înălțimea `15`. Nu atinge placa.  
+- [ ] **Treapta 4 — Omul la scară.** Un `Cylinder` `1 · 1 · 3` (un om de `1,5` m). Îl pui lângă poartă, la `3`. E mult mai mic decât stâlpul.  
+- [ ] **Treapta 5 — Copacul de probă.** Trunchi `Cylinder` `2 · 2 · 6` și coroană `Cone` `6 · 6 · 6`, grupate, în parcul gol, la `3`.  
+- [ ] **Treapta 6 — Verificarea.** Cu `Ruler`: poarta lasă liber golul de `16` mm, iar omul are `3` mm înălțime. Spui colegului câți metri are stâlpul în realitate (`6` m).  
+
+**Verificare:** colegul trece cu degetul prin poartă fără să atingă stâlpii și vede golul de stradă liber.
+
+---
 
 ## Recapitulare rapidă
 1. Scara orașului: **1 m = 2 mm**  
-2. Placa: **150 × 150 × 3**, la fel pentru toți  
-3. Zonele în colțuri, **16 mm** între ele  
-4. Din L5, în gol vin străzile
+2. Placa **150 × 150 × 3** e aceeași pentru toți  
+3. Patru zone în colțuri, gol de **16 mm** pentru străzi  
+4. Legenda spune ce culoare e fiecare zonă  
+5. Nordul e spre **spatele** plăcii
 
-**Quiz scurt:**  
-- Câți mm are o casă de 12 m?  
-- De ce toate plăcile au aceleași mărimi?  
-- Cât e golul dintre zone? Ce vine acolo?
+## Quiz scurt
+1. Câți mm are o casă de 12 m?  
+2. Câți metri reali are placa?  
+3. De ce toate plăcile au aceleași mărimi?  
+4. La ce înălțime stă o zonă și de ce?  
+5. Care colț este parcul?
 
-## Temă
-Opțional: măsori o stradă din orașul tău (pe o hartă online sau cu pașii) și calculezi în mm cât ar fi pe placă. Verifici cu o piesă de probă în Tinkercad, cu Ruler.
+## Temă (opțional)
+- Dacă ai doar Minim: acasă adaugi numele și săgeata N.  
+- Dacă ai Complet: măsori o stradă din orașul tău și calculezi câți mm ar avea pe placă.  
+- Dacă ai terminat și Bonusul: într-un proiect nou `T4_L01_D`, un al doilea om și un al doilea copac, la aceeași scară.
+
+## Ce urmează
+În lecția 2 construim **casele** pe zona verde: un șablon pe care îl copiezi, cu acoperișuri diferite.

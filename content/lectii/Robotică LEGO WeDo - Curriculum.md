@@ -28,9 +28,9 @@
 
 | # | Titlu | Focus (~2h) |
 |---|--------|-------------|
-| 1 | Recap + misiunea M2 | Prototip |
-| 2 | Braț / ridicător | Mecanism vertical |
-| 3 | Bariera / poarta automată | Senzor → motor |
+| 1 | Brațul lui Milo | Senzor de mișcare + floare |
+| 2 | Cleștele | Închide și deschide |
+| 3 | Alarma vulcanului | Acul și scuturarea |
 | 4 | Alarmă / paznic | Detectare + alertă |
 | 5 | Împingător / sortare | Automatizare |
 | 6 | Doi senzori, un robot | Logică grea |

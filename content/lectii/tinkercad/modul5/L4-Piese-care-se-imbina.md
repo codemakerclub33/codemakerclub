@@ -3,7 +3,7 @@
 **Code Maker Club · Design Pro**  
 **Public:** recomandat **10+**
 
-> Azi faci o **îmbinare cu cheie** (ca la agățătoarele de perete): un bolț cu cap trece printr-o gaură mare și apoi **alunecă** într-o fantă îngustă, unde se **blochează**.  
+> Banca din parc era un singur grup. Azi piciorul ei se prinde cu o **îmbinare cu cheie**: bolțul trece prin gaura mare și se blochează în fanta îngustă.  
 > Proiect: **„Îmbinarea mea”** · `Prenume_Nume_T5_L04`
 
 ---
@@ -25,10 +25,11 @@ Mărimile sunt gândite cu **joc** (L3): capul Ø9 trece prin gaura Ø10; axul �
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–15 | Cum funcționează agățătoarea de perete? Citim schema |
-| 15–55 | Pas cu pas: placa A cu gaură-cheie · placa B cu bolț |
-| 55–100 | Minim → Complet (al doilea bolț, asamblare) |
-| 100–120 | Verificare din Front, recap, salvare |
+| 0–10 | Cum funcționează agățătoarea de perete? Citim schema |
+| 10–45 | Placa A cu gaură-cheie · placa B cu bolț |
+| 45–80 | Complet: al doilea bolț și asamblarea |
+| 80–105 | **Bonus ★★★** — piciorul băncii, 6 trepte |
+| 105–120 | Verificare din Front, recap, salvare |
 
 **Unelte azi:** **Box** · **Cylinder** · **Hole** · mărimi cu numere *(zecimale cu punct: 5.4)* · mutare cu **săgețile** · **Align** (**L**) · **Ctrl+D** · **Ctrl+G** · **Ctrl+Shift+G** · **Ruler** · **View Cube** (Front, Top)
 
@@ -143,10 +144,15 @@ Atenție: dacă mărești un Group, **întinzi și bolțul, și găurile**. De a
 
 ---
 
-## Bonus (extra — după Complet)
-- [ ] Un mic „opritor” la capătul fantei, ca bolțul să nu iasă  
-- [ ] Capul bolțului cu un șanț pentru șurubelniță *(Hole mic)*  
-- [ ] Spune colegului: unde ai folosi o astfel de îmbinare acasă?
+## Bonus ★★★ — Provocare: Piciorul băncii
+*Doar dacă ai terminat Complet. Banca din parc se prinde cu bolțul de azi, nu cu lipici.*
+
+- [ ] **Treapta 1 — Opritorul.** Un `Box` mic la capătul fantei, ca bolțul să nu iasă. Nu astupă intrarea lată.  
+- [ ] **Treapta 2 — Șanțul.** Pe capul bolțului, un Hole îngust, ca urma unei șurubelnițe.  
+- [ ] **Treapta 3 — A doua fantă.** Aceeași pereche gaură-cheie, la **22 mm** de ultima, ca la Complet. Ultima gaură e la `32`, deci cea nouă are centrul la **54**, iar fanta ei se termină la **68**. Pe placa de `55` nu încape. Mărești placa A la **75 · 30 · 5** și placa B la **65 · 20 · 3**, trăgând din dreapta, apoi copiezi perechea. Între fanta veche (se termină la `46`) și gaura nouă (începe la `49`) rămân **3 mm**.  
+- [ ] **Treapta 4 — Al doilea bolț.** Copie a primului. Intră în fanta nouă și se oprește în partea îngustă.  
+- [ ] **Treapta 5 — Șeaua.** Un `Box` **30 · 8 · 2** deasupra, separat. Bolțurile îl țin, nu Group-ul.  
+- [ ] **Treapta 6 — Proba.** Scoți un bolț și șeaua se desprinde. Cu Ruler, fanta îngustă e mai mică decât capul și mai mare decât axul.
 
 ## Recapitulare rapidă
 1. Îmbinare = **o parte lată trece printr-un loc larg și stă într-unul îngust**  

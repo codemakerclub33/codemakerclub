@@ -1,9 +1,9 @@
-# Lecția 10 — Produs complet
+# Lecția 10 — Produs complet — proiect final al cursului
 **Modulul 5 · Avansat și proiectare tehnică**  
 **Code Maker Club · Design Pro**  
 **Public:** recomandat **10+**
 
-> Proiectul final: pornești de la o **problemă reală**, planifici, construiești un produs din **mai multe piese** cu tot ce ai învățat și îl **prezinți**.  
+> Orașul e gata pe ecran. Azi alegi **o piesă din el** (bancă, cutie, felinar, roată) și o faci produs: cote, joc, piese separate, prezentare.  
 > Proiect: **„Produsul meu”** · `Prenume_Nume_T5_L10`
 
 ---
@@ -11,7 +11,7 @@
 ## Obiectiv
 La finalul orei ai un **produs 3D** care rezolvă o problemă mică și o **prezentare de 1 minut**.  
 **Minim:** problema scrisă într-o propoziție · **plan cu cel puțin 4 cote** · model din **cel puțin 2 piese** separate · **un joc corect** între ele *(0,2 mm pe parte la piese strânse, 0,5 mm la piese care se mișcă)* · **pereți de cel puțin 1,2 mm** · prezentare.  
-**Complet:** Minim + **o tehnică din modulul 5** în plus *(balama, îmbinare cu cheie, simbol SVG, angrenaj, cod sau circuit)* + **lista „gata de print”** bifată + prezentare liberă.
+**Complet:** Minim + **o tehnică din modulul 5** în plus *(balama, îmbinare cu cheie, simbol SVG, angrenaj, cod sau Sim Lab)* + **lista „gata de print”** bifată + prezentare liberă.
 
 ## De ce contează
 Un designer nu începe cu forma, ci cu **problema**. Apoi planifică, alege mărimile, verifică potrivirea și arată ce a făcut. Azi parcurgi tot drumul.
@@ -26,8 +26,9 @@ Un designer nu începe cu forma, ci cu **problema**. Apoi planifică, alege măr
 |--------|----------|
 | 0–15 | Alegem problema · criteriile (tabelul de mai jos) |
 | 15–30 | Planul: 3 idei mici, alegi una, alegi cotele |
-| 30–95 | Construcție: Minim → Complet |
-| 95–110 | Lista „gata de print” și corecturi |
+| 30–75 | Construcție: Minim → Complet |
+| 75–90 | Lista „gata de print” și corecturi |
+| 90–110 | **Bonus ★★★** — setul de trei, 6 trepte |
 | 110–120 | Prezentări de 1 minut + păreri |
 
 **Unelte azi:** tot din M5 · mărimi cu numere · **Align** (**L**) · **Hole** + **Ctrl+G** · **Ctrl+D** · **Ruler** · **View Cube** · **Color**
@@ -47,7 +48,7 @@ Alege **una** din listă *(sau propune tu, cu acordul profesorului)*. Produsul t
 | Cheile se pierd | **Breloc cu simbol** și suport de chei | SVG (L2) |
 | Cutia nu stă închisă | **Cutie cu închizătoare cu cheie** | îmbinarea (L4) |
 | Vreau un joc | **Mecanism cu roți dințate** și manivelă | angrenajul (L6) |
-| Vreau o lanternă | **Carcasă cu LED** și capac | circuitul și carcasa (L9) |
+| Vreau o lanternă | **Carcasă** cu capac, pentru un senzor | Sim Lab (L9), nu un circuit |
 
 ### 2) Planul *(15 minute)*
 1. Te gândești la **3 idei** foarte mici pentru produsul ales  
@@ -132,10 +133,15 @@ Pregătești 4 propoziții:
 
 ---
 
-## Bonus (extra — după Complet)
-- [ ] O a doua variantă a produsului, cu altă mărime  
-- [ ] Textul numelui tău pe produs *(Hole înalt 2 mm, cu 1 mm în piesă: adâncime 1 mm)*  
-- [ ] Spune colegului: ce ai îmbunătăți dacă ai printa 3D obiectul?
+## Bonus ★★★ — Provocare: Setul de trei
+*Doar dacă ai terminat Complet. Aceeași piesă din oraș, în trei mărimi, care tot se potrivesc.*
+
+- [ ] **Treapta 1 — Mărimea mică.** O copie la **80%** (Scale cu Shift). Jocul dintre piese nu devine zero: dacă era `0,4`, la `80%` rămâne `0,32`. Pereții rămân de cel puțin **1,2 mm**. Dacă au scăzut sub, nu micșorezi mai mult.  
+- [ ] **Treapta 2 — Mărimea mare.** O copie la **120%**. Pereții rămân de cel puțin **1,2 mm**.  
+- [ ] **Treapta 3 — Numele.** Textul tău, Hole înalt **2**, adânc **1 mm**, pe piesa de mărime mijlocie. Se citește normal.  
+- [ ] **Treapta 4 — Fața de jos.** Toate trei stau pe plan, cu fața plată.  
+- [ ] **Treapta 5 — Trei propoziții.** Ce problemă rezolvă în oraș, ce cotă e critică, ce ai schimba la print.  
+- [ ] **Treapta 6 — Prezentarea.** 45 de secunde, cu cele trei mărimi în cadru. Colegul spune care e mijlocie, fără să măsoare.
 
 ## Recapitulare rapidă
 1. Produs bun = **problemă + plan + cote + joc**  

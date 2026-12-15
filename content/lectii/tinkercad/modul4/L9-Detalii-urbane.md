@@ -1,21 +1,24 @@
 # Lecția 9 — Detalii urbane
+### Felinare, semafor și indicatoare
 **Modulul 4 · Orașul nostru**  
-**Code Maker Club · City Builder**  
+**Code Maker Club · City Builder**
 
-> Azi aduci orașul la viață cu **felinare**, **semafoare** și **indicatoare** — piese mici, multe, făcute cu **Ctrl+D**.  
-> Proiect: pe placa ta · `Prenume_Nume_T4_L09`
+> Orașul se vede de departe: case, blocuri, râu, mașini. De aproape îi lipsesc lucrurile mici. Azi le pui pe un **pas fix**, ca un șir de felinare să nu arate întâmplător. Semaforul stă la colțul intersecției, nu în mijlocul benzii.  
+> Proiect: **„Detaliile”**  
+> Fișier: `Prenume_Nume_T4_L09` și `Prenume_Nume_T4_L09_B` (indicatorul, făcut separat)
 
 ---
 
 ## Obiectiv
-La finalul orei ai **detalii urbane** pe lângă străzile tale: felinare la distanțe egale, un semafor și un indicator.  
-**Minim:** **felinar** (stâlp **0,8·0,8·8** + cap **3·1,2·1**) · **4 felinare** (unul făcut + 3 copii) la **20 mm** unul de altul · **1 semafor** (stâlp **Ø0,8·9**, cutie **2·2·5**, 3 sfere **Ø1,5**) · **1 indicator** (stâlp **Ø0,6·7** + placă **3·0,3·3**).  
-**Complet:** Minim + **8 felinare** (pe ambele părți ale străzii) + **4 semafoare** (câte unul la fiecare colț al intersecției) + **3 indicatoare**.
+La finalul orei străzile au **mobilier**.  
+**Minim:** **Obiectul 1:** un felinar (stâlp `0,8 · 0,8 · 8` + cap `3 · 1,2 · 1`) copiat până la **4 felinare**, la **20 mm** unul de altul, pe trotuar. Un **semafor** (stâlp `Ø0,8 · 9`, cutie `2 · 2 · 5`, 3 sfere `Ø1,5`) la un colț al intersecției. **Obiectul 2:** un indicator (stâlp `Ø0,6 · 7` + placă `3 · 0,3 · 3`). Cel puțin **8 unelte diferite**.  
+**Ținta orei (Complet):** **8 felinare** (ambele părți ale unei străzi), **4 semafoare** (câte un colț) și **3 indicatoare**.
 
 ## De ce contează
-Detaliile mici dau viață unui oraș. Dar nu le faci pe rând, una câte una: faci **o piesă bună**, o grupezi și o **copiezi** cu aceeași mutare. Așa lucrează și arhitecții.
+La scara `1 m = 2 mm`, un felinar de `4` m are `8` mm. E subțire. Dacă îl pui din ochi, șirul se strâmbă. Pasul de `20` mm înseamnă `10` m între stâlpi, o distanță pe care o poți spune cu voce tare.  
+Semaforul are trei culori în **aceeași** ordine, sus în jos: roșu, galben, verde.
 
-**Notă:** imprimanta 3D **nu** e folosită la oră — doar design.
+**Notă:** imprimanta nu e la oră. Copia din L8. Piesele mici le faci lângă placă, le grupezi, apoi le muți. Altfel le pierzi pe asfalt.
 
 ---
 
@@ -23,133 +26,154 @@ Detaliile mici dau viață unui oraș. Dar nu le faci pe rând, una câte una: f
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–10 | Recap L8 · ce lipsește de pe străzi? |
-| 10–40 | Pas cu pas: felinarul · copiat în șir |
-| 40–100 | Semaforul · indicatorul · Minim → Complet → Bonus |
-| 100–120 | Recap, quiz, salvare |
+| 0–10 | Recap trotuarul · `4 m = 8 mm` |
+| 10–40 | **Obiectul 1** — 4 felinare și un semafor |
+| 40–68 | **Obiectul 2** — indicatorul |
+| 68–85 | **Complet** — șirul întreg și cele 4 colțuri |
+| 85–110 | **Bonus ★★★** — mobilierul de colț |
+| 110–120 | Recap, quiz, salvare |
 
-**Unelte azi:** **Box** · **Cylinder** · **Sphere** · **Align** (**L**) · **Ctrl+D** · **Ctrl+G** · **Snap Grid 0.5 / 2** · **conul negru** · **Color**
+**Încearcă tu, adunate:** obiectul 1 = 23 min (în 30), obiectul 2 = 9 min (în 28), Complet = 14 min (în 17).
+
+**Unelte:** <span style="color:#1E90FF;font-weight:700">Box</span> · <span style="color:#1E90FF;font-weight:700">Cylinder</span> · <span style="color:#1E90FF;font-weight:700">Sphere</span> · <span style="color:#DC143C;font-weight:700">Ctrl+D</span> · <span style="color:#DC143C;font-weight:700">Ctrl+G</span> · <span style="color:#E65722;font-weight:700">Align (L)</span> · <span style="color:#E65722;font-weight:700">conul negru</span> · <span style="color:#00A600;font-weight:700">Color</span> · <span style="color:#E65722;font-weight:700">Ruler</span> · <span style="color:#D400D4;font-weight:700">Top</span>
 
 ---
 
 ## Pas cu pas
 
-### 1) Proiect nou
-1. Copia proiectului `Prenume_Nume_T4_L08` (**Duplicate**), redenumită `Prenume_Nume_T4_L09`  
-2. Snap Grid: **0.5 mm**  
-3. Toate piesele stau pe zone, **la 1 mm de marginea dinspre stradă**, la **4 mm** *(nu pe trotuar, nu pe asfalt)*
+**Obiectul 1 — Felinare și semafor**
 
-**Gata când:**  
-- [ ] Proiectul e creat și redenumit `Prenume_Nume_T4_L09`  
+### 1) Copia orașului
+1. Duplicate `T4_L08` → `Prenume_Nume_T4_L09`  
+2. Snap Grid **1.0 mm**
 
-### 2) Felinarul
-1. **Box** **0,8 · 0,8 · 8** *(stâlpul)* → gri, ridicat la **4 mm**  
-2. **Box** **3 · 1,2 · 1** *(capul)* → galben, ridicat la **12 mm** *(deasupra stâlpului)*  
-3. **L**: stâlp și cap — mijloc pe stânga–dreapta și mijloc pe față–spate *(capul stă centrat deasupra stâlpului, ca un T; arată la fel din orice parte)*  
-4. **Ctrl+G** → „felinarul”
+**Încearcă tu — Copia (3 min)**  
+- [ ] Mașinile sunt pe asfalt, numele e `T4_L09`  
 
-**Gata când:**  
-- [ ] Felinarul are stâlp (la **4 mm**) și cap (la **12 mm**), centrat  
-- [ ] Felinarul e grupat  
+### 2) Un felinar
+1. Stâlp `Box` **0,8 · 0,8 · 8**  
+2. Cap `Box` **3 · 1,2 · 1** în vârful stâlpului, ieșit într-o parte, ca o lampă de stradă  
+3. <span style="color:#DC143C;font-weight:700">Ctrl+G</span>  
+4. Îl pui pe trotuar, baza la **5**
 
-### 3) Felinarele în șir
-1. Felinarul → pe zona din spate, la 1 mm de marginea dinspre strada orizontală și la 3 mm de colțul stâng al zonei  
-2. Snap Grid: **2.0 mm** → **Ctrl+D** → muți copia **20 mm** spre dreapta  
-3. **Ctrl+D** de încă 2 ori → **4 felinare** egal distanțate *(Minim)*
+**Încearcă tu — Felinarul (6 min)**  
+- [ ] Stâlp **0,8 · 0,8 · 8**, cap **3 · 1,2 · 1**, pe trotuar  
 
-**Gata când:**  
-- [ ] Ai **4** felinare egal distanțate (la **20 mm**), la **1 mm** de marginea străzii  
+### 3) Patru, la pas egal
+1. <span style="color:#DC143C;font-weight:700">Ctrl+D</span> și muți copia **20 mm** de-a lungul trotuarului  
+2. Încă de **2** ori: **4 felinare**  
+3. <span style="color:#E65722;font-weight:700">Ruler</span> între primele două: **20**  
+4. Niciunul nu stă în bandă și niciunul nu intră într-o clădire
+
+**Încearcă tu — Șirul (6 min)**  
+- [ ] **4** felinare, pas **20 mm**, toate pe trotuar  
 
 ### 4) Semaforul
-1. **Cylinder** **0,8 · 0,8 · 9** *(stâlpul)* → gri, la **4 mm**  
-2. **Box** **2 · 2 · 5** *(cutia)* → negru, la **8 mm**; **L**: mijloc pe ambele axe cu stâlpul  
-3. **Sphere** **1,5 · 1,5 · 1,5** → **roșu**, la **11 mm**, mijloc pe stânga–dreapta cu cutia; **L** pe marginea din **față** a cutiei și apoi o muți **0,5 mm spre față**  
-4. **Ctrl+D** pe sferă → muți copia **1,5 mm în jos** → **galben** → **Ctrl+D** → **1,5 mm în jos** → **verde** *(cele 3 lumini, de sus în jos: roșu, galben, verde)*  
-5. Selectezi stâlpul, cutia și cele 3 sfere → **Ctrl+G**
+1. Stâlp `Cylinder` **0,8 · 0,8 · 9**  
+2. Cutie `Box` **2 · 2 · 5** în vârf  
+3. Trei sfere **Ø1,5** pe cutie, una sub alta: roșu, galben, verde, de sus în jos  
+4. Group. Îl pui la un **colț** al intersecției, pe trotuar, baza la **5**. Nu acoperă dungile albe
 
-**Gata când:**  
-- [ ] Semaforul are **3** sfere: roșu, galben, verde  
-- [ ] Semaforul e grupat  
+**Încearcă tu — Semaforul (8 min)**  
+- [ ] Trei sfere, roșu sus, verde jos  
+- [ ] Stă la colț, nu în intersecție  
 
-### 5) Indicatorul
-1. **Cylinder** **0,6 · 0,6 · 7** → gri, la **4 mm**  
-2. **Box** **3 · 0,3 · 3** *(placa)* → roșu sau albastru, la **8 mm**; mijloc pe ambele axe cu stâlpul  
-3. **Ctrl+G**
+**Obiectul 2 — Indicatorul**
 
-**Gata când:**  
-- [ ] Indicatorul are stâlp și placă, centrate și grupate  
+### 5) Stâlp și placă
+1. Proiect `Prenume_Nume_T4_L09_B`  
+2. Stâlp `Cylinder` **0,6 · 0,6 · 7**  
+3. Placă `Box` **3 · 0,3 · 3** în vârf  
+4. Group
 
-### 6) Complet — felinare pe ambele părți
-1. Selectezi cele 4 felinare → **Ctrl+D** → muți copiile **18 mm spre față** *(16 mm cât e golul + 2 mm: ajung pe zona de cealaltă parte a străzii, tot la 1 mm de margine)* — Snap Grid 2.0, 9 sărituri  
-2. Verifici din **Top**: 4 felinare pe fiecare parte a străzii
+**Încearcă tu — Indicatorul (5 min)**  
+- [ ] Stâlp **Ø0,6 · 7**, placă **3 · 0,3 · 3**  
 
-**Gata când:**  
-- [ ] Ai **4** felinare pe fiecare parte a străzii (din **Top**)  
+### 6) Lângă o stradă
+1. Îl copiezi în oraș, pe trotuar, la **5**, lângă o trecere, nu în locul semaforului  
+2. Placa privește spre stradă
 
-### 7) Complet — semafoare la colțuri
-1. Semaforul → la colțul intersecției *(pe zona din dreapta-spate, adică parcul, în colțul dinspre intersecție, la 1 mm de ambele margini)*  
-2. **Ctrl+D** → **18 mm** spre stânga *(colțul de peste strada verticală)* → selectezi ambele → **Ctrl+D** → **18 mm** spre față → **4 semafoare** *(Snap Grid 2.0)*
+**Încearcă tu — La trecere (4 min)**  
+- [ ] Indicatorul e pe trotuar și se vede din stradă  
 
-**Gata când:**  
-- [ ] Ai semafoare la colțurile intersecției  
+**Complet**
 
-### 8) Complet — 3 indicatoare
-1. Indicatorul → pe margini de străzi  
-2. **Ctrl+D** de 2 ori → alte culori și locuri *(unul de **STOP**, unul de **parcare**, unul pentru **pietoni**)*
+### 7) Ambele părți, patru colțuri, trei plăci
+1. Copiezi șirul de 4 felinare pe **partea cealaltă** a aceleiași străzi. Dacă copia cade pe asfalt, o muți până stă pe trotuar. Ai **8**  
+2. Semaforul: <span style="color:#DC143C;font-weight:700">Ctrl+D</span> de **3** ori, câte unul la fiecare colț al intersecției. Aceeași ordine a culorilor  
+3. Indicatorul: încă **2** copii, în locuri diferite (parc, școală), tot pe trotuar sau pe marginea zonei, nu pe asfalt  
+4. <span style="color:#D400D4;font-weight:700">Top</span>: intersecția are 4 semafoare și benzile rămân libere pentru mașinile deja puse
 
-**Gata când:**  
-- [ ] Ai **3** indicatoare: STOP, parcare, pietoni  
+**Încearcă tu — Complet (14 min)**  
+- [ ] **8** felinare · **4** semafoare · **3** indicatoare  
+- [ ] Niciun stâlp în mijlocul asfaltului  
 
 ---
 
 ## Greșeli frecvente
-1. **Felinarele nu sunt egal distanțate** — prima mutare de 20 mm, apoi doar **Ctrl+D**.  
-2. **Capul plutește lângă stâlp** — nu ai folosit **L**.  
-3. **Semaforul nu are lumini** — sferele sunt în cutie; mută-le 0,5 mm spre față.  
-4. **Luminile în ordinea greșită** — roșu sus, galben la mijloc, verde jos.  
-5. **Piesele sunt pe stradă** — așază-le pe marginea zonei.  
-6. **Nu ai grupat** — la mutare rămân piese în urmă.  
-7. **Prea mari** — un felinar de 8 mm = 4 m în realitate.
+1. **Felinarul e invizibil** — e pe plan, lângă placă, nu pe trotuar. Baza la `5`.  
+2. **Pasul s-a stricat** — ai mutat un stâlp cu mouse-ul. Revii la copie și la `20` mm.  
+3. **Verdele e sus** — ordinea e roșu, galben, verde, de sus în jos.  
+4. **Semaforul stă în giratoriu** — doar la colț, pe trotuar.  
+5. **Ai grupat felinarul cu o mașină** — Undo. Fiecare felinar e grupul lui.
 
 ---
 
-## De făcut azi — „Detaliile mele”
-
-### Minim vs Complet
+## De făcut azi — „Detaliile”
 
 | | Ce trebuie |
 |--|------------|
-| **Minim** | 4 felinare la 20 mm · 1 semafor cu 3 lumini · 1 indicator |
-| **Complet** | + 8 felinare · 4 semafoare · 3 indicatoare |
+| **Minim** | Pașii **1–6** — 4 felinare, 1 semafor, 1 indicator |
+| **Complet** | Minim + pasul **7** — 8 felinare, 4 semafoare, 3 indicatoare |
 
-### Pasul 1 — Minim
-- [ ] Felinar (stâlp + cap, grupat)  
-- [ ] 4 felinare la 20 mm  
-- [ ] Semafor cu 3 lumini (roșu, galben, verde)  
-- [ ] Indicator  
+### Pasul 1 — Felinare și semafor *(Minim)*
+- [ ] 4 felinare, pas **20**, pe trotuar  
+- [ ] Semafor cu 3 culori, la un colț  
 
-### Pasul 2 — Complet
-- [ ] Felinare pe ambele părți  
-- [ ] 4 semafoare la colțuri  
-- [ ] 3 indicatoare  
-- [ ] **Color** · numele `T4_L09` e corect  
+### Pasul 2 — Indicatorul *(Minim)*
+- [ ] Stâlp și placă, lângă o trecere  
+
+**→ Ai Minim când:** șirul e drept și semaforul nu stă în bandă.
+
+### Pasul 3 — Complet
+- [ ] 8 felinare · 4 semafoare · 3 indicatoare · benzile libere  
+
+**Gata Complet când:** spui câți metri sunt între două felinare (`10`) și care culoare e sus.
 
 ---
 
-## Bonus (extra — după Complet)
-- [ ] Coș de gunoi: Cylinder mic pe trotuar  
-- [ ] Hidrant: Cylinder roșu + capac  
-- [ ] Panou publicitar: Box mare pe doi stâlpi
+## Bonus ★★★ — Provocare: Colțul străzii
+*Doar dacă ai terminat Complet. În `T4_L09`, la un singur colț, lângă semafor. Fiecare piesă are cel mult `2` mm pe direcția care intră în stradă, cât e lățimea trotuarului.*
+
+- [ ] **Treapta 1 — Coșul.** `Cylinder` `Ø2 · 3`, la `5`.  
+- [ ] **Treapta 2 — Banca mică.** Șei `Box` `6 · 2 · 0,6` pe două picioare `0,6 · 2 · 1,5`. Nu atinge coșul.  
+- [ ] **Treapta 3 — Jardiniera.** `Box` `4 · 2 · 2` cu un Hole `3 · 1 · 1,2` de sus, grupat. În gaură, un `Cone` verde `2 · 0,6 · 1`: conul e mai îngust decât gaura de `1` mm, ca să se vadă înăuntru, nu prin pereți.  
+- [ ] **Treapta 4 — Plăcuța străzii.** `Box` `6 · 0,3 · 1,5` pe un stâlp `Ø0,5 · 4`, cu un `Text` scurt, înălțime `1`, care se citește din `Top`.  
+- [ ] **Treapta 5 — Alinierea.** Toate cele patru stau pe trotuar, la baza `5`, și niciuna nu intră pe asfalt. Le verifici din `Top`.  
+- [ ] **Treapta 6 — Distanța.** Cu `Ruler`, între coș și bancă sunt cel puțin `2` mm. Scrii măsura.  
+
+**Verificare:** colegul numește cele patru piese și arată că asfaltul de lângă colț e liber.
+
+---
 
 ## Recapitulare rapidă
-1. **Detaliu bun** = o piesă făcută o dată, copiată  
-2. Distanțe egale = **Ctrl+D**  
-3. Semafor: roșu, galben, verde, de sus în jos
+1. Felinarul are `8` mm, adică `4` m  
+2. Pasul de `20` mm se păstrează cu Ctrl+D  
+3. Semaforul: roșu, galben, verde, de sus în jos  
+4. Stâlpii stau pe trotuar  
+5. Piesele mici se grupează înainte să le muți pe placă
 
-**Quiz scurt:**  
-- Care e ordinea luminilor la semafor?  
-- Cum faci 4 felinare egale?  
-- De ce grupezi piesele?
+## Quiz scurt
+1. Câți metri sunt între două felinare?  
+2. Unde stă semaforul?  
+3. Care culoare e sus?  
+4. De ce grupezi felinarul înainte să-l muți?  
+5. Câte semafoare are intersecția la Complet?
 
-## Temă
-Opțional: observă pe drum spre casă ce detalii urbane vezi (felinare, indicatoare, coșuri) și construiește două dintre ele într-un proiect nou `T4_L09_B`.
+## Temă (opțional)
+- Dacă ai doar Minim: acasă mai pui un felinar la același pas.  
+- Dacă ai Complet: scrii pe foaie câte stâlpi ai în total.  
+- Dacă ai terminat și Bonusul: același colț, copiat la al doilea colț, doar dacă încape.
+
+## Ce urmează
+În lecția 10 verifici **orașul întreg**, îi pui numele și îl prezinți. Plăcile colegilor se așază una lângă alta.

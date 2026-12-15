@@ -3,7 +3,7 @@
 **Code Maker Club · Design Pro**  
 **Public:** recomandat **10+** · lecție **opțională** pentru cei sub 12 ani *(au varianta fără cod)*
 
-> Azi construiești forme cu **blocuri de cod** în loc de mouse: o **buclă** repetă o comandă, iar un număr schimbat schimbă tot obiectul.  
+> Șirul de felinare din oraș l-ai copiat cu mouse-ul. Azi același șir iese dintr-o **buclă**: schimbi un număr și se schimbă tot rândul.  
 > Proiect: **„Șirul de cuburi”** · `Prenume_Nume_T5_L07`
 
 ---
@@ -28,10 +28,11 @@ Dacă schimbi un număr, schimbi tot obiectul: așa gândesc inginerii care fac 
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–15 | Ce e un program? Exemplu: „Repetă de 5 ori: fă un cub, mută-te 15 la dreapta” |
-| 15–50 | Pas cu pas: un cub din cod · bucla |
-| 50–100 | Minim → Complet (variabile, scara) |
-| 100–120 | Verificare, recap, salvare |
+| 0–10 | Ce e un program? Exemplu: „Repetă de 5 ori: fă un cub, mută-te 15 la dreapta” |
+| 10–45 | Un cub din cod · bucla |
+| 45–80 | Complet: variabilele și scara |
+| 80–105 | **Bonus ★★★** — ferestrele blocului, 6 trepte |
+| 105–120 | Verificare, recap, salvare |
 
 **Unelte azi:** **Codeblocks** *(blocuri pentru formă, mutare, repetare, variabile)* · **Run** *(rulează programul)* · **View Cube** · **Ctrl+D** *(varianta fără cod)*
 
@@ -135,10 +136,15 @@ Dacă schimbi un număr, schimbi tot obiectul: așa gândesc inginerii care fac 
 
 ---
 
-## Bonus (extra — după Complet)
-- [ ] Șirul pe **verticală** *(mutare pe Z)* — un turn de 5 cuburi  
-- [ ] Două bucle, una într-alta: un **zid** de 5 × 3 cuburi  
-- [ ] Spune colegului: ce obiect din oraș poți construi cu o buclă? *(garduri, ferestre, scări)*
+## Bonus ★★★ — Provocare: Ferestrele blocului
+*Doar dacă ai terminat Complet. Blocul din centru avea rânduri copiate cu mouse-ul. Aici le face bucla.*
+
+- [ ] **Treapta 1 — Turnul.** Șirul de cuburi mutat pe **Z**, nu pe X: **5** etaje.  
+- [ ] **Treapta 2 — Pasul.** Distanța dintre etaje este **6**, ca primele rânduri de ferestre din oraș (pasul de `6` mm, nu cel de `5` de la cele 8 rânduri).  
+- [ ] **Treapta 3 — Zidul.** Două bucle, una într-alta: **5** pe orizontală și **3** pe verticală.  
+- [ ] **Treapta 4 — Golul.** Sari un cub din mijlocul rândului de jos (nu îl creezi, sau îl muți deoparte), ca o ușă.  
+- [ ] **Treapta 5 — Culoarea.** Un rând are altă culoare decât celelalte. O schimbi în cod, nu cu mouse-ul.  
+- [ ] **Treapta 6 — Numărul.** Schimbi **5** în **8** și rulezi din nou. Numără cuburile și spune câte au apărut în plus.
 
 ## Recapitulare rapidă
 1. **Buclă** = repetă aceleași comenzi  

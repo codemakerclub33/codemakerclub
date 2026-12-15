@@ -1,21 +1,24 @@
 # Lecția 7 — Parcul
+### Copaci, fântână și un carusel care se învârte
 **Modulul 4 · Orașul nostru**  
-**Code Maker Club · City Builder**  
+**Code Maker Club · City Builder**
 
-> Azi umpli zona verde cu **copaci**, **bănci**, o **alee** și (la Complet) o **fântână**.  
-> Proiect: pe placa ta · `Prenume_Nume_T4_L07`
+> Malurile râului sunt goale. Azi parcul primește **copaci în șir**, o **bancă**, o **alee** și o **fântână**. La bonus, caruselul din Modulul 3 se întoarce la scara orașului: se învârte pe un stâlp, cu joc, și încape între copaci fără să cadă în râu.  
+> Proiect: **„Parcul”**  
+> Fișier: `Prenume_Nume_T4_L07` și `Prenume_Nume_T4_L07_B` (fântâna, făcută separat)
 
 ---
 
 ## Obiectiv
-La finalul orei ai un **parc** pe malurile râului: copaci egal distanțați, o bancă și o alee spre pod.  
-**Minim:** **4 copaci** (trunchi Cylinder **2·2·6** + coroană Cone **10·10·14**, grupați) la **14 mm** unul de altul · **1 bancă** (scaun **8·3·1** pe 2 picioare **1·3·2**) · **alee** **4·20·0,4**.  
-**Complet:** Minim + **8 copaci** + **2 bănci** + **fântână** (bazin **Ø14·2**, apă **Ø11·1**, coloană și sferă).
+La finalul orei parcul se recunoaște.  
+**Minim:** **Obiectul 1:** **4 copaci** (trunchi `Cylinder` `2 · 2 · 6`, coroană `Cone` `10 · 10 · 14`), în șir, la **14 mm** unul de altul, pe mal, la înălțimea **4**. O **bancă** (scaun `8 · 3 · 1` pe 2 picioare `1 · 3 · 2`). O **alee** `4 · 20 · 0,4` care nu cade în râu. **Obiectul 2:** fântână (bazin `Ø14 · 2`, apă `Ø11 · 1`, coloană `Ø2 · 4`, sferă `Ø3`). Cel puțin **8 unelte diferite**.  
+**Ținta orei (Complet):** **8 copaci** și **2 bănci**.
 
 ## De ce contează
-Un parc face orașul mai plăcut. Copacii se repetă cu **Ctrl+D**, ca ferestrele din L3 — dar acum îi așezi **în aer liber**, cu distanțe egale între ele.
+Un șir se face cu o singură mutare repetată. Dacă primul copac e la `14` mm de al doilea, <span style="color:#DC143C;font-weight:700">Ctrl+D</span> păstrează pasul.  
+Coroana de `Ø10` e lată. Doi copaci la `14` mm din centru în centru se apropie, dar nu se înghit: între margini rămân `4` mm.
 
-**Notă:** imprimanta 3D **nu** e folosită la oră — doar design.
+**Notă:** imprimanta nu e la oră. Copia din L6. Copacii stau pe mal, nu în apă și nu pe asfalt.
 
 ---
 
@@ -23,137 +26,148 @@ Un parc face orașul mai plăcut. Copacii se repetă cu **Ctrl+D**, ca ferestrel
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–10 | Recap L6 · ce găsești într-un parc? |
-| 10–45 | Pas cu pas: un copac · copacii în rând · banca · aleea |
-| 45–100 | Minim → Complet (copaci, bănci, fântână) → Bonus |
-| 100–120 | Recap, quiz, salvare |
+| 0–10 | Recap râul · unde e malul liber? |
+| 10–40 | **Obiectul 1** — 4 copaci, banca, aleea |
+| 40–70 | **Obiectul 2** — fântâna |
+| 70–85 | **Complet** — încă 4 copaci și a doua bancă |
+| 85–110 | **Bonus ★★★** — caruselul |
+| 110–120 | Recap, quiz, salvare |
 
-**Unelte azi:** **Cylinder** · **Cone** · **Sphere** · **Box** · **Hole** · **Align** (**L**) · **Ctrl+D** · **Ctrl+G** · **conul negru** · **Snap Grid 2** · **Color**
+**Încearcă tu, adunate:** obiectul 1 = 23 min (în 30), obiectul 2 = 11 min (în 30), Complet = 12 min (în 15).
+
+**Unelte:** <span style="color:#1E90FF;font-weight:700">Cylinder</span> · <span style="color:#1E90FF;font-weight:700">Cone</span> · <span style="color:#1E90FF;font-weight:700">Sphere</span> · <span style="color:#1E90FF;font-weight:700">Box</span> · <span style="color:#00A600;font-weight:700">Hole</span> · <span style="color:#DC143C;font-weight:700">Ctrl+D</span> · <span style="color:#DC143C;font-weight:700">Ctrl+G</span> · <span style="color:#E65722;font-weight:700">Align (L)</span> · <span style="color:#E65722;font-weight:700">conul negru</span> · <span style="color:#00A600;font-weight:700">Color</span> · <span style="color:#E65722;font-weight:700">Ruler</span>
 
 ---
 
 ## Pas cu pas
 
-### 1) Proiect nou
-1. Copia proiectului `Prenume_Nume_T4_L06` (**Duplicate**), redenumită `Prenume_Nume_T4_L07`  
-2. Snap Grid: **1.0 mm**
+**Obiectul 1 — Aleia**
 
-**Gata când:**  
-- [ ] Proiectul e creat și redenumit `Prenume_Nume_T4_L07`  
+### 1) Copia orașului
+1. Duplicate `T4_L06` → `Prenume_Nume_T4_L07`  
+2. Snap Grid **1.0 mm**
 
-### 2) Un copac
-1. **Cylinder** **2 · 2 · 6** *(trunchiul)* → maro  
-2. **Cone** **10 · 10 · 14** *(coroana)* → verde  
-3. Trunchiul la **4 mm** *(pe zona de parc)*; coroana la **8 mm** *(se înfige 2 mm în vârful trunchiului, care se termină la 10 mm)*  
-4. Selectezi ambele → **L** → mijloc pe stânga–dreapta și pe față–spate → ele au același centru  
-5. **Ctrl+G** → „copacul”
+**Încearcă tu — Copia (3 min)**  
+- [ ] Râul și podul sunt pe placă, numele e `T4_L07`  
 
-**Gata când:**  
-- [ ] Copacul are trunchi (maro) și coroană (verde), centrate  
-- [ ] Trunchiul și coroana sunt grupate  
+### 2) Primul copac
+1. Trunchi `Cylinder` **2 · 2 · 6**  
+2. Coroană `Cone` **10 · 10 · 14**, așezată pe trunchi cu <span style="color:#E65722;font-weight:700">Align</span> (mijloc pe plan, conul pornește de la vârful trunchiului)  
+3. <span style="color:#DC143C;font-weight:700">Ctrl+G</span> · <span style="color:#00A600;font-weight:700">Color</span>: trunchi maro, coroană verde, **înainte** de grup dacă vrei culori diferite. Dacă le-ai grupat, desparte, colorează, grupează din nou
 
-### 3) Copacii în rând
-1. Copacul → pe malul din spate al râului, **în partea stângă** a zonei de parc *(centrul la 7 mm de marginea din stânga a zonei și la 7 mm de râu; în dreapta rămâne loc pentru pod și alee)*  
-2. Snap Grid: **2.0 mm** → **Ctrl+D** → muți copia **14 mm** spre dreapta  
-3. **Ctrl+D** de încă 2 ori → **4 copaci** egal distanțați *(Minim)*
+**Încearcă tu — Copacul (6 min)**  
+- [ ] Trunchi **2 · 2 · 6**, coroană **10 · 10 · 14**, un singur grup  
 
-**Gata când:**  
-- [ ] Ai **4** copaci egal distanțați, pe malul din spate  
+### 3) Șirul de patru
+1. Pui copacul pe un mal, la înălțimea **4**, la cel puțin **2 mm** de apă  
+2. <span style="color:#DC143C;font-weight:700">Ctrl+D</span> și muți copia **14 mm** de-a lungul malului  
+3. Mai dai <span style="color:#DC143C;font-weight:700">Ctrl+D</span> de **2** ori: **4 copaci**  
+4. <span style="color:#E65722;font-weight:700">Ruler</span> între primii doi centri: **14**
 
-### 4) Banca
-1. **Box** **8 · 3 · 1** *(scaunul)*, **Box** **1 · 3 · 2** *(piciorul)*  
-2. Piciorul la **4 mm**, scaunul la **6 mm** *(se sprijină pe picior)*  
-3. **L** cu scaunul: marginea din stânga și mijloc pe față–spate; **Ctrl+D** piciorul → copia **7 mm spre dreapta** → 2 picioare, câte unul la fiecare capăt  
-4. **Box** **8 · 0,6 · 2** *(spătarul)*, aliniat cu marginea din spate a scaunului (**L**), ridicat la **7 mm** *(deasupra scaunului)*  
-5. Selectezi toate piesele → **Ctrl+G** → „banca”  
-6. Banca pe mal, cu spatele spre râu *(Snap Grid 1.0; stă pe mal la 4 mm, picioarele pe zonă)*
+**Încearcă tu — Șirul (8 min)**  
+- [ ] **4** copaci, pas **14 mm**, niciunul în apă sau pe asfalt  
 
-**Gata când:**  
-- [ ] Banca are scaun, **2** picioare și spătar  
-- [ ] Banca stă pe mal, cu spatele spre râu  
+### 4) Banca și aleea
+1. Două picioare `Box` **1 · 3 · 2**, un scaun `Box` **8 · 3 · 1** deasupra lor  
+2. Grupezi banca. O pui la **4**, lângă șir, cu fața spre alee  
+3. Alee: `Box` **4 · 20 · 0,4**, la **4**, pe mal, fără să intre în râu
 
-### 5) Aleea
-1. **Box** **4 · 20 · 0,4** → culoare nisip  
-2. **L** cu podul: mijloc pe stânga–dreapta și marginea din **spate** a aleii cu marginea din **față** a podului *(aleea începe unde se termină podul, pe malul dinspre stradă)*  
-3. O ridici la **4 mm** *(pe mal)* — ea merge de la pod spre stradă și nu trece printre copaci
+**Încearcă tu — Banca (6 min)**  
+- [ ] Banca **8 · 3** și aleea **4 · 20** stau pe mal, la **4**  
 
-**Gata când:**  
-- [ ] Aleea (**4 · 20 · 0,4**) e la **4 mm**, de la pod spre stradă  
-- [ ] Nu trece printre copaci  
+**Obiectul 2 — Fântâna**
 
-### 6) Complet — mai mulți copaci și bănci
-1. Încă un rând de copaci pe celălalt mal: selectezi cei 4 copaci → **Ctrl+D** → (Snap Grid 2.0) muți copiile **26 mm spre față** *(7 mm mal + 12 mm râu + 7 mm mal)*  
-2. A doua bancă: **Ctrl+D** pe prima, o rotești **180°** (8 pași) și o muți pe malul din față, tot cu spatele spre râu
+### 5) Bazinul și apa
+1. Proiect `Prenume_Nume_T4_L07_B`  
+2. Bazin `Cylinder` **14 · 14 · 2**  
+3. Apă `Cylinder` **11 · 11 · 1**, albastră, pe bazin, centrată. Nu o lași să iasă din margine: rază `5,5` în rază `7`
 
-**Gata când:**  
-- [ ] Ai un rând de copaci și pe celălalt mal  
-- [ ] A doua bancă e rotită **180°**, cu spatele spre râu  
+**Încearcă tu — Bazinul (5 min)**  
+- [ ] Bazin **Ø14 · 2**, apă **Ø11 · 1**, apa e înăuntru  
 
-### 7) Complet — fântâna
-0. Snap Grid: **0.5 mm**  
-1. **Cylinder** **14 · 14 · 2** *(bazinul)* → gri  
-2. **Cylinder** **11 · 11 · 2** → **Hole**, ridicat cu **0,5 mm** față de bazin *(rămâne un fund de 0,5 mm)*  
-3. **L**: mijloc pe ambele axe → selectezi bazinul și gaura → **Ctrl+G** → „bazinul”  
-4. Bazinul la **4 mm**, pe un mal, departe de aleea de pod  
-5. **Cylinder** **11 · 11 · 1** *(apa)*, albastru, la **4,5 mm**, în bazin  
-6. **Cylinder** **2 · 2 · 5** *(coloana)*, la **4,5 mm**, în centru  
-7. **Sphere** **4 · 4 · 4** deasupra coloanei, la **9,5 mm**, centrată  
-8. Selectezi toate piesele fântânii → **Ctrl+G**
+### 6) Coloana și sfera
+1. Coloană `Cylinder` **2 · 2 · 4** în centrul apei  
+2. Sferă **Ø3** pe coloană  
+3. Group. Copiezi fântâna în parc, la **4**, la capătul aleii, nu peste copaci
 
-**Gata când:**  
-- [ ] Fântâna are bazin cu fund de **0,5 mm**, apă, coloană și sferă  
-- [ ] Fântâna e grupată și stă pe un mal, departe de aleea de pod  
+**Încearcă tu — În parc (6 min)**  
+- [ ] Fântâna e la **4**, separată de copaci și de râu  
+
+**Complet**
+
+### 7) Încă un șir și a doua bancă
+1. Selectezi cei 4 copaci. Dacă sunt departe unul de altul, îi copiezi ca grup doar dacă i-ai grupat temporar. Mai simplu: copiezi **primul** și repeți pasul de `14` mm pe **celălalt mal**, până ai **8**  
+2. <span style="color:#DC143C;font-weight:700">Ctrl+D</span> pe bancă. A doua bancă privește spre alee, din partea cealaltă  
+3. Nimic nu stă pe pod sau pe asfalt
+
+**Încearcă tu — Complet (12 min)**  
+- [ ] **8** copaci · **2** bănci · aleea liberă  
 
 ---
 
 ## Greșeli frecvente
-1. **Coroana nu se sprijină pe trunchi** — coroana trebuie ridicată la 8 mm, trunchiul la 4 mm.  
-2. **Copacii nu sunt egal distanțați** — prima mutare de 14 mm, apoi doar **Ctrl+D**.  
-3. **Copacul nu e grupat** — la mutare rămâne coroana pe loc.  
-4. **Copacii acoperă aleea** — lasă loc.  
-5. **Banca e prea sus** — picioarele de 2 mm, scaunul la 6 mm.  
-6. **Fântâna nu are apă** — lipsește cilindrul albastru, sau gaura nu e grupată cu bazinul.  
-7. **Scara greșită** — un copac de 18 mm = 9 m în realitate.
+1. **Coroana plutește** — o lipești de vârful trunchiului cu Align, nu o ridici separat „din ochi”.  
+2. **Copacii intră în râu** — primul copac e la `2` mm de mal, apoi pasul de `14` rămâne pe uscat.  
+3. **Pasul nu e egal** — ai mutat al treilea copac cu mâna. Undo și folosește doar Ctrl+D.  
+4. **Apa fântânii e mai lată decât bazinul** — `Ø11` în `Ø14`.  
+5. **Aleea astupă râul** — o oprești la `2` mm de apă.
 
 ---
 
-## De făcut azi — „Parcul meu”
-
-### Minim vs Complet
+## De făcut azi — „Parcul”
 
 | | Ce trebuie |
 |--|------------|
-| **Minim** | 4 copaci la 14 mm · 1 bancă · alee 4·20·0,4 spre pod |
-| **Complet** | + 8 copaci · 2 bănci · fântână |
+| **Minim** | Pașii **1–6** — 4 copaci, bancă, alee, fântână |
+| **Complet** | Minim + pasul **7** — 8 copaci și 2 bănci |
 
-### Pasul 1 — Minim
-- [ ] Un copac (trunchi + coroană grupate)  
-- [ ] 4 copaci la 14 mm  
-- [ ] O bancă cu 2 picioare și spătar  
-- [ ] Alee de la pod spre stradă  
+### Pasul 1 — Aleia *(Minim)*
+- [ ] 4 copaci, pas **14** · bancă · alee **4 · 20**, toate la **4**, pe mal  
 
-### Pasul 2 — Complet
-- [ ] Al doilea rând de copaci  
-- [ ] A doua bancă  
-- [ ] Fântână cu apă  
-- [ ] **Color** · numele `T4_L07` e corect  
+### Pasul 2 — Fântâna *(Minim)*
+- [ ] Bazin **Ø14**, apă **Ø11**, coloană, sferă  
+
+**→ Ai Minim când:** șirul e drept și fântâna nu atinge copacii.
+
+### Pasul 3 — Complet
+- [ ] **8** copaci · **2** bănci  
+
+**Gata Complet când:** spui câți mm rămân între coroane (`4`) și de ce pasul e `14`, nu `10`.
 
 ---
 
-## Bonus (extra — după Complet)
-- [ ] Un loc de joacă: un tobogan din Wedge  
-- [ ] Un coș de gunoi: Cylinder mic  
-- [ ] Flori: Sphere mici colorate pe peluză
+## Bonus ★★★ — Provocare: Caruselul din parc
+*Doar dacă ai terminat Complet. În `T4_L07`, lângă fântână, pe mal. Stâlpul e fix. Acoperișul cu scaunele se învârte și rămâne separat.*
+
+- [ ] **Treapta 1 — Stâlpul.** `Cylinder` `Ø3 · 12`, la `4` pe mal.  
+- [ ] **Treapta 2 — Butucul.** `Cylinder` `Ø6 · 2`, cu o gaură Hole `Ø4` prin mijloc. Gaura e mai largă decât stâlpul. Butucul stă pe stâlp, la înălțimea `12`, și **nu** e grupat cu el.  
+- [ ] **Treapta 3 — Acoperișul.** `Cone` `Ø12 · 4` pe butuc, grupat cu butucul, nu cu stâlpul.  
+- [ ] **Treapta 4 — Patru scaune.** Patru `Box` `2 · 2 · 2`, sub marginea acoperișului, din `90°` în `90°`, grupate cu butucul.  
+- [ ] **Treapta 5 — Proba.** Rotești butucul `45°`. Stâlpul nu se mișcă. Scaunele nu intră în fântână.  
+- [ ] **Treapta 6 — Locul.** Cu `Ruler`, caruselul e la cel puțin `4` mm de apă și de coroana celui mai apropiat copac.  
+
+**Verificare:** colegul învârte doar acoperișul. Stâlpul stă.
+
+---
 
 ## Recapitulare rapidă
-1. Un copac = trunchi + coroană, **grupate**  
-2. Distanțe egale = **Ctrl+D**  
-3. Parcul are: copaci, bănci, alee
+1. Copacii stau în șir, cu pas egal, datorită lui Ctrl+D  
+2. Între coroane rămân 4 mm când pasul e 14 și coroana are Ø10  
+3. Fântâna are apa mai îngustă decât bazinul  
+4. Aleea nu cade în râu  
+5. La carusel, butucul se învârte, stâlpul nu
 
-**Quiz scurt:**  
-- Câți mm are un copac de 9 m? *(18)*  
-- De ce grupăm copacul?  
-- Care e distanța între copaci?
+## Quiz scurt
+1. De ce pasul dintre copaci e 14 mm, nu 10?  
+2. Ce unealtă păstrează pasul egal?  
+3. Cât e bazinul și cât e apa?  
+4. Unde nu ai voie să pui copaci?  
+5. Care piesă a caruselului rămâne nemișcată?
 
-## Temă
-Opțional, acasă, într-un proiect nou `T4_L07_B`: parcul visurilor tale. Ce pui în el?
+## Temă (opțional)
+- Dacă ai doar Minim: acasă adaugi al cincilea copac cu același pas.  
+- Dacă ai Complet: numeri copacii de pe fiecare mal.  
+- Dacă ai terminat și Bonusul: încă două scaune, tot din 60° dacă le reașezi; dacă rămân 4, le lași.
+
+## Ce urmează
+În lecția 8 punem **mașini** și un **autobuz** pe asfaltul din lecția 5, la scara orașului.

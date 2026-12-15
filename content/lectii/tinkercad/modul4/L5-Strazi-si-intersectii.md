@@ -1,22 +1,24 @@
 # Lecția 5 — Străzi și intersecții
+### Asfaltul, trecerea și sensul giratoriu
 **Modulul 4 · Orașul nostru**  
-**Code Maker Club · City Builder**  
+**Code Maker Club · City Builder**
 
-> Azi legi cartierul cu **străzi**: o intersecție cu treceri de pietoni, trotuare și un sens giratoriu.  
-> Proiect: pe placa ta · `Prenume_Nume_T4_L05`
+> Până azi, golul dintre zone era strada doar pe plan. Azi o umpli: **asfalt**, **trotuare** și **treceri**. La intersecție, un sens giratoriu. Mașinile din lecția 8 vor sta pe acest asfalt, nu pe iarbă.  
+> Proiect: **„Străzile”**  
+> Fișier: `Prenume_Nume_T4_L05` și `Prenume_Nume_T4_L05_B` (o bucată de stradă pe care probezi dungile)
 
 ---
 
 ## Obiectiv
-La finalul orei ai pe placă **două străzi care se întretaie** în golul dintre zone, cu **treceri de pietoni**.  
-**Minim:** 2 străzi de asfalt **150·12·1** (una pe orizontală, una pe verticală), centrate pe placă · **2 treceri de pietoni** (6 dungi **6·1·0,4** fiecare) pe strada orizontală, câte una de o parte și de alta a intersecției.  
-**Complet:** Minim + **treceri și pe strada verticală** + **8 trotuare** **67·2·2** + **sens giratoriu** (cerc **Ø20** cu insulă verde **Ø8**).
+La finalul orei orașul are **intersecția**.  
+**Minim:** **Obiectul 1:** două străzi de asfalt `150 × 12 × 1`, una pe lung și una pe lat, centrate pe placă, ridicate la **3** (fața la `4`, la fel ca zonele). **Două treceri** pe strada orizontală, câte **6 dungi** `6 · 1 · 0,4`. **Obiectul 2:** o bucată de probă `40 × 12 × 1` cu o singură trecere de 6 dungi, la distanțe egale, măsurate. Cel puțin **8 unelte diferite**.  
+**Ținta orei (Complet):** treceri și pe strada verticală, **8 trotuare** `67 × 2 × 2` și un **sens giratoriu** care stă pe asfalt (inel exterior `Ø12`, gaură `Ø8`, insulă `Ø6`). Un inel de `Ø20` ar acoperi `4` mm din fiecare zonă.
 
 ## De ce contează
-Străzile sunt locul pe care circulă oamenii și mașinile. Golul de **16 mm** din L1 = **8 m** real: 6 m de asfalt (două benzi) și câte 1 m de trotuar pe fiecare parte.  
-Trecerile de pietoni se fac din **dungi egale** — iar Ctrl+D le repetă perfect.
+Golul dintre zone are `16` mm. Asfaltul are `12` mm. Rămân `2` mm de fiecare parte: acolo stă trotuarul, mai înalt decât asfaltul, ca în oraș.  
+Dungile unei treceri trebuie să aibă **același** gol între ele. Altfel nu se citește ca o trecere, ci ca niște zgârieturi.
 
-**Notă:** imprimanta 3D **nu** e folosită la oră — doar design.
+**Notă:** imprimanta nu e la oră. Asfaltul nu se grupează cu zonele: rămâne o piesă pe care o poți măsura.
 
 ---
 
@@ -24,131 +26,152 @@ Trecerile de pietoni se fac din **dungi egale** — iar Ctrl+D le repetă perfec
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–10 | Recap L4 · unde sunt străzile pe placa ta? |
-| 10–45 | Pas cu pas: asfalt · dungi · prima trecere |
-| 45–100 | Minim → Complet (trotuare, sens giratoriu) → Bonus |
-| 100–120 | Recap, quiz, salvare |
+| 0–10 | Recap golul de 16 mm · asfalt 12, trotuar 2 de fiecare parte |
+| 10–40 | **Obiectul 1** — cele două străzi și o trecere |
+| 40–70 | **Obiectul 2** — proba cu 6 dungi egale |
+| 70–85 | **Complet** — trotuare, a doua direcție, giratoriu |
+| 85–110 | **Bonus ★★★** — banda de biciclete |
+| 110–120 | Recap, quiz, salvare |
 
-**Unelte azi:** **Box** · **Cylinder** · **Align** (**L**) · **Snap Grid 1.0 / 5.0** · **Ctrl+D** · **Ctrl+G** · **conul negru** · **rotire (săgeata curbă, 90° = 4 pași de 22,5°)** · **View Cube** (Top) · **Color**
+**Încearcă tu, adunate:** obiectul 1 = 24 min (în 30), obiectul 2 = 8 min (în 30), Complet = 15 min (în 15).
+
+**Unelte:** <span style="color:#1E90FF;font-weight:700">Box</span> · <span style="color:#1E90FF;font-weight:700">Cylinder</span> · <span style="color:#1E90FF;font-weight:700">Tube</span> · <span style="color:#E65722;font-weight:700">Align (L)</span> · <span style="color:#DC143C;font-weight:700">Ctrl+D</span> · <span style="color:#E65722;font-weight:700">conul negru</span> · <span style="color:#00A600;font-weight:700">Color</span> · <span style="color:#D400D4;font-weight:700">Top</span> · <span style="color:#E65722;font-weight:700">Ruler</span>
+
+Dacă nu ai <span style="color:#1E90FF;font-weight:700">Tube</span>, inelul giratoriului este un `Cylinder` `Ø12` cu un Hole `Ø8` în centru, grupate. Insula `Ø6` rămâne în gaură, negrupată cu inelul.
 
 ---
 
 ## Pas cu pas
 
-### 1) Proiect nou
-1. Copia proiectului `Prenume_Nume_T4_L04` (**Duplicate**), redenumită `Prenume_Nume_T4_L05` *(sau placa refăcută rapid)*  
-2. Snap Grid: **1.0 mm** *(la mutările mari de 15 sau 30 mm treci pe **5.0 mm**, ca să nu apeși de 30 de ori)*  
-3. **View Cube → Top**: vezi golul în formă de cruce dintre cele 4 zone
+**Obiectul 1 — Intersecția**
 
-**Gata când:**  
-- [ ] Proiectul e creat și redenumit `Prenume_Nume_T4_L05`  
+### 1) Copia orașului
+1. Duplicate `T4_L04` → `Prenume_Nume_T4_L05`  
+2. Snap Grid **1.0 mm**  
+3. <span style="color:#D400D4;font-weight:700">Top</span>: vezi crucea goală dintre zone
 
-### 2) Asfaltul
-1. **Box** → **150 · 12 · 1** *(strada orizontală)*  
-2. Selectezi strada și **placa** → **L** → mijloc pe stânga–dreapta și pe față–spate *(centrată)*  
-3. O ridici la **3 mm** *(pe suprafața plăcii)*  
-4. **Box** → **12 · 150 · 1** *(strada verticală)* → la fel: centrată pe placă, ridicată la 3 mm  
-5. Din **Top**: o cruce de asfalt prin golul dintre zone  
-6. **Color**: gri închis
+**Încearcă tu — Copia (3 min)**  
+- [ ] Golul în cruce se vede și numele e `T4_L05`  
 
-**Gata când:**  
-- [ ] Cele două străzi formează o cruce centrată pe placă, la **3 mm**  
-- [ ] Asfaltul e gri închis  
+### 2) Două străzi
+1. <span style="color:#1E90FF;font-weight:700">Box</span> **150 · 12 · 1**, culoare asfalt  
+2. Îl centrezi pe placă cu <span style="color:#E65722;font-weight:700">Align (L)</span>: mijloc pe cele două direcții de pe plan  
+3. <span style="color:#E65722;font-weight:700">conul negru</span> → **3**  
+4. <span style="color:#DC143C;font-weight:700">Ctrl+D</span>, rotești copia **90°** (patru pași de 22,5°), o centrezi la fel, tot la **3**  
+5. Din <span style="color:#D400D4;font-weight:700">Top</span>: crucea acoperă golul și lasă câte o fâșie de zonă pe margini
 
-### 3) Prima trecere de pietoni
-1. **Box** → **6 · 1 · 0,4** *(o dungă)* → **Color** alb  
-2. **L** cu strada orizontală → mijloc pe stânga–dreapta **și** mijloc pe față–spate; apoi (Snap Grid 5.0) o muți **15 mm spre dreapta** de centrul străzii *(dunga ocupă între 12 și 18 mm de centru, lângă intersecție)*  
-3. O ridici la **4 mm** *(deasupra asfaltului)*  
-4. Snap Grid 1.0 → o muți **5 mm spre față** → prima dungă *(dunga e lungă pe direcția străzii, ca la zebră)*  
-5. **Ctrl+D** → muți copia **2 mm spre spate** → **Ctrl+D** de încă 4 ori → **6 dungi** egale, între cele două trotuare  
-6. Selectezi cele 6 dungi → **Ctrl+G** → „trecerea”
+**Încearcă tu — Asfaltul (8 min)**  
+- [ ] Două străzi **150 · 12 · 1**, centrate, la **3**  
+- [ ] Se încrucișează la mijlocul plăcii  
 
-**Gata când:**  
-- [ ] Trecerea are **6** dungi albe egale, la **4 mm**  
-- [ ] Dungile sunt grupate  
+### 3) O trecere
+1. Dungă albă: `Box` **6 · 1 · 0,4**  
+2. O pui pe strada orizontală, lângă intersecție, spre stânga, ridicată la **4** (stă pe asfalt)  
+3. <span style="color:#DC143C;font-weight:700">Ctrl+D</span> de **5** ori, mutând de fiecare dată **2 mm** pe lungimea străzii: **6 dungi**
 
-### 4) A doua trecere
-1. Trecerea → **Ctrl+D** → (Snap Grid 5.0) muți copia **30 mm spre stânga** *(ajunge simetric, de cealaltă parte a intersecției)*  
-2. Verifici din **Top**: câte o trecere de fiecare parte a intersecției
+**Încearcă tu — Trecerea (8 min)**  
+- [ ] **6** dungi **6 · 1 · 0,4**, pas de **2 mm**, la **4**, pe asfalt, nu pe zonă  
 
-**Gata când:**  
-- [ ] Din **Top**: câte o trecere de fiecare parte a intersecției  
+### 4) Trecerea pereche
+1. Selectezi cele 6 dungi → <span style="color:#DC143C;font-weight:700">Ctrl+D</span>  
+2. Muți copia de cealaltă parte a intersecției, pe aceeași stradă  
+3. Nu acoperi centrul unde se vor întâlni mașinile
 
-### 5) Complet — trecerile pe strada verticală
-1. Selectezi ambele treceri → **Ctrl+D** → rotești copiile cu **4 pași** (90°, săgeata curbă; se rotesc în jurul centrului lor, adică al intersecției) → ajung pe strada verticală, simetric  
-2. Din **Top**: 4 treceri, câte una pe fiecare braț al intersecției
+**Încearcă tu — Două treceri (5 min)**  
+- [ ] Două treceri, câte una de fiecare parte a intersecției, pe strada orizontală  
 
-**Gata când:**  
-- [ ] Ai **4** treceri, câte una pe fiecare braț al intersecției  
+**Obiectul 2 — Proba**
 
-### 6) Complet — trotuarele
-1. **Box** **67 · 2 · 2** *(un trotuar)* → ridicat la **3 mm** → **Color** gri deschis  
-2. **L** cu **placa**: marginea din **stânga** *(începe de la marginea plăcii)*  
-3. **L** cu strada orizontală: marginea din **spate** *(se suprapune cu marginea străzii)*; apoi o muți **2 mm spre spate** *(se lipește de asfalt, în golul dintre zone)*  
-4. **Ctrl+D** → **L** cu **placa** → marginea din **dreapta** *(trotuarul de cealaltă parte a străzii verticale; nu se mută în față–spate)*  
-5. Selectezi ambele → **Ctrl+D** → muți copiile **14 mm spre față** *(trotuarele de pe partea de jos a străzii)*  
-6. Selectezi cele **4 trotuare** → **Ctrl+D** → rotești copiile **90°** → 4 trotuare pe strada verticală *(poziția trebuie să fie simetrică: dacă un trotuar iese din gol, verifică din Top)*
+### 5) Bucata de stradă
+1. Proiect `Prenume_Nume_T4_L05_B`  
+2. `Box` **40 · 12 · 1**  
+3. Șase dungi **6 · 1 · 0,4** la **4**, cu pas **2 mm**, centrate pe bucată  
+4. <span style="color:#E65722;font-weight:700">Ruler</span>: de la prima dungă la a șasea notezi distanța. Cu pas de 2 mm și dungi de 1 mm, cinci intervale fac `10` mm între **aceleași** margini ale primei și ultimei, dacă ai mutat dunga întreagă cu 2 mm. Scrii ce îți arată Ruler, nu ce speri
 
-**Gata când:**  
-- [ ] Ai **4** trotuare pe strada orizontală și **4** pe cea verticală  
+**Încearcă tu — Proba (8 min)**  
+- [ ] 6 dungi egale pe bucata **40 · 12 · 1**  
+- [ ] Ai scris măsura de pe Ruler  
 
-### 7) Complet — sensul giratoriu
-1. **Cylinder** **20 · 20 · 1** *(cercul de asfalt)* → centrat pe placă → ridicat la **3 mm** → gri închis  
-2. **Cylinder** **8 · 8 · 3,5** *(insula)* → centrat pe placă → ridicat la **3 mm** → verde  
-3. Din **Top**: un inel de asfalt în jurul unei insule verzi
+**Complet**
 
-**Gata când:**  
-- [ ] Sensul giratoriu are un inel de asfalt (**20 mm**) în jurul unei insule verzi (**8 mm**)  
+### 6) Treceri pe verticală, trotuare, giratoriu
+1. În `T4_L05`, copiezi o trecere și o rotești **90°**. O pui pe strada verticală, de o parte a intersecției. Încă o copie, de partea cealaltă  
+2. Trotuar: `Box` **67 · 2 · 2**. Îl lipești de o latură a unei zone, spre stradă, ridicat la **3** (fața la `5`, mai sus decât asfaltul de la `4`)  
+3. Îl copiezi până ai **8** trotuare: câte două pe fiecare zonă, pe laturile care dau spre stradă. Nu astupă asfaltul de `12` mm  
+4. Giratoriu: <span style="color:#1E90FF;font-weight:700">Tube</span> sau cilindru cu gaură, exterior **Ø12** (cât asfaltul, nu mai lat), gaură **Ø8**, la înălțimea **4**, în centrul intersecției. Insulă verde: `Cylinder` **Ø6 · 1**, la **4**, în mijlocul găurii. Inelul are `(12 − 8) / 2 = 2` mm grosime  
+5. <span style="color:#D400D4;font-weight:700">Top</span>: insula nu acoperă trecerile
+
+**Încearcă tu — Complet (15 min)**  
+- [ ] Treceri pe **ambele** străzi  
+- [ ] **8** trotuare, fața la **5**  
+- [ ] Inel **Ø12** și insulă **Ø6**, pe asfalt, nu pe zone  
 
 ---
 
 ## Greșeli frecvente
-1. **Asfaltul nu e centrat** — folosește **L** cu placa, mijloc pe ambele axe.  
-2. **Dungile sunt la înălțimi diferite** — mută prima, apoi doar **Ctrl+D**.  
-3. **Dungile nu sunt egale** — ai mutat cu ochiul; refă cu Ctrl+D și 2 mm.  
-4. **Dunga e ascunsă sub asfalt** — nu e ridicată la 4 mm.  
-5. **Trotuarul intră în zonă** — ai mutat 2 mm în direcția greșită.  
-6. **Sensul giratoriu acoperă zonele** — Ø20 e destul; mai mare atinge colțurile.  
-7. **Scara greșită** — strada de 6 m = 12 mm.
+1. **Asfaltul e pe lângă gol** — nu l-ai centrat pe placă. Refă Align pe mijloc.  
+2. **Dungile stau pe zonă** — le ridici la `4` și le muți până stau pe fâșia de `12` mm.  
+3. **Trotuarul e la fel de jos ca asfaltul** — trotuarul are grosimea `2` și baza la `3`, deci fața la `5`.  
+4. **Giratoriul acoperă zona** — exteriorul e `Ø12`, cât fâșia de asfalt. Un `Ø20` iese `4` mm pe zone. Trecerile stau pe brațele crucii, în afara inelului.  
+5. **Ai grupat asfaltul cu o casă** — Undo. Strada rămâne separată.
 
 ---
 
-## De făcut azi — „Străzile mele”
-
-### Minim vs Complet
+## De făcut azi — „Străzile”
 
 | | Ce trebuie |
 |--|------------|
-| **Minim** | 2 străzi 150·12·1 centrate · 2 treceri (6 dungi 6·1·0,4) pe strada orizontală |
-| **Complet** | + treceri pe strada verticală + 8 trotuare + sens giratoriu |
+| **Minim** | Pașii **1–5** — crucea de asfalt, două treceri, proba măsurată |
+| **Complet** | Minim + pasul **6** — încă două treceri, 8 trotuare, giratoriu |
 
-### Pasul 1 — Minim
-- [ ] 2 străzi de asfalt, centrate, la 3 mm  
-- [ ] Prima trecere cu 6 dungi egale, la 4 mm  
-- [ ] A doua trecere, simetrică  
+### Pasul 1 — Asfaltul *(Minim)*
+- [ ] Două străzi **150 · 12 · 1** la **3**, centrate  
+- [ ] Două treceri a câte **6** dungi, la **4**  
 
-### Pasul 2 — Complet
-- [ ] 4 treceri  
-- [ ] 8 trotuare 67·2·2  
-- [ ] Sens giratoriu (cerc Ø20 + insulă Ø8)  
-- [ ] **Color** · numele `T4_L05` e corect  
+### Pasul 2 — Proba *(Minim)*
+- [ ] Bucată **40 · 12 · 1** cu 6 dungi și măsura scrisă de pe Ruler  
+
+**→ Ai Minim când:** din Top se vede crucea și cele două treceri, iar casele nu sunt acoperite.
+
+### Pasul 3 — Complet
+- [ ] 4 treceri · **8** trotuare cu fața la **5** · inel **Ø12** · insulă **Ø6**  
+
+**Gata Complet când:** spui de ce trotuarul e mai înalt decât asfaltul.
 
 ---
 
-## Bonus (extra — după Complet)
-- [ ] Linie întreruptă pe mijlocul străzii: **Box** **6·0,6·0,4** albe, repetate cu **Ctrl+D**  
-- [ ] Un semn de **STOP** (Cylinder mic, roșu, pe un stâlp)  
-- [ ] Un copac pe insula sensului giratoriu
+## Bonus ★★★ — Provocare: Banda de biciclete
+*Doar dacă ai terminat Complet. În `T4_L05`.*
+
+- [ ] **Treapta 1 — O dungă.** Un `Box` `150 · 0,6 · 0,3`, culoare deschisă, pe o margine a străzii orizontale, la `4`. Nu iese de pe asfalt.  
+- [ ] **Treapta 2 — Perechea.** `Ctrl+D` și o muți pe cealaltă margine a aceleiași străzi.  
+- [ ] **Treapta 3 — Verticala.** Încă două dungi, rotite `90°`, pe strada verticală, tot pe margini.  
+- [ ] **Treapta 4 — Întreruperea.** La intersecție, scurtezi dungile (sau le lași să se oprească înainte de inel) ca să nu treacă peste giratoriu.  
+- [ ] **Treapta 5 — Săgeata.** Un `Wedge` `4 · 2 · 0,3` pe bandă, vârful în sensul de mers, la `4`.  
+- [ ] **Treapta 6 — Ruler.** Măsori lățimea rămasă pentru mașini între cele două dungi ale străzii orizontale. O scrii. Trebuie să rămână loc pentru o mașină de `4` mm lățime.  
+
+**Verificare:** colegul vede banda pe ambele străzi și locul liber din mijloc.
+
+---
 
 ## Recapitulare rapidă
-1. Golul de **16 mm** = stradă de 12 mm + 2 trotuare de câte 2 mm  
-2. Dungile: prima la loc, restul cu **Ctrl+D** (2 mm)  
-3. Centrat = **L** cu placa, mijloc pe ambele axe
+1. Asfaltul are `12` mm și stă în golul de `16` mm  
+2. Trotuarul e mai înalt: fața la `5`, asfaltul la `4`  
+3. Trecerea are 6 dungi cu același pas  
+4. Giratoriul stă în centru și nu acoperă trecerile  
+5. Strada rămâne o piesă separată de case
 
-**Quiz scurt:**  
-- Cât e lățimea reală a unei străzi de 12 mm? *(6 m)*  
-- De ce folosim Ctrl+D pentru dungi?  
-- Ce se întâmplă dacă sensul giratoriu e prea mare?
+## Quiz scurt
+1. De ce asfaltul are 12 mm, nu 16?  
+2. La ce înălțime e fața trotuarului?  
+3. Câte dungi are o trecere?  
+4. Ce diametru are insula verde?  
+5. De ce nu grupezi strada cu o casă?
 
-## Temă
-Opțional, acasă, într-un proiect nou `T4_L05_B`: o intersecție din cartierul tău, cu semaforul la locul potrivit.
+## Temă (opțional)
+- Dacă ai doar Minim: acasă adaugi trotuarele pe o singură zonă.  
+- Dacă ai Complet: numeri câte treceri ai și scrii numărul.  
+- Dacă ai terminat și Bonusul: a doua săgeată, în celălalt sens.
+
+## Ce urmează
+În lecția 6 tăiem **râul** prin parc și îl trecem cu un **pod**. Barca din Modulul 1 se întoarce, la scara orașului.

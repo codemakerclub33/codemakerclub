@@ -3,7 +3,7 @@
 **Code Maker Club · Design Pro**  
 **Public:** recomandat **10+**
 
-> Azi faci o **cutie cu capac și balama** care s-ar putea imprima dintr-o singură bucată (**print-in-place**): capacul se învârte pe un știft, fără să fie lipit de el.  
+> Școala din oraș primește o **cutie de scrisori**: capacul se învârte pe un știft, fără să fie lipit de el, ca la o printare dintr-o bucată.  
 > Proiect: **„Cutia cu balama”** · `Prenume_Nume_T5_L05`
 
 ---
@@ -26,10 +26,12 @@ Imprimantele pot face **piese care se mișcă**, deja montate, dacă între ele 
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–15 | Schema balamalei: ce e fix, ce se mișcă · numerele din tabel |
-| 15–45 | Cutia · capacul |
-| 45–100 | Balamaua: articulații · știft · punți · verificare |
-| 100–120 | Complet (adâncitura), recap, salvare |
+| 0–10 | Schema balamalei: ce e fix, ce se mișcă · numerele din tabel |
+| 10–30 | Cutia · capacul |
+| 30–75 | Balamaua: articulații · știft · punți · verificare |
+| 75–90 | Complet: adâncitura și numele |
+| 90–110 | **Bonus ★★★** — cutia de scrisori, 6 trepte |
+| 110–120 | Recap, salvare |
 
 **Unelte azi:** **Box** · **Cylinder** · **Hole** · **Text** · mărimi cu numere *(zecimale cu punct: 45.2)* · mutare cu **săgețile** și cu conul negru · **rotire (săgeți curbe, 90° = 4 pași)** · **Snap Grid 0.5 / 5** · **Align** (**L**) · **Ctrl+D** · **Ctrl+G** · **View Cube** (Top, Front, Right) · **Ruler**
 
@@ -180,10 +182,15 @@ Privești cutia **din lateral**: în spate, la înălțimea capacului, un cerc m
 
 ---
 
-## Bonus (extra — după Complet)
-- [ ] O mică „limbă” care ține capacul închis: Box **8·2·4** pe fața din față *(pune-o astfel încât să nu atingă capacul: joc 0,5 mm)*  
-- [ ] Un compartiment în cutie: perete **2·35·15**  
-- [ ] Spune colegului: cum ai așeza cutia la printare? *(cu fundul în jos, balamaua culcată)*
+## Bonus ★★★ — Provocare: Cutia de scrisori
+*Doar dacă ai terminat Complet. Cutia stă la școala din oraș. Capacul se deschide pe balama și nu atinge limba.*
+
+- [ ] **Treapta 1 — Limba.** Un `Box` **8 · 2 · 4** pe fața din față. Între limbă și capac rămân **0,5 mm**.  
+- [ ] **Treapta 2 — Peretele.** Un compartiment: perete **2 · 35 · 15** în cutie. Nu atinge capacul.  
+- [ ] **Treapta 3 — Fanta.** Un Hole **20 · 2 · 8** pe capac sau pe fața de sus, ca gura cutiei de scrisori.  
+- [ ] **Treapta 4 — Fereastra.** Un Hole **10 · 10** pe o latură, adânc **1 mm**, doar cât să se vadă, nu cât să străpungă dacă peretele e subțire. Dacă peretele are sub **2 mm**, nu îl străpunge: lași o adâncitură de **0,5**.  
+- [ ] **Treapta 5 — Deschiderea.** Rotești capacul pe balama. Nu lovește limba și nu iese din știft.  
+- [ ] **Treapta 6 — Așezarea.** Fundul e pe plan, balamaua e culcată. Spui colegului de ce așa s-ar printa, nu în picioare.
 
 ## Recapitulare rapidă
 1. Balama = știft + articulații cu **joc 0,5**  

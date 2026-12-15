@@ -1,22 +1,24 @@
 # Lecția 2 — Casa modulară
+### Un șablon, trei acoperișuri
 **Modulul 4 · Orașul nostru**  
-**Code Maker Club · City Builder**  
+**Code Maker Club · City Builder**
 
-> Azi faci o **casă după șablon** — corp cu ușă și ferestre — și îi pui **3 acoperișuri diferite**.  
-> Proiect: pe placa din L1 · `Prenume_Nume_T4_L02`
+> Cartierul din lecția 1 primește primele **case**. Corpul e un șablon: îl faci o dată și îl copiezi, ca pe o stradă adevărată. Acoperișul schimbă casa, nu zidurile.  
+> Proiect: **„Casele mele”**  
+> Fișier: `Prenume_Nume_T4_L02` (pe placa orașului) și `Prenume_Nume_T4_L02_B` (garajul)
 
 ---
 
 ## Obiectiv
-La finalul orei ai **cel puțin o casă** pe zona de locuințe, la scară (1 m = 2 mm), cu ușă și ferestre tăiate (Hole).  
-**Minim:** corp **24 × 20 × 12** (12 m × 10 m × 6 m) + ușă **4·4·8** + 2 ferestre **4·4·4** + acoperiș · casa stă pe zona de locuințe, ridicată la **4 mm**.  
-**Complet:** Minim + **3 case din același corp**, cu **3 acoperișuri** diferite (într-o apă, piramidal, plat) + 4 ferestre pe casă (2 sus, 2 jos).
+La finalul orei ai **două construcții**: **Casa** pe zona de locuințe și **Garajul** de lângă ea.  
+**Minim:** **Obiectul 1:** corp `24 × 20 × 12` (12 m × 10 m × 6 m), ușă `4 · 4 · 8`, 2 ferestre `4 · 4 · 4`, acoperiș într-o apă, casa ridicată la **4**, pe zona verde de locuințe. **Obiectul 2:** garaj `12 × 10 × 6`, cu o ușă-hole `8 · 2 · 4`. Mașina de probă `9 · 4 · 3` are `2` mm loc liber pe fiecare laterală (`8 − 4`, împărțit la doi). Cel puțin **8 unelte diferite**.  
+**Ținta orei (Complet):** încă **2 case** din același corp, cu acoperiș piramidal și acoperiș plat, și **4 ferestre** pe prima casă.
 
 ## De ce contează
-Un **șablon** e un corp făcut o dată, apoi copiat. Orașele reale sunt pline de case din același model, cu mici diferențe.  
-Ușile și ferestrele de pe model sunt **de 2 ori mai mari decât în realitate** (la scara 1:500 ar fi minuscule) — altfel nu ar fi vizibile.
+În Modulul 1 ai făcut o căsuță din forme. Aici casa trebuie să **încapă în zonă** (`67` mm) și să lase strada liberă.  
+Ușa și ferestrele sunt mai mari decât scara strictă: la `1 m = 2 mm` o fereastră reală ar fi o linie. Le facem vizibile, dar **pereții și acoperișul** rămân la scară.
 
-**Notă:** imprimanta 3D **nu** e folosită la oră — doar design.
+**Notă:** imprimanta 3D nu e folosită la oră. Deschizi placa din L1 prin **Duplicate** și o redenumești. Nu construiești peste golul de `16` mm.
 
 ---
 
@@ -24,142 +26,171 @@ Ușile și ferestrele de pe model sunt **de 2 ori mai mari decât în realitate*
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–10 | Recap L1 · verificăm scara: o casă de 12 m = 24 mm |
-| 10–45 | Pas cu pas: corp · ușă și ferestre (Hole) · primul acoperiș |
-| 45–100 | Minim → Complet (3 case, 3 acoperișuri, 4 ferestre) → Bonus |
-| 100–120 | Recap, quiz, salvare |
+| 0–10 | Recap scara · `12 m = 24 mm`. Zona de locuințe e stânga-spate |
+| 10–42 | **Obiectul 1** — casa cu ușă, ferestre, acoperiș |
+| 42–72 | **Obiectul 2** — garajul în care încape mașina |
+| 72–85 | **Complet** — încă două case, alte acoperișuri |
+| 85–110 | **Bonus ★★★** — șirul de case, pe trepte |
+| 110–120 | Recap, quiz, salvare |
 
-**Unelte azi:** **Box** · **Wedge** · **Pyramid** · **Hole** · **Align** (**L**, inclusiv marginile) · mărimi cu numere · **Ctrl+D** (aceeași mutare) · **conul negru** · **Ctrl+G** · **Ctrl+Shift+G** · **View Cube** (Front, Right) · **Color**
+**Încearcă tu, adunate:** obiectul 1 = 25 min (în 32), obiectul 2 = 20 min (în 30), Complet = 13 min (în 13).
+
+**Unelte noi sau de folosit azi:** <span style="color:#1E90FF;font-weight:700">Box</span> · <span style="color:#1E90FF;font-weight:700">Wedge</span> · <span style="color:#1E90FF;font-weight:700">Roof</span> · <span style="color:#00A600;font-weight:700">Hole</span> · <span style="color:#E65722;font-weight:700">Align (L)</span> · <span style="color:#DC143C;font-weight:700">Ctrl+D</span> · <span style="color:#DC143C;font-weight:700">Ctrl+G</span> · <span style="color:#E65722;font-weight:700">conul negru</span> · <span style="color:#D400D4;font-weight:700">Front</span>
 
 ---
 
 ## Pas cu pas
 
-### 1) Proiect nou
-1. Deschizi proiectul `Prenume_Nume_T4_L01` și faci o copie (**Duplicate** din lista de proiecte), pe care o redenumești `Prenume_Nume_T4_L02`  
-   *(Dacă nu ai placa, o refaci rapid: 150·150·3 + 4 zone, ca la L1.)*  
-2. Snap Grid: **1.0 mm**
+**Obiectul 1 — Casa**
 
-**Gata când:**  
-- [ ] Proiectul e creat și redenumit `Prenume_Nume_T4_L02`  
+### 1) Copia plăcii
+1. În lista de proiecte: `Prenume_Nume_T4_L01` → **Duplicate** → redenumești `Prenume_Nume_T4_L02`  
+2. <span style="color:#E65722;font-weight:700">Snap Grid</span>: **1.0 mm**
 
-### 2) Corpul casei
-1. **Box** → **24 · 20 · 12** *(în afara plăcii, deocamdată, pe plan)*  
-2. Ținem minte: 24 mm = 12 m, 20 mm = 10 m, 12 mm = 6 m (2 etaje)
+**Încearcă tu — Copia (3 min)**  
+- [ ] Placa cu 4 zone e în proiectul nou și numele e `T4_L02`  
 
-**Gata când:**  
-- [ ] Corpul casei are **24 · 20 · 12**  
+### 2) Corpul
+1. <span style="color:#1E90FF;font-weight:700">Box</span> → **24 · 20 · 12**, **lângă** placă  
+2. 24 mm = 12 m lățime, 20 mm = 10 m adâncime, 12 mm = 6 m înălțime  
+
+**Încearcă tu — Corpul (3 min)**  
+- [ ] Corpul are **24 · 20 · 12** și nu e încă pe placă  
 
 ### 3) Ușa
-1. **Box** → **4 · 4 · 8** → **Hole**  
-2. Selectezi ușa și corpul → **L** → mijloc pe stânga–dreapta și punctul de **jos**  
-3. Selectezi ușa și corpul → **L** → punctul din **față** al corpului (ușa e acum cu fața lipită de perete)  
-4. O muți **2 mm spre față** — jumătate din Hole iese afară, jumătate taie peretele (adâncime 2 mm)
+1. <span style="color:#1E90FF;font-weight:700">Box</span> → **4 · 4 · 8** → <span style="color:#00A600;font-weight:700">Hole</span>  
+2. Cu corpul → <span style="color:#E65722;font-weight:700">L</span> → mijloc stânga-dreapta, punctul de **jos**, punctul din **față**  
+3. Muți gaura **2 mm spre față**: jumătate taie peretele, jumătate iese afară  
 
-**Gata când:**  
-- [ ] Ușa (**4 · 4 · 8**, Hole) taie **2 mm** în perete  
+**Încearcă tu — Ușa (5 min)**  
+- [ ] Ușa taie **2 mm** în peretele din față și stă jos, la mijloc  
 
-### 4) Ferestrele de sus
-1. **Box** → **4 · 4 · 4** → **Hole**  
-2. La fel ca ușa: **L** cu corpul → mijloc pe stânga–dreapta; lipit de perete în față, mutat 2 mm spre față  
-3. O muți **6 mm** spre stânga și o ridici cu conul negru la **6 mm** — fereastra de sus-stânga  
-4. **Ctrl+D** → muți copia **12 mm** spre dreapta — fereastra de sus-dreapta
+### 4) Două ferestre sus
+1. <span style="color:#1E90FF;font-weight:700">Box</span> → **4 · 4 · 4** → <span style="color:#00A600;font-weight:700">Hole</span>  
+2. O lipești de fața din față la fel ca ușa, o muți **2 mm spre față**, apoi **6 mm la stânga**, și o ridici la **6**  
+3. <span style="color:#DC143C;font-weight:700">Ctrl+D</span> → copia **12 mm la dreapta**
 
-**Gata când:**  
-- [ ] Ai **2** ferestre sus, la **12 mm** una de alta  
+**Încearcă tu — Ferestrele (6 min)**  
+- [ ] Două ferestre sus, la **12 mm** una de alta  
 
-### 5) Group
-1. Selectezi corpul, ușa și cele 2 ferestre (Shift+click) → **Ctrl+G**  
-   *(Dacă faci și Complet: înainte să adaugi acoperișul, apeși **Ctrl+D** de două ori pe corpul grupat și lași cele 2 copii deoparte, în afara plăcii. Vor fi casele 2 și 3.)*  
-2. Din **Front**: ușa jos la mijloc, ferestrele sus  
-3. Din **Right**: golurile taie doar 2 mm în perete
+### 5) Acoperișul și locul pe zonă
+1. Selectezi corpul, ușa și ferestrele → <span style="color:#DC143C;font-weight:700">Ctrl+G</span>  
+2. <span style="color:#1E90FF;font-weight:700">Wedge</span> → **24 · 20 · 6**. Îl așezi pe corp cu <span style="color:#E65722;font-weight:700">L</span> (mijloc pe plan, punctul de jos al penei pe punctul de sus al corpului)  
+3. Grupezi casa cu acoperișul. O muți pe zona **verde de locuințe**, fără să calce golul de 16 mm  
+4. <span style="color:#E65722;font-weight:700">conul negru</span> → **4** — casa stă pe fața zonei  
+5. <span style="color:#D400D4;font-weight:700">Front</span>: ușa jos, ferestrele sus, acoperișul nu plutește  
 
-**Gata când:**  
-- [ ] Din **Front**: ușa jos la mijloc, ferestrele sus  
-- [ ] Corpul, ușa și ferestrele sunt grupate  
+**Încearcă tu — Pe zonă (8 min)**  
+- [ ] Casa e pe locuințe, la **4**, și nu intră în stradă  
+- [ ] Din Front, acoperișul stă pe corp  
 
-### 6) Primul acoperiș — într-o apă
-1. **Wedge** → **24 · 20 · 8**  
-2. Îl rotești până când, din **Right**, se vede un **triunghi cu partea înaltă spre spate**  
-3. **L** cu casa → mijloc pe cele două direcții de pe plan → ridici la **12 mm**  
-4. Selectezi casa și acoperișul → **Ctrl+G**
+**Obiectul 2 — Garajul**
 
-**Gata când:**  
-- [ ] Acoperișul (**Wedge 24 · 20 · 8**) are partea înaltă spre spate (din **Right**)  
-- [ ] Stă pe casă, la **12 mm**  
+### 6) Corpul garajului
+1. **Create new design** `Prenume_Nume_T4_L02_B`  
+2. <span style="color:#1E90FF;font-weight:700">Box</span> → **12 · 10 · 6**  
+3. Ușă: <span style="color:#1E90FF;font-weight:700">Box</span> **8 · 2 · 4** → Hole, lipită de fața din față, mutată **1 mm spre față**, aliniată jos și la mijloc  
+4. <span style="color:#DC143C;font-weight:700">Ctrl+G</span>
 
-### 7) Casa pe placă
-1. Casa → ridici la **4 mm** (suprafața zonei) și o muți pe zona de locuințe  
-2. Culori: pereți o culoare, acoperiș alta
+**Încearcă tu — Garajul (8 min)**  
+- [ ] Garajul are **12 · 10 · 6** și ușa **8 · 2 · 4** taie fața  
 
-**Gata când:**  
-- [ ] Casa stă pe zona de locuințe, la **4 mm**  
-- [ ] Pereții și acoperișul au culori diferite  
+### 7) Mașina de probă
+1. <span style="color:#1E90FF;font-weight:700">Box</span> → **9 · 4 · 3** (o mașină de 4,5 m × 2 m × 1,5 m)  
+2. O așezi în dreptul ușii, **fără** să o grupezi cu garajul  
+3. Din față: mașina (`4` mm lățime) trece prin ușa de `8` mm, cu loc pe laterale. Înălțimea `3` trece prin ușa de `4`  
 
-### 8) Complet — 3 case, 3 acoperișuri
-1. Ai acum casa 1 (cu acoperiș într-o apă, **Wedge**) și **2 corpuri grupate fără acoperiș** (copiile lăsate deoparte la pasul 5)  
-2. Ferestre jos *(pe corpul casei 2, **înainte** de acoperiș)*: corpul grupat → **Ctrl+Shift+G** (desfaci), selectezi cele două ferestre de sus → **Ctrl+D** → muți copiile **4 mm** în jos (rămân la 2 mm de pământ, lângă ușă) → selectezi corpul, ușa și toate cele 4 ferestre → **Ctrl+G** — 4 ferestre  
-3. Acoperiș casa 2: **Pyramid** **24 · 20 · 9**, **L** cu corpul (mijloc pe cele două direcții), ridicat la 12 mm  
-4. Acoperiș casa 3: **Box** **26 · 22 · 1,5** (iese 1 mm în afară), **L** cu corpul (mijloc pe cele două direcții), ridicat la 12 mm  
-5. Pe casele 2 și 3, selectezi corpul și acoperișul → **Ctrl+G**  
-6. Casele 2 și 3 ridicate la 4 mm și așezate pe zona de locuințe, cu spațiu între ele  
+**Încearcă tu — Proba (6 min)**  
+- [ ] Mașina **9 · 4 · 3** încape în ușă și rămâne o piesă separată  
 
-**Gata când:**  
-- [ ] Ai **3** case, cu **3** acoperișuri diferite (Wedge, Pyramid, Box)  
-- [ ] Casele sunt pe zonă, cu spațiu între ele  
+### 8) Garajul urcă în oraș
+1. Copiezi garajul (nu și mașina) în `T4_L02`, lângă casă, pe aceeași zonă, la înălțimea **4**  
+2. Între casă și garaj lași cel puțin **2 mm**  
+3. Mașina de probă o lași în fișierul `_B`
+
+**Încearcă tu — Lângă casă (6 min)**  
+- [ ] Garajul e pe zona de locuințe, la **4**, și nu atinge casa  
+
+**Complet**
+
+### 9) Încă două case
+1. Înainte să muți prima casă ai fi putut copia corpul. Acum: <span style="color:#DC143C;font-weight:700">Ctrl+D</span> pe **casa gata**, de două ori  
+2. Casei 2 îi schimbi acoperișul: <span style="color:#DC143C;font-weight:700">Ctrl+Shift+G</span>, ștergi pana, pui <span style="color:#1E90FF;font-weight:700">Roof</span> **24 · 20 · 6**, îl grupezi la loc  
+3. Casei 3: acoperiș **plat**, un `Box` **26 · 22 · 1** care iese `1` mm peste ziduri  
+4. Le așezi pe zonă, la **4**, cu **4 mm** între ele. Trei case de `24` mm pe un singur rând fac `80` mm și ies din zona de `67`. Le pui **două în față și a treia în spate**: `24 + 4 + 24 = 52` pe lățime și `20 + 4 + 20 = 44` în adâncime. Garajul rămâne în colțul liber, tot pe verde  
+5. Prima casă primește încă 2 ferestre jos, copiate din cele de sus și coborâte la **2**. Desfaci grupul, adaugi găurile, grupezi din nou cu acoperișul  
+6. Niciuna nu calcă strada
+
+**Încearcă tu — Trei case (13 min)**  
+- [ ] Trei acoperișuri diferite: într-o apă, piramidal sau Roof, plat  
+- [ ] Prima casă are **4** ferestre  
+- [ ] Toate stau la **4**, în zona de locuințe  
 
 ---
 
 ## Greșeli frecvente
-1. **Ușa nu taie** — nu e Hole sau nu ai dat **Ctrl+G**.  
-2. **Ușa taie prin toată casa** — Hole-ul intră prea mult în perete (trebuie să taie doar 2 mm, nu 4).  
-3. **Ferestrele sunt la înălțimi diferite** — fiecare a fost ridicată separat. Ridică-o pe prima, apoi **Ctrl+D**.  
-4. **Acoperișul e întors** — din **Right** partea înaltă trebuie să fie spre spate.  
-5. **Acoperișul plutește** — nu e ridicat la 12 mm.  
-6. **Casa e prea mare pentru zonă** — trei case de 24 mm încap greu; așază-le în două rânduri.  
-7. **Scara greșită** — casă de 12 m = 24 mm, nu 12.
+1. **Ușa taie casa în două** — gaura e prea adâncă. O lași să intre doar `2` mm.  
+2. **Casa plutește sau intră în zonă** — înălțimea e `4`, nu `0` și nu `3`.  
+3. **A călcat strada** — mut-o înapoi pe verde. Golul de 16 mm rămâne gol până în lecția 5.  
+4. **Mașina e prinsă în garaj** — nu da Group între ele.  
+5. **Acoperișul e mai îngust decât casa** — `24 · 20`, la fel ca amprenta corpului.
 
 ---
 
-## De făcut azi — „Casa mea”
-
-### Minim vs Complet
+## De făcut azi — „Casele mele”
 
 | | Ce trebuie |
 |--|------------|
-| **Minim** | O casă 24·20·12 cu ușă 4·4·8 și 2 ferestre 4·4·4 + acoperiș · pe zona de locuințe, la 4 mm |
-| **Complet** | + 3 case cu 3 acoperișuri diferite + 4 ferestre pe o casă |
+| **Minim** | Pașii **1–8** — o casă pe zonă și garajul în care încape mașina `9 · 4 · 3` |
+| **Complet** | Minim + pasul **9** — 3 case, 3 acoperișuri, 4 ferestre la prima |
 
-### Pasul 1 — Minim
-- [ ] Corp **24·20·12**  
-- [ ] Ușă **4·4·8** (Hole), mijloc, la 2 mm adâncime  
-- [ ] 2 ferestre **4·4·4**, ridicate la 6 mm, cu centrele la 12 mm una de alta  
-- [ ] **Ctrl+G** pe corp, ușă și ferestre  
-- [ ] Acoperiș (Wedge) · casa pe zona de locuințe  
+### Pasul 1 — Casa *(Minim)*
+- [ ] Corp **24 · 20 · 12**, ușă, 2 ferestre, acoperiș, la **4** pe locuințe  
 
-### Pasul 2 — Complet
-- [ ] 3 case din același corp  
-- [ ] 3 acoperișuri: într-o apă, piramidal, plat  
-- [ ] 4 ferestre pe o casă  
-- [ ] **Color** · numele `T4_L02` e corect  
+### Pasul 2 — Garajul *(Minim)*
+- [ ] **12 · 10 · 6**, ușă **8 · 2 · 4**, mașina de probă încape și e separată  
+
+**→ Ai Minim când:** casa și garajul stau pe verde și strada e goală.
+
+### Pasul 3 — Complet
+- [ ] 3 case, 3 acoperișuri, 4 ferestre la prima, **4 mm** între case  
+
+**Gata Complet când:** spui care acoperiș e într-o apă, care e plat și de ce garajul e mai lat decât mașina.
 
 ---
 
-## Bonus (extra — după Complet)
-- [ ] Un horn: **Box** **3·3·6** pe acoperiș  
-- [ ] Un balcon: **Box** subțire sub o fereastră de sus  
-- [ ] Un garaj lipit de casă: **Box** **12·16·8** cu o ușă mare
+## Bonus ★★★ — Provocare: Șirul de pe stradă
+*Doar dacă ai terminat Complet. În `T4_L02`, pe trepte.*
+
+- [ ] **Treapta 1 — Aleea.** Un `Box` `4 · 20 · 0,4` de la ușa primei case spre stradă, la `4`. Nu intră mai mult de `2` mm în golul străzii.  
+- [ ] **Treapta 2 — Gardul.** Trei `Box` `14 · 0,6 · 2`, la `4`, în jurul unei case, cu poarta de `4` mm în dreptul ușii.  
+- [ ] **Treapta 3 — Hornul.** Un `Cylinder` `2 · 2 · 4` pe acoperișul plat, grupat cu casa.  
+- [ ] **Treapta 4 — Balconul.** Un `Box` `8 · 3 · 0,6` pe fața primei case, la înălțimea `8`, ieșit `3` mm în afara zidului.  
+- [ ] **Treapta 5 — Șirul.** Cele 3 case au **aceeași** distanță între ele. O măsori cu `Ruler` și o scrii pe foaie.  
+- [ ] **Treapta 6 — Locul mașinii.** Copiezi mașina `9 · 4 · 3` în oraș, la `4`, în fața garajului, fără să o grupezi. Din `Front` trece prin ușă. Între mașină și pereții ușii rămâne loc.  
+
+**Verificare:** colegul numără 3 case, vede gardul cu poartă și mașina liberă în fața garajului.
+
+---
 
 ## Recapitulare rapidă
-1. Scara: **1 m = 2 mm**; ușile și ferestrele sunt de 2× mai mari ca în realitate  
-2. Șablon = un corp făcut o dată, copiat  
-3. Ușa și ferestrele: **Hole** de 4 mm grosime, mutat 2 mm în perete (taie doar 2 mm), **Ctrl+G**  
-4. Acoperișul: ridicat la **12 mm**, aliniat pe centru
+1. Șablonul se copiază; acoperișul face diferența  
+2. Casa de 12 m × 10 m × 6 m este `24 · 20 · 12`  
+3. Hole intră `2` mm în perete  
+4. Garajul e mai larg decât mașina  
+5. Strada de 16 mm rămâne goală
 
-**Quiz scurt:**  
-- Câți mm are o casă de 14 m? *(28)*  
-- De ce ușile sunt mai mari decât în realitate?  
-- Ce schimbi la copia casei ca să arate altfel?
+## Quiz scurt
+1. Câți metri are corpul casei, în realitate?  
+2. De ce ușa nu trece prin toată casa?  
+3. La ce înălțime stă casa și de ce?  
+4. Cu cât e ușa garajului mai lată decât mașina?  
+5. Ce rămâne gol până în lecția 5?
 
-## Temă
-Opțional, acasă, într-un proiect nou `T4_L02_B`: casa visurilor, cu mărimile în metri transformate în mm (× 2).
+## Temă (opțional)
+- Dacă ai doar Minim: acasă copiezi casa și îi schimbi acoperișul.  
+- Dacă ai Complet: desenezi pe foaie șirul, cu distanța măsurată.  
+- Dacă ai terminat și Bonusul: un al patrulea acoperiș, doar în `_B`.
+
+## Ce urmează
+În lecția 3 se ridică **blocurile** din centru: mai înalte decât casele, cu rânduri de ferestre copiate în sus.

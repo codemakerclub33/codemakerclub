@@ -26,6 +26,6 @@ Provocare trei stele, doar dacă ai terminat Complet. Două probe. Pui a doua pr
 
 Recapitulare. Motor This Way merge înainte, iar Motor That Way se întoarce. Wait alege cât merge roverul, iar Motor Power alege viteza. Loop repetă semnalul. Hub Light, Play Sound și Display anunță ce face roverul. Un program bun combină blocurile învățate, în ordine, iar cine îl prezintă știe să-l explice.
 
-Ce urmează. În Modulul doi construim proiecte mai avansate: un braț care ridică, o barieră care se deschide singură, o alarmă și un robot care sortează.
+Ce urmează. În Modulul doi construim proiecte mai avansate: un clește care prinde, o barieră care se deschide singură, o alarmă și un robot care sortează.
 
 Succes!

@@ -24,12 +24,12 @@ Proiectul de azi. Căruciorul teleghidat.
 
 Minim înseamnă: W înainte, S înapoi, oprire la eliberare, cu cel puțin opt piese și blocuri diferite, în Sim Lab. Complet înseamnă: minim, plus senzor de distanță care oprește căruciorul înaintea zidului, cu cel puțin șase piese și blocuri diferite. Dacă rămâi în urmă, oprește-te la minim și salvează. Ești la Minim când un coleg apasă W și S și căruciorul merge înainte și înapoi, apoi se oprește.
 
-Bonus. Schimbi pragul și vezi cum se oprește mai devreme sau mai târziu. Provocarea, Traseul cu țintă: pui un Box țintă la o distanță aleasă de tine și ajungi la ea cu căruciorul în cel mult douăzeci de secunde, apoi se oprește fără să atingă ținta. Un coleg măsoară timpul cu telefonul. Apoi schimbi Gravity pe Lună și vezi dacă programul merge la fel.
-
 Recapitulare. Sim Lab arată fizica modelului înainte să-l construiești. Axle connector cu Motor Type Stepper înseamnă roată cu motor. Controllerul rulează blocurile, iar Set target speed dă viteza motorului. Viteza pozitivă merge înainte, cea negativă înapoi, zero oprește. Field Sensor, Distance și If dau oprire automată.
 
-Tema, opțional. Dacă ai doar Minim, adaugi acasă senzorul și zidul. Dacă ai Complet, construiești în Circuits un robot cu alt senzor, de exemplu IMU sensor, și spui ce ar face. Dacă ai terminat și Bonusul, încerci căruciorul pe Marte, apoi pe Jupiter.
+Tema, opțional. Dacă ai doar Minim, adaugi acasă senzorul și zidul. Dacă ai Complet, în același Sim Lab adaugi senzorul IMU și spui ce înclinare ar măsura. Nu treci în Circuits. Dacă ai terminat și Bonusul, încerci căruciorul pe Marte, apoi pe Jupiter.
 
 Ce urmează. În lecția zece îți alegi o idee și faci un produs complet, de la plan la prezentare.
+
+Provocarea cu trei stele are șase trepte: pragul de oprire, ținta, timpul de cel mult douăzeci de secunde, banda dintre doi pereți, gravitația de pe Lună și a doua țintă, mai departe. Căruciorul merge pe stradă și se oprește înainte să atingă obstacolul.
 
 Succes la căruciorul tău.

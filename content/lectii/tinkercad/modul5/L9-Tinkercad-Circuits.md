@@ -3,7 +3,7 @@
 **Modulul 5 · Avansat și proiectare tehnică**  
 **Code Maker Club · Design Pro**
 
-> Azi construiești în 3D un **cărucior** și îl pui în mișcare în **Sim Lab**:  
+> Autobuzul din oraș stătea pe asfalt, nemișcat. Azi un **cărucior** merge singur în **Sim Lab**:  
 > caroserie + roți + axă cu motor + **controller** cu blocuri. Cu tasta **W** merge înainte, cu **S** înapoi.  
 > Fișier: `Prenume_Nume_T5_L09` (ex. `Ana_Pop_T5_L09`)
 
@@ -26,12 +26,15 @@ Sim Lab îți arată ce face modelul tău **înainte să-l construiești în rea
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–15 | Sim Lab: ce e, piesele din bara din dreapta |
-| 15–40 | Caroseria și roțile în 3D |
-| 40–60 | Axele și motorul (**Axle connector**) |
-| 60–85 | Controllerul și blocurile (**Minim**) |
-| 85–110 | **Complet:** senzorul de distanță |
-| 110–120 | Recap, bonus, arăți ce ai gata |
+| 0–10 | Sim Lab: ce e, piesele din bara din dreapta |
+| 10–30 | Caroseria și roțile în 3D |
+| 30–50 | Axele și motorul (**Axle connector**) |
+| 50–75 | Controllerul și blocurile (**Minim**) |
+| 75–95 | **Complet:** senzorul de distanță |
+| 95–115 | **Bonus ★★★** — strada cu țintă, 6 trepte |
+| 115–120 | Recap, arăți ce ai gata |
+
+**Încearcă tu, adunate:** Sim Lab = 8 min (în 10), caroseria = 15 (în 20), axele = 15 (în 20), codul = 20 (în 25), senzorul = 20 (în 20).
 
 **Unelte azi:** calculator cu mouse · browser Chrome sau Edge · cont Tinkercad (de la școală) · [tinkercad.com](https://www.tinkercad.com)
 
@@ -74,7 +77,7 @@ Sim Lab îți arată ce face modelul tău **înainte să-l construiești în rea
 5. Apeși pe plan: în dreapta vezi **Ground**: **Gravity** (Lună, Marte, Pământ, Jupiter) și **Simulation Scale**  
 6. Te întorci pe **3D**  
 
-**Încearcă tu — Sim Lab (8–10 min)**  
+**Încearcă tu — Sim Lab (8 min)**  
 - [ ] Ai apăsat **Sim Lab** și apoi ai revenit pe **3D**  
 - [ ] Spui numele a **4 piese** din bara din dreapta  
 - [ ] Ai schimbat **Gravity** pe Lună și ai apăsat Play (obiectele cad mai încet)  
@@ -87,7 +90,7 @@ Lucrezi în **3D**.
 4. <span style="color:#DC143C;font-weight:700">Ctrl+D</span>: a doua roată, de partea **opusă**  
 5. Colorezi caroseria și roțile diferit (<span style="color:#00A600;font-weight:700">Color</span>)  
 
-**Încearcă tu — corpul (15–20 min)**  
+**Încearcă tu — corpul (15 min)**  
 - [ ] Caroseria are **`60 × 30 × 10`**  
 - [ ] Ai **2 roți** egale, una de fiecare parte  
 - [ ] Caroseria și roțile au culori **diferite**  
@@ -101,7 +104,7 @@ Lucrezi în **3D**.
 
 > Când un conector e legat de un controller, fereastra lui spune: **„Interaction is now managed by a controller”**: viteza o dai din blocuri, nu de mână.
 
-**Încearcă tu — axele (15–20 min)**  
+**Încearcă tu — axele (15 min)**  
 - [ ] Ambii conectori sunt între roată și caroserie  
 - [ ] Un conector are **Motor Type: Stepper**, **Max Speed `400`**  
 - [ ] Celălalt conector rămâne fără motor  
@@ -127,7 +130,7 @@ Lucrezi în **3D**.
 5. Apeși **Back to 3D design**, apoi **Sim Lab** și **Play**  
 6. Apeși **W**: căruciorul merge înainte. Apeși **S**: merge înapoi  
 
-**Încearcă tu — codul (20–25 min)**  
+**Încearcă tu — codul (20 min)**  
 - [ ] La **W** căruciorul merge înainte  
 - [ ] La **S** merge înapoi  
 - [ ] Când eliberezi tasta, **se oprește**  
@@ -145,7 +148,7 @@ Vrem ca căruciorul să se oprească **singur** înainte de un zid.
 &emsp;<span style="color:#F28C28;font-weight:700">if</span> <span style="color:#8E4DF0;font-weight:700">distance</span> `<` `100` <span style="color:#F28C28;font-weight:700">do</span>  
 &emsp;&emsp;<span style="color:#2F80ED;font-weight:700">set target speed</span> `Stepper 1` to `0`  
 
-**Încearcă tu — oprirea (20–25 min)**  
+**Încearcă tu — oprirea (20 min)**  
 - [ ] Pornești cu W spre zid  
 - [ ] Căruciorul se oprește **singur**, **fără** să atingă zidul  
 - [ ] Partea a doua are cel puțin 6 piese și blocuri diferite  
@@ -197,11 +200,15 @@ Dacă rămâi în urmă: **oprește-te la Minim** și salvează. Nu e eșec, e b
 
 ---
 
-## Bonus ★★★ — Provocare: Traseul cu țintă
-*Doar dacă ai terminat Complet.*
+## Bonus ★★★ — Provocare: Strada cu țintă
+*Doar dacă ai terminat Complet. Căruciorul merge pe o stradă, ca autobuzul din oraș, și se oprește înainte de obstacol.*
 
-- [ ] Schimbă pragul din `100` și vezi cum se oprește mai devreme sau mai târziu  
-- [ ] **Provocarea:** pui un <span style="color:#1E90FF;font-weight:700">Box</span> **țintă** la o distanță aleasă de tine și ajungi la ea cu căruciorul în **cel mult `20` de secunde**, apoi se oprește **fără să atingă** ținta. Un coleg măsoară timpul cu telefonul. Apoi schimbi **Gravity** pe Lună și vezi dacă programul merge la fel.  
+- [ ] **Treapta 1 — Pragul.** Schimbi `100` în `150`, apoi în `60`. Scrii care oprire e mai devreme.  
+- [ ] **Treapta 2 — Ținta.** Un <span style="color:#1E90FF;font-weight:700">Box</span> la o distanță aleasă de tine, pe direcția de mers.  
+- [ ] **Treapta 3 — Timpul.** Ajungi lângă țintă în **cel mult 20 de secunde** și te oprești **fără să o atingi**. Colegul măsoară.  
+- [ ] **Treapta 4 — Banda.** Doi pereți subțiri lasă o bandă mai lată decât căruciorul. Nu îi atingi.  
+- [ ] **Treapta 5 — Luna.** Gravity pe Lună. Același program. Spui dacă s-a oprit la fel.  
+- [ ] **Treapta 6 — A doua țintă.** Mai departe decât prima. Schimbi doar distanța, nu blocurile de taste. Oprește tot înainte de contact.  
 
 ## Recapitulare rapidă
 1. **Sim Lab** arată fizica modelului, înainte să-l construiești  
@@ -220,7 +227,7 @@ Dacă rămâi în urmă: **oprește-te la Minim** și salvează. Nu e eșec, e b
 
 ## Temă (opțional)
 - Dacă ai doar Minim: acasă adaugi senzorul și zidul (Pasul 2), în același `Prenume_Nume_T5_L09`.  
-- Dacă ai Complet: construiești în Circuits un robot cu **alt senzor** (de exemplu IMU sensor) și spui ce ar face.
+- Dacă ai Complet: în același Sim Lab adaugi **IMU sensor** și spui ce ar măsura (înclinarea). Rămâi în Sim Lab, nu treci în Circuits.
 - Dacă ai terminat și Bonusul: faci o copie și o încerci pe **Marte**, apoi pe **Jupiter**.  
 
 ## Ce urmează

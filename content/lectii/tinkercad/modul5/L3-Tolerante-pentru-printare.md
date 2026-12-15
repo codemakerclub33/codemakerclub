@@ -3,7 +3,7 @@
 **Code Maker Club · Design Pro**  
 **Public:** recomandat **10+**
 
-> Azi faci un **test de potrivire**: o placă cu știfturi și o placă cu găuri de mărimi puțin diferite, ca să afli ce **joc** trebuie între piese.  
+> Dalele străzii din oraș stăteau lipite pe ecran. Azi afli ce **joc** trebuie între ele ca să se potrivească și la print.  
 > Proiect: **„Testul de potrivire”** · `Prenume_Nume_T5_L03`
 
 ---
@@ -25,10 +25,11 @@ Cât de mare? Depinde de imprimantă. Tu faci acum testul; **după oră** (la pr
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–15 | Regulile de print (tabelul de mai jos) |
-| 15–60 | Pas cu pas: placa A cu știfturi · ghidurile · placa B cu găuri |
-| 60–100 | Minim → Complet (2 perechi în plus, cutiuța) |
-| 100–120 | Verificare, recap, salvare |
+| 0–10 | Regulile de print (tabelul de mai jos) |
+| 10–45 | Placa A cu știfturi · ghidurile · placa B cu găuri |
+| 45–80 | Complet: încă 2 perechi și cutiuța |
+| 80–105 | **Bonus ★★★** — dalele străzii, 6 trepte |
+| 105–120 | Verificare, recap, salvare |
 
 **Unelte azi:** **Box** · **Cylinder** · **Hole** · mărimi cu numere *(zecimale cu punct: 6.2)* · mutare cu **săgețile** · **Snap Grid 0.5 / 1** · **Align** (**L**) · **Ctrl+D** · **Ctrl+G** · **Ctrl+Shift+G** · **Ruler** · **View Cube**
 
@@ -154,10 +155,15 @@ Cât de mare? Depinde de imprimantă. Tu faci acum testul; **după oră** (la pr
 
 ---
 
-## Bonus (extra — după Complet)
-- [ ] Scrie sub fiecare gaură mărimea ei, cu **Text** mic *(Hole înalt 2 mm, ridicat la 4 mm: adâncime 1 mm)*  
-- [ ] Un test pentru o piesă care **se mișcă**: ax Ø5 și gaură Ø5,8  
-- [ ] Spune colegului: cum ai orienta cutiuța la printare, ca să nu ai nimic „în aer”?
+## Bonus ★★★ — Provocare: Dalele străzii
+*Doar dacă ai terminat Complet. Două dale din asfaltul orașului trebuie să stea una lângă alta, cu joc, nu lipite.*
+
+- [ ] **Treapta 1 — Etichetele.** Sub fiecare gaură de test, mărimea ei, cu Text. Hole înalt **2**, ridicat la **4**: adâncime **1 mm**.  
+- [ ] **Treapta 2 — Ax și gaură.** Un ax **Ø5** și o gaură **Ø5,8**. Axul intră și se mișcă. Nu le grupa.  
+- [ ] **Treapta 3 — Două dale.** Două `Box` **20 · 12 · 2**. Între ele lași **0,4 mm**.  
+- [ ] **Treapta 4 — Șanțul.** Pe o dală, un șanț Hole **8 · 1 · 1**, ca rostul dintre dalele reale.  
+- [ ] **Treapta 5 — Peretele.** Un perete între dale, gros de **1,2 mm**. Mai subțire nu rămâne.  
+- [ ] **Treapta 6 — Fața de jos.** Ambele dale au fața de jos plată, pe plan. Spui colegului de ce le-ai printa cu fundul în jos.
 
 ## Recapitulare rapidă
 1. Piesele se potrivesc doar cu **joc**  

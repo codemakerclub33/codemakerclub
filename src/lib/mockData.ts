@@ -110,7 +110,7 @@ export const module = [
   { id: 'm46', curs_id: 'c13', nume: 'Modul 2 — Antrenăm modele AI', ordine: 2, badge: 'AI Maker', descriere: '10 lecții în care lucrezi cu AI pe calculator: antrenezi modele cu obiecte, sunete și mișcări, le testezi și le îmbunătățești, înveți unde greșesc și cum folosești responsabil un asistent AI. La final: aplicația ta cu AI.' },
   // Robotică WeDo 2.0
   { id: 'm12', curs_id: 'c6', nume: 'Modul 1 — Construcție și senzori (WeDo 2.0)', ordine: 1, badge: 'Robot Starter', descriere: '10 lecții în care construiești roboți LEGO WeDo 2.0 pas cu pas și îi programezi cu blocuri colorate: motor, viteză, timp, repetări, semnale și senzori. Pornești de la roverul Milo și ajungi la un rover lunar cu misiune. La final îți prezinți robotul și primești insigna Robot Starter.' },
-  { id: 'm13', curs_id: 'c6', nume: 'Modul 2 — Proiecte avansate (WeDo 2.0)', ordine: 2, badge: 'Robot Inventor' },
+  { id: 'm13', curs_id: 'c6', nume: 'Modul 2 — Proiecte avansate (WeDo 2.0)', ordine: 2, badge: 'Robot Inventor', descriere: '10 lecții în care continui cu Milo: brațul cu senzorul de mișcare și floarea, apoi cleștele care prinde, alarma vulcanului, o alarmă de paznic și un robot care sortează. La final îți prezinți proiectul și primești insigna Robot Inventor.' },
   // Scratch — 6 module × 10 lecții (8–10 ani; M5 și M6 = 10+)
   {
     id: 'm16',
@@ -207,7 +207,7 @@ export const module = [
     nume: 'Modul 4 — Orașul nostru',
     ordine: 4,
     badge: 'City Builder',
-    descriere: '10 lecții pe plăci: fiecare construiește zona lui din orașul comun, la aceeași scară (case, clădiri, străzi, râu, parc, mașini). La final: asamblare și prezentare.',
+    descriere: '10 lecții în care insula din Modulul 1 devine un oraș întreg, pe o placă comună și la aceeași scară. Adaugi case, blocuri, școală, străzi, râu cu pod care se ridică, parc cu carusel, mașini și felinare. La final, plăcile se așază una lângă alta.',
   },
   {
     id: 'm33',
@@ -215,7 +215,7 @@ export const module = [
     nume: 'Modul 5 — Design Pro · 10+ ani',
     ordine: 5,
     badge: 'Design Pro',
-    descriere: '10 lecții tehnice, recomandate de la 10 ani: precizie, toleranțe pentru print, îmbinări, angrenaj, Codeblocks și Sim Lab (opționale). La final: un produs complet.',
+    descriere: '10 lecții pentru 10+: piesele orașului din Modulul 4 intră în atelier. Cote, joc pentru print, îmbinări, cutia de scrisori cu balama, dinți care se potrivesc, șiruri prin cod și un cărucior în Sim Lab. La final: un produs în trei mărimi.',
   },
 ]
 
@@ -550,9 +550,9 @@ export const lectii = [
     'Roverul lunar + insigna Robot Starter',
   ]),
   ...genLectii('m13', [
-    'Recap M1 + misiunea Modulului 2',
-    'Proiect: Braț / ridicător',
-    'Proiect: Bariera / poarta automată',
+    'Brațul lui Milo',
+    'Cleștele',
+    'Alarma vulcanului',
     'Proiect: Alarmă / paznic',
     'Proiect: Împingător / sortare',
     'Doi senzori, un robot',

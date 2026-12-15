@@ -3,7 +3,7 @@
 **Code Maker Club · Design Pro**  
 **Public:** recomandat **10+**
 
-> Azi lucrezi ca un inginer: fiecare piesă are **cote** (mărimi) pe care le poți spune cu voce tare, fără „aproximativ”.  
+> Plăcuța de pe primărie, din orașul Modulului 4, intră în atelier. Azi fiecare cotă se spune cu voce tare, fără „aproximativ”.  
 > Proiect: **„Piesa cu cote”** · `Prenume_Nume_T5_L01`
 
 ---
@@ -25,10 +25,11 @@ Astăzi înveți trei obiceiuri: **tastezi** mărimile, folosești **Snap Grid**
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–15 | Ce înseamnă „cotă”? Unde e Ruler? Citim un plan tehnic simplu |
-| 15–50 | Pas cu pas: placa · găurile · verificarea cu Ruler |
-| 50–100 | Minim → Complet (fanta) → fișa de cote |
-| 100–120 | Verificare în perechi, recap, salvare |
+| 0–10 | Ce înseamnă „cotă”? Unde e Ruler? Citim un plan tehnic simplu |
+| 10–45 | Pas cu pas: placa · găurile · verificarea cu Ruler |
+| 45–80 | Complet: fanta și fișa de cote |
+| 80–105 | **Bonus ★★★** — plăcuța primăriei, 6 trepte |
+| 105–120 | Verificare în perechi, recap, salvare |
 
 **Unelte azi:** **Box** · **Cylinder** · **Hole** · mărimi cu numere (mânerul alb din colț) · mutare exactă cu **săgețile de la tastatură** · **Snap Grid 0.5 / 1** · **Align** (**L**, inclusiv marginile) · **Ruler** · **Ctrl+D** · **Ctrl+G**
 
@@ -142,10 +143,15 @@ Astăzi înveți trei obiceiuri: **tastezi** mărimile, folosești **Snap Grid**
 
 ---
 
-## Bonus (extra — după Complet)
-- [ ] Două găuri **Ø4** în plus, la mijloc (x = 30), cu centrele la **6 mm** de marginea din față și de cea din spate — calculează întâi în minte  
-- [ ] Un text cu numele tău pe placă *(Hole înalt 2 mm, ridicat la 4 mm: adâncime 1 mm)*  
-- [ ] Fă o a doua placă **70·30·5** cu aceleași găuri la 10 mm de capete — unde ajunge a doua gaură?
+## Bonus ★★★ — Provocare: Plăcuța primăriei
+*Doar dacă ai terminat Complet. Aceleași cote, una câte una. Treapta următoare începe după ce ai încheiat-o pe cea dinainte.*
+
+- [ ] **Treapta 1 — Încă două găuri.** Două găuri **Ø4**, centrele la **6 mm** de marginea din față și de cea din spate, pe linia de mijloc (x = 30). Le calculezi înainte să le muți.  
+- [ ] **Treapta 2 — Numele.** Textul tău, Hole înalt **2**, ridicat la **4**: rămâne **1 mm** adâncime. Se citește normal.  
+- [ ] **Treapta 3 — A doua placă.** `Box` **70 · 30 · 5**. Aceleași două găuri **Ø6** la **10 mm** de capete. A doua gaură are centrul la **60**. O verifici cu Ruler.  
+- [ ] **Treapta 4 — Fanta.** Pe placa nouă, o fantă **20 · 6 · 7** la mijloc, ca la Complet.  
+- [ ] **Treapta 5 — Distanța.** Între centrele găurilor de Ø6 de pe placa de 70 mm sunt **50 mm**, nu 40. Scrii diferența.  
+- [ ] **Treapta 6 — Fișa.** Pe foaie: lungime, lățime, grosime, două diametre, două distanțe de la capete. Un coleg verifică un rând cu Ruler.
 
 ## Recapitulare rapidă
 1. Tastezi mărimile — nu tragi „din ochi”  

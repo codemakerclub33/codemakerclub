@@ -22,8 +22,8 @@
 Shape Starter → Object Maker → Motion Maker → City Builder → Design Pro
 ```
 
-Traseu tipic 8–10: **M1→M4**.  
-Traseu complet / avansați: **+ M5**.
+Traseu tipic 8–10: **M1→M4**. Insula din M1 devine orașul din M4. Mecanismele din M3 (pod, carusel, mașină) revin acolo, la scară.  
+Traseu complet / avansați: **+ M5**, atelierul în care piesele orașului capătă cote și joc.
 
 ### Format lecție (~120 min)
 

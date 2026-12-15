@@ -24,4 +24,6 @@ Minim înseamnă: simbol de douăzeci de milimetri, gros de doi, pe placa de cin
 
 Recapitulare. S V G este un desen din linii, nu din pixeli. După import verifici mărimea și grosimea. Shift la scalare păstrează forma. Centrat înseamnă tasta L.
 
+Provocarea cu trei stele are șase trepte: simbolul mai mic, rama cu perete de opt milimetri, grosimea de doi milimetri, gaura de breloc cu centrul la patru milimetri de margini, a doua mărime la optzeci la sută și numele cartierului. Gaura de patru stă în perete, nu în golul ramei. Este emblema orașului.
+
 Succes la brelocul tău.

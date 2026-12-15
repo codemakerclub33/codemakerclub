@@ -3,7 +3,7 @@
 **Code Maker Club · Design Pro**  
 **Public:** recomandat **10+**
 
-> Azi folosești **generatorul de roți dințate** din Tinkercad, așezi două roți pe axe la distanța potrivită și calculezi **raportul de transmisie**.  
+> În Modulul 3, dinții erau bare drepte. În Modulul 4, morișca și podul se învârteau pe axe simple. Azi dinții sunt calculați de generator și se potrivesc, ca la o moară care ar putea sta lângă râu.  
 > Proiect: **„Angrenajul meu”** · `Prenume_Nume_T5_L06`
 
 ---
@@ -28,10 +28,11 @@ Raportul de transmisie arată cât de repede se rotește fiecare roată: **roata
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–15 | Ce e raportul de transmisie? Exemplu cu bicicleta |
-| 15–50 | Pas cu pas: generatorul · axele · distanța |
-| 50–100 | Minim → Complet (manivela) → raportul |
-| 100–120 | Verificare, recap, salvare |
+| 0–10 | Ce e raportul de transmisie? Exemplu cu bicicleta |
+| 10–45 | Generatorul · axele · distanța |
+| 45–80 | Complet: manivela și raportul |
+| 80–105 | **Bonus ★★★** — moara de lângă râu, 6 trepte |
+| 105–120 | Verificare, recap, salvare |
 
 **Unelte azi:** **Shape Generators (Gear)** · **Cylinder** · **Box** · **Hole** · **Ruler** · **Snap Grid 0.5** · mutare cu **săgețile** · rotire cu numere · **Align** (**L**) · **View Cube** (Top, Front) · **Ctrl+G**
 
@@ -147,10 +148,15 @@ Raportul de transmisie arată cât de repede se rotește fiecare roată: **roata
 
 ---
 
-## Bonus (extra — după Complet)
-- [ ] O a treia roată de **18 dinți** — calculează raportul față de roata mare  
-- [ ] Un angrenaj cu raportul **1 : 3** *(12 și 36 de dinți)*  
-- [ ] Spune colegului: cum ai folosi un angrenaj la o bicicletă?
+## Bonus ★★★ — Provocare: Moara de lângă râu
+*Doar dacă ai terminat Complet. Trei roți, dinți la fel de mari, distanța măsurată.*
+
+- [ ] **Treapta 1 — A treia roată.** **18 dinți**, aceeași mărime a dintelui. Raportul față de roata de 24: `24 ÷ 18`. Îl scrii.  
+- [ ] **Treapta 2 — Locul.** O așezi astfel încât dinții să intre în golurile roții de 24, nu cap în cap. Distanța dintre centre, cu Ruler, o scrii.  
+- [ ] **Treapta 3 — Raportul 1 : 3.** O pereche nouă, **12** și **36** de dinți, lângă prima. Mică face **3** ture cât mare face una.  
+- [ ] **Treapta 4 — Axele.** Două axe **Ø5** prin centre. Roțile rămân separate de axe.  
+- [ ] **Treapta 5 — Manivela.** O manivelă pe roata de 36, ca la Complet, negrupată cu roata mică.  
+- [ ] **Treapta 6 — Sensul.** Spui colegului: dacă manivela merge spre dreapta, roata de 12 merge spre ____. Apoi încă o roată în șir ar merge spre ____.
 
 ## Recapitulare rapidă
 1. Raport = dinți roata conducătoare ÷ dinți roata condusă  

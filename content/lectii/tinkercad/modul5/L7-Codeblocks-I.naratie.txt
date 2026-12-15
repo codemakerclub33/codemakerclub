@@ -26,4 +26,6 @@ Minim cu cod înseamnă: buclă de cinci, cub de zece pe zece pe zece, mutare ci
 
 Recapitulare. Bucla repetă aceleași comenzi. Variabila este un număr cu nume, pe care îl poți schimba. Întâi creezi, apoi muți. Fără cod, Control și D face același lucru.
 
+Provocarea cu trei stele are șase trepte: turnul pe verticală, pasul de șase ca la primele rânduri de ferestre din oraș, zidul din două bucle, golul de ușă, un rând de altă culoare și schimbarea de la cinci la opt etaje. Sunt ferestrele blocului, făcute din cod.
+
 Succes la șirul tău de cuburi.

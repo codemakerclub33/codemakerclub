@@ -1,0 +1,33 @@
+Lecția trei. Alarma vulcanului. Acul, culorile și scuturarea.
+
+Astăzi construiești o alarmă de vulcan. Scuturi senzorul, acul pornește un timp ales la întâmplare și se oprește în fața unei culori: verde, galben sau roșu. Tu citești culoarea și dai semnalul potrivit. Proiectul se numește Alarma vulcanului.
+
+Ce facem azi. Fișa are șaizeci și nouă de pași. La final ai patru lucruri pe masă: alarma cu acul, omul de știință, drona și roverul. Motorul învârte doar acul. Drona, omul și roverul nu au motor. Îi muți tu, după culoarea la care s-a oprit acul. Hub-ul nu vede culoarea. Tu ești cel care o citește. Verde înseamnă liniștit: lumina verde, roverul stă departe. Galben înseamnă de urmărit: lumina galbenă, un sunet, aduci roverul mai aproape. Roșu înseamnă alarmă: lumina roșie, un sunet, duci drona lângă turn.
+
+Instrucțiuni noi azi. Wait For Tilt, cu scuturarea aleasă pe blocul albastru, așteaptă să scuturi senzorul de înclinare. Motor On For, cu numărul aleatoriu dedesubt, pornește motorul un timp diferit la fiecare rulare. Motor That Way aduce acul înapoi la semnul de start. Hub Light și Play Sound sunt semnalul pentru culoarea pe care ai citit-o tu.
+
+Culorile blocurilor. Blocurile galbene pornesc și conduc programul. Blocurile verzi pun motorul în mișcare și schimbă lumina. Blocurile roșii se ocupă de ecran și de sunet. Blocurile albastre sunt senzorii și numărul aleatoriu. Se prind dedesubt. În lecție ai schema programului.
+
+Primul pas. Piesele libere. Cleștele din lecția doi folosește hub-ul și motorul. Îl demontezi și pui piesele pe culori. Hub-ul și motorul rămân întregi. Pornești aplicația WeDo doi, apeși butonul verde de pe hub și alegi hub-ul tău din listă.
+
+Al doilea pas. Alarma și acul. De la pasul unu la pasul șapte faci baza verde cu hub-ul. Butonul verde rămâne liber. De la pasul opt la pasul cincisprezece faci cutia cu roata dințată și discul albastru. Discul se poate învârti cu degetul. De la pasul șaisprezece la pasul nouăsprezece discul urcă pe suport, cum arată săgeata, fără să atingă hub-ul. De la pasul douăzeci la pasul douăzeci și șapte pui motorul. Cablul intră în primul port. De la pasul douăzeci și opt la pasul treizeci și unu pui axa, bucșa galbenă și cureaua galbenă. Cureaua stă în șanț și nu e răsucită. De la pasul treizeci și doi la pasul treizeci și cinci faci stâlpul acului. Dacă învârți discul cu mâna, stâlpul se mișcă. De la pasul treizeci și șase la pasul treizeci și nouă faci turnul de lângă ac. La pașii patruzeci și patruzeci și unu pui placa verde cu trei cilindri: verde, galben și roșu. La pașii patruzeci și doi și patruzeci și trei prinzi placa în fața acului. Acul trebuie să poată trece prin fața celor trei cilindri. Senzorul de înclinare nu are pas în fișă. Îl pui pe bază, lângă hub, și cablul intră în portul liber.
+
+Programul A. Pui acul cu mâna înaintea cilindrului verde. Acela este semnul de start. Start, Motor This Way, Wait o secundă, Motor Off. Notezi în fața cărei culori s-a oprit. Apoi schimbi Motor This Way cu Motor That Way și cauți câte secunde îl aduc înapoi la start. Scrii numărul pe foaie. Acela este timpul de întoarcere. Dacă motorul bâzâie, apeși Motor Off.
+
+Al treilea pas. Omul, drona și roverul. Sunt trei modele separate. Nu se prind de alarmă. De la pasul patruzeci și patru la pasul cincizeci și cinci faci omul de știință: picioare albastre, corp, brațe verzi și ochi. Stă în picioare. De la pasul cincizeci și șase la pasul șaizeci faci drona: placa gri, discurile și antena verticală. De la pasul șaizeci și unu la pasul șaizeci și nouă faci roverul verde, cu patru roți și antenă. Roțile se învârt. Pui alarma în mijloc, omul într-o parte, roverul departe și drona lângă om. Nu îi lipești de curea.
+
+Programul B. Acul este la semnul de start. Start, Wait For Tilt pe scuturare, cu senzorul de înclinare dedesubt, Motor On For cu numărul aleatoriu dedesubt, Motor Off. După scuturare, acul merge un timp nou și se oprește la o culoare. Citești culoarea, aduci acul la start cu timpul notat la programul A, apoi scuturi din nou. Faci asta de șase ori și scrii culoarea de fiecare dată.
+
+Al patrulea pas. Suplimentul: programul C, trei semnale. Faci trei programe scurte, fiecare cu Start al lui. Le pornești tu, după ce ai citit culoarea. Hub-ul nu alege singur. La verde: Start și Hub Light verde. Roverul rămâne departe, omul stă. La galben: Start, Hub Light galben și Play Sound. Aduci roverul mai aproape de turn. La roșu: Start, Hub Light roșu și Play Sound. Duci drona lângă turn, iar omul face un pas în spate.
+
+Greșeli frecvente. Acul nu se mișcă: cureaua a sărit sau cablul motorului a ieșit din port. Pornește fără scuturare: pe blocul albastru nu este aleasă scuturarea. Se oprește mereu la aceeași culoare: numărul aleatoriu nu este prins dedesubtul lui Motor On For. Nu mai ajunge la start: timpul de întoarcere este prea scurt. Îl cauți din nou. Drona nu știe să meargă: nu are motor. La roșu o muți tu.
+
+Proiectul de azi se numește Alarma vulcanului. La Minim ai pașii unu până la patruzeci și trei și programul A: acul se mișcă și îl poți aduce la start. Timpul de întoarcere este scris pe foaie. La Complet adaugi pașii patruzeci și patru până la șaizeci și nouă, programul B cu tabelul de șase scuturări și programul C. La roșu, drona este lângă turn. Ai terminat Complet când, după o scuturare, citești culoarea și pornești semnalul potrivit. Dacă rămâi în urmă, lași alarma la pasul patruzeci și trei și programul A pornit.
+
+Provocare trei stele, doar dacă ai terminat Complet. Oprește-l pe roșu. Scoți numărul aleatoriu și pui la Motor On For un timp fix, ales de tine. Cauți secundele la care acul se oprește în fața cilindrului roșu, pornind de la același semn. Ți-a ieșit de trei ori la rând, tot pe roșu?
+
+Recapitulare. Cureaua duce mișcarea de la motor la ac. Wait For Tilt pe scuturare pornește alarma. Numărul aleatoriu schimbă timpul, deci și culoarea. Hub-ul nu vede cărămida. Culoarea o citești tu. Verde înseamnă stai departe, galben înseamnă urmărești, roșu înseamnă că drona merge la turn.
+
+Ce urmează. În lecția patru construim o alarmă de paznic: un semnal pornește când senzorul vede că s-a apropiat cineva.
+
+Succes!

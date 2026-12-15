@@ -3,7 +3,7 @@
 **Code Maker Club · Design Pro**  
 **Public:** recomandat **10+**
 
-> Azi transformi un **desen 2D** (fișier SVG) într-un obiect 3D: un **breloc cu simbolul tău**.  
+> Emblema cartierului din Modulul 4 era un text. Azi o faci dintr-un **desen 2D** (SVG), ridicat în 3D: un **breloc cu simbolul orașului**.  
 > Proiect: **„Breloc cu simbol”** · `Prenume_Nume_T5_L02`
 
 ---
@@ -27,10 +27,11 @@ Multe obiecte reale (logo-uri, ștampile, brelocuri) pornesc de la un **desen pl
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–15 | Ce e un SVG? Alegem simbolul |
-| 15–50 | Pas cu pas: import · scalare · bază |
-| 50–100 | Minim → Complet (gaură, text) |
-| 100–120 | Verificare, recap, salvare |
+| 0–10 | Ce e un SVG? Alegem simbolul |
+| 10–45 | Pas cu pas: import · scalare · bază |
+| 45–80 | Complet: gaura de breloc și numele |
+| 80–105 | **Bonus ★★★** — emblema orașului, 6 trepte |
+| 105–120 | Verificare, recap, salvare |
 
 **Unelte azi:** **Import** · mărimi cu numere · **Shift** · săgețile de la tastatură *(mutare exactă, ca în L1)* · **Align** (**L**) · **Box** · **Cylinder** · **Hole** · **Text** · **M** *(Mirror)* · **Ctrl+G** · **View Cube**
 
@@ -113,12 +114,12 @@ Multe obiecte reale (logo-uri, ștampile, brelocuri) pornesc de la un **desen pl
 
 | | Ce trebuie |
 |--|------------|
-| **Minim** | SVG (sau stea/inimă) 20 mm înălțime și 2 mm grosime pe placă 50·30·3, centrat |
+| **Minim** | SVG (sau stea/inimă): latura cea mai lungă **20 mm**, grosime **2 mm**, pe placă 50·30·3, centrat |
 | **Complet** | + gaură Ø4 (marginea la 5 mm) + nume pe spate |
 
 ### Pasul 1 — Minim
 - [ ] Simbol importat (sau de rezervă)  
-- [ ] 20 mm înălțime, 2 mm grosime  
+- [ ] Latura cea mai lungă **20 mm**, grosime **2 mm**  
 - [ ] Placă 50·30·3  
 - [ ] Simbol centrat și ridicat la 3 mm  
 
@@ -129,10 +130,15 @@ Multe obiecte reale (logo-uri, ștampile, brelocuri) pornesc de la un **desen pl
 
 ---
 
-## Bonus (extra — după Complet)
-- [ ] Un al doilea simbol mai mic, lângă primul  
-- [ ] Margine ridicată în jurul plăcii: Box gol **50·30·2** cu Hole 46·26 înăuntru  
-- [ ] Două brelocuri cu același simbol, în mărimi diferite
+## Bonus ★★★ — Provocare: Emblema orașului
+*Doar dacă ai terminat Complet. Emblema e semnul cartierului din Modulul 4, nu un desen oarecare.*
+
+- [ ] **Treapta 1 — Al doilea simbol.** Același SVG, mai mic, lângă primul, fără să se atingă.  
+- [ ] **Treapta 2 — Rama.** Un `Box` **50 · 30 · 2** cu un Hole **34 · 14** înăuntru, grupate. Rămâne un perete de **8 mm**: `(50 − 34) / 2`. O ramă cu Hole `46 · 26` are perete de doar `2` mm și gaura de breloc nu încape. Simbolul stă în ramă.  
+- [ ] **Treapta 3 — Grosimea.** Simbolul are cel puțin **2 mm** grosime, ca să nu fie o foaie.  
+- [ ] **Treapta 4 — Gaura de breloc.** Un Hole **Ø4** într-un colț. Centrul e la **4 mm** de ambele margini, deci gaura stă între `2` și `6`, în peretele de `8` mm. Nu iese în golul ramei.  
+- [ ] **Treapta 5 — Două mărimi.** Încă un breloc, același simbol, la **80%** din primul (Scale cu Shift, ca să nu se turtească).  
+- [ ] **Treapta 6 — Numele.** Text scurt cu numele cartierului, lângă emblemă, citit normal. Cu Ruler, gaura de Ø4 e întreagă, nu iese din ramă.
 
 ## Recapitulare rapidă
 1. **SVG** = desen din linii, nu din pixeli  

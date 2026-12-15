@@ -1,14 +1,14 @@
-Lecția zece. Produsul meu.
+Lecția zece. Produs complet, proiectul final al cursului.
 
 Astăzi faci proiectul final. Pornești de la o problemă reală, planifici, construiești un produs din mai multe piese, cu tot ce ai învățat, și îl prezinți. Creezi un design nou și îl numești Prenume, linie jos, Nume, linie jos, T cinci, linie jos, L zece. Proiectul se numește Produsul meu. Imprimanta trei D nu se folosește la oră. Printarea, dacă se face, se face după ore.
 
-Obiectivul. La final ai un produs trei D care rezolvă o problemă mică și o prezentare de un minut. Minim: problema scrisă într-o propoziție, un plan cu cel puțin patru cote, un model din cel puțin două piese separate și un joc corect între ele. Jocul este de zero virgulă doi milimetri pe parte la piesele strânse și de zero virgulă cinci milimetri la piesele care se mișcă. Pereții au cel puțin unu virgulă doi milimetri. Plus prezentarea. Complet: minim, plus o tehnică din modulul cinci în plus, adică balama, îmbinare cu cheie, simbol S V G, angrenaj, cod sau circuit, plus lista gata de print bifată și prezentarea liberă.
+Obiectivul. La final ai un produs trei D care rezolvă o problemă mică și o prezentare de un minut. Minim: problema scrisă într-o propoziție, un plan cu cel puțin patru cote, un model din cel puțin două piese separate și un joc corect între ele. Jocul este de zero virgulă doi milimetri pe parte la piesele strânse și de zero virgulă cinci milimetri la piesele care se mișcă. Pereții au cel puțin unu virgulă doi milimetri. Plus prezentarea. Complet: minim, plus o tehnică din modulul cinci în plus, adică balama, îmbinare cu cheie, simbol S V G, angrenaj, cod sau Sim Lab, plus lista gata de print bifată și prezentarea liberă.
 
 De ce contează. Un designer nu începe cu forma, ci cu problema. Apoi planifică, alege mărimile, verifică potrivirea și arată ce a făcut. Azi parcurgi tot drumul.
 
 Primul pas pe ecran. Alegi problema. Poți propune și tu una, cu acordul profesorului. Produsul trebuie să aibă cel puțin două piese separate, care se potrivesc. Idei din listă. Cablurile se încurcă pe birou, deci un suport de cabluri cu trei fante și bază. Telefonul nu stă drept, deci un suport de telefon cu fantă înclinată. Nu găsești bijuteriile, deci o cutie cu balama. Cheile se pierd, deci un breloc cu simbol și suport de chei. Cutia nu stă închisă, deci o cutie cu închizătoare cu cheie. Vrei un joc, deci un mecanism cu roți dințate și manivelă. Vrei o lanternă, deci o carcasă cu LED și capac.
 
-Al doilea pas pe ecran, planul. Te gândești la trei idei foarte mici. Alegi una și te gândești la ea din față și de sus. Alegi cel puțin patru cote: lungime, lățime, înălțime și o gaură sau o fantă. Stabilești piesele separate și locul unde este joc. De exemplu, gaură șase virgulă patru pentru știft șase.
+Al doilea pas pe ecran, planul. Te gândești la trei idei foarte mici. Alegi una și te gândești la ea din față și de sus. Alegi cel puțin patru cote: lungime, lățime, înălțime și o gaură sau o fantă. Stabilești piesele separate și locul unde este joc. De exemplu, gaură șase virgulă patru pentru știft șase. Lanterna din listă este o carcasă cu capac, ca la Sim Lab, nu un circuit.
 
 Al treilea pas pe ecran, construcția, cu numere. Design nou, Snap Grid zero virgulă cinci milimetri, sau un milimetru. Fiecare piesă o faci tastând mărimile din plan. Pentru centrare și poziții folosești Align, adică tasta L, și mutări cu pași fixi. Pentru copii folosești Control și D. Piesele care se mișcă sau se îmbină rămân separate. Nu le grupezi între ele. Jocul este de zero virgulă doi milimetri pe parte pentru strâns sau zero virgulă cinci pentru mobil. Pereții au cel puțin unu virgulă doi milimetri. Fața de jos a fiecărei piese este plată.
 
@@ -23,5 +23,7 @@ Proiectul de azi. Produsul meu.
 Minim înseamnă: problema, planul cu patru cote, două piese separate cu joc scris cu numere, pereți de cel puțin unu virgulă doi milimetri și prezentarea. Complet înseamnă: minim, plus o tehnică din modulul cinci, lista gata de print bifată și prezentarea liberă. Dacă rămâi în urmă, salvează la Minim.
 
 Recapitulare. Un produs bun înseamnă problemă, plan, cote și joc. Pereții sunt de cel puțin unu virgulă doi milimetri, iar fața de jos este plată. Piesele care se potrivesc rămân separate. Prezentarea are patru propoziții.
+
+Provocarea cu trei stele are șase trepte: copia la optzeci la sută, cu jocul și pereții verificați, copia la o sută douăzeci, numele săpat un milimetru, fața de jos plată, trei propoziții și prezentarea de patruzeci și cinci de secunde. Aceeași piesă din oraș, în trei mărimi.
 
 Succes la produsul tău.
