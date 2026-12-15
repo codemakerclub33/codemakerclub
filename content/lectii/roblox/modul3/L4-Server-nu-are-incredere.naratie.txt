@@ -1,4 +1,6 @@
-Lecția patru din Modulul trei. Serverul decide: securitate de bază.
+Lecția patru din Modulul trei. Serverul verifică.
+
+Schița: dacă apeși la cinci secunde, nu primești nimic. Dacă apeși după treizeci de secunde și ești lângă buton, primești cinci. Suma stă în scriptul de server.
 
 Astăzi înveți cea mai importantă regulă a jocurilor online: clientul poate minți, serverul verifică. Lucrezi pe Prenume, linie jos, Nume, linie jos, M trei.
 
@@ -18,6 +20,6 @@ Al șaselea pas. Ești aproape? Serverul calculează distanța dintre jucător �
 
 Greșeli frecvente. Suma vine de la client. Lipsește pauza. Pui pauza sau distanța pe client: nu ajută, pentru că clientul le poate ocoli. Nu verifici dacă personajul există. Uiți mesajul de refuz. Ai încredere când clientul spune că a terminat jocul: Finish-ul se verifică pe server.
 
-Provocare Pro, opțională. În propriul tău joc, ca test, un LocalScript trimite o cerere falsă și verifici că serverul refuză. Serverul scrie un avertisment cu numele jucătorului. Pui sumele într-un tabel. Și scrii trei reguli pentru un magazin.
+Bonus, trei stele. În jocul tău, un script de probă trimite o cerere cu un număr uriaș. Scorul nu crește. Ștergi scriptul. La o cerere respinsă, serverul scrie un avertisment cu numele. Sumele stau într-un tabel. Pe foaie, trei lucruri pe care un magazin trebuie să le verifice.
 
 Recapitulare. Clientul cere, serverul hotărăște. Verifici tot. Limitezi frecvența. Succes cu securitatea.

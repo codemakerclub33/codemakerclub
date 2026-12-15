@@ -1,4 +1,6 @@
-Lecția trei din Modulul trei. RemoteEvent: clientul vorbește cu serverul.
+Lecția trei din Modulul trei. Butonul care cere voie.
+
+Schița: butonul de pe ecran trimite un mesaj. Serverul adaugă cinci monede și îți scrie, trei secunde, că le-ai primit. Suma nu o pune butonul.
 
 Astăzi înveți cum trimite jucătorul o cerere către server. Lucrezi pe Prenume, linie jos, Nume, linie jos, M trei.
 
@@ -18,6 +20,6 @@ Al șaselea pas. Serverul vorbește clientului. Cu FireClient trimite un mesaj u
 
 Greșeli frecvente. RemoteEvent în ServerScriptService, nu în ReplicatedStorage: clientul nu îl vede. Nume diferite, cu literă mare sau mică. FireServer folosit într-un Script: se folosește doar în LocalScript. FireClient fără jucător ca prim argument. Aștepți răspuns de la FireServer: nu întoarce nimic. Conectezi evenimentul în două scripturi și mesajul apare de două ori.
 
-Provocare Pro, opțională. Faci un al doilea buton, care trimite cuvântul mare. Faci butonul să afișeze Așteaptă trei secunde, doar vizual. Desenezi drumul unui click, de la buton la mesaj. Și explici de ce FireServer nu întoarce un răspuns.
+Bonus, trei stele. Un al doilea buton trimite cuvântul mare, iar serverul dă zece. După apăsare, butonul scrie Așteaptă, trei secunde, doar la tine. Pe foaie desenezi drumul click-ului. Și spui de ce apelul către server nu întoarce un răspuns pe loc.
 
 Recapitulare. RemoteEvent este telefonul. FireServer trimite la server, FireClient trimite la client. Succes cu telefonul.

@@ -1,4 +1,6 @@
-Lecția nouă din Modulul trei. Mini-proiect: Obby cu scor.
+Lecția nouă din Modulul trei. Obby-ul cu scor.
+
+Schița e harta din Modulul unu. Pe pod, monedele. Pe ecran, cifrele. Pe drum, punctele de salvare. Sub drum, plasa. La final, Finish.
 
 Astăzi legi tot ce ai învățat într-un Obby care se joacă. Lucrezi pe Prenume, linie jos, Nume, linie jos, M trei.
 
@@ -16,6 +18,6 @@ Al cincilea pas. Complet: bonusul cu pauză și suma stabilită de server, vieț
 
 Greșeli frecvente. Decor înainte de reguli. Scripturi duplicate, care dau scor dublu. Nume diferite, și scripturile nu găsesc obiectele. Etapa se resetează prost. Încerci să schimbi scorul din client. Obby imposibil. Testezi doar cu un jucător.
 
-Provocare Pro, opțională. Faci o bară de progres, care crește cu Etapa. Desenezi harta riscului, cu zonele ușoare, medii și grele. Un coleg joacă trei minute fără ajutor, iar tu notezi unde se oprește. Și verifici că ai o copie de siguranță care se deschide.
+Bonus, trei stele. O bară pe ecran crește cu etapa. Pe foaie, zonele ușoare, medii și grele. Un coleg joacă trei minute fără ajutor și notezi unde se oprește. Copia place-ului se deschide.
 
 Recapitulare. Mai întâi un joc care merge, apoi complicațiile. Serverul decide. Succes cu Obby-ul tău.

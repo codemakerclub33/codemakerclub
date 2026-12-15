@@ -1,4 +1,6 @@
-Lecția doi din Modulul doi. Client și server.
+Lecția doi din Modulul doi. Panoul roșu și panoul albastru.
+
+Schița arată același loc, lângă Spawn, văzut de două ori. La client, Panou Server e albastru și Panou Client e roșu. La server, Panou Server e tot albastru, iar Panou Client rămâne gri.
 
 Astăzi înțelegi unde rulează un script. Este una dintre cele mai importante idei din Roblox. Lucrezi pe Prenume, linie jos, Nume, linie jos, M doi.
 
@@ -18,6 +20,6 @@ Al șaselea pas. LocalScript într-un loc greșit. Dacă îl pui în Workspace, 
 
 Greșeli frecvente. Pui Script-ul pe client sau LocalScript-ul pe server. Crezi că o schimbare făcută de client se vede la toți. Nu schimbi vederea în Play și nu înțelegi de ce nu apare culoarea.
 
-Provocare Pro, opțională. Schimbi cu un LocalScript ora din zi, doar la tine. Desenezi pe hârtie schema server, client și Output. Încerci, cu profesorul, un test cu doi jucători. Și răspunzi în două sau trei propoziții: de ce nu punem toate scripturile pe client?
+Bonus, trei stele. Un al treilea panou, colorat verde de scriptul de server. În LocalScript, print cu numele tău. Apoi ora din Lighting pusă la zero: la tine e noapte, pe vederea Server e ziua de dinainte. Pe foaie, trei lucruri dintr-un Obby care trebuie făcute de server: scorul, moneda, ușa.
 
 Recapitulare. Serverul decide pentru toți. Clientul vede doar pentru el. Succes cu panourile.

@@ -1,4 +1,5 @@
-# Lecția 5 — Checkpoint care chiar „ține minte"
+# LECȚIA 5 — Punctul de salvare
+### Cazi și reapar pe ultimul punct, nu la start
 **Modulul 3 · Game Logic**  
 **Code Maker Club · Roblox Studio**
 
@@ -24,12 +25,33 @@ Checkpoint-ul bun e și un exercițiu de **logică de joc**: ține minte un num�
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–10 | Obiectiv + planul: ce trebuie să țină minte jocul |
-| 10–45 | Pas cu pas: checkpoint-uri (**Încearcă tu**) |
-| 45–105 | Proiectul „Checkpoint adevărat" (vezi **Minim vs Complet**) |
-| 105–120 | Recap, bonus, salvare |
+| 0–15 | În M1 checkpoint-ul era doar o piesă. Azi ține minte |
+| 15–45 | Folderul `Checkpoints` și statistica `Etapa` |
+| 45–75 | **Proiectul 1** · calci și `Etapa` crește, nu scade |
+| 75–105 | **Proiectul 2** · la reset reapar pe ultimul punct |
+| 105–120 | Recap, quiz, salvare · **Bonus ★★★** pentru cine termină devreme |
 
-**Azi folosim:** `Folder` · `leaderstats` (`Etapa`) · `for` cu `FindFirstChild("Checkpoint" .. numar)` · `CharacterAdded` · `PivotTo`.
+## Instrucțiuni noi azi
+
+| Ce folosim | Ce face | Exemplu |
+|------------|---------|---------|
+| **`Etapa`** | Numărul ultimului punct, pe jucător | `IntValue` în `leaderstats` |
+| **`Checkpoint` .. numar** | Găsește piesa după nume | `Checkpoint2` |
+| **`CharacterAdded`** | Personajul a apărut din nou | la start și la respawn |
+| **`PivotTo`** | Mută personajul | 5 studs deasupra punctului |
+
+Punctele stau pe drum, la casa, la labirint, la joacă. Nu le pui toate la Spawn.
+
+## Schița — pe drumul 1 → 9
+
+```
+1 Pod ──→ 2 Casă [Checkpoint1]
+              │
+              ↓
+         6 Labirint [Checkpoint2] ──→ … ──→ 9
+cazi între 1 și 2 → reapar la Spawn
+cazi după Checkpoint2 → reapar deasupra lui
+```
 
 ---
 
@@ -79,6 +101,7 @@ Play: în lista din dreapta-sus apar acum **Monede** și **Etapa**.
 ```lua
 local Players = game:GetService("Players")
 local folder = workspace:WaitForChild("Checkpoints")
+local gata = {}
 
 -- Pentru fiecare checkpoint (1, 2, 3, ...) legăm Touched
 for numar = 1, 20 do
@@ -133,10 +156,16 @@ local function laRespawn(player, personaj)
     end
 
     personaj:WaitForChild("HumanoidRootPart")
+    task.wait()
     personaj:PivotTo(cp.CFrame + Vector3.new(0, 5, 0))
 end
 
 local function pregateste(player)
+    if gata[player] then
+        return
+    end
+    gata[player] = true
+
     player.CharacterAdded:Connect(function(personaj)
         laRespawn(player, personaj)
     end)
@@ -149,11 +178,13 @@ for _, player in Players:GetPlayers() do
 end
 ```
 
+`gata[player]` oprește legarea de două ori. În Studio, jucătorul e uneori și în `PlayerAdded`, și în lista celor deja intrați. Fără gardă, reapari de două ori.
+
 *Indiciu pentru `____`:* numărul etapei de acum (`etapa.Value`).
 
 Ce e nou:  
 - **`CharacterAdded`** = „personajul jucătorului a apărut în lume" (la start și la **fiecare** respawn)  
-- **`PivotTo(…)`** = mută tot personajul într-un loc nou  
+- **`task.wait()`** o clipă, apoi **`PivotTo`**. Fără pauză, Spawn te pune înapoi la start și checkpoint-ul nu se vede.  
 - **`cp.CFrame + Vector3.new(0, 5, 0)`** = locul checkpoint-ului, **5 unități mai sus**, ca să nu apari „înfipt" în el
 
 **Testul:** Play → calci `Checkpoint2` → apeși **Esc** → **Reset Character** (sau **R**) → reapari pe `Checkpoint2`.
@@ -232,17 +263,13 @@ Cei rapizi: Complet, apoi Bonus.
 
 ---
 
-## Bonus (dacă ai terminat Complet)
-- [ ] Sub checkpoint, un **TextLabel în lume** (BillboardGui) cu numărul — *doar decor, fără cod*  
-- [ ] La atingere, checkpoint-ul își schimbă **Material** în Neon pentru 1 secundă (vede toată lumea; e doar efect) — cu `task.wait(1)` și o frână, ca la M2 L6  
-- [ ] Un **al patrulea** checkpoint — adaugi un singur Part nou, **fără** să schimbi scriptul  
-- [ ] Testezi în **Test → Clients and Servers** cu 2 jucători: fiecare are **etapa lui**?
+## Bonus ★★★ — Provocare: Cinci puncte, un script
+*Doar dacă ai terminat Complet. Nu copiezi scriptul de cinci ori.*
 
-## Provocare Pro (opțional, după Complet)
-- [ ] **5 checkpoint-uri:** `Checkpoint1` … `Checkpoint5`, fără să schimbi scriptul  
-- [ ] **Efect:** la atingere, checkpoint-ul devine scurt `Neon` și revine la material normal  
-- [ ] **Etapa pe ecran:** un `TextLabel` arată `Etapa: N`  
-- [ ] **Ce se întâmplă dacă lipsește unul?** ștergi `Checkpoint3` și explici de ce jocul tot merge (bucla sare peste lipsuri)  
+- [ ] `Checkpoint1` … `Checkpoint5`, același `Srv_Checkpoint`  
+- [ ] La atingere, punctul devine Neon o secundă, apoi revine. Cu frână  
+- [ ] Pe ecran, `Etapa: N` lângă monede  
+- [ ] Ștergi `Checkpoint3`. Jocul tot merge: bucla sare peste ce lipsește. Îl pui la loc înainte să salvezi  
 
 ## Recapitulare rapidă
 1. Checkpoint funcțional = **număr (`Etapa`) pe fiecare jucător**, ținut pe **server**  

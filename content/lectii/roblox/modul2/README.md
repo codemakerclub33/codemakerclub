@@ -3,20 +3,22 @@
 **Code Maker Club** · Roblox Studio · Badge: **Script Starter**  
 **Public:** **12+ ani** · primul cod Luau pe **lumea din M1**  
 **Convenție:** `Srv_` = Script (server) · `Cli_` = LocalScript (client)  
-**Place:** continuă `Prenume_Nume_M1` sau salvează copie `Prenume_Nume_M2`
+**Place:** copie a lumii din M1, salvată `Prenume_Nume_M2`. `_M1` rămâne copie de siguranță. Scripturile stau **pe** etapele deja construite (pod, casă, zgârie-nori, teren de joacă), nu pe o bază goală.
+
+Fiecare lecție are schița din Modulul 1: desen ASCII, săgeți colorate (roșu = X, verde = Y, albastru = Z), două proiecte, plan de 120 de minute, **Bonus ★★★**. Dificultatea e peste M1: M1 așază piese; M2 face piesele să reacționeze, cu Output curat.
 
 | # | Fișier | Titlu |
 |---|--------|--------|
-| 1 | L1-Script-si-LocalScript.md | Script vs LocalScript + `print` |
-| 2 | L2-Client-vs-Server.md | Client vs Server (dedicat) |
-| 3 | L3-Variabile.md | Variabile |
-| 4 | L4-If-then-else.md | if / then / else |
-| 5 | L5-Functii.md | Funcții simple |
-| 6 | L6-Touched.md | Eveniment Touched |
-| 7 | L7-ClickDetector.md | ClickDetector |
-| 8 | L8-For-While.md | for / while (simplu) |
-| 9 | L9-Mini-proiect-Mecanism.md | Mini-proiect: ușă sau monedă |
-| 10 | L10-Completare-si-prezentare.md | Completare + prezentare + insignă |
+| 1 | L1-Script-si-LocalScript.md | Primul meu mesaj |
+| 2 | L2-Client-vs-Server.md | Panoul roșu și panoul albastru |
+| 3 | L3-Variabile.md | Platforma magică |
+| 4 | L4-If-then-else.md | Semaforul și poarta |
+| 5 | L5-Functii.md | Lampa de pe casă |
+| 6 | L6-Touched.md | Platforma portocalie |
+| 7 | L7-ClickDetector.md | Butonul magic |
+| 8 | L8-For-While.md | Scara din cod |
+| 9 | L9-Mini-proiect-Mecanism.md | Ușa sau moneda |
+| 10 | L10-Completare-si-prezentare.md | Obby-ul meu + insignă Script Starter |
 
 ---
 

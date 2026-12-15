@@ -1,4 +1,5 @@
-# Lecția 9 — Mini-proiect: Obby cu scor
+# LECȚIA 9 — Obby-ul cu scor
+### Drumul întreg, de la pod până la Finish
 **Modulul 3 · Game Logic**  
 **Code Maker Club · Roblox Studio**
 
@@ -24,11 +25,23 @@ L1–L8 = piesele. L9 = **jocul tău**. La L10 îl lustruiești, îl prezinți �
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–10 | Obiectiv + checklist + **Minim vs Complet** |
-| 10–25 | Pas cu pas: fișa jocului + audit (**Încearcă tu**) |
-| 25–65 | Proiect: **Minim** (Obby jucabil cu scor + checkpoint) |
-| 65–105 | Proiect: **Complet** (RemoteEvent + risc + coleg) |
-| 105–120 | Recap, bonus, salvare / pregătire L10 |
+| 0–15 | Lista: ce trebuie să existe pe hartă |
+| 15–40 | Fișa jocului, trei rânduri |
+| 40–75 | **Proiectul 1** · se poate termina, cu scor și un punct de salvare |
+| 75–105 | **Proiectul 2** · butonul verificat, timpul sau viețile, un coleg |
+| 105–120 | Recap, salvare · **Bonus ★★★** pentru cine termină devreme |
+
+## Schița — tot ce ai pus, pe harta din Modulul 1
+
+```
+5 Pădure ←── 4 Parcare ←── 3 Castel
+│                          ↑
+6 Labirint   1 Pod ──→ 2 Casă [CP]
+│            monede
+7 Zgârie ──→ 8 Joacă ──→ 9 Finish
+   sub drum: Zona_Cadere
+   pe ecran: Monede, Etapa, timp sau vieți
+```
 
 ---
 
@@ -159,17 +172,13 @@ Cei rapizi: Complet, apoi Bonus.
 
 ---
 
-## Bonus (dacă ai terminat Complet)
-- [ ] O monedă specială (`MonedaMare`) care dă **+5**  
-- [ ] Un al doilea `Zona_Bonus` în alt loc  
-- [ ] O **platformă de odihnă** cu checkpoint, în fața celei mai grele secțiuni  
-- [ ] Notezi pe foaie 3 idei pentru **M4** (ex. „aș vrea să-mi rămână scorul după ce ies din joc")
+## Bonus ★★★ — Provocare: Bara de etapă
+*Doar dacă ai terminat Complet.*
 
-## Provocare Pro (opțional, după Complet)
-- [ ] **Bară de progres:** un `Frame` a cărui lățime crește cu `Etapa`  
-- [ ] **Harta riscului:** o schiță cu zonele ușoare, medii și grele ale Obby-ului și unde sunt checkpoint-urile  
-- [ ] **Test de 3 minute:** un coleg joacă fără ajutor, iar tu notezi unde se oprește și de ce  
-- [ ] **Copia de siguranță:** verifici că `Prenume_Nume_M3_bak` se deschide și are tot  
+- [ ] Un `Frame` se lățește cu `Etapa` (la 5 puncte, bara e plină)  
+- [ ] Pe foaie, zonele ușoare, medii și grele, cu punctele de salvare  
+- [ ] Un coleg joacă 3 minute fără ajutor. Notezi unde se oprește  
+- [ ] Copia `Prenume_Nume_M3` e salvată și se deschide  
 
 ## Recapitulare rapidă
 1. Minim = **se joacă** (traseu + scor + checkpoint)  

@@ -2,21 +2,22 @@
 
 **Code Maker Club** · Roblox Studio · Badge: **Game Logic**  
 **Public:** **12+ ani** · jocul propriu-zis pe **același Obby**  
-**Place:** `Prenume_Nume_M3` (copie din M2)  
-**Plasă de siguranță:** dacă Obby-ul din M1/M2 nu mai e jucabil — pornești de la **Place-ul de bază al profesorului** (aceleași obiective L1–L10 pe acel fișier).
+**Place:** copie a lumii din M2, salvată `Prenume_Nume_M3`. `_M2` rămâne copie de siguranță. Scorul, ecranul, punctele și căderea stau **pe** etapele deja făcute.
+
+Fiecare lecție are schița din Modulul 1 și 2, două proiecte, plan de 120 de minute și **Bonus ★★★**. E un pas peste M2: moneda nu doar dispare, intră în tabel; butonul cere voie; punctul de salvare te aduce înapoi.
 
 | # | Fișier | Titlu |
 |---|--------|--------|
-| 1 | L1-Leaderstats.md | leaderstats (scor pe jucător) |
-| 2 | L2-GUI-scor.md | GUI: scor pe ecran |
-| 3 | L3-RemoteEvent.md | RemoteEvent (client → server) |
-| 4 | L4-Server-nu-are-incredere.md | Minim securitate: serverul decide |
-| 5 | L5-Checkpoint-cu-script.md | Checkpoint care salvează progresul în rundă |
-| 6 | L6-Respawn.md | Cădere / respawn |
-| 7 | L7-Timer-sau-vieti.md | Timer **sau** vieți |
-| 8 | L8-Polish-loop.md | Bucla de joc curată |
-| 9 | L9-Mini-proiect-Obby-scor.md | Mini-proiect: Obby + scor |
-| 10 | L10-Completare-si-prezentare.md | Completare + prezentare + insignă |
+| 1 | L1-Leaderstats.md | Tabelul cu scor |
+| 2 | L2-GUI-scor.md | Cifrele de pe ecran |
+| 3 | L3-RemoteEvent.md | Butonul care cere voie |
+| 4 | L4-Server-nu-are-incredere.md | Serverul verifică |
+| 5 | L5-Checkpoint-cu-script.md | Punctul de salvare |
+| 6 | L6-Respawn.md | Cazi și revii |
+| 7 | L7-Timer-sau-vieti.md | Timpul sau viețile |
+| 8 | L8-Polish-loop.md | Jocul curat |
+| 9 | L9-Mini-proiect-Obby-scor.md | Obby-ul cu scor |
+| 10 | L10-Completare-si-prezentare.md | Obby-ul meu + insignă Game Logic |
 
 ---
 

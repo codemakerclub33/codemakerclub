@@ -1,4 +1,5 @@
-# Lecția 7 — Timer sau vieți
+# LECȚIA 7 — Timpul sau viețile
+### O cale azi, a doua dacă termini
 **Modulul 3 · Game Logic**  
 **Code Maker Club · Roblox Studio**
 
@@ -24,12 +25,34 @@ Aici folosești tot ce ai învățat: `leaderstats` (L1), GUI (L2), `Died` (L6),
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–10 | Obiectiv + alegi calea: **A (Vieți)** sau **B (Timer)** |
-| 10–50 | Pas cu pas: calea aleasă (**Încearcă tu**) |
-| 50–105 | Proiect: **Minim** (o cale) apoi **Complet** (a doua) |
-| 105–120 | Recap, bonus, salvare |
+| 0–15 | Alegi: vieți sau timp. Complet le face pe amândouă |
+| 15–45 | Statistica și textul de pe ecran |
+| 45–75 | **Proiectul 1** · calea aleasă, cu game over |
+| 75–105 | **Proiectul 2** · a doua cale și mesajul de final |
+| 105–120 | Recap, quiz, salvare · **Bonus ★★★** pentru cine termină devreme |
 
-**Azi folosim:** `IntValue` în `ReplicatedStorage` · `Humanoid.Died` · `while true` + `task.wait` · `for` invers · `LoadCharacter` · `-=`.
+## Instrucțiuni noi azi
+
+| Ce folosim | Ce face | Unde |
+|------------|---------|------|
+| **`Vieti`** | Scade când mori. La 0, runda se reia | `leaderstats`, pe server |
+| **`Timp`** | Numărătoarea inversă | `IntValue` în ReplicatedStorage |
+| **`for` înapoi** | De la durată la 0 | cu `task.wait(1)` |
+| **`LoadCharacter`** | Te pune din nou în joc | la game over |
+
+În M2 lava doar te trimitea la Spawn. Azi căderea costă o viață sau timp.
+
+## Schița — pe ecran, lângă monede
+
+```
+┌─ ECRAN ─────────────────────┐
+│ Monede: 4    Vieti: 3       │
+│ Timp: 45                    │
+│                             │
+│   drumul, dedesubt          │
+└─────────────────────────────┘
+serverul scade. panoul doar arată.
+```
 
 ---
 
@@ -58,6 +81,7 @@ Aici folosești tot ce ai învățat: `leaderstats` (L1), GUI (L2), `Died` (L6),
 
 ```lua
 local Players = game:GetService("Players")
+local gata = {}
 
 local VIETI_START = 3
 
@@ -69,6 +93,11 @@ local function gameOver(player, stats)
 end
 
 local function pregateste(player)
+    if gata[player] then
+        return
+    end
+    gata[player] = true
+
     player.CharacterAdded:Connect(function(personaj)
         local humanoid = personaj:WaitForChild("Humanoid")
 
@@ -143,6 +172,7 @@ local function rundaNoua()
             stats.Etapa.Value = 0
             stats.Monede.Value = 0
         end
+        player:SetAttribute("Reincepe", true)
         player:LoadCharacter()
     end
 end
@@ -256,17 +286,13 @@ Cei rapizi: Complet, apoi Bonus.
 
 ---
 
-## Bonus (dacă ai terminat Complet)
-- [ ] `Txt_Timp` devine **roșu** când mai sunt sub 10 secunde (un `if timp.Value < 10 then`, în `Cli_Timp`)  
-- [ ] La game over, jucătorul pierde doar **jumătate** din monede (`stats.Monede.Value = stats.Monede.Value // 2` — `//` = împărțire întreagă)  
-- [ ] Un „bonus de timp": o monedă specială care dă **+10 secunde** (indiciu: `timp.Value += 10` pe server)  
-- [ ] Testezi cu 2 jucători: fiecare își pierde viețile separat?
+## Bonus ★★★ — Provocare: Sub zece secunde
+*Doar dacă ai terminat Complet. Timpul se vede și se poate prelungi, tot de pe server.*
 
-## Provocare Pro (opțional, după Complet)
-- [ ] **Alertă:** timerul devine roșu când mai sunt sub 10 secunde (în `Cli_Timp`, cu `if`)  
-- [ ] **Monedă specială:** adaugă +3 secunde la timer *(serverul modifică `Timp`)*  
-- [ ] **Scor final:** mesajul de game over arată câte monede ai adunat  
-- [ ] **Dificultate:** o variabilă `DURATA` (ușor: 90, greu: 45) pe care o schimbi într-un singur loc  
+- [ ] Sub 10 secunde, textul timpului e roșu  
+- [ ] O monedă specială, pe server, face `Timp += 3`  
+- [ ] Mesajul de game over spune și câte monede ai  
+- [ ] `DURATA` e o singură variabilă: 90 e ușor, 45 e greu  
 
 ## Recapitulare rapidă
 1. **Vieți** = `IntValue` în `leaderstats`, scade la `Died`, la 0 → game over  

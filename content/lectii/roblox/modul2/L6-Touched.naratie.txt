@@ -1,4 +1,6 @@
-Lecția șase din Modulul doi. Evenimentul Touched.
+Lecția șase din Modulul doi. Platforma portocalie.
+
+Schița, din lateral, pe Etapa unu. Pe pod, o platformă vie, portocalie când o calci. Mai jos, pe lângă drum, lava. Dacă o atingi, viața ajunge la zero și reapari la Spawn. Platforma e ancorată. Lava se poate ocoli.
 
 Astăzi înveți cum reacționează un obiect când este atins. Este una dintre cele mai importante lecții din modul. Lucrezi pe Prenume, linie jos, Nume, linie jos, M doi.
 
@@ -18,6 +20,6 @@ Al șaselea pas. Lava. Dacă atinge un jucător, îi pui viața la zero și el r
 
 Greșeli frecvente. Uiți filtrul Humanoid. Uiți frâna, și efectul se repetă. Scrii Touched cu literă mică. Pui scriptul pe Part-ul greșit.
 
-Provocare Pro, opțională. Faci o platformă de viteză, care schimbă viteza jucătorului trei secunde, apoi o readuce, cu frână. Numeri atingerile cu o variabilă. Faci o lavă mai blândă, cu TakeDamage. Și îi explici unui coleg de ce este nevoie de filtrul Humanoid.
+Bonus, trei stele. La atingere, viteza de mers urcă la treizeci și doi, stă trei secunde, apoi revine la șaisprezece, cu frâna liber. Un contor crește o dată pe atingere. Lava folosește TakeDamage de douăzeci, în loc de viață zero. Și copiezi scriptul platformei într-un al doilea Part.
 
 Recapitulare. Touched se declanșează la atingere. Hit este cine a atins. Humanoid arată că e un jucător. Frâna oprește repetările. Succes cu lava.

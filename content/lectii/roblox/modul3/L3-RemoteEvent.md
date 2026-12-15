@@ -1,4 +1,5 @@
-# Lecția 3 — RemoteEvent: clientul vorbește cu serverul
+# LECȚIA 3 — Butonul care cere voie
+### Click-ul pleacă la server
 **Modulul 3 · Game Logic**  
 **Code Maker Club · Roblox Studio**
 
@@ -28,12 +29,35 @@ Când apeși un buton, clientul **nu are voie** să schimbe scorul. Trebuie să 
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–15 | Obiectiv + analogia „telefonul" |
-| 15–50 | Pas cu pas: checkpoint-uri (**Încearcă tu**) |
-| 50–105 | Proiectul „Butonul de bonus" (vezi **Minim vs Complet**) |
-| 105–120 | Recap, bonus, salvare |
+| 0–15 | Telefonul: clientul cere, serverul răspunde |
+| 15–45 | `Ev_Bonus` și butonul de pe ecran |
+| 45–75 | **Proiectul 1** · apeși și scorul crește cu 5 |
+| 75–105 | **Proiectul 2** · serverul îți scrie mesajul pe ecran |
+| 105–120 | Recap, quiz, salvare · **Bonus ★★★** pentru cine termină devreme |
 
-**Azi folosim:** `ReplicatedStorage` · `RemoteEvent` · `FireServer` · `OnServerEvent` · `FireClient` · `OnClientEvent` · `TextButton` · `Activated`.
+## Instrucțiuni noi azi
+
+| Ce folosim | Ce face | Unde |
+|------------|---------|------|
+| **RemoteEvent** | Duce un mesaj | ReplicatedStorage → `Ev_Bonus` |
+| **`FireServer`** | Clientul sună | în `Cli_Bonus` |
+| **`OnServerEvent`** | Serverul aude. Primul argument e jucătorul, pus de Roblox | `Srv_Bonus` |
+| **`FireClient`** | Serverul răspunde **doar** acelui jucător | `Ev_Mesaj` |
+
+Butonul din M2 schimba o piesă. Butonul de azi nu pune el punctele. Le pune serverul.
+
+## Schița — de la ecran la scor
+
+```
+ecranul tău                         serverul
+[ Cere bonus ]                      Srv_Bonus
+     │ FireServer                        │
+     └──── Ev_Bonus ────────────────────►│  Monede += 5
+                                         │ FireClient
+     ┌──── Ev_Mesaj ─────────────────────┘
+     ▼
+„Ai primit +5 monede!”   (3 secunde)
+```
 
 ---
 
@@ -211,17 +235,13 @@ Cei rapizi: Complet, apoi Bonus.
 
 ---
 
-## Bonus (dacă ai terminat Complet)
-- [ ] Trimite din `Cli_Bonus` un **text** (`Ev_Bonus:FireServer("mic")`) și afișează-l în Output din `Srv_Bonus` (`function(player, tip)`)  
-- [ ] Un **al doilea buton** `Btn_Mare` care trimite `"mare"` și serverul dă +10 în loc de +5 *(un `if tip == "mare"`)*  
-- [ ] `Ev_Mesaj:FireAllClients("Cineva a luat bonusul!")` — **toți** jucătorii văd mesajul  
-- [ ] Gândește-te: ce s-ar întâmpla dacă cineva ar apăsa butonul de **1000** de ori? *(chiar despre asta e L4)*
+## Bonus ★★★ — Provocare: Butonul mare
+*Doar dacă ai terminat Complet. Butonul trimite un cuvânt. Suma o alege serverul.*
 
-## Provocare Pro (opțional, după Complet)
-- [ ] **Al doilea buton:** `Btn_Mare` care trimite spre server textul `"mare"` prin același `Ev_Bonus`; serverul hotărăște suma  
-- [ ] **Buton „obosit":** după apăsare, textul butonului devine `Așteaptă…` trei secunde *(doar vizual; serverul decide oricum, ca la L4)*  
-- [ ] **Schema:** desenezi pe hârtie drumul unui click: buton → `FireServer` → `OnServerEvent` → `FireClient` → mesaj  
-- [ ] **De ce nu avem răspuns direct?** explici de ce `FireServer` nu întoarce nimic  
+- [ ] `Btn_Mare` trimite `"mare"` prin același `Ev_Bonus`. Serverul dă 10, nu 5  
+- [ ] După apăsare, textul butonului devine `Așteaptă…` trei secunde. E doar pe ecranul tău  
+- [ ] Pe foaie: buton → `FireServer` → `OnServerEvent` → `FireClient` → mesaj  
+- [ ] Spui de ce `FireServer` nu îți dă un răspuns pe loc  
 
 ## Recapitulare rapidă
 1. **RemoteEvent** = telefon între client și server · stă în **ReplicatedStorage**  

@@ -1,4 +1,6 @@
-Lecția opt din Modulul doi. Bucle: for și while.
+Lecția opt din Modulul doi. Scara din cod.
+
+Schița: zgârie-norul din Etapa șapte. Lângă el, semnalul care pâlpâie. Mai departe, Start Scară, pe pământ, nu în turn. Bucla for face opt trepte: fiecare urcă unu virgulă cinci și înaintează patru. Verde e în sus. Albastru e înainte.
 
 Astăzi înveți să repeți o acțiune fără să scrii codul de zece ori. Lucrezi pe Prenume, linie jos, Nume, linie jos, M doi.
 
@@ -12,14 +14,14 @@ Al treilea pas. While repetă cât timp o condiție este adevărată. While true
 
 Al patrulea pas. Regula de aur. While fără pauză este un pericol. Dacă nu pui task punct wait în buclă, scriptul blochează jocul și Studio dă eroare de timp depășit.
 
-Al cincilea pas. Semnalul care pâlpâie. În buclă schimbi culoarea, aștepți o secundă, o schimbi iar.
+Al cincilea pas. Semnalul care pâlpâie. În buclă schimbi culoarea, aștepți jumătate de secundă, o schimbi iar.
 
-Al șaselea pas. Numărătoare cu semafor. La trei, roșu, la doi, galben, la unu, verde.
+Al șaselea pas. Numărătoare cu semafor. La trei, roșu, la doi, galben, la unu, portocaliu. După buclă, semaforul devine verde și în Output apare start.
 
 Al șaptelea pas. Scara din cod. Într-un for creezi o treaptă nouă la fiecare repetare, cu o poziție mai sus.
 
 Greșeli frecvente. While fără pauză. Uiți end. Scrii intervalul invers și bucla nu rulează. Creezi sute de obiecte și jocul încetinește.
 
-Provocare Pro, opțională. Numeri din doi în doi, înapoi. Faci o grilă de trei pe trei cu două bucle, una în alta, fără să depășești cincizeci de Part-uri. Colorezi pe rând cu o listă de culori. Și scrii un while care se oprește singur când un contor ajunge la zece.
+Bonus, trei stele. Numeri de la zece la zero, din doi în doi, înapoi. Scara de opt trepte alternează două culori, după cum i e par. Două bucle, una în alta, fac nouă piese, trei pe trei, toate ancorate, fără să treci de cincizeci. Și un while care se oprește singur când contorul ajunge la zece, cu pauză.
 
 Recapitulare. For repetă de un număr de ori. While repetă cât timp. În while pui mereu pauză. Succes cu buclele.

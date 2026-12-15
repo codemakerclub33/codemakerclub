@@ -1,4 +1,5 @@
-# Lecția 4 — Serverul decide (securitate de bază)
+# LECȚIA 4 — Serverul verifică
+### Prea devreme, prea departe, sumă inventată
 **Modulul 3 · Game Logic**  
 **Code Maker Club · Roblox Studio**
 
@@ -27,12 +28,31 @@ Meseria programatorului e să construiască jocul așa încât **trișatul să n
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–15 | Obiectiv + problema din L3 (discuție) |
-| 15–55 | Pas cu pas: checkpoint-uri (**Încearcă tu**) |
-| 55–105 | Proiectul „Bonus sigur" (vezi **Minim vs Complet**) |
-| 105–120 | Recap, bonus, salvare |
+| 0–15 | Ce poate trimite un buton și de ce nu-l crezi |
+| 15–45 | Pauza de 30 de secunde, suma scrisă în server |
+| 45–75 | **Proiectul 1** · cererea prea devreme nu dă monede |
+| 75–105 | **Proiectul 2** · tipul de cerere și distanța |
+| 105–120 | Recap, quiz, salvare · **Bonus ★★★** pentru cine termină devreme |
 
-**Azi folosim:** `os.time()` · `GetAttribute` / `SetAttribute` · `return` timpuriu · `typeof` · `Magnitude` · `if … and …`.
+## Instrucțiuni noi azi
+
+| Ce folosim | Ce face | Exemplu |
+|------------|---------|---------|
+| **`os.time()`** | Secundele de acum | diferența față de ultima cerere |
+| **Attribute** | Un bilețel pe jucător | `UltimulBonus` |
+| **`return`** | Ieși din funcție, nu dai nimic | cererea e prea devreme |
+| **`SUMA = 5`** | Numărul stă în server, nu în buton | clientul nu trimite suma |
+
+## Schița — două cereri, un singur da
+
+```
+[Cere bonus]
+   │
+   ├─ la 5 secunde  → „prea devreme”   Monede rămân
+   │
+   └─ după 30 s, lângă buton → +5
+        suma e în Srv_Bonus, nu în textul butonului
+```
 
 ---
 
@@ -161,16 +181,22 @@ local function cuCerere(player, tip)
         return                                 -- tip necunoscut → ignor
     end
 
-    -- … pauza de mai sus, apoi:
+    local acum = os.time()
+    local ultima = player:GetAttribute("UltimulBonus") or 0
+    if acum - ultima < PAUZA then
+        print(player.Name .. " a cerut prea devreme")
+        return
+    end
+
+    player:SetAttribute("UltimulBonus", acum)
     player.leaderstats.Monede.Value += suma
 end
 ```
 
-- `typeof(tip) ~= "string"` = „tipul **nu** e text" (ai învățat `typeof` la M2 L3)  
-- Suma e **`suma`**, hotărâtă de server din `tip`; clientul nu poate cere altceva  
+- `typeof(tip) ~= "string"` = „tipul **nu** e text"  
+- Suma o alege serverul din `tip`. Clientul nu poate cere alt număr  
+- Pauza de 30 de secunde rămâne în funcție. Dacă o copiezi fără ea, butonul dă monede la nesfârșit  
 - Orice nu e `"mic"` sau `"mare"` primește `return` — adică **ignorat**
-
-*Pune și blocul cu pauza (pasul 3) înăuntru, **înainte** de `player.leaderstats…`.*
 
 **Încearcă tu — tipul verificat (6–8 min)**  
 - [ ] `"mic"` → +5 · `"mare"` → +10  
@@ -264,17 +290,13 @@ Cei rapizi: Complet, apoi Bonus.
 
 ---
 
-## Bonus (dacă ai terminat Complet)
-- [ ] Trimite jucătorului **mesajul de refuz** pe ecran (cu `Ev_Mesaj:FireClient`) în loc de `print`  
-- [ ] Arată pe `Btn_Bonus` cât mai ai de așteptat (server → client, cu numărul de secunde)  
-- [ ] A treia verificare: jucătorul trebuie să fie **în viață** (`humanoid.Health > 0`)  
-- [ ] Scrie pe o foaie **3 lucruri dintr-un joc Roblox** pe care serverul trebuie să le verifice (ex. cumpărături, teleportări, damage)
+## Bonus ★★★ — Provocare: Cererea ciudată
+*Doar dacă ai terminat Complet. Testezi propriul joc, apoi ștergi scriptul de probă.*
 
-## Provocare Pro (opțional, după Complet)
-- [ ] **Test de „atac" în jocul tău:** un `LocalScript` temporar trimite `Ev_Bonus:FireServer("hack", 9999)` și verifici că serverul **refuză** și scorul nu se schimbă *(îl ștergi după test)*  
-- [ ] **Jurnal:** pe cereri suspecte serverul scrie un `warn` cu numele jucătorului  
-- [ ] **Tabel în loc de `if`-uri:** sumele pe tipuri într-un tabel, ca `{ mic = 1, mare = 5 }`  
-- [ ] **Altă situație:** scrii 3 reguli de server pentru un **magazin** (ce verifici înainte să vinzi ceva?)  
+- [ ] Un LocalScript de probă trimite `Ev_Bonus:FireServer("hack", 9999)`. Scorul nu crește. Ștergi scriptul  
+- [ ] La o cerere respinsă, serverul face `warn` cu numele jucătorului  
+- [ ] Sumele stau într-un tabel: `{ mic = 1, mare = 5 }`  
+- [ ] Pe foaie, trei lucruri pe care un magazin trebuie să le verifice înainte să dea un obiect  
 
 ## Recapitulare rapidă
 1. **Clientul poate minți. Serverul verifică.**  

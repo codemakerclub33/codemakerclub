@@ -1,4 +1,6 @@
-Lecția șapte din Modulul trei. Timer sau vieți.
+Lecția șapte din Modulul trei. Timpul sau viețile.
+
+Schița e tot ecranul. Lângă monede stau viețile sau timpul. Serverul scade. Panoul doar arată. La zero, runda se reia.
 
 Astăzi dai jocului un risc. Alegi o cale, vieți sau timer, iar la Complet le faci pe amândouă. Lucrezi pe Prenume, linie jos, Nume, linie jos, M trei.
 
@@ -16,6 +18,6 @@ Al cincilea pas. Ambele căi împreună. La expirarea timpului revin și viețil
 
 Greșeli frecvente. Vieti lipsește din leaderstats. Viețile nu scad: Died e legat o singură dată. După game over reapari la checkpoint: n-ai pus Etapa pe zero. Timp creat ca alt tip de valoare: trebuie IntValue. Timerul nu se vede, pentru că scriptul nu e în etichetă. While true fără pauză blochează totul. Timp prea scurt: Obby-ul nu se mai poate termina.
 
-Provocare Pro, opțională. Faci timerul roșu sub zece secunde. Adaugi o monedă specială, care dă trei secunde în plus. Arăți scorul final în mesajul de game over. Și ții durata într-o variabilă, ca să schimbi ușor dificultatea.
+Bonus, trei stele. Sub zece secunde, timpul se face roșu. O monedă specială, pe server, adaugă trei secunde. Mesajul de final spune și câte monede ai. Durata stă într-o singură variabilă: nouăzeci e ușor, patruzeci și cinci e greu.
 
 Recapitulare. Viețile scad la fiecare moarte. Timerul este numărat de server și afișat de client. Succes cu riscul.

@@ -1,4 +1,5 @@
-# Lecția 1 — Script, LocalScript și primul `print`
+# LECȚIA 1 — Primul meu mesaj
+### Output, eroare și unde stă scriptul
 **Modulul 2 · Script Starter**  
 **Code Maker Club · Roblox Studio**
 
@@ -26,13 +27,41 @@ Output-ul e „ochiul” tău: acolo vezi ce spune codul și unde a greșit. Un 
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–10 | Obiectiv + copia Place-ului `_M2` + ce e un script |
-| 10–40 | Pas cu pas: checkpoint-uri (**Încearcă tu**) |
-| 40–100 | Proiectul „Primul meu script” (vezi **Minim vs Complet**) |
-| 100–120 | Recap, bonus, salvare |
+| 0–15 | Copia `_M2` · Obby-ul din M1 rămâne pe ecran |
+| 15–45 | Output, `Srv_Salut`, primele `print` (**Încearcă tu**) |
+| 45–75 | **Proiectul 1** · comentariu și o eroare citită |
+| 75–105 | **Proiectul 2** · `Cli_Salut` lângă scriptul de server |
+| 105–120 | Recap, quiz, salvare · **Bonus ★★★** pentru cine termină devreme |
 
-**Azi folosim:** Explorer · Output · Script · LocalScript (doar îl cunoaștem) · `print`.  
-*(Variabile, if, funcții, evenimente — vin în lecțiile următoare.)*
+## Instrucțiuni noi azi
+
+| Ce folosim | Ce face | Exemplu |
+|------------|---------|---------|
+| **Script** | Cod pe **server**. Îl văd toți jucătorii | ServerScriptService → **+** → Script |
+| **LocalScript** | Cod pe **calculatorul jucătorului** | StarterPlayerScripts → **+** → LocalScript |
+| **`print`** | Scrie un mesaj în **Output** | `print("Salut din Obby!")` |
+| **`--`** | Comentariu. Roblox îl ignoră | `-- notiță pentru mine` |
+| **Output** | Fereastra în care vorbește codul. **Roșu** = eroare | View → **Output** |
+
+**Prefix:** `Srv_` = Script · `Cli_` = LocalScript. Culorile săgeților rămân cele din M1: <span style="color:#D62828;font-weight:700">roșu</span> = stânga-dreapta · <span style="color:#2E9E3E;font-weight:700">verde</span> = sus-jos · <span style="color:#1F6FEB;font-weight:700">albastru</span> = față-spate. Azi nu muți podul.
+
+## Schița — unde stă codul
+
+Podul din Etapa 1 rămâne. Codul nu stă pe plăci. Stă în două sertare din Explorer, și vorbește în Output.
+
+```
+EXPLORER                              OUTPUT
+ServerScriptService                   Salut din Obby!
+└─ Srv_Salut          ───────────►    Sunt prima mea linie.
+StarterPlayer
+└─ StarterPlayerScripts
+   └─ Cli_Salut       ───────────►    Salut de la jucător
+
+Etapa1_Pod (nu îl muți)
+┌────┐  ▭ ▭ ▭ ▭ ▭ ▭  ┌────┐
+│turn│               │turn│
+┴────┴───────────────┴────┴
+```
 
 ---
 
@@ -113,8 +142,8 @@ Un Script obișnuit rulează dacă stă în:
 
 Azi stăm în **ServerScriptService**.
 
-### 6) Comentarii
-Un **comentariu** începe cu `--`. Roblox îl **ignoră**; e o notiță pentru tine și pentru colegi.
+### 6) Proiectul 1 — Comentariu și eroare
+Un **comentariu** începe cu `--`. Roblox îl **ignoră**; e o notiță pentru tine.
 
 ```lua
 -- Acesta e un comentariu: Roblox nu îl citește
@@ -146,7 +175,7 @@ Erorile **te ajută**. Roblox îți spune **ce** a mers prost și **la ce linie*
 - [ ] Ai găsit linia  
 - [ ] Ai reparat-o · Play fără roșu  
 
-### 8) LocalScript — îl punem la locul lui *(Complet)*
+### 8) Proiectul 2 — LocalScript la locul lui *(Complet)*
 LocalScript **nu** merge oriunde. Locul lui obișnuit pentru jucător: **StarterPlayer → StarterPlayerScripts**.
 
 1. În **Explorer**, deschide **StarterPlayer** (săgeata de lângă el)  
@@ -212,16 +241,14 @@ Cei rapizi: Complet, apoi Bonus.
 
 ---
 
-## Bonus (dacă ai terminat Complet)
-- [ ] Un al treilea `print` care afișează un **număr** (ex. `print(2026)`) — **fără** ghilimele; observi diferența față de text  
-- [ ] `print(5 + 3)` — Roblox **calculează**: ce apare în Output?  
-- [ ] Un `print` cu **mai multe lucruri**, separate prin virgulă: `print("Salut", "lume", 7)`  
+## Bonus ★★★ — Provocare: Trei voci în Output
+*Doar dacă ai terminat Complet. E peste M1: nu mai pui piese, citești ce scrie calculatorul.*
 
-## Provocare Pro (opțional, după Complet)
-- [ ] **Mai multe valori:** `print("Salut,", "lume", 2026)` — vezi cum le afișează Output-ul când le separi cu virgulă  
-- [ ] **`warn`:** folosești `warn("Atenție!")` și spui cu ce diferă de `print` (culoarea din Output)  
-- [ ] **Numele scriptului:** afișezi `script.Name` și explici ce înseamnă  
-- [ ] **Predicție:** ai două scripturi cu câte 3 `print`; scrii pe hârtie în ce ordine crezi că apar, apoi verifici în Output  
+- [ ] `print(5 + 3)` fără ghilimele. În Output apare **8**, nu textul `5 + 3`  
+- [ ] `print("Salut", "lume", 7)` — trei valori, despărțite de virgulă  
+- [ ] `warn("Atenție!")` — mesajul e **galben**, nu ca `print`  
+- [ ] `print(script.Name)` în `Srv_Salut`. Apare `Srv_Salut`  
+- [ ] Pe o foaie scrii ordinea în care crezi că apar mesajele din cele două scripturi, apoi verifici la Play  
 
 ## Recapitulare rapidă
 1. **Script** = cod pe **server** · **LocalScript** = cod pe **jucător**  

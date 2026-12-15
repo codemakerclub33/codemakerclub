@@ -1,4 +1,5 @@
-# Lecția 3 — Variabile
+# LECȚIA 3 — Platforma magică
+### Cutii cu etichetă care schimbă un Part
 **Modulul 2 · Script Starter**  
 **Code Maker Club · Roblox Studio**
 
@@ -24,12 +25,33 @@ Cu o variabilă îl schimbi **într-un singur loc**. La M3 scorul tău va fi tot
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–10 | Obiectiv + analogia „cutia cu etichetă” |
-| 10–45 | Pas cu pas: checkpoint-uri (**Încearcă tu**) |
-| 45–100 | Proiectul „Platforma magică” (vezi **Minim vs Complet**) |
-| 100–120 | Recap, bonus, salvare |
+| 0–15 | Cutia cu etichetă · `local` pe `Srv_Variabile` |
+| 15–45 | Număr, text, da/nu, afișate în Output |
+| 45–75 | **Proiectul 1** · `Platforma_Magica` își schimbă culoarea |
+| 75–105 | **Proiectul 2** · Size, Material și un calcul |
+| 105–120 | Recap, quiz, salvare · **Bonus ★★★** pentru cine termină devreme |
 
-**Azi folosim:** `local` · tipuri (număr, text, da/nu) · `print` · `script.Parent` · proprietăți de Part (`Color`, `Size`, `Material`, `Transparency`).
+## Instrucțiuni noi azi
+
+| Ce folosim | Ce face | Exemplu |
+|------------|---------|---------|
+| **`local`** | Face o cutie cu nume | `local scor = 10` |
+| **`script.Parent`** | Part-ul în care stă scriptul | `local platforma = script.Parent` |
+| **`.Color` / `.Size` / `.Material`** | Proprietăți pe care le vezi și în Properties | `platforma.Material = Enum.Material.Neon` |
+| **`..`** | Lipește texte | `"Lățime: " .. latime` |
+
+Platforma stă **lângă** pod, nu pe el. O muți cu săgeata <span style="color:#D62828;font-weight:700">roșie</span>, o ridici cu cea <span style="color:#2E9E3E;font-weight:700">verde</span>.
+
+## Schița — platforma de lângă pod
+
+```
+Etapa1_Pod                         Platforma_Magica
+┌────┐  ▭ ▭ ▭ ▭ ▭ ▭  ┌────┐         ┌──────────┐
+│turn│               │turn│         │ script   │  culoare, mărime,
+┴────┴───────────────┴────┴         │ în Part  │  material din variabile
+                                    └──────────┘
+                                    lângă Spawn, nu pe drum
+```
 
 ---
 
@@ -235,17 +257,13 @@ Cei rapizi: Complet, apoi Bonus.
 
 ---
 
-## Bonus (dacă ai terminat Complet)
-- [ ] O variabilă `culoareAlternativa` și o a doua platformă care folosește aceeași culoare  
-- [ ] Platforma devine „sticlă”: `Transparency = 0.7` + `Material = Enum.Material.Glass`  
-- [ ] `platforma.CanCollide = false` — treci **prin** ea. Merge? Ce observi?  
-- [ ] `print(typeof(platforma))` — ce tip e un Part? (indiciu: **Instance**)
+## Bonus ★★★ — Provocare: Zarul de pe platformă
+*Doar dacă ai terminat Complet. M1 schimba culoarea cu mouse-ul. Azi o schimbă un număr aleator.*
 
-## Provocare Pro (opțional, după Complet)
-- [ ] **Salut personalizat:** `local nume = "Ana"` și `print("Salut, " .. nume .. "!")`  
-- [ ] **Zarul:** `local zar = math.random(1, 6)` și `print("Ai dat: " .. zar)`; rulezi de mai multe ori  
-- [ ] **Culoare la întâmplare:** `Color3.fromRGB(math.random(0, 255), math.random(0, 255), math.random(0, 255))` pe un Part  
-- [ ] **Constante:** o variabilă cu nume mare (ex. `VITEZA`) pe care **nu o schimbi** în cod, ca să o recunoști ușor  
+- [ ] `local zar = math.random(1, 6)` și `print("Ai dat: " .. zar)`. Rulezi de trei ori: ies numere diferite  
+- [ ] Culoarea platformei: `Color3.fromRGB(math.random(0, 255), math.random(0, 255), math.random(0, 255))`  
+- [ ] `platforma.Transparency = 0.7` și `Material = Enum.Material.Glass`. Treci pe lângă ea în Play  
+- [ ] `platforma.CanCollide = false`. Cazi prin ea. O pui la loc pe `true` înainte să salvezi  
 
 ## Recapitulare rapidă
 1. **Variabilă** = cutie cu nume + valoare · se face cu **`local`**  

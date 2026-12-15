@@ -1,4 +1,6 @@
-Lecția cinci din Modulul trei. Checkpoint care ține minte.
+Lecția cinci din Modulul trei. Punctul de salvare.
+
+Schița: pe drum, la casă, primul punct. Mai departe, la labirint, al doilea. Cazi înainte de primul și reapar la start. Cazi după al doilea și reapar deasupra lui.
 
 Astăzi faci checkpoint-urile să funcționeze. Lucrezi pe Prenume, linie jos, Nume, linie jos, M trei.
 
@@ -10,14 +12,14 @@ Al doilea pas. Pregătești lumea. Folderul se numește Checkpoints, iar checkpo
 
 Al treilea pas. Adaugi Etapa în scor, ca IntValue, cu valoarea zero.
 
-Al patrulea pas. Atingerea. Scriptul parcurge toate checkpoint-urile din folder. La atingere, verifică dacă este un jucător și dacă numărul este mai mare decât Etapa curentă. Doar atunci o schimbă. Așa nu te mai poți întoarce la un checkpoint mai vechi.
+Al patrulea pas. Atingerea. Scriptul caută Checkpoint unu, apoi doi, până la douăzeci. Dacă piesa lipsește, sare peste ea. La atingere verifică dacă este un jucător și dacă numărul este mai mare decât Etapa. Doar atunci o schimbă.
 
-Al cincilea pas. Reapariția. La CharacterAdded, adică la reapariție, scriptul mută personajul la checkpoint-ul curent, cu PivotTo, puțin mai sus, ca să nu intre în podea.
+Al cincilea pas. Reapariția. La CharacterAdded, scriptul așteaptă o clipă, apoi mută personajul deasupra punctului. Fără pauză, Spawn te pune înapoi la start.
 
 Al șaselea pas. Mesaj la fiecare checkpoint nou, prin Ev, linie jos, Mesaj.
 
 Greșeli frecvente. Nume greșite, cu spațiu sau cu literă mică. Checkpoint-uri în afara folderului. Reapari mereu la start: Etapa a rămas zero. Reapari înfipt în checkpoint: lipsește înălțimea. Mai multe scripturi mută jucătorul în locuri diferite: doar unul se ocupă de reapariție. Etapa scade: lipsește condiția mai mare decât.
 
-Provocare Pro, opțională. Faci cinci checkpoint-uri fără să schimbi scriptul. La atingere checkpoint-ul devine scurt neon. Afișezi Etapa pe ecran. Și ștergi un checkpoint, ca să vezi de ce jocul merge în continuare.
+Bonus, trei stele. Cinci puncte, același script. La atingere, punctul devine neon o secundă. Pe ecran vezi etapa. Ștergi al treilea punct: jocul merge mai departe, pentru că bucla sare peste ce lipsește. Îl pui la loc înainte să salvezi.
 
 Recapitulare. Etapa ține minte ultimul checkpoint. Un singur script mută jucătorul. Succes cu checkpoint-urile.

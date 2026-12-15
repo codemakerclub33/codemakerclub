@@ -1,4 +1,6 @@
-Lecția zece din Modulul trei. Completare și prezentare.
+Lecția zece din Modulul trei. Obby-ul meu și insigna Game Logic.
+
+Schița adună tot: tabelul cu scor pe pod, cifrele și butonul pe ecran, punctele pe drum, plasa dedesubt, Finish la etapa nouă.
 
 Astăzi îmbunătățești jocul și îl prezinți. Rămâi pe Prenume, linie jos, Nume, linie jos, M trei.
 
@@ -18,6 +20,6 @@ Al șaselea pas. Insigna Game Logic.
 
 Greșeli frecvente. Refaci totul: doar adaugi. Două îmbunătățiri netestate. Prezentare doar din editare. Roșu în Output, dar zici că merge. Schimbi scorul din LocalScript. Schimbi numele obiectelor, și scripturile nu le mai găsesc.
 
-Provocare Pro, opțională. Schimbi jocul cu un coleg și căutați scripturi duplicate, nume schimbate și mesaje lipsă. Scrii trei reguli de securitate pe care le aplică jocul tău. Muți o bucată de cod repetată într-o funcție. Și scrii ce ar trebui să țină minte jocul când te întorci mâine, pentru Modulul patru.
+Bonus, trei stele, după prezentare. Schimbi jocul cu un coleg și căutați scripturi duplicate, nume schimbate și mesaje lipsă. Scrii trei reguli pe care le aplică serverul. Muți o bucată repetată într-o funcție. Și notezi ce ar trebui să țină minte jocul mâine: monedele, etapa, victoriile. Asta vine în Modulul patru.
 
 Recapitulare. Un joc terminat, testat și explicat valorează mai mult decât multe idei începute. Felicitări și mult succes în Modulul patru.

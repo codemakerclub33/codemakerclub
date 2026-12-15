@@ -1,4 +1,6 @@
-Lecția cinci din Modulul doi. Funcții simple.
+Lecția cinci din Modulul doi. Lampa de pe casă.
+
+Schița: casa din Etapa doi, văzută din față. Lampa stă pe acoperiș, pe săgeata verde. Aprinde o face galbenă, din Neon. Stinge o face gri.
 
 Astăzi înveți să-ți faci rețete de cod, pe care le chemi când ai nevoie. Lucrezi pe Prenume, linie jos, Nume, linie jos, M doi.
 
@@ -10,7 +12,7 @@ Al doilea pas. Ordinea contează. Definești funcția înainte să o chemi. Dac�
 
 Al treilea pas. Pauza. Task punct wait oprește scriptul pentru câteva secunde. Nu folosim vechiul wait, ci task punct wait.
 
-Al patrulea pas. Lampa. Una dintre funcții o face portocalie și luminoasă, cealaltă gri. Le chemi una după alta, cu pauze.
+Al patrulea pas. Lampa. Una dintre funcții o face galbenă și luminoasă, din Neon, cealaltă gri. Le chemi în ordinea: stinsă, pauză de două secunde, aprinsă, pauză, stinsă.
 
 Al cincilea pas. Parametri. O funcție primește ingrediente între paranteze. De exemplu, culoarea pe care vrei să o pui. Aceeași funcție face lucruri diferite, în funcție de parametru.
 
@@ -18,6 +20,6 @@ Al șaselea pas. Return. O funcție poate da un răspuns. Cu cuvântul return î
 
 Greșeli frecvente. Chemi funcția înainte să o definești. Uiți parantezele la apel: fără ele funcția nu rulează. Uiți end. Definești funcția, dar nu o chemi deloc.
 
-Provocare Pro, opțională. Faci o funcție cu două argumente, culoare și material. Faci o funcție care întoarce aria unui dreptunghi. Faci o funcție care cheamă alte funcții. Și provoci intenționat eroarea de ordine, ca să o citești și să o repari.
+Bonus, trei stele. O funcție setează, cu culoare și material dintr-un apel. Patru culori la rând, cu pauză de jumătate de secundă. O funcție arie, de șase ori patru, dă douăzeci și patru în Output. Apoi chemi o funcție înainte s-o definești, citești roșul și o muți deasupra apelului.
 
 Recapitulare. Funcția este o rețetă. Parametrul este un ingredient. Return este răspunsul. Succes cu lampa.

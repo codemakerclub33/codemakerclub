@@ -1,4 +1,5 @@
-# Lecția 8 — Bucle: `for` și `while`
+# LECȚIA 8 — Scara din cod
+### Semnalul pâlpâie, scara se construiește singură
 **Modulul 2 · Script Starter**  
 **Code Maker Club · Roblox Studio**
 
@@ -27,12 +28,35 @@ Cu bucle faci lumini care clipesc, numărători, scări, monede în șir.
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–10 | Obiectiv + „de câte ori” vs „cât timp” |
-| 10–45 | Pas cu pas: checkpoint-uri (**Încearcă tu**) |
-| 45–100 | Proiectul „Semnal + Numărătoare” (vezi **Minim vs Complet**) |
-| 100–120 | Recap, bonus, salvare |
+| 0–15 | De câte ori (`for`) și cât timp (`while`) |
+| 15–45 | Numărătoarea 5, 4, 3 și bucla care nu se oprește |
+| 45–75 | **Proiectul 1** · `Semnal` lângă `Etapa7_ZgarieNori` |
+| 75–105 | **Proiectul 2** · semafor de start și scara din cod |
+| 105–120 | Recap, quiz, salvare · **Bonus ★★★** pentru cine termină devreme |
 
-**Azi folosim:** `for i = a, b do` · pas (`-1`) · `while … do` · `task.wait` · `Instance.new` *(doar în Complet)*.
+## Instrucțiuni noi azi
+
+| Ce folosim | Ce face | Exemplu |
+|------------|---------|---------|
+| **`for i = 1, 5 do`** | Repetă de 5 ori. `i` e 1, 2, 3, 4, 5 | `print(i)` |
+| **pasul `-1`** | Numără înapoi | `for i = 3, 1, -1 do` |
+| **`while`** | Repetă cât timp e adevărat | `while numar <= 5 do` |
+| **`while true`** | Nu se oprește. Cere `task.wait` | fără pauză: timeout |
+| **`Instance.new("Part")`** | Face un Part din cod | `treapta.Parent = workspace` |
+
+## Schița — scara de lângă zgârie-nori
+
+```
+Etapa7_ZgarieNori          scara făcută de for
+┌──┐                       ▭        i = 8
+│  │                    ▭           i = 7
+│  │                 ▭              …
+│  │  Semnal ●    ▭                 i = 1
+└──┘           Start_Scara
+   pâlpâie     fiecare treaptă: +1.5 sus, +4 înainte
+```
+
+`Start_Scara` stă pe pământ, lângă turn, nu în el. Săgeata <span style="color:#2E9E3E;font-weight:700">verde</span> e în sus. Săgeata <span style="color:#1F6FEB;font-weight:700">albastră</span> e „înainte”, pe Z.
 
 ---
 
@@ -246,17 +270,13 @@ Cei rapizi: Complet, apoi Bonus.
 
 ---
 
-## Bonus (dacă ai terminat Complet)
-- [ ] Scara cu **20 de trepte** care alternează **două culori** (indiciu: `i % 2 == 0` = „i e par”; `%` dă restul împărțirii)  
-- [ ] Un `while` care se oprește singur când o variabilă ajunge la 10 (fără `while true`)  
-- [ ] Un `for` care face **5 monede** galbene în linie (Part rotunjit, **Anchored**, **CanCollide = false**) — le vei folosi la L9  
-- [ ] Un `while true` cu culori **aleatoare**: `Color3.fromRGB(math.random(0, 255), math.random(0, 255), math.random(0, 255))`
+## Bonus ★★★ — Provocare: Grila de 3×3
+*Doar dacă ai terminat Complet. Două bucle, nu 9 copieri.*
 
-## Provocare Pro (opțional, după Complet)
-- [ ] **Pas diferit:** `for i = 10, 0, -2 do` — numeri din 2 în 2, înapoi  
-- [ ] **Grilă:** două bucle `for` una în alta fac o grilă de **3 × 3** Parts, cu `Instance.new("Part")`, `Anchored = true`, `Position` și `Parent = workspace` *(nu depăși 50 de Parts)*  
-- [ ] **Culorile curcubeului:** o listă de culori și `for _, culoare in culori do` colorează pe rând un Part  
-- [ ] **`while` cu condiție:** o buclă care se oprește singură când un contor ajunge la 10  
+- [ ] `for i = 10, 0, -2 do` scrie 10, 8, 6, 4, 2, 0  
+- [ ] Scara de 8 trepte alternează două culori: `if i % 2 == 0`  
+- [ ] Două `for`, unul în altul, fac **9** Part-uri, 3 pe 3, toate `Anchored`. Nu treci de 50 de piese  
+- [ ] Un `while` care se oprește singur când `contor` ajunge la 10. Are `task.wait`  
 
 ## Recapitulare rapidă
 1. `for i = a, b do … end` — repetă de un număr de ori · pasul e al treilea număr (`-1` = înapoi)  

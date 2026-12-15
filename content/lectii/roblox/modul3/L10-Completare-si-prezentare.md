@@ -1,4 +1,5 @@
-# Lecția 10 — Completare + prezentare (Game Logic)
+# LECȚIA 10 — Obby-ul meu + insignă Game Logic
+### O îmbunătățire, apoi o prezinți
 **Modulul 3 · Game Logic**  
 **Code Maker Club · Roblox Studio**
 
@@ -23,13 +24,23 @@ Insigna **Game Logic** = știi să faci scor, interfață, comunicare client–s
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–10 | Obiectiv + **Minim vs Complet** + reguli prezentare |
-| 10–25 | Lista A–F + checklist „curat" (**Încearcă tu**) |
-| 25–65 | **Completare** pe Obby (lucru individual) |
-| 65–85 | Prezentări (~1–2 min × max. **10** elevi) |
-| 85–120 | Quiz recap + **insignă** + ce urmează în M4 |
+| 0–15 | Harta: scor, ecran, puncte, cădere, Finish |
+| 15–45 | **Proiectul 1** · o îmbunătățire din A–F, Output curat |
+| 45–75 | **Proiectul 2** · a doua îmbunătățire, testată de un coleg |
+| 75–105 | Prezentări, 1–2 minute |
+| 105–120 | Quiz, insignă **Game Logic** · **Bonus ★★★** dacă a mai rămas timp |
 
-La min **65** încep prezentările **oricum**. Cu **1** îmbunătățire ești ok pentru insignă.
+La minutul **75** încep prezentările. Cu **o** îmbunătățire ești gata de insignă.
+
+## Schița — aceeași hartă, cu jocul pe ea
+
+```
+pod: monede + tabelul cu scor
+ecran: cifrele, butonul, timpul sau viețile
+drum: Checkpoint1, Checkpoint2
+sub drum: Zona_Cadere
+etapa 9: Finish și victoriile
+```
 
 ---
 
@@ -206,17 +217,13 @@ Dacă rămâi în urmă: **prezinți cu o îmbunătățire — e suficient pentr
 
 ---
 
-## Bonus (dacă ai terminat Complet / după prezentare)
-- [ ] A 3-a îmbunătățire  
-- [ ] Schimb: un coleg joacă 2 minute și notează **1 bug**; îl repari  
-- [ ] Un **ecran de titlu** (un `Frame` care acoperă ecranul 3 secunde cu numele jocului)  
-- [ ] Pe foaie: **1 idee** pentru M4 — „ce aș vrea să-mi rămână după ce ies din joc?"
+## Bonus ★★★ — Provocare: Colegul citește codul
+*Doar dacă ai prezentat și Output-ul e curat.*
 
-## Provocare Pro (opțional, după Complet)
-- [ ] **Revizuire:** schimbi jocul cu un coleg și caută scripturi duplicate, nume schimbate și mesaje lipsă  
-- [ ] **Regulile serverului:** scrii pe o foaie 3 reguli de securitate pe care le aplică jocul tău  
-- [ ] **Funcție în loc de copiere:** găsești o bucată de cod repetată și o muți într-o funcție  
-- [ ] **Idei pentru Modulul 4:** scrii ce ar trebui să **țină minte** jocul când te întorci mâine (monede? etapă? victorii?)  
+- [ ] Schimbi jocul cu un coleg: scripturi duplicate, nume diferite, mesaje lipsă  
+- [ ] Pe foaie, trei reguli pe care le aplică serverul tău  
+- [ ] O bucată repetată devine `local function`  
+- [ ] Trei lucruri pe care jocul ar trebui să le țină minte mâine: monede, etapă, victorii. Asta vine în Modulul 4  
 
 ## Recapitulare rapidă
 1. L10 = **completezi** L9, apoi **prezinți**  

@@ -1,4 +1,5 @@
-# Lecția 6 — Evenimentul `Touched`
+# LECȚIA 6 — Platforma portocalie
+### Podul simte când calci
 **Modulul 2 · Script Starter**  
 **Code Maker Club · Roblox Studio**
 
@@ -25,12 +26,34 @@ Până acum scripturile rulau o singură dată, la Play. Dar într-un joc lucrur
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–10 | Obiectiv + ideea de „eveniment” |
-| 10–45 | Pas cu pas: checkpoint-uri (**Încearcă tu**) |
-| 45–100 | Proiectul „Platforma vie” (vezi **Minim vs Complet**) |
-| 100–120 | Recap, bonus, salvare |
+| 0–15 | Eveniment = „când se întâmplă, cheamă funcția” |
+| 15–45 | `Touched`, `hit`, filtrul `Humanoid` |
+| 45–75 | **Proiectul 1** · `Platforma_Vie` pe pod |
+| 75–105 | **Proiectul 2** · `Lava` pe lângă drum |
+| 105–120 | Recap, quiz, salvare · **Bonus ★★★** pentru cine termină devreme |
 
-**Azi folosim:** `Touched` · `:Connect(…)` · parametrul `hit` · `FindFirstChild("Humanoid")` · o variabilă „frână” · `task.wait`.
+## Instrucțiuni noi azi
+
+| Ce folosim | Ce face | Exemplu |
+|------------|---------|---------|
+| **`Touched`** | Semnalul „m-a atins ceva” | `platforma.Touched` |
+| **`:Connect`** | Leagă semnalul de funcție | `:Connect(cuAtins)` |
+| **`hit`** | Piesa care te-a atins | `hit.Parent` e personajul |
+| **`FindFirstChild("Humanoid")`** | E jucător, nu un alt Part | fără el, și pereții „calcă” |
+| **`liber`** | Frână: un pas nu dă zece efecte | `if not liber then return end` |
+
+## Schița — văzută din lateral, pe Etapa 1
+
+```
+turn                         Platforma_Vie              turn
+┌──┐   ▭    ▭    ▭    ▭      ┌────────┐    ▭    ▭     ┌──┐
+│  │                         │ portocaliu la atingere │  │
+┴──┴─────────────────────────┴────────┴───────────────┴──┴
+                    ~~~~ Lava ~~~~   mai jos, pe lângă drum
+                    Health = 0, reapari la Spawn
+```
+
+Platforma e un Block **ancorat**, pe pod, nu în locul unei plăci obligatorii dacă podul tău e deja strâmt: o lipești de o placă, cu săgeata <span style="color:#2E9E3E;font-weight:700">verde</span>. Lava stă **sub** nivelul podului, pe o parte, ca să o poți ocoli.
 
 ---
 
@@ -172,17 +195,24 @@ lava.Touched:Connect(cuAtins)
 
 *`humanoid.Health = 0` pune viața la zero. E un mod simplu să faci „game over” într-un Obby (la M3 vom face respawn-ul mai frumos).*
 
-**Numele jucătorului în Output:**
+**Numele jucătorului în Output.** Înlocuiești tot scriptul din `Srv_Lava` cu acesta. Viața tot ajunge la zero, și în Output apare numele:
 
 ```lua
+local lava = script.Parent
 local Players = game:GetService("Players")
 
 local function cuAtins(hit)
-    local jucator = Players:GetPlayerFromCharacter(hit.Parent)
-    if jucator then
-        print(jucator.Name .. " a atins lava!")
+    local humanoid = hit.Parent:FindFirstChild("Humanoid")
+    if humanoid then
+        local jucator = Players:GetPlayerFromCharacter(hit.Parent)
+        if jucator then
+            print(jucator.Name .. " a atins lava!")
+        end
+        humanoid.Health = 0
     end
 end
+
+lava.Touched:Connect(cuAtins)
 ```
 
 - `GetService("Players")` = serviciul care ține lista jucătorilor  
@@ -240,17 +270,13 @@ Cei rapizi: Complet, apoi Bonus.
 
 ---
 
-## Bonus (dacă ai terminat Complet)
-- [ ] O **platformă de „ceață”**: la atingere devine transparentă (`Transparency = 0.8`), apoi redevine solidă  
-- [ ] O platformă care, la atingere, își schimbă **Material** în Neon pentru 1 secundă  
-- [ ] Un al doilea Part cu **același script** copiat — verifici că și el merge (copiezi scriptul **în** noul Part)  
-- [ ] Scrii un `print` cu `task.wait` care numără 1, 2, 3 după atingere
+## Bonus ★★★ — Provocare: Platforma de viteză
+*Doar dacă ai terminat Complet. Efectul ține trei secunde, nu la nesfârșit.*
 
-## Provocare Pro (opțional, după Complet)
-- [ ] **Platformă de viteză:** la atingere pui `humanoid.WalkSpeed = 32`, aștepți 3 secunde cu `task.wait(3)` și revii la `16`; cu o **frână** ca să nu se repete  
-- [ ] **Contor:** o variabilă `contor` crește la fiecare atingere (cu frână) și o afișezi în Output  
-- [ ] **Lava mai blândă:** în loc de reset, folosești `humanoid:TakeDamage(20)` și te uiți ce se întâmplă  
-- [ ] **De ce `Humanoid`?:** explici unui coleg ce s-ar întâmpla fără filtrul `Humanoid`  
+- [ ] La atingere: `humanoid.WalkSpeed = 32`, `task.wait(3)`, apoi `16`. Cu frâna `liber`, ca să nu se adune  
+- [ ] O variabilă `contor` crește o dată pe atingere și o vezi în Output  
+- [ ] În loc de `Health = 0`, lava folosește `humanoid:TakeDamage(20)`. Spui ce se schimbă  
+- [ ] Copiezi scriptul platformei **într-un** al doilea Part. Și el își schimbă culoarea  
 
 ## Recapitulare rapidă
 1. **Eveniment** = semnal; **funcția** legată de el rulează când apare semnalul  

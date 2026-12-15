@@ -1,4 +1,5 @@
-# Lecția 6 — Cădere și respawn
+# LECȚIA 6 — Cazi și revii
+### Plasa de sub traseu
 **Modulul 3 · Game Logic**  
 **Code Maker Club · Roblox Studio**
 
@@ -22,12 +23,33 @@ Azi pui la punct „bucla de încercare": **cazi → vezi ce s-a întâmplat →
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–10 | Obiectiv + ce se întâmplă când cazi (acum) |
-| 10–45 | Pas cu pas: checkpoint-uri (**Încearcă tu**) |
-| 45–105 | Proiectul „Zona de cădere" (vezi **Minim vs Complet**) |
-| 105–120 | Recap, bonus, salvare |
+| 0–15 | Ce se întâmplă acum când cazi de pe pod |
+| 15–45 | `Zona_Cadere`, sub traseu, fără coliziune |
+| 45–75 | **Proiectul 1** · căderea te resetează și `Caderi` crește |
+| 75–105 | **Proiectul 2** · mesaj pe ecran și o mică pierdere |
+| 105–120 | Recap, quiz, salvare · **Bonus ★★★** pentru cine termină devreme |
 
-**Azi folosim:** `Touched` · `Humanoid.Health` · `Humanoid.Died` · `CharacterAdded` · `math.max` · proprietăți ale serviciului `Players`.
+## Instrucțiuni noi azi
+
+| Ce folosim | Ce face | Unde |
+|------------|---------|------|
+| **`Zona_Cadere`** | O placă mare sub drum | `CanCollide` oprit, ca să treci prin ea |
+| **`Health = 0`** | Resetează personajul | ca lava din M2, dar pe toată harta |
+| **`Humanoid.Died`** | „Tocmai ai căzut” | legat la fiecare personaj nou |
+| **`Caderi`** | Câte resetări ai | `IntValue` în `leaderstats` |
+
+Reapari pe ultimul punct din lecția 5, nu mereu la Spawn.
+
+## Schița — văzută din lateral
+
+```
+1 Pod   ▭ ▭ ▭     2 Casă
+              \
+               \   cazi
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~  Zona_Cadere
+        CanCollide = false, sub tot drumul
+        atingere → Caderi + 1 → reapar la checkpoint
+```
 
 ---
 
@@ -91,12 +113,23 @@ Play → sari de pe traseu → după o clipă ești resetat → reapari la **ult
 
 ```lua
 local Players = game:GetService("Players")
+local gata = {}
 
 local function pregateste(player)
+    if gata[player] then
+        return
+    end
+    gata[player] = true
+
     player.CharacterAdded:Connect(function(personaj)
         local humanoid = personaj:WaitForChild("Humanoid")
 
         humanoid.Died:Connect(function()
+            if player:GetAttribute("Reincepe") then
+                player:SetAttribute("Reincepe", false)
+                return
+            end
+
             local stats = player:FindFirstChild("leaderstats")
             local caderi = stats and stats:FindFirstChild("Caderi")
             if caderi then
@@ -150,7 +183,9 @@ Opțional, în **`Spawn`** (SpawnLocation): proprietatea **`Duration`** = 0 scoa
                 monede.Value = math.max(0, monede.Value - 1)   -- nu coborî sub 0
             end
 
-            if etapa then
+            if etapa and etapa.Value == 0 then
+                Ev_Mesaj:FireClient(player, "Ai căzut! Reapari la start")
+            elseif etapa then
                 Ev_Mesaj:FireClient(player, "Ai căzut! Reapari la checkpoint-ul " .. etapa.Value)
             end
 ```
@@ -163,7 +198,8 @@ local Ev_Mesaj = ReplicatedStorage:WaitForChild("Ev_Mesaj")
 ```
 
 - `math.max(0, x)` = „cel mai mare dintre 0 și x" → monedele **nu** devin negative  
-- La **etapa 0**, mesajul zice „checkpoint-ul 0" — la bonus îl faci mai frumos (vezi mai jos)
+- La **etapa 0**, mesajul spune „la start". Altfel spune numărul punctului  
+- `Reincepe` îl pun lecția 7, înainte de runda nouă, și lecția 8, înainte de Finish. Fără el, victoria sau timpul expirat numărau o cădere și îți luau o monedă.
 
 **Încearcă tu — consecințe (6–8 min)**  
 - [ ] La cădere pierzi 1 monedă (dacă ai) și nu cobori sub 0  
@@ -217,17 +253,13 @@ Cei rapizi: Complet, apoi Bonus.
 
 ---
 
-## Bonus (dacă ai terminat Complet)
-- [ ] Mesajul diferit pentru **etapa 0**: „Ai căzut! Reapari la start" *(un `if etapa.Value == 0`)*  
-- [ ] A doua zonă de cădere în alt loc (ex. sub o secțiune în aer)  
-- [ ] Zonă de **lavă** colorată (Part roșu, cu script ca la M2 L6) în plus față de `Zona_Cadere`  
-- [ ] O platformă „de relaxare" cu un `TextLabel` în lume care spune „Respiră. Ai trecut de partea grea."
+## Bonus ★★★ — Provocare: Lava ia două monede
+*Doar dacă ai terminat Complet. Zona de cădere și lava nu fac același lucru.*
 
-## Provocare Pro (opțional, după Complet)
-- [ ] **A doua zonă:** `Zona_Lava` cu altă regulă (pierzi 2 monede, nu 1; tot fără să cobori sub 0)  
-- [ ] **Mesaj diferit:** după 5 căderi apare „Respiră și încearcă din nou!"  
-- [ ] **Hartă a căderilor:** ții o hârtie cu locurile unde cad cel mai des colegii; înlocuiești unul prea greu  
-- [ ] **Căderi pe ecran:** `Caderi` apare într-un `TextLabel`  
+- [ ] `Zona_Lava` ia 2 monede, nu 1. Scorul nu coboară sub 0 (`math.max`)  
+- [ ] După 5 căderi, mesajul e „Respiră și încearcă din nou!”  
+- [ ] Pe o foaie notezi unde cad colegii. Muți o platformă dacă golul e peste 5 studs  
+- [ ] `Caderi` apare pe ecran, lângă monede  
 
 ## Recapitulare rapidă
 1. **Zona de cădere** = Part mare sub traseu, `CanCollide` oprit, la atingere `Health = 0`  

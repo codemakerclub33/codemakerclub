@@ -1,4 +1,5 @@
-# Lecția 10 — Completare + prezentare (Script Starter)
+# LECȚIA 10 — Obby-ul meu + insignă Script Starter
+### Mecanismele pe harta din Modulul 1
 **Modulul 2 · Script Starter**  
 **Code Maker Club · Roblox Studio**
 
@@ -23,13 +24,39 @@ Insigna **Script Starter** = știi să scrii primele scripturi în Luau, să ale
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–10 | Obiectiv + **Minim vs Complet** + reguli prezentare |
-| 10–25 | Lista A–F + checklist „rulează curat” (**Încearcă tu**) |
-| 25–65 | **Completare** pe Obby (lucru individual) |
-| 65–85 | Prezentări (~1–2 min × max. **10** elevi) |
-| 85–120 | Quiz recap + **insignă** + ce urmează în M3 |
+| 0–15 | Harta: unde stă fiecare script pe lumea din M1 |
+| 15–45 | **Proiectul 1** · o îmbunătățire din lista A–F, Output curat |
+| 45–75 | **Proiectul 2** · a doua îmbunătățire, testată de un coleg |
+| 75–105 | Prezentări, 1–2 minute |
+| 105–120 | Quiz, insignă **Script Starter** · **Bonus ★★★** dacă a mai rămas timp |
 
-La min **65** încep prezentările **oricum**. Cu **1** îmbunătățire ești ok pentru insignă.
+La minutul **75** încep prezentările. Cu **o** îmbunătățire ești gata de insignă.
+
+## Instrucțiuni noi azi
+
+| Ce verifici | Unde |
+|-------------|------|
+| Numele `Srv_` / `Cli_` | Explorer, pe fiecare script |
+| Output fără linie roșie | View → Output, apoi Play |
+| Mecanismul stă pe etapa lui | harta de mai jos, nu pe o bază goală |
+| Un coleg trece drumul | Play, fără să-i spui tu pașii |
+
+## Schița — aceeași hartă 3×3, cu scripturi
+
+```
+ 5 Pădure ←── 4 Parcare ←── 3 Castel
+ │                          ↑
+ ↓                          │
+ 6 Labirint   1 Pod ──→ 2 Casă
+ │            panouri        lampă
+ ↓            platformă      ușă
+ │            lavă, monedă
+ 7 Zgârie ──→ 8 Joacă ──→ 9 Nume
+   semnal       buton
+   scară
+```
+
+Aceeași ordine ca în L10 din Modulul 1: **1 → 2 → 3 → 4 → 5 → 6 → 7 → 8 → 9**. Centrele stau la 150 de studs. Azi nu muți etapele. Pui mecanismul **pe** etapa lui.
 
 ---
 
@@ -162,17 +189,13 @@ Dacă rămâi în urmă: **prezinți cu o îmbunătățire — e suficient pentr
 
 ---
 
-## Bonus (dacă ai terminat Complet / după prezentare)
-- [ ] A 3-a îmbunătățire  
-- [ ] Schimb: un coleg joacă 2 minute și notează **1 bug**; îl repari  
-- [ ] Pe foaie: **1 idee** pentru M3 (ex. „aș vrea să văd câte monede am pe ecran”) — M3 face exact asta  
-- [ ] Mecanism cu **trei monede și o ușă** care se deschide când le-ai luat pe toate *(greu — se rezolvă mult mai ușor în M3)*
+## Bonus ★★★ — Provocare: Colegul găsește un bug
+*Doar dacă ai prezentat și Output-ul e curat.*
 
-## Provocare Pro (opțional, după Complet)
-- [ ] **Revizuire de cod:** schimbi scripturile cu un coleg; verificați nume (`Srv_`/`Cli_`), comentarii și `print`-uri uitate  
-- [ ] **Mini-README:** scrii 5 rânduri despre Obby-ul tău: ce face, ce scripturi are, cum se joacă  
-- [ ] **Simplificare:** alegi un script lung și scoți o parte în funcție  
-- [ ] **Idei pentru Modulul 3:** scrii 5 lucruri pe care ar trebui să le țină minte jocul (scor, monede, etapă, vieți…)  
+- [ ] A treia îmbunătățire din A–F, tot pe harta de mai sus  
+- [ ] Un coleg joacă 2 minute și îți spune **un** lucru care nu merge. Îl repari și salvezi din nou  
+- [ ] Alegi un script lung și scoți o bucată într-o `local function`, apoi o chemi  
+- [ ] Pe foaie, trei lucruri pe care jocul ar trebui să le țină minte: scor, monede, vieți. Asta vine în Modulul 3  
 
 ## Recapitulare rapidă
 1. L10 = **completezi** L9, apoi **prezinți**  

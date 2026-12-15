@@ -1,4 +1,6 @@
-Lecția șapte din Modulul doi. ClickDetector.
+Lecția șapte din Modulul doi. Butonul magic.
+
+Schița, văzută de sus, pe Etapa opt, terenul de joacă. Butonul stă lângă teren. Platforma ascunsă e o scurtătură peste un gol, nu singurul drum. Roșu înseamnă închis. Verde înseamnă deschis, și poți călca. O așezi pe săgeata albastră.
 
 Astăzi faci un Part care reacționează la click. Lucrezi pe Prenume, linie jos, Nume, linie jos, M doi.
 
@@ -10,7 +12,7 @@ Al doilea pas. Adaugi un ClickDetector în Part, ca obiect copil.
 
 Al treilea pas. Primul click. Evenimentul se numește MouseClick. Funcția primește un parametru: jucătorul care a dat click. Din el afli numele.
 
-Al patrulea pas. Butonul își schimbă culoarea. Folosești o variabilă și o condiție, ca să alternezi între două culori.
+Al patrulea pas. Butonul își schimbă culoarea. La click devine verde și rămâne verde. Comutatorul, care trece din roșu în verde și înapoi, vine la pasul următor.
 
 Al cincilea pas. Comutatorul. Cu not întorci o valoare adevărat în fals și invers. Platforma devine solidă sau fantomă la fiecare click.
 
@@ -18,6 +20,6 @@ Al șaselea pas. Doar de aproape. ClickDetector poate fi apăsat de la o anumit�
 
 Greșeli frecvente. Pui scriptul fără ClickDetector. Confunzi MouseClick cu Touched. Uiți că parametrul este jucătorul, nu piesa atinsă. Scrii greșit numele evenimentului.
 
-Provocare Pro, opțională. Faci un buton care aprinde și stinge o lumină, cu not. Numeri click-urile. Reglezi distanța de la care se poate apăsa. Și adaugi o pauză de două secunde între click-uri, cu o variabilă.
+Bonus, trei stele. După click, butonul tace două secunde, cu variabila liber. Un contor de click-uri crește doar când frâna e liberă. Distanța maximă de apăsare e zece studs: de departe nu merge. Și o lumină din buton se aprinde și se stinge cu not.
 
 Recapitulare. ClickDetector reacționează la click. Parametrul este jucătorul. Not schimbă adevărat în fals. Succes cu butonul.

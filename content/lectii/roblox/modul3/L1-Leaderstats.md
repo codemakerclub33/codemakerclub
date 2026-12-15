@@ -1,4 +1,5 @@
-# Lecția 1 — `leaderstats`: scorul fiecărui jucător
+# LECȚIA 1 — Tabelul cu scor
+### Monedele de pe pod intră în listă
 **Modulul 3 · Game Logic**  
 **Code Maker Club · Roblox Studio**
 
@@ -24,12 +25,34 @@ La finalul orei fiecare jucător are un scor al lui (`Monede`), care crește câ
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–15 | Obiectiv + copia `_M3` + numele obligatorii ale lumii |
-| 15–50 | Pas cu pas: checkpoint-uri (**Încearcă tu**) |
-| 50–105 | Proiectul „Monede cu scor" (vezi **Minim vs Complet**) |
-| 105–120 | Recap, bonus, salvare |
+| 0–15 | Copia `_M3` · podul și monedele din M2 |
+| 15–45 | Folderul `leaderstats` și `Monede` la 0 |
+| 45–75 | **Proiectul 1** · o monedă de pe pod dă +1 |
+| 75–105 | **Proiectul 2** · toate monedele, un singur script, reapar |
+| 105–120 | Recap, quiz, salvare · **Bonus ★★★** pentru cine termină devreme |
 
-**Azi folosim:** `Players` · `PlayerAdded` · `Instance.new` · `IntValue` · `.Value` · `+=` · funcții cu parametri · `for` pe o listă.
+## Instrucțiuni noi azi
+
+| Ce folosim | Ce face | Unde |
+|------------|---------|------|
+| **`leaderstats`** | Dosarul pe care Roblox îl arată în lista din dreapta-sus | pe jucător, făcut de server |
+| **`IntValue`** | O cutie cu un număr întreg | `Monede`, pornește de la 0 |
+| **`PlayerAdded`** | „A intrat cineva” | `Srv_Leaderstats` în ServerScriptService |
+| **`+= 1`** | Adaugă unu la scor | în scriptul monedei, pe server |
+
+În M2 moneda doar dispărea. Azi dispare, scorul crește, și la Complet revine. Monedele stau pe pod, nu pe o bază goală.
+
+## Schița — monede pe Etapa 1
+
+```
+Etapa1_Pod
+┌────┐  ▭  (o)  ▭  (o)  ▭  ┌────┐
+│turn│                     │turn│
+┴────┴─────────────────────┴────┴
+
+dreapta-sus, pe ecran:  NumeleTău    Monede 0
+scriptul de scor: ServerScriptService → Srv_Leaderstats
+```
 
 ---
 
@@ -160,12 +183,14 @@ local function cuAtins(hit)
     end
 
     local player = Players:GetPlayerFromCharacter(hit.Parent)
-    if not player then
-        return                                  -- nu e jucător → ieși
+    local stats = player and player:FindFirstChild("leaderstats")
+    local monede = stats and stats:FindFirstChild("Monede")
+    if not monede then
+        return                                  -- nu e jucător sau scorul nu e gata
     end
 
     luata = true
-    player.leaderstats.Monede.Value += 1        -- scorul crește cu 1
+    monede.Value += 1                           -- scorul crește cu 1
     moneda:Destroy()
 end
 
@@ -205,12 +230,14 @@ local function leagaMoneda(moneda)
         end
 
         local player = Players:GetPlayerFromCharacter(hit.Parent)
-        if not player then
+        local stats = player and player:FindFirstChild("leaderstats")
+        local monede = stats and stats:FindFirstChild("Monede")
+        if not monede then
             return
         end
 
         luata = true
-        player.leaderstats.Monede.Value += ____        -- cât dă o monedă?
+        monede.Value += ____        -- cât dă o monedă?
         moneda.Transparency = 1
         task.wait(____)                                  -- după câte secunde reapare?
         moneda.Transparency = 0
@@ -219,11 +246,13 @@ local function leagaMoneda(moneda)
 end
 
 for _, moneda in folder:GetChildren() do
-    leagaMoneda(moneda)
+    if moneda:IsA("BasePart") then
+        leagaMoneda(moneda)
+    end
 end
 ```
 
-*Indiciu:* +1 punct, reapare după 5 secunde.
+*Indiciu:* +1 punct, reapare după 5 secunde. `IsA("BasePart")` sare peste orice nu e piesă, ca scriptul să nu încerce `Touched` pe altceva.
 
 **Încearcă tu — toate monedele (8–10 min)**  
 - [ ] `Monede` (Folder) cu toate monedele  
@@ -279,17 +308,13 @@ Cei rapizi: Complet, apoi Bonus.
 
 ---
 
-## Bonus (dacă ai terminat Complet)
-- [ ] O monedă **specială** (galbenă mare) în `Monede`, care dă **+5** *(indiciu: un `if moneda.Name == "MonedaMare" then`)*  
-- [ ] A doua statistică: `adaugaStat(leaderstats, "Nivel", 1)` — apare lângă `Monede`  
-- [ ] Un `print` cu `player.Name .. " are " .. player.leaderstats.Monede.Value .. " monede"` la fiecare monedă  
-- [ ] Testezi cu **2 jucători**: **Test → Clients and Servers** → fiecare are scorul lui?
+## Bonus ★★★ — Provocare: Moneda mare și titlul
+*Doar dacă ai terminat Complet. E peste M2: fiecare monedă poate valora altfel, și fiecare jucător are scorul lui.*
 
-## Provocare Pro (opțional, după Complet)
-- [ ] **Valoare per monedă:** pui pe fiecare monedă un `Attribute` numit `Valoare` (ex. `1` sau `5`) și în `Srv_Monede` citești `moneda:GetAttribute("Valoare") or 1`  
-- [ ] **Titlu:** o statistică `Titlu` (`StringValue`, text) care devine `"Colecționar"` când ai cel puțin 10 monede  
-- [ ] **Doi jucători:** testezi cu doi jucători și verifici că fiecare are **scorul lui**  
-- [ ] **Explicație:** spui unui coleg de ce `leaderstats` trebuie creat de **server**  
+- [ ] Pe monedă, un Attribute `Valoare` (1 sau 5). În script: `moneda:GetAttribute("Valoare") or 1`  
+- [ ] O statistică `Titlu` (`StringValue`). La 10 monede devine `Colecționar`  
+- [ ] Test → Clients and Servers, doi jucători: fiecare are **Monede** lui  
+- [ ] Spui de ce `leaderstats` îl face serverul, nu un LocalScript  
 
 ## Recapitulare rapidă
 1. **`leaderstats`** = folder pe `Player`; ce pui în el apare în listă  

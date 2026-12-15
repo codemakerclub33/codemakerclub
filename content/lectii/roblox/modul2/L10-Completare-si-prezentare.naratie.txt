@@ -1,4 +1,6 @@
-Lecția zece din Modulul doi. Completare și prezentare.
+Lecția zece din Modulul doi. Obby-ul meu și insigna Script Starter.
+
+Schița e aceeași hartă ca în Modulul unu. De la unu la nouă: pod, casă, castel, parcare, pădure, labirint, zgârie-nori, joacă, nume. Pe pod stau panourile, platforma, lava și moneda. Pe casă, lampa și ușa. La zgârie-nori, semnalul și scara. La joacă, butonul. Nu muți etapele. Pui mecanismul pe etapa lui.
 
 Astăzi îmbunătățești mecanismul și îl prezinți. Rămâi pe Prenume, linie jos, Nume, linie jos, M doi.
 
@@ -16,6 +18,6 @@ Al cincilea pas. Prezentarea durează unu sau două minute. Spui ce mecanism ai 
 
 Al șaselea pas. Insigna. Cu minim primești insigna Script Starter.
 
-Provocare Pro, opțională. Schimbi scripturile cu un coleg și verificați numele, comentariile și print-urile uitate. Scrii cinci rânduri despre Obby-ul tău. Scurtezi un script lung, mutând o parte într-o funcție. Și notezi cinci lucruri pe care ar trebui să le țină minte jocul în Modulul trei: scorul, monedele, etapa, viețile.
+Bonus, trei stele, după prezentare. A treia îmbunătățire, tot pe hartă. Un coleg joacă două minute și îți spune un lucru care nu merge. Îl repari. Scoți o bucată dintr-un script lung într-o funcție. Pe foaie, trei lucruri pe care jocul ar trebui să le țină minte: scorul, monedele, viețile. Asta vine în Modulul trei.
 
 Recapitulare. Un lucru terminat și testat valorează mai mult decât trei lucruri începute. Felicitări și mult succes în Modulul trei.

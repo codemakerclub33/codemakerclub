@@ -1,4 +1,5 @@
-# Lecția 5 — Funcții simple
+# LECȚIA 5 — Lampa de pe casă
+### Lampa de pe casă: o rețetă pe care o chemi
 **Modulul 2 · Script Starter**  
 **Code Maker Club · Roblox Studio**
 
@@ -25,12 +26,36 @@ Bonus: dacă greșești ceva, repari **într-un singur loc**.
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–10 | Obiectiv + analogia „rețetă” |
-| 10–45 | Pas cu pas: checkpoint-uri (**Încearcă tu**) |
-| 45–100 | Proiectul „Lampa” (vezi **Minim vs Complet**) |
-| 100–120 | Recap, bonus, salvare |
+| 0–15 | Rețeta: definești, apoi chemi |
+| 15–45 | `saluta()` și `task.wait` în Output |
+| 45–75 | **Proiectul 1** · lampa de lângă `Etapa2_Casa` |
+| 75–105 | **Proiectul 2** · parametru și `return` |
+| 105–120 | Recap, quiz, salvare · **Bonus ★★★** pentru cine termină devreme |
 
-**Azi folosim:** `local function` · apel `nume()` · parametri · `return` · `task.wait`.
+## Instrucțiuni noi azi
+
+| Ce folosim | Ce face | Exemplu |
+|------------|---------|---------|
+| **`local function`** | Definește o rețetă. Nu o rulează încă | `local function aprinde()` |
+| **apelul** | Rulează rețeta | `aprinde()` |
+| **parametru** | Ingredientul pe care i-l dai | `seteazaCuloarea(culoare)` |
+| **`return`** | Răspunsul pe care îl dă înapoi | `return numar * 2` |
+| **`task.wait`** | Pauză, în secunde | `task.wait(2)` |
+
+Lampa stă pe casa din Etapa 2, sus, pe săgeata <span style="color:#2E9E3E;font-weight:700">verde</span>.
+
+## Schița — lampa pe casă
+
+```
+Etapa2_Casa, văzută din față
+┌─────────── ● ───────────┐
+│      Lampa (pe acoperiș) │
+│  cameră   cameră  cameră │
+I                          E
+└──────────────────────────┘
+  aprinde()  →  galben Neon
+  stinge()   →  gri
+```
 
 ---
 
@@ -231,16 +256,13 @@ Cei rapizi: Complet, apoi Bonus.
 
 ---
 
-## Bonus (dacă ai terminat Complet)
-- [ ] O secvență „disco”: 4–5 culori una după alta cu `seteazaCuloarea` + `task.wait(0.5)`  
-- [ ] Funcție `semnalizeaza(deCateOri)` — o scrii pentru 3 clipiri și chemi `aprinde()` / `stinge()` de 3 ori, unul după altul *(**L8** îți arată o variantă mult mai scurtă)*  
-- [ ] Observi cât cod repeți și gândești: „oare nu există ceva mai scurt?” (spoiler: **bucla**)
+## Bonus ★★★ — Provocare: Disco pe acoperiș
+*Doar dacă ai terminat Complet. Aceeași lampă, mai multe rețete.*
 
-## Provocare Pro (opțional, după Complet)
-- [ ] **Două argumente:** `seteaza(culoare, material)` care schimbă ambele pe lampă  
-- [ ] **`return` cu calcule:** `arie(lungime, latime)` care întoarce `lungime * latime`; afișezi rezultatul  
-- [ ] **Funcție care cheamă funcții:** `ciclu()` care apelează `stinge`, apoi `aprinde`, cu pauză între ele  
-- [ ] **Eroarea de ordine:** chemi o funcție **înainte** să o definești, citești mesajul din Output și o repari  
+- [ ] `seteaza(culoare, material)` schimbă ambele, dintr-un apel  
+- [ ] Patru culori la rând, cu `task.wait(0.5)` între ele  
+- [ ] `local function arie(lungime, latime) return lungime * latime end` și `print(arie(6, 4))` dă **24**  
+- [ ] Chemi o funcție **înainte** s-o definești, citești roșul din Output, apoi o muți deasupra apelului  
 
 ## Recapitulare rapidă
 1. **Definești** funcția: `local function nume() … end`  

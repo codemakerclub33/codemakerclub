@@ -1,4 +1,6 @@
-Lecția doi din Modulul trei. GUI: scorul pe ecran.
+Lecția doi din Modulul trei. Cifrele de pe ecran.
+
+Schița e ecranul peste lume. Sus, în stânga, scrie Monede, zero. Panoul stă în StarterGui, nu în lume. El arată scorul. Nu îl hotărăște.
 
 Astăzi arăți scorul pe ecranul jucătorului. Lucrezi pe Prenume, linie jos, Nume, linie jos, M trei.
 
@@ -16,6 +18,6 @@ Al cincilea pas. Panou mai frumos. Culori, mărime, poziție. La cinci monede sa
 
 Greșeli frecvente. LocalScript în ServerScriptService: acolo nu rulează. Panoul nu apare, pentru că nu e în StarterGui. Panou prea mic sau pe margine. Scorul nu se schimbă: serverul nu dă punctele. Avertisment galben, infinite yield: numele nu se potrivește. Ai uitat Changed. Ai încercat să schimbi scorul din client: nu contează.
 
-Provocare Pro, opțională. Afișezi Monede, numărul curent și totalul. Adaugi colțuri rotunjite și un contur. Faci culoarea să treacă de la alb, la galben, la verde. Și ții un record local într-o variabilă.
+Bonus, trei stele. Textul arată monedele tale și câte monede sunt în folder. Panoul are colțuri și contur. Alb, galben de la cinci, verde de la zece. Și un al doilea text ține cel mai mare scor din sesiune.
 
 Recapitulare. GUI este interfața. LocalScript citește de la server. Changed spune când s-a schimbat valoarea. Succes cu panoul.

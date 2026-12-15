@@ -1,4 +1,6 @@
-Lecția trei din Modulul doi. Variabile.
+Lecția trei din Modulul doi. Platforma magică.
+
+Schița: podul rămâne. Lângă el, nu pe drum, stă Platforma Magică. Scriptul e în Part. Culoarea, mărimea și materialul vin din variabile. O muți pe săgeata roșie și o ridici pe cea verde.
 
 Astăzi înveți cum ține minte un program informații. Lucrezi pe Prenume, linie jos, Nume, linie jos, M doi.
 
@@ -16,10 +18,12 @@ Al cincilea pas. Calcule și lipirea textelor. Poți aduna, scădea, înmulți. 
 
 Al șaselea pas. Scriptul stă într-un Part. Din interior, îl găsești cu cuvântul script, punct, Parent.
 
-Al șaptelea pas. Variabilele controlează Part-ul. Una pentru culoare, una pentru mărime, una pentru material. Schimbi variabila și Part-ul se schimbă.
+Al șaptelea pas. Variabilele controlează Part-ul. O variabilă de culoare îl face portocaliu, una de transparență îl face puțin sticlă. Schimbi cifra și la Play vezi altceva.
+
+Al optulea pas. Mărimea și materialul. Lățimea și lungimea intră într-un Vector trei. Materialul poate fi Neon. Asta e partea Complet.
 
 Greșeli frecvente. Folosești o variabilă înainte să o creezi. Scrii numele diferit, cu altă literă mare sau mică. Pui spațiu în nume. Compari un număr cu un text, de exemplu zece cu ghilimele, care nu sunt egale.
 
-Provocare Pro, opțională. Faci un salut personalizat, lipind un nume într-un mesaj. Dai cu zarul, cu math punct random, și afișezi rezultatul. Alegi o culoare la întâmplare pentru un Part. Și creezi o constantă, cu nume scris cu litere mari, pe care nu o schimbi.
+Bonus, trei stele. Un zar, de la unu la șase, afișat de trei ori: ies numere diferite. Culoarea platformei aleasă la întâmplare, din trei numere între zero și două sute cincizeci și cinci. Apoi sticlă, cu transparență zero virgulă șapte. La urmă, CanCollide pe fals: cazi prin ea. Înainte să salvezi, o pui la loc pe adevărat.
 
 Recapitulare. Variabila este o cutie cu nume. Trei tipuri: număr, text, boolean. Succes cu variabilele.

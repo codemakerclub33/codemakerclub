@@ -1,4 +1,5 @@
-# Lecția 2 — Client vs Server
+# LECȚIA 2 — Panoul roșu și panoul albastru
+### Două panouri: ce vede toată lumea și ce vezi doar tu
 **Modulul 2 · Script Starter**  
 **Code Maker Club · Roblox Studio**
 
@@ -29,13 +30,35 @@ Dacă nu înțelegi asta, vei scrie coduri care „merg la mine, dar nu și la c
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–15 | Ideea: server vs client (analogie + tabel) |
-| 15–45 | Pas cu pas: experimentul (**Încearcă tu**) |
-| 45–100 | Proiectul „Două panouri” (vezi **Minim vs Complet**) |
-| 100–120 | Recap, bonus, salvare |
+| 0–15 | Arbitrul și tableta · copia `_M2` deschisă pe Etapa 1 |
+| 15–45 | Două panouri lângă Spawn · `Srv_Panou` și `Cli_Panou` |
+| 45–75 | **Proiectul 1** · albastru pentru toți, roșu doar la tine |
+| 75–105 | **Proiectul 2** · vederea Server și LocalScript în locul greșit |
+| 105–120 | Recap, quiz, salvare · **Bonus ★★★** pentru cine termină devreme |
 
-**Azi folosim:** Script · LocalScript · Output · Test (vederea Server/Client).  
-*(Variabilele vin la L3. Azi scriem cod scurt, aproape „rețetă”; îl înțelegem pe bucăți în lecțiile următoare.)*
+## Instrucțiuni noi azi
+
+| Ce folosim | Ce face | Exemplu |
+|------------|---------|---------|
+| **Script** pe server | Schimbarea o văd **toți** | `workspace.Panou_Server.Color = …` |
+| **LocalScript** | Schimbarea o vezi **doar tu** | `workspace:WaitForChild("Panou_Client")` |
+| **Current: Server** | Te uiți la lumea adevărată, nu la copia ta | Test → **Current: Client** → **Server** |
+| **Color3.fromRGB** | Culoare din trei numere, 0–255 | `(0, 120, 255)` = albastru |
+
+Săgețile rămân cele din M1: <span style="color:#D62828;font-weight:700">roșu</span> = X · <span style="color:#2E9E3E;font-weight:700">verde</span> = Y · <span style="color:#1F6FEB;font-weight:700">albastru</span> = Z. Panourile stau lângă Spawn, nu pe pod.
+
+## Schița — același loc, două priviri
+
+```
+lângă Spawn, în fața Etapa1_Pod
+
+   CLIENT (ecranul tău)          SERVER (arbitrul)
+   ┌──────────────┐              ┌──────────────┐
+   │ Panou_Server │ albastru     │ Panou_Server │ albastru
+   │ Panou_Client │ ROȘU         │ Panou_Client │ GRI
+   └──────────────┘              └──────────────┘
+        doar tu vezi roșul            toți văd albastrul
+```
 
 ---
 
@@ -74,7 +97,7 @@ Imaginează-ți un joc de masă online:
 - [ ] Amândouă **ancorate**, **gri**, lângă Spawn  
 - [ ] Numele exact (literele mari/mici contează)
 
-### 3) `Srv_Panou` — Script (server)
+### 3) Proiectul 1 — `Srv_Panou` (server)
 1. **ServerScriptService** → **+** → **Script** → redenumește `Srv_Panou`  
 2. Șterge ce e în el și scrie:
 
@@ -116,7 +139,7 @@ print("Cli_Panou: am colorat Panou_Client (doar pe ecranul meu)")
 - [ ] Play → `Panou_Client` devine **roșu**, `Panou_Server` e **albastru**  
 - [ ] Output: ai ambele mesaje (`Srv_Panou` și `Cli_Panou`)  
 
-### 5) Ce vede serverul, de fapt? *(Complet)*
+### 5) Proiectul 2 — Ce vede serverul *(Complet)*
 Cât timp rulează Play:
 
 1. Tab **Test** → butonul **Current: Client** (arată de unde „privești” lumea)  
@@ -191,16 +214,13 @@ Cei rapizi: Complet, apoi Bonus.
 
 ---
 
-## Bonus (dacă ai terminat Complet)
-- [ ] Al treilea panou, `Panou_Test`, colorat **verde** de `Srv_Panou` — verifici că și în vederea Server e verde  
-- [ ] În `Cli_Panou`, adaugi `print("Salut, ", game.Players.LocalPlayer.Name)` — apare **numele tău**. `LocalPlayer` există doar la client, fiindcă fiecare client e **un** jucător  
-- [ ] Notezi pe o foaie 3 lucruri dintr-un joc Roblox care ar trebui să fie pe **server** (ex. scorul, monedele)  
+## Bonus ★★★ — Provocare: Noaptea doar la tine
+*Doar dacă ai terminat Complet. E peste M1: aceeași lume, două adevăruri.*
 
-## Provocare Pro (opțional, după Complet)
-- [ ] **Efect doar la tine:** într-un `LocalScript` pus în `StarterPlayer → StarterPlayerScripts` schimbi `game.Lighting.ClockTime` (de ex. la `0`) și vezi noaptea doar la tine; explici de ce serverul nu „vede" schimbarea  
-- [ ] **Desen:** faci pe hârtie o schemă cu **Server**, **Client**, **Output** și ce script merge unde  
-- [ ] **Doi jucători:** cu profesorul, pornești un test cu doi jucători *(meniul Test; poate diferi după versiune)* și vezi ce se schimbă la fiecare  
-- [ ] **Întrebarea de interviu:** „De ce nu pui toate scripturile pe client?" — răspunzi în 2–3 propoziții  
+- [ ] Al treilea panou, `Panou_Test`, colorat **verde** de `Srv_Panou`. Pe vederea Server rămâne verde  
+- [ ] În `Cli_Panou`: `print("Salut,", game.Players.LocalPlayer.Name)`. Apare **numele tău**  
+- [ ] În același LocalScript: `game.Lighting.ClockTime = 0`. La tine e noapte. Pe vederea Server e ziua de dinainte  
+- [ ] Pe foaie: trei lucruri dintr-un Obby care trebuie făcute de **server** (scor, monedă, ușă)  
 
 ## Recapitulare rapidă
 1. **Server** = arbitrul · schimbările lui le văd **toți**  

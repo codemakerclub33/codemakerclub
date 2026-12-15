@@ -1,4 +1,5 @@
-# Lecția 7 — ClickDetector (click pe un Part)
+# LECȚIA 7 — Butonul magic
+### Butonul de lângă terenul de joacă
 **Modulul 2 · Script Starter**  
 **Code Maker Club · Roblox Studio**
 
@@ -24,12 +25,36 @@ ClickDetector e cea mai simplă cale de a face asta, fără butoane pe ecran.
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–10 | Obiectiv + diferența `Touched` / click |
-| 10–40 | Pas cu pas: checkpoint-uri (**Încearcă tu**) |
-| 40–100 | Proiectul „Butonul magic” (vezi **Minim vs Complet**) |
-| 100–120 | Recap, bonus, salvare |
+| 0–15 | Click, nu atingere: `ClickDetector` |
+| 15–45 | Butonul, `MouseClick`, numele jucătorului |
+| 45–75 | **Proiectul 1** · `Buton_Magic` lângă `Etapa8_Joaca` |
+| 75–105 | **Proiectul 2** · platforma care apare și dispare |
+| 105–120 | Recap, quiz, salvare · **Bonus ★★★** pentru cine termină devreme |
 
-**Azi folosim:** `ClickDetector` · `MouseClick` · parametrul `jucator` · `not` · funcții pentru ordine.
+## Instrucțiuni noi azi
+
+| Ce folosim | Ce face | Exemplu |
+|------------|---------|---------|
+| **ClickDetector** | Obiect în Part. Fără el, click-ul nu există | **+** pe Part → ClickDetector |
+| **`MouseClick`** | Semnalul „am apăsat” | `detector.MouseClick:Connect` |
+| **`jucator`** | Cine a apăsat. Nu e un `hit` | `jucator.Name` |
+| **`not`** | Răsucește da/nu | `vizibila = not vizibila` |
+| **`MaxActivationDistance`** | De la câți studs merge click-ul | implicit 32 |
+
+## Schița — văzută de sus, Etapa 8
+
+```
+Etapa8_Joaca
+┌─────────────────────────┐
+│   terenul din M1        │
+│                         │     gol (scurtătură)
+└─────────────────────────┘     · · · · · ·
+        [Buton]  click           [Platforma_Ascunsa]
+        roșu = închis            Transparency 0.8
+        verde = deschis          apoi 0, și poți călca
+```
+
+Butonul e un Block mic, ancorat, lângă teren. Platforma e o scurtătură, nu singurul drum. O așezi cu săgeata <span style="color:#1F6FEB;font-weight:700">albastră</span> (față-spate) peste gol.
 
 ---
 
@@ -206,17 +231,13 @@ Cei rapizi: Complet, apoi Bonus.
 
 ---
 
-## Bonus (dacă ai terminat Complet)
-- [ ] O **frână** (ca la L6): după click, butonul nu mai merge 2 secunde (`task.wait(2)` + variabilă `liber`)  
-- [ ] **Al doilea buton** pentru altă platformă (copie script, alt nume în `workspace.…`)  
-- [ ] Butonul scrie în Output **câte click-uri** a primit (variabilă `numarClick` crescută cu 1 la fiecare apăsare)  
-- [ ] La click, platforma apare și **dispare singură** după 3 secunde (`task.wait(3)`)
+## Bonus ★★★ — Provocare: Buton cu frână și lumină
+*Doar dacă ai terminat Complet. Două apăsări la rând nu mai strică starea.*
 
-## Provocare Pro (opțional, după Complet)
-- [ ] **Lumină:** adaugi un `PointLight` într-un Part și un buton care o aprinde/stinge cu `light.Enabled = not light.Enabled`  
-- [ ] **Contor de click-uri:** o variabilă `clickuri` crește la fiecare click și o afișezi  
-- [ ] **Distanța:** setezi `MaxActivationDistance` pe ClickDetector și testezi din aproape și din departe  
-- [ ] **Pauză între click-uri:** o variabilă `liber` care blochează butonul 2 secunde după fiecare apăsare  
+- [ ] După click, `liber = false`, `task.wait(2)`, apoi `liber = true`. A doua apăsare în cele 2 secunde nu face nimic  
+- [ ] `clickuri = clickuri + 1` și `print(clickuri)` la fiecare apăsare care a trecut de frână  
+- [ ] `detector.MaxActivationDistance = 10`. De departe click-ul nu merge  
+- [ ] Un `PointLight` în buton. `light.Enabled = not light.Enabled` la click  
 
 ## Recapitulare rapidă
 1. **ClickDetector** pe Part + `MouseClick:Connect(funcție)`  

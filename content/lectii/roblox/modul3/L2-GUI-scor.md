@@ -1,4 +1,5 @@
-# Lecția 2 — GUI: scorul pe ecran
+# LECȚIA 2 — Cifrele de pe ecran
+### Panoul tău, nu lista din colț
 **Modulul 3 · Game Logic**  
 **Code Maker Club · Roblox Studio**
 
@@ -24,12 +25,34 @@ Aceasta se numește **GUI** (Graphical User Interface = „interfață grafică"
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–10 | Obiectiv + ideea de GUI |
-| 10–45 | Pas cu pas: checkpoint-uri (**Încearcă tu**) |
-| 45–100 | Proiectul „Panoul meu de scor" (vezi **Minim vs Complet**) |
-| 100–120 | Recap, bonus, salvare |
+| 0–15 | Ecranul și lumea: unde stă un GUI |
+| 15–45 | `GUI_Joc` și `Txt_Monede` în stânga-sus |
+| 45–75 | **Proiectul 1** · `Cli_Scor` citește `Monede` și se actualizează |
+| 75–105 | **Proiectul 2** · auriu de la 5, colțuri, titlul jocului |
+| 105–120 | Recap, quiz, salvare · **Bonus ★★★** pentru cine termină devreme |
 
-**Azi folosim:** `StarterGui` · `ScreenGui` · `TextLabel` · Properties (`Text`, `Position`, `Size`) · `LocalPlayer` · `WaitForChild` · `Changed`.
+## Instrucțiuni noi azi
+
+| Ce folosim | Ce face | Unde |
+|------------|---------|------|
+| **ScreenGui** | O foaie pe ecran | StarterGui → `GUI_Joc` |
+| **TextLabel** | Textul de pe foaie | `Txt_Monede` |
+| **LocalScript** | Citește scorul **tău** | în etichetă, prefix `Cli_` |
+| **`Changed`** | „S-a schimbat numărul” | panoul se rescrie singur |
+
+Panoul **arată**. Scorul tot îl schimbă serverul, ca la moneda din lecția 1.
+
+## Schița — ecranul peste lume
+
+```
+┌──────────────── ECRAN ────────────────┐
+│ Monede: 0          Obby-ul meu        │
+│                                       │
+│            podul, dedesubt            │
+│              (o)  monedă              │
+└───────────────────────────────────────┘
+StarterGui → GUI_Joc → Txt_Monede → Cli_Scor
+```
 
 ---
 
@@ -183,17 +206,13 @@ Cei rapizi: Complet, apoi Bonus.
 
 ---
 
-## Bonus (dacă ai terminat Complet)
-- [ ] O **bară de progres**: un `Frame` (`Bara`) cu `Size = UDim2.new(monede.Value / 10, 0, 1, 0)` — se umple la 10 monede *(indiciu: `math.min(monede.Value / 10, 1)` ca să nu depășească)*  
-- [ ] Panou pentru o a doua statistică (`Nivel`, din L1 Bonus)  
-- [ ] Un **text care apare doar** la 10 monede („Ești campion!") — `Visible = true/false`  
-- [ ] Testezi în **Test → Clients and Servers** cu 2 jucători: fiecare vede **scorul lui**?
+## Bonus ★★★ — Provocare: Monede 3 / 20
+*Doar dacă ai terminat Complet. Panoul spune cât ai din câte există.*
 
-## Provocare Pro (opțional, după Complet)
-- [ ] **Format „X / Y":** textul arată `Monede: 3 / 20` (cu numărul total de monede din folder)  
-- [ ] **Aspect:** adaugi `UICorner` (colțuri rotunjite) și `UIStroke` (contur) pe panou  
-- [ ] **Trepte de culoare:** textul e alb, galben de la 5 monede, verde de la 10 (`if / elseif / else`)  
-- [ ] **Record local:** un al doilea `TextLabel` care arată cel mai mare scor din sesiune, ținut într-o variabilă în `Cli_Scor`  
+- [ ] Textul arată `Monede: 3 / 20`. 20 e numărul de monede din folder, nu un număr scris la întâmplare  
+- [ ] `UICorner` și `UIStroke` pe panou  
+- [ ] Alb, apoi galben de la 5, verde de la 10  
+- [ ] Un al doilea text ține cel mai mare scor din sesiune, într-o variabilă din `Cli_Scor`  
 
 ## Recapitulare rapidă
 1. **GUI** = interfața de pe ecran; stă în **StarterGui**, în `ScreenGui`  

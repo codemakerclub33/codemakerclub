@@ -1,4 +1,5 @@
-# Lecția 4 — if / then / else
+# LECȚIA 4 — Semaforul și poarta
+### Semaforul alege culoarea
 **Modulul 2 · Script Starter**  
 **Code Maker Club · Roblox Studio**
 
@@ -24,12 +25,33 @@ Un joc nu face mereu același lucru: dacă ai 3 monede, ușa se deschide; dacă 
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–10 | Obiectiv + ideea de „alegere” |
-| 10–40 | Pas cu pas: checkpoint-uri (**Încearcă tu**) |
-| 40–100 | Proiectul „Semafor + Poartă” (vezi **Minim vs Complet**) |
-| 100–120 | Recap, bonus, salvare |
+| 0–15 | O alegere: `if` / `then` / `else` |
+| 15–45 | Comparații în Output: `==`, `>` |
+| 45–75 | **Proiectul 1** · semaforul de lângă pod |
+| 75–105 | **Proiectul 2** · poarta care se deschide sau nu |
+| 105–120 | Recap, quiz, salvare · **Bonus ★★★** pentru cine termină devreme |
 
-**Azi folosim:** `if` · `then` · `elseif` · `else` · `end` · comparații (`==`, `~=`, `<`, `>`, `<=`, `>=`) · `and` · `or` · `not`.
+## Instrucțiuni noi azi
+
+| Ce folosim | Ce face | Exemplu |
+|------------|---------|---------|
+| **`if` … `then` … `end`** | Face ceva doar dacă e adevărat | `if scor >= 5 then` |
+| **`elseif` / `else`** | A doua și a treia variantă | `elseif stare == "galben"` |
+| **`==`** | Compară. Nu e același lucru cu `=` | `stare == "verde"` |
+| **`and` / `or` / `not`** | Și, sau, opusul | `monede >= 3 and areCheie` |
+
+Semaforul stă lângă turnul de start. Îl ridici pe săgeata <span style="color:#2E9E3E;font-weight:700">verde</span>, ca să se vadă de pe pod.
+
+## Schița — semafor și poartă
+
+```
+turn start          pod                 poartă
+┌────┐  ▭ ▭ ▭ ▭ ▭ ▭     ┌──┐
+│    │                  │  │  CanCollide
+│ ●  │ semafor          │  │  true = închisă
+└────┘                  └──┘
+  verde / galben / roșu     se decide cu if
+```
 
 ---
 
@@ -238,17 +260,13 @@ Cei rapizi: Complet, apoi Bonus.
 
 ---
 
-## Bonus (dacă ai terminat Complet)
-- [ ] Un al patrulea caz în semafor (`"albastru"` → albastru)  
-- [ ] Un `if` cu `not` (ex. `if not deschisa then print("E închisă") end`)  
-- [ ] Semafor + poartă împreună: **dacă** stare e `"verde"` poarta se deschide, altfel se închide *(un singur script, două Part-uri: `workspace.Poarta`)*  
-- [ ] Schimbi **Transparency** a poartei în trepte după `monede` (0 → 0.3 → 0.7) cu `elseif`
+## Bonus ★★★ — Provocare: Semaforul deschide poarta
+*Doar dacă ai terminat Complet. Două piese, o singură decizie.*
 
-## Provocare Pro (opțional, după Complet)
-- [ ] **Nota:** cu `if / elseif / else` transformi un scor (0–100) într-un mesaj: *Excelent / Bine / Mai încearcă*  
-- [ ] **Par sau impar:** cu `numar % 2 == 0` afișezi dacă un număr este par  
-- [ ] **Semafor aleator:** `stare` e aleasă cu `math.random(1, 3)` și Part-ul se colorează după ea  
-- [ ] **`if` în `if`:** o poartă care se deschide doar dacă `ai_cheie` este `true` **și** `esti_aproape` este `true`  
+- [ ] Al patrulea caz: `"albastru"` colorează semaforul albastru  
+- [ ] `if not deschisa then print("E închisă") end`  
+- [ ] Într-un singur script: dacă `stare` e `"verde"`, `workspace.Poarta.CanCollide = false`, altfel `true`  
+- [ ] `math.random(1, 3)` alege starea. La fiecare Play, semaforul poate fi altfel. Spui care număr dă verde  
 
 ## Recapitulare rapidă
 1. `if condiție then … elseif … else … end` — codul **alege**  

@@ -1,4 +1,6 @@
-Lecția unu din Modulul trei, Game Logic. Leaderstats: scorul fiecărui jucător.
+Lecția unu din Modulul trei, Game Logic. Tabelul cu scor.
+
+Schița: pe podul din Etapa unu stau monedele. În dreapta sus, lista arată numele tău și Monede zero. Scriptul de scor stă în ServerScriptService.
 
 Astăzi dai fiecărui jucător un scor. Începi Modulul trei cu o copie nouă a Place-ului, numită: Prenume, linie jos, Nume, linie jos, M trei. O faci cu Save As, ca versiunea din Modulul doi să rămână întreagă. Obby-ul tău nu începe de la zero, ci crește.
 
@@ -18,6 +20,6 @@ Al șaselea pas. Toate monedele, un singur script. Le pui într-un folder și le
 
 Greșeli frecvente. Numele folderului diferit de leaderstats: nu apare nimic. Folderul pus pe jucător prea devreme. Script într-un Part, în loc de ServerScriptService. LocalScript în loc de Script: scorul se creează pe server. Scor dublu, pentru că a rămas și scriptul vechi.
 
-Provocare Pro, opțională. Pui pe fiecare monedă o valoare, ca atribut, și o citești în script. Creezi un titlu, care devine Colecționar la zece monede. Testezi cu doi jucători. Și explici de ce scorul îl creează serverul.
+Bonus, trei stele. Pe monedă pui un atribut Valoare, unu sau cinci, și scriptul îl citește. O statistică Titlu devine Colecționar la zece monede. Cu doi jucători, fiecare are scorul lui. Și spui de ce tabelul îl face serverul.
 
 Recapitulare. Leaderstats este folderul scorului, IntValue este un număr, serverul îl creează. Succes cu monedele.

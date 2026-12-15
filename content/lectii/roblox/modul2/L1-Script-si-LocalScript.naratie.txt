@@ -1,4 +1,6 @@
-Lecția unu din Modulul doi, Script Starter. Script, LocalScript și primul print.
+Lecția unu din Modulul doi, Script Starter. Primul meu mesaj.
+
+În lecție ai o schiță. Podul din Etapa unu rămâne. Codul nu stă pe plăci. Srv, linie jos, Salut stă în ServerScriptService. Cli, linie jos, Salut stă în StarterPlayerScripts. Ambele scriu în Output.
 
 Astăzi scrii primul tău cod. Lucrezi pe o copie a Place-ului tău, numită: Prenume, linie jos, Nume, linie jos, M doi. Faci copia cu Save As, ca Obby-ul din Modulul unu să rămână întreg.
 
@@ -18,6 +20,6 @@ Al șaselea pas. LocalScript. Rulează pe calculatorul jucătorului, nu pe serve
 
 Greșeli frecvente. Nu vezi nimic: nu ai deschis Output. Scriptul nu rulează: este în alt loc decât cel potrivit. Ai scris Print cu literă mare: Luau face diferența dintre litere mari și mici. Ai uitat ghilimelele sau parantezele.
 
-Provocare Pro, opțională. Încerci print cu mai multe valori, separate prin virgulă. Folosești warn, care afișează galben. Afișezi numele scriptului. Și scrii pe hârtie în ce ordine crezi că apar mesajele a două scripturi, apoi verifici.
+Bonus, trei stele. Print de cinci plus trei, fără ghilimele: în Output apare opt. Print cu trei valori despărțite de virgulă. Warn, care scrie galben. Print cu numele scriptului. Și pe o foaie, ordinea în care crezi că apar mesajele, apoi verifici la Play.
 
 Recapitulare. Script rulează pe server, LocalScript pe client. Print scrie în Output. Erorile se citesc, nu se ocolesc. Succes cu primul cod.

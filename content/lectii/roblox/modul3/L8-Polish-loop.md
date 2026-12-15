@@ -1,4 +1,5 @@
-# Lecția 8 — Bucla de joc curată
+# LECȚIA 8 — Jocul curat
+### Finish dă victoria o singură dată
 **Modulul 3 · Game Logic**  
 **Code Maker Club · Roblox Studio**
 
@@ -22,13 +23,29 @@ Până acum ai făcut piese: scor, checkpoint, cădere, limite. Azi le **legi** 
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–10 | Obiectiv + desenăm **bucla de joc** pe foaie |
-| 10–45 | Pas cu pas: `Finish` (**Încearcă tu**) |
-| 45–80 | Curățenia + testarea (**checklist**) |
-| 80–105 | Complet: mesaje + 2 jucători |
-| 105–120 | Recap, bonus, salvare |
+| 0–15 | Bucla: pornești, joci, termini, reiei |
+| 15–45 | `Finish` pe podiumul din Etapa 9 |
+| 45–75 | **Proiectul 1** · o victorie, o recompensă, Output curat |
+| 75–105 | **Proiectul 2** · mesajul și testul cu doi jucători |
+| 105–120 | Recap, quiz, salvare · **Bonus ★★★** pentru cine termină devreme |
 
-**Azi folosim:** `Touched` · `Attribute` ca „frână" · `FireClient` / `FireAllClients` · `LoadCharacter` · `Test → Clients and Servers`.
+## Instrucțiuni noi azi
+
+| Ce folosim | Ce face | Unde |
+|------------|---------|------|
+| **`Finish`** | Capătul drumului | lângă podium, Etapa 9 |
+| **`Victorii`** | Câte runde ai terminat | `leaderstats` |
+| **Attribute frână** | Nu iei premiul de două ori dintr-un pas | pe jucător |
+| **`FireClient`** | Mesajul „ai terminat” doar la tine | din `Srv_Finish` |
+
+## Schița — capătul hărții
+
+```
+8 Joacă ──→ 9 Nume ──→ [Finish] podium
+                         atingere → Victorii + 1
+                         Monede + 10
+                         mesaj pe ecranul tău
+```
 
 ---
 
@@ -96,6 +113,7 @@ local function cuAtins(hit)
 
     stats.Etapa.Value = 0                       -- reiei de la Spawn
     if player.Parent then
+        player:SetAttribute("Reincepe", true)
         player:LoadCharacter()
     end
     player:SetAttribute("Terminat", false)      -- frâna: oprită
@@ -229,17 +247,13 @@ Cei rapizi: Complet, apoi Bonus.
 
 ---
 
-## Bonus (dacă ai terminat Complet)
-- [ ] `Finish` pe un **podium** cu un `TextLabel` în lume („FINISH")  
-- [ ] Recompensă mai mare dacă termini **fără căderi** (verifici `Caderi.Value == 0`)  
-- [ ] Un **sunet** (`Sound`) la Finish — pui un `Sound` în `Finish` și `finish.Sound:Play()`  
-- [ ] Un **alt fel de final**: un al doilea `Finish2` (alt traseu) cu alt premiu
+## Bonus ★★★ — Provocare: Premiu mai mare
+*Doar dacă ai terminat Complet. Finish se uită la monede înainte să plătească.*
 
-## Provocare Pro (opțional, după Complet)
-- [ ] **Finish cu bonus:** dacă ai cel puțin 10 monede, `Srv_Finish` dă +20 în loc de +10  
-- [ ] **Mesaj cu număr:** „Ai ajuns la Finish! Victoria numărul N" (cu `..` și `Victorii`)  
-- [ ] **Două sesiuni:** testezi cu doi jucători, în care unul termină și celălalt vede anunțul  
-- [ ] **Inventar de scripturi:** faci o listă cu **toate** scripturile tale: nume, loc, ce face (un rând pentru fiecare)  
+- [ ] Cu cel puțin 10 monede, Finish dă +20. Altfel +10  
+- [ ] Mesajul spune „Victoria numărul N”  
+- [ ] Doi jucători: unul termină, celălalt vede anunțul doar dacă folosești `FireAllClients`  
+- [ ] Pe foaie, fiecare script: nume, loc, ce face  
 
 ## Recapitulare rapidă
 1. **Bucla de joc:** pornești → joci → final → recompensă → reiei  

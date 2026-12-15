@@ -1,4 +1,5 @@
-# Lecția 9 — Mini-proiect: un mecanism pe Obby (monedă sau ușă)
+# LECȚIA 9 — Ușa sau moneda
+### Un mecanism pe lumea din Modulul 1
 **Modulul 2 · Script Starter**  
 **Code Maker Club · Roblox Studio**
 
@@ -24,11 +25,32 @@ La L10 lustruiești, prezinți și primești insigna **Script Starter**.
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–10 | Obiectiv + alegi calea: **A (monedă)** sau **B (ușă)** |
-| 10–25 | Pas cu pas: planul + checklist (**Încearcă tu**) |
-| 25–65 | Proiect: **Minim** (un mecanism care merge) |
-| 65–105 | Proiect: **Complet** (al doilea + coleg) |
-| 105–120 | Recap, bonus, salvare / pregătire L10 |
+| 0–15 | Alegi: monedă pe drum sau ușă la casă |
+| 15–40 | Checklist și schița mecanismului |
+| 40–75 | **Proiectul 1** · un mecanism care merge la Play |
+| 75–105 | **Proiectul 2** · al doilea mecanism, testat de un coleg |
+| 105–120 | Recap, salvare · **Bonus ★★★** pentru cine termină devreme |
+
+## Instrucțiuni noi azi
+
+| Ce folosim | Ce face | Unde |
+|------------|---------|------|
+| **Script în monedă** | La atingere, moneda dispare sau se ascunde | pe drum, `CanCollide` oprit |
+| **Script în buton** | Găsește `workspace.Usa` și îi schimbă `CanCollide` | lângă `Etapa2_Casa` |
+| **`luata` / `liber`** | Frână, ca la L6 | un pas, un efect |
+| **funcție** | Rețeta de la L5, chemată de eveniment | `Connect(cuAtins)` |
+
+## Schița — două locuri, alegi unul azi
+
+```
+A. Monedă pe pod (Etapa 1)          B. Ușă la casă (Etapa 2)
+   ▭ ▭  (o)  ▭ ▭                       ┌──┐
+   galbenă, CanCollide = false         │  │ Usa
+   scriptul stă ÎN monedă              └──┘
+                                       [Buton_Usa]  ClickDetector + script
+```
+
+Moneda nu stă pe o placă obligatorie dacă blochează săritura: o pui pe o placă lată. Ușa e un Part subțire în golul casei. Butonul stă lângă ea, pe săgeata <span style="color:#D62828;font-weight:700">roșie</span>.
 
 ---
 
@@ -215,17 +237,13 @@ Cei rapizi: Complet, apoi Bonus.
 
 ---
 
-## Bonus (dacă ai terminat Complet)
-- [ ] **Moneda reapare** după 5 secunde: în loc de `Destroy()`, `moneda.Transparency = 1`, `task.wait(5)`, `moneda.Transparency = 0`, `luata = false`  
-- [ ] **Mai multe monede, un singur script** — pui toate monedele într-un **Folder** numit `Monede` și un script cu un `for` care le leagă pe toate (pas nou — vezi **Exemplu**)  
-- [ ] **Ușa cu 2 butoane** (unul înainte, unul după, ca să nu rămâi blocat)  
-- [ ] La ușă, un `print` cu ce jucător a deschis
+## Bonus ★★★ — Provocare: Trei monede, o ușă
+*Doar dacă ai terminat Complet. Ușa ascultă de monede.*
 
-## Provocare Pro (opțional, după Complet)
-- [ ] **Monede și ușă:** ușa se deschide abia după ce aduni **3 monede** (o variabilă `monede` pe care o crești)  
-- [ ] **Monedele reapar:** după 5 secunde moneda revine (`task.wait(5)`)  
-- [ ] **Un singur script pentru toate monedele:** un folder `Monede` și o buclă `for _, moneda in folder:GetChildren() do`  
-- [ ] **Citire de cod:** un coleg citește scriptul tău și îți spune cu cuvintele lui ce face  
+- [ ] Moneda nu se distruge: `Transparency = 1`, `CanCollide = false`, `task.wait(5)`, apoi revine și `luata = false`  
+- [ ] Folder `Monede`. Un singur script: `for _, moneda in folder:GetChildren() do` leagă `Touched` pe fiecare. `_` e indexul pe care nu-l folosești  
+- [ ] Variabila `monede` crește la fiecare monedă luată. Ușa se deschide abia la **3**  
+- [ ] Al doilea buton, de cealaltă parte a ușii, ca să nu rămâi închis. Același script, copiat, cu același `workspace.Usa`  
 
 ## Recapitulare rapidă
 1. Mecanismele de joc sunt pe **server** (`Script`, `Srv_…`)  
@@ -269,18 +287,29 @@ local folder = script.Parent
 local total = 0
 
 for _, moneda in folder:GetChildren() do
-    local luata = false
-    moneda.Touched:Connect(function(hit)
-        local humanoid = hit.Parent:FindFirstChild("Humanoid")
-        if humanoid and not luata then
-            luata = true
-            total = total + 1
-            print("Monede: " .. total)
-            moneda:Destroy()
-        end
-    end)
+    if moneda:IsA("BasePart") then
+        local luata = false
+        moneda.Touched:Connect(function(hit)
+            local humanoid = hit.Parent:FindFirstChild("Humanoid")
+            if humanoid and not luata then
+                luata = true
+                total = total + 1
+                print("Monede: " .. total)
+                moneda:Destroy()
+                if total >= 3 then
+                    local usa = workspace:FindFirstChild("Usa")
+                    if usa then
+                        usa.CanCollide = false
+                        usa.Transparency = 0.7
+                    end
+                end
+            end
+        end)
+    end
 end
 ```
+
+`IsA("BasePart")` sare peste scriptul din folder. Fără el, `Touched` cade pe script și Output-ul se face roșu. La bonus, ștergi scriptul de pe butonul ușii, ca să nu o închidă la loc imediat.
 
 *(`GetChildren()` dă lista obiectelor din Folder; `for _, moneda in … do` trece prin fiecare. `_` e un nume „de aruncat”, pentru numărul de ordine pe care nu-l folosim.)*
 

@@ -1,4 +1,6 @@
-Lecția opt din Modulul trei. Bucla de joc curată.
+Lecția opt din Modulul trei. Jocul curat.
+
+Schița: la etapa nouă, lângă podium, stă Finish. O atingere îți dă o victorie și zece monede, o singură dată, și un mesaj pe ecranul tău.
 
 Astăzi închizi cercul jocului: joci, termini, primești o recompensă, reiei. Lucrezi pe Prenume, linie jos, Nume, linie jos, M trei.
 
@@ -18,6 +20,6 @@ Al șaselea pas. Testul cu doi jucători. Unele greșeli apar abia atunci.
 
 Greșeli frecvente. Finish cu alt nume: Output arată infinite yield. Recompensă de zeci de ori: lipsește frâna. Nu reapari după finish. Victorii lipsește. Scripturi vechi rămase, care dau scor dublu. Testezi cu un singur jucător. Ștergi un script fiindcă nu știi la ce e, dar poate ține un mecanism.
 
-Provocare Pro, opțională. Dai mai mult la Finish dacă ai cel puțin zece monede. Afișezi numărul victoriei. Testezi cu doi jucători, în care unul termină și celălalt vede anunțul. Și faci o listă cu toate scripturile tale, locul și rolul lor.
+Bonus, trei stele. Dacă ai cel puțin zece monede, Finish dă douăzeci. Mesajul spune numărul victoriei. Cu doi jucători, vezi cine primește anunțul. Și faci lista scripturilor: nume, loc, rol.
 
 Recapitulare. Bucla jocului se închide cu recompensă și repornire. Frâna oprește recompensa dublă. Serverul dă recompensa. Succes cu bucla de joc.

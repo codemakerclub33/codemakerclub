@@ -1,4 +1,6 @@
-Lecția patru din Modulul doi. If, then, else.
+Lecția patru din Modulul doi. Semaforul și poarta.
+
+Schița, din lateral: turnul de start, semaforul ridicat pe săgeata verde, podul, apoi poarta. Verde, galben sau roșu se decid cu if. Poarta închisă înseamnă CanCollide adevărat.
 
 Astăzi înveți cum ia o decizie un program. Lucrezi pe Prenume, linie jos, Nume, linie jos, M doi.
 
@@ -18,6 +20,6 @@ Al șaselea pas. And înseamnă și, or înseamnă sau, not înseamnă contrariu
 
 Greșeli frecvente. Un singur egal în loc de două. Uiți then sau end. Scrii else if în loc de elseif. Condiții care se acoperă și nu înțelegi care rulează.
 
-Provocare Pro, opțională. Transformi un scor într-un mesaj: excelent, bine sau mai încearcă. Verifici dacă un număr e par, cu restul împărțirii. Alegi starea semaforului la întâmplare. Și faci o poartă care se deschide doar dacă ai cheie și ești aproape.
+Bonus, trei stele. Un al patrulea caz, albastru. Un if cu not, care spune că poarta e închisă. Într-un singur script: dacă starea e verde, poarta se deschide, altfel se închide. Și math punct random, de la unu la trei, alege starea la fiecare Play. Spui care număr dă verde.
 
 Recapitulare. If decide. Elseif adaugă variante. Dublu egal compară. Succes cu semaforul.
