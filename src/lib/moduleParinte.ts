@@ -66,8 +66,8 @@ export const descriereModulParinte: Record<string, string> = {
   m20: 'Copilul construiește, lecție cu lecție, o lume de cuburi: pământ, spargere și construire, rucsac, două lumi, creaturi de noapte, o masă de lucru, o misiune și un meniu. La final adaugă sunete și un record și își prezintă lumea.',
 
   // Roblox Studio
-  m24: 'Copilul învață să construiască în Roblox Studio: forme, materiale, culori, un punct de start și un final. Creează o lume de tip Obby, cu platforme și puncte de control, fără cod încă.',
-  m25: 'Copilul scrie primele scripturi pe lumea construită în Modulul 1: schițe, două proiecte pe lecție, iar mecanismele (atingere, clic, ușă, monedă) stau pe etapele deja făcute. E mai greu decât construcția: codul trebuie să meargă la Play, fără eroare.',
-  m26: 'Copilul trece de la un mecanism la un joc: scorul fiecăruia, cifrele de pe ecran, un buton care cere voie serverului, puncte de salvare și cădere. E un pas peste Modulul 2, pe aceeași lume, cu schițe.',
-  m27: 'Copilul încheie același Obby: pune rețetele într-un singur loc, păstrează monedele pentru data viitoare, adaugă un paznic și o tarabă, apoi lumini și sunete. Îl testează cu colegii, repară greșelile și îl pregătește de publicare. E un pas peste Modulul 3, cu mai multe de făcut, nu cu enigme noi.',
+  m24: 'Copilul construiește în Roblox Studio prima lui lume, încă fără cod: o casă cu trei camere, un castel, o parcare, o pădure, un labirint, un zgârie-nori și un teren de joacă. Pune startul, finalul și punctele unde reapare. La final leagă etapele și își prezintă lumea.',
+  m25: 'Copilul scrie primele programe pe lumea deja construită: un mesaj, panoul roșu și panoul albastru, platforma magică, semaforul cu poartă, lampa de pe casă, platforma portocalie, butonul magic și scara făcută din cod. Alege o ușă sau monede. La final prezintă Obby-ul care reacționează.',
+  m26: 'Copilul transformă aceeași lume într-un joc: fiecare are scorul lui, cifrele apar pe ecran, butonul cere voie înainte de premiu, iar jocul verifică plata. Pune puncte de salvare, la cădere revine acolo, și alege timpul sau viețile. La final prezintă Obby-ul cu scor.',
+  m27: 'Copilul încheie același joc: adună regulile de scor într-un singur loc, păstrează monedele pentru data viitoare, pune un paznic pe drum și o tarabă la care prețul e verificat de joc. Adaugă lumini și sunete, lasă un coleg să joace, repară greșelile și pregătește jocul de publicat. La final îl prezintă.',
 }
