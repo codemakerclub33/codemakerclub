@@ -4,7 +4,7 @@ Azi cauți A I într-o zi obișnuită: dimineața, la școală, pe drum, seara. 
 
 Ce facem azi. La final poți recunoaște locuri unde se folosește A I, poți spune ce avantaj și ce risc are fiecare și știi că A I este un ajutor, nu un înlocuitor al omului. Dacă îl recunoști, poți decide cum îl folosești și când ceri ajutorul unui om.
 
-Planul orei. Începem cu o recapitulare. Apoi urmărim o zi cu A I, vedem avantaje și riscuri, vorbim despre meserii, facem un interviu în familie și desenăm harta. Exercițiile de la B până la E și provocarea sunt pentru cine termină mai repede, sau pentru acasă.
+Planul orei. Începem cu o recapitulare. Apoi urmărim o zi cu A I, vedem avantaje și riscuri, vorbim despre meserii și desenăm harta. Exercițiile de la B până la E și provocarea sunt pentru cine termină mai repede, sau pentru acasă.
 
 Cuvinte noi azi. Avantajul este ce câștigi folosind A I. Riscul este ce poate merge prost. Cine verifică este persoana care se uită la răspuns. A I este ajutor, nu înlocuitor: ușurează munca, dar omul gândește și decide.
 
@@ -16,13 +16,11 @@ Exemplul trei. Pentru fiecare exemplu spui ce ajută și la ce trebuie să fii a
 
 Exemplul patru. A I poate ajuta oamenii la muncă, dar de obicei nu îi înlocuiește complet. Medicul, profesorul și fermierul folosesc A I ca ajutor, dar omul decide. Alegi o meserie și completezi două coloane.
 
-Exemplul cinci. Întrebi pe cineva din familie unde crede că folosește A I, dacă a avut o greșeală făcută de o aplicație și ce ar vrea să facă A I pentru el. Notezi două propoziții, fără date personale.
-
-Exemplul șase. Desenezi harta zilei tale, cu un simbol stea acolo unde poate fi A I. Pentru trei locuri scrii un avantaj, un risc și cine verifică.
+Exemplul cinci. Desenezi harta zilei tale, cu un simbol stea acolo unde poate fi A I. Pentru trei locuri scrii un avantaj, un risc și cine verifică.
 
 Greșeli frecvente. Să crezi că orice aplicație folosește A I, că A I ia locul tuturor, că este mereu bun sau mereu periculos, sau că nu te privește pe tine.
 
-De făcut azi. Minimul este o hartă cu șase locuri și simbolurile. Completul înseamnă și avantaj, risc și cine verifică pentru trei locuri, interviul în familie și exercițiile de la B până la E.
+De făcut azi. Minimul este o hartă cu șase locuri și simbolurile. Completul înseamnă și avantaj, risc și cine verifică pentru trei locuri, plus exercițiile de la B până la E.
 
 Provocare pentru cine termină mai repede: Regulile familiei pentru A I. Faci un afiș cu exact cinci reguli pentru folosirea unui asistent A I acasă, fiecare cu un motiv care începe cu pentru că. Cel puțin două reguli sunt despre verificare și una despre ajutorul unui adult. Arăți afișul la două persoane din familie, notezi părerile și schimbi o regulă. Numele foii se termină cu Reguli.
 
@@ -32,6 +30,6 @@ Schema pe scurt, pe foaie: A I în ziua mea, avantaj și risc, cine verifică, o
 
 Întrebări de verificare. Dă trei exemple de locuri unde se folosește A I. Dă un avantaj și un risc pentru traducerea automată. Cum poate ajuta A I un medic? Ce rămâne important la om? De ce verificăm ce ne arată A I?
 
-Temă. Termină harta, arată-o cuiva din familie, alege o aplicație și scrie ce face A I în ea și inventează o regulă pentru folosirea A I în clasa ta. Numele foii se termină cu Tema.
+Temă. Termină harta și arată-o cuiva din familie. Îl întrebi unde crede că folosește A I, dacă a avut o greșeală făcută de o aplicație și ce ar vrea să facă A I pentru el. Notezi două propoziții, fără date personale. Apoi alegi o aplicație și scrii ce face A I în ea și inventezi o regulă pentru folosirea A I în clasa ta. Numele foii se termină cu Tema.
 
 Urmează Lecția a opta: cum vorbim cu un asistent A I.

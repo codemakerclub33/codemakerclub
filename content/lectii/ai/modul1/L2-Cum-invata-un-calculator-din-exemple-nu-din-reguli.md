@@ -75,7 +75,7 @@ Scrie un scor: câte din 4 a ghicit corect. Apoi schimbați rolurile cu o regul�
 **Partea 2 — Câte exemple ajung?**
 
 ### Exemplul 3 — Doar 2 exemple contra 8
-Repetă jocul. De data aceasta Modelul vede întâi **doar 2** cartonașe cu etichetă și ghicește pe 4 cartonașe noi. Apoi vede **8** și ghicește pe alte 4.
+Repetă jocul cu aceleași 12 cartonașe: 8 cu etichetă și 4 fără. Modelul vede întâi **doar 2** dintre cele cu etichetă și ghicește cele 4 fără etichetă. Apoi vede **toate cele 8** și ghicește **aceleași 4**.
 
 | | 2 exemple | 8 exemple |
 |---|-----------|-----------|

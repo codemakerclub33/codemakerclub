@@ -122,7 +122,12 @@ Primești 6 întrebări cu două variante. Pentru fiecare:
 1. Alegi răspunsul.  
 2. Scrii cât de sigur ești: 50%, 75% sau 100%.
 
-Exemple de întrebări: „Cel mai mare animal de pe pământ este: elefantul / balena albastră”, „Pământul se învârte în jurul Soarelui: da / nu”.
+1. Cel mai mare animal de pe pământ este: elefantul / balena albastră.  
+2. Pământul se învârte în jurul Soarelui: da / nu.  
+3. Un kilogram de pene este mai ușor decât un kilogram de fier: da / nu.  
+4. Un păianjen are: 6 picioare / 8 picioare.  
+5. În România, cea mai lungă zi din an este: vara / iarna.  
+6. Liliacul este: pasăre / mamifer.
 
 Notează: când ai fost 100% sigur, ai avut și dreptate de fiecare dată? Un model bun nu este sigur 100% când nu are motive.
 
@@ -257,6 +262,7 @@ Vorbim despre greșelile AI și despre prejudecăți: ce se întâmplă când da
 - **Quiz scurt:** (1) o presupunere despre ce va urma; (2) în 7 din 10 situații asemănătoare a plouat; ploaia este probabilă, dar nu sigură; (3) da, pentru că probabil nu înseamnă sigur; (4) a văzut foarte multe texte și alege cuvântul care apare cel mai des după acel început; (5) pentru că poate greși, chiar dacă pare sigur.  
 - **Exemplul 2:** (1) sigur; (2) 50% șanse: acceptați „probabil” sau „puțin probabil”, cu explicație; (3) puțin probabil; (4) sigur.  
 - **Exemplul 4:** nu există un singur răspuns; contează observația că ies mai multe variante.  
+- **Exemplul 5:** (1) balena albastră; (2) da; (3) nu, cântăresc la fel; (4) 8 picioare; (5) vara; (6) mamifer. Răspunsurile nu se citesc înainte de joc.  
 - **Exercițiul B:** rezultatele variază; important este ca elevul să observe că nu iese perfect egal.  
 - **Exercițiul D:** (1) sigur; (2) probabil; (3) probabil (depinde de clasă); (4) sigur.  
 - **Exercițiul E:** modelul alege ce este probabil după exemplele văzute, nu ce este sigur adevărat; uneori situația este nouă sau diferită.  

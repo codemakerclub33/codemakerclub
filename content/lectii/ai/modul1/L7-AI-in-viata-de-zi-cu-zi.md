@@ -21,8 +21,7 @@ La finalul orei poți recunoaște locuri unde se folosește AI, poți spune ce a
 | 10–35 | O zi cu AI (**Exemplele 1–2**) |
 | 35–60 | Avantaje și riscuri (**Exemplul 3**) |
 | 60–80 | Meserii și AI (**Exemplul 4**) |
-| 80–95 | Interviu în familie (**Exemplul 5**) |
-| 95–115 | Harta AI a zilei mele (**Exemplul 6**) |
+| 80–115 | Harta AI a zilei mele (**Exemplul 5**) |
 | 115–120 | Recap și temă |
 
 Exercițiile B–E și Provocarea sunt pentru cine termină mai repede, sau pentru acasă.
@@ -113,23 +112,9 @@ Alege o meserie care îți place și completează două coloane: „AI poate aju
 - [ ] Am ales o meserie și am completat cele două coloane  
 - [ ] Pot spune de ce AI ajută, dar nu înlocuiește complet omul  
 
-**Partea 4 — Interviu în familie**
+**Partea 4 — Harta AI a zilei mele**
 
-### Exemplul 5 — Ce spun cei dragi?
-Întreabă pe cineva din familie (fără să notezi date personale):
-1. Unde crezi că folosești AI?  
-2. Ai avut vreodată o greșeală făcută de o aplicație?  
-3. Ce ai vrea ca AI să facă pentru tine?
-
-Notează două propoziții din răspunsuri.
-
-**Gata când:**  
-- [ ] Am pus cele 3 întrebări  
-- [ ] Am notat 2 propoziții din răspunsuri  
-
-**Partea 5 — Harta AI a zilei mele**
-
-### Exemplul 6 — Desenez harta
+### Exemplul 5 — Desenez harta
 Desenează pe o foaie mare o hartă cu locurile unde ți se întâmplă ziua: casă, drum, școală, parc, magazin. Pentru fiecare, desenează un mic simbol (⭐) dacă acolo poate fi AI și scrie lângă el ce face.
 
 Alege 3 locuri și scrie la fiecare: un **avantaj**, un **risc** și **cine verifică** (tu, un adult, aplicația).
@@ -159,7 +144,7 @@ Alege 3 locuri și scrie la fiecare: un **avantaj**, un **risc** și **cine veri
 | | Ce trebuie |
 |--|------------|
 | **Minim** | O hartă cu 6 locuri din ziua ta unde poate fi AI, cu ⭐ și ce face |
-| **Complet** | Minim + pentru 3 locuri: avantaj, risc, cine verifică · interviul scurt în familie · Exercițiile B–E |
+| **Complet** | Minim + pentru 3 locuri: avantaj, risc, cine verifică · Exercițiile B–E |
 
 ### Pasul 1 — Minim
 **Exercițiul A — „Harta AI a zilei mele” (obligatoriu).** Desenează harta cu cel puțin 6 locuri, cu simboluri ⭐ și o frază scurtă despre ce face AI.
@@ -167,7 +152,7 @@ Alege 3 locuri și scrie la fiecare: un **avantaj**, un **risc** și **cine veri
 **→ Minim când:** harta are 6 locuri și simbolurile.
 
 ### Pasul 2 — Complet
-Completează harta: pentru 3 locuri scrii avantaj, risc și cine verifică. Notează și două propoziții din interviul în familie. Apoi rezolvă exercițiile.
+Completează harta: pentru 3 locuri scrii avantaj, risc și cine verifică. Apoi rezolvă exercițiile.
 
 **Exercițiul B — AI sau regulă?**  
 Spune pentru fiecare dacă folosește de obicei AI sau reguli simple:
@@ -189,7 +174,6 @@ Răspunde în 3 propoziții: de ce spunem că AI este un ajutor?
 - [ ] Harta are cel puțin 6 locuri  
 - [ ] Ai scris avantaj, risc și cine verifică pentru 3 locuri  
 - [ ] Ai răspuns la Exercițiile B–E  
-- [ ] Ai notat două propoziții din interviu  
 - [ ] Foaia se numește `Prenume_Nume_AI1_L7`  
 
 ---
@@ -231,7 +215,7 @@ Fă un afiș cu regulile pentru folosirea unui asistent AI acasă și testează-
 
 ## Temă
 1. Termină harta, dacă nu ai terminat.  
-2. Arată harta cuiva din familie și întreabă ce ar mai adăuga.  
+2. Arată harta cuiva din familie și întreabă, fără să notezi date personale: unde crede că folosește AI, dacă a avut o greșeală făcută de o aplicație și ce ar vrea ca AI să facă pentru el. Notează două propoziții din răspunsuri și ce ar mai adăuga pe hartă.  
 3. Alege o aplicație pe care o folosești și scrie ce face AI în ea.  
 4. Inventează o regulă pentru folosirea AI în clasa ta.  
 5. Salvează foaia ca `Prenume_Nume_AI1_L7_Tema`.
@@ -250,7 +234,7 @@ Fă un afiș cu regulile pentru folosirea unui asistent AI acasă și testează-
 - **Exercițiul C:** acceptați orice exemplu logic, de exemplu recomandări video (avantaj: găsesc lucruri care îmi plac; risc: văd mereu același lucru).  
 - **Exercițiul D:** de exemplu fermier: AI observă din imagini ce plante au nevoie de apă, dar omul decide și lucrează.  
 - **Exercițiul E:** AI face unele lucruri repede, dar omul gândește, decide și poartă răspunderea.  
-- **Notă pentru adultul care ajută:** nu cereți elevilor să noteze date personale ale familiei în interviu. Dacă un elev nu știe unde este AI, ajutați elevul cu exemple din telefon sau din jocuri.  
+- **Notă pentru adultul care ajută:** interviul este temă, nu se face în oră. Nu cereți elevilor să noteze date personale ale familiei. Dacă un elev nu știe unde este AI, ajutați elevul cu exemple din telefon sau din jocuri.  
 
 **Bonus ★★★ — Regulile familiei pentru AI:**
 
