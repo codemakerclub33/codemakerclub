@@ -81,9 +81,9 @@ export default function ProgresLectiiMock({
     if (alreadyOn) {
       const ok = window.confirm(
         'Debifezi lecția?\n\n' +
-          '• Copilul NU o mai poate citi acasă\n' +
-          '• Ședința consumată NU se returnează\n' +
-          '• Dacă o re-bifezi ulterior, nu mai scade încă o ședință'
+          '• Copilul nu o mai poate citi acasă\n' +
+          '• Ședința deja consumată nu se returnează\n' +
+          '• Dacă o bifezi din nou, nu se mai scade a doua oară ședința pentru aceeași lecție'
       )
       if (!ok) return
     }
