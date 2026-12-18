@@ -8,10 +8,7 @@ import { lectii } from '@/lib/mockData'
 import { mesajSedinteEpuizate } from '@/lib/notificari'
 import { trimiteEmailSedinteEpuizateReal } from '@/lib/emailResend'
 import { calculeazaSoldCursant } from '@/lib/soldSedinte'
-
-function todayISO(): string {
-  return new Date().toISOString().slice(0, 10)
-}
+import { ziBucurestiISO } from '@/lib/ziBucuresti'
 
 function isUuid(id: string): boolean {
   return /^[0-9a-f-]{36}$/i.test(id)
@@ -331,12 +328,12 @@ export async function bifareLectieAction(cursantId: string, lectieId: string): P
   const dejaConsumat = existing?.consum_sedinta_aplicat === true
 
   {
-    const azi = todayISO()
+    const azi = ziBucurestiISO()
 
     if (dejaConsumat) {
       consumNou = false
     } else {
-      // Max 1 consum / cursant / zi (indiferent de abonament)
+      // Prima bifă din zi (Europe/Bucharest) scade o ședință; orice altă bifă în aceeași zi, la orice curs, nu mai scade
       const { data: existentAzi } = await client
         .from('sedinte')
         .select('id')
