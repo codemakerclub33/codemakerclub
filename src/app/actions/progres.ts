@@ -431,7 +431,7 @@ export async function bifareLectieAction(cursantId: string, lectieId: string): P
         bifat: true,
         data_bifat: new Date().toISOString(),
         sedinta_id: sedintaId,
-        consum_sedinta_aplicat: true,
+        consum_sedinta_aplicat: dejaConsumat || consumNou,
         bifat_de: userId,
       })
       .eq('id', existing.id)
@@ -442,7 +442,7 @@ export async function bifareLectieAction(cursantId: string, lectieId: string): P
       bifat: true,
       data_bifat: new Date().toISOString(),
       sedinta_id: sedintaId,
-      consum_sedinta_aplicat: true,
+      consum_sedinta_aplicat: dejaConsumat || consumNou,
       bifat_de: userId,
     })
   }
