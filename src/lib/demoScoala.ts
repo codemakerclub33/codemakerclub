@@ -52,6 +52,7 @@ function seed(): DemoScoalaStore {
         {
           id: 'pay1',
           cursant_id: 'c1',
+          profesor_id: 'p1',
           suma: 300,
           data_plata: '2026-12-03',
           metoda: 'transfer',
@@ -62,6 +63,7 @@ function seed(): DemoScoalaStore {
         {
           id: 'pay2',
           cursant_id: 'c2',
+          profesor_id: 'p1',
           suma: 300,
           data_plata: '2026-12-05',
           metoda: 'cash',
@@ -72,6 +74,7 @@ function seed(): DemoScoalaStore {
         {
           id: 'pay3',
           cursant_id: 'c4',
+          profesor_id: 'p2',
           suma: 600,
           data_plata: '2026-12-08',
           metoda: 'card',
@@ -82,6 +85,7 @@ function seed(): DemoScoalaStore {
         {
           id: 'pay-auto',
           cursant_id: 'c1',
+          profesor_id: 'p1',
           suma: 200,
           data_plata: '2026-12-10',
           metoda: 'card',
