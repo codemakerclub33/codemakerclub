@@ -21,6 +21,7 @@ import {
 import ConfirmButton from '@/components/ConfirmButton'
 import { culoareSold } from '@/lib/soldSedinte'
 import { scoalaPoateVedeaPlata } from '@/lib/accesScoala'
+import { genereazaParola } from '@/lib/authHelpers'
 import { getSession } from '@/lib/auth'
 import { isSupabaseConfiguredClient } from '@/lib/supabase/publicFlag'
 import {
@@ -368,14 +369,24 @@ export default function ScoalaDetaliu({ scoalaId }: { scoalaId: string }) {
               >
                 <label className="block min-w-[220px]">
                   <span className="text-sm font-medium text-slate-700 mb-1.5 block">Parolă nouă</span>
-                  <input
-                    type="password"
-                    value={parolaNoua}
-                    onChange={e => setParolaNoua(e.target.value)}
-                    className="w-full rounded-xl border border-slate-200 px-4 py-2.5 text-sm"
-                    minLength={8}
-                    required
-                  />
+                  <div className="flex gap-2">
+                    <input
+                      type="text"
+                      value={parolaNoua}
+                      onChange={e => setParolaNoua(e.target.value)}
+                      className="flex-1 rounded-xl border border-slate-200 px-4 py-2.5 font-mono text-sm"
+                      autoComplete="new-password"
+                      minLength={8}
+                      required
+                    />
+                    <button
+                      type="button"
+                      onClick={() => setParolaNoua(genereazaParola(8))}
+                      className="px-3 py-2.5 rounded-xl border border-slate-200 text-sm text-slate-600 hover:bg-white bg-white shrink-0"
+                    >
+                      Generează
+                    </button>
+                  </div>
                 </label>
                 <button
                   type="submit"
@@ -435,14 +446,24 @@ export default function ScoalaDetaliu({ scoalaId }: { scoalaId: string }) {
               </label>
               <label className="block">
                 <span className="text-sm font-medium text-slate-700 mb-1.5 block">Parolă</span>
-                <input
-                  type="password"
-                  value={contParola}
-                  onChange={e => setContParola(e.target.value)}
-                  className="w-full rounded-xl border border-slate-200 px-4 py-2.5 text-sm"
-                  minLength={8}
-                  required
-                />
+                <div className="flex gap-2">
+                  <input
+                    type="text"
+                    value={contParola}
+                    onChange={e => setContParola(e.target.value)}
+                    className="flex-1 rounded-xl border border-slate-200 px-4 py-2.5 font-mono text-sm"
+                    autoComplete="new-password"
+                    minLength={8}
+                    required
+                  />
+                  <button
+                    type="button"
+                    onClick={() => setContParola(genereazaParola(8))}
+                    className="px-3 py-2.5 rounded-xl border border-slate-200 text-sm text-slate-600 hover:bg-white bg-white shrink-0"
+                  >
+                    Generează
+                  </button>
+                </div>
               </label>
               <button
                 type="submit"
