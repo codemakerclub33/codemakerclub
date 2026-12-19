@@ -1,0 +1,223 @@
+-- Cont opțional de școală: un singur cont pe școală, creat de admin.
+-- Profesorul vede doar copiii lui. Școala vede doar școala ei.
+-- Scrierile de grupă ale școlii trec prin server (service role), ca la admin.
+
+DO $$
+DECLARE
+  r RECORD;
+BEGIN
+  FOR r IN
+    SELECT c.conname
+    FROM pg_constraint c
+    WHERE c.conrelid = 'public.profile'::regclass
+      AND c.contype = 'c'
+      AND pg_get_constraintdef(c.oid) ILIKE '%rol IN%'
+  LOOP
+    EXECUTE format('ALTER TABLE public.profile DROP CONSTRAINT IF EXISTS %I', r.conname);
+  END LOOP;
+END $$;
+
+ALTER TABLE public.profile
+  ADD CONSTRAINT profile_rol_check
+  CHECK (rol IN ('admin', 'profesor', 'elev', 'parinte', 'scoala'));
+
+ALTER TABLE public.profile DROP CONSTRAINT IF EXISTS profile_elev_are_cursant;
+ALTER TABLE public.profile
+  ADD CONSTRAINT profile_elev_are_cursant CHECK (
+    (rol = 'elev' AND cursant_id IS NOT NULL)
+    OR (rol IN ('admin', 'profesor', 'parinte', 'scoala'))
+  );
+
+ALTER TABLE public.profile DROP CONSTRAINT IF EXISTS profile_scoala_are_scoala_id;
+ALTER TABLE public.profile
+  ADD CONSTRAINT profile_scoala_are_scoala_id CHECK (
+    rol <> 'scoala' OR (scoala_id IS NOT NULL AND cursant_id IS NULL)
+  );
+
+CREATE UNIQUE INDEX IF NOT EXISTS profile_un_cont_scoala_idx
+  ON public.profile (scoala_id)
+  WHERE rol = 'scoala';
+
+CREATE OR REPLACE FUNCTION public.jwt_rol()
+RETURNS TEXT
+LANGUAGE sql
+STABLE
+SECURITY INVOKER
+SET search_path = public
+AS $$
+  SELECT COALESCE(auth.jwt() -> 'app_metadata' ->> 'rol', '');
+$$;
+
+CREATE OR REPLACE FUNCTION public.is_scoala()
+RETURNS BOOLEAN
+LANGUAGE sql
+STABLE
+SECURITY INVOKER
+SET search_path = public
+AS $$
+  SELECT public.jwt_rol() = 'scoala';
+$$;
+
+-- Școala din profil, nu din JWT user_metadata (acela e editabil de utilizator).
+CREATE OR REPLACE FUNCTION public.scoala_id_curenta()
+RETURNS UUID
+LANGUAGE sql
+STABLE
+SECURITY DEFINER
+SET search_path = public
+AS $$
+  SELECT p.scoala_id
+  FROM public.profile p
+  WHERE p.id = auth.uid()
+    AND p.rol = 'scoala'
+  LIMIT 1;
+$$;
+
+CREATE OR REPLACE FUNCTION public.is_scoala_a_copilului(p_cursant_id UUID)
+RETURNS BOOLEAN
+LANGUAGE sql
+STABLE
+SECURITY DEFINER
+SET search_path = public
+AS $$
+  SELECT EXISTS (
+    SELECT 1
+    FROM public.cursanti c
+    WHERE c.id = p_cursant_id
+      AND c.scoala_id IS NOT NULL
+      AND c.scoala_id = public.scoala_id_curenta()
+  );
+$$;
+
+-- Cursanți: admin toți; profesor doar asignați; școală doar copiii școlii ei.
+DROP POLICY IF EXISTS cursanti_select ON public.cursanti;
+CREATE POLICY cursanti_select ON public.cursanti
+  FOR SELECT TO authenticated
+  USING (
+    public.is_admin()
+    OR public.is_profesor_al(id)
+    OR public.is_scoala_a_copilului(id)
+    OR id = public.elev_cursant_id()
+    OR public.is_parinte_al(id)
+  );
+
+-- Școala nu scrie cursanți din browser. Mutarea între grupe e doar din server.
+DROP POLICY IF EXISTS cursanti_write_staff ON public.cursanti;
+CREATE POLICY cursanti_write_staff ON public.cursanti
+  FOR ALL TO authenticated
+  USING (
+    public.is_admin()
+    OR public.is_profesor_al(id)
+  )
+  WITH CHECK (
+    public.is_admin()
+    OR public.is_profesor_al(id)
+    OR public.jwt_rol() = 'profesor'
+  );
+
+DROP POLICY IF EXISTS inscrieri_select ON public.inscrieri;
+CREATE POLICY inscrieri_select ON public.inscrieri
+  FOR SELECT TO authenticated
+  USING (
+    public.is_admin()
+    OR public.is_profesor_al(cursant_id)
+    OR public.is_scoala_a_copilului(cursant_id)
+    OR cursant_id = public.elev_cursant_id()
+    OR public.is_parinte_al(cursant_id)
+  );
+
+DROP POLICY IF EXISTS progres_select ON public.progres;
+CREATE POLICY progres_select ON public.progres
+  FOR SELECT TO authenticated
+  USING (
+    public.is_admin()
+    OR public.is_profesor_al(cursant_id)
+    OR public.is_scoala_a_copilului(cursant_id)
+    OR cursant_id = public.elev_cursant_id()
+    OR public.is_parinte_al(cursant_id)
+  );
+
+DROP POLICY IF EXISTS abonamente_select ON public.abonamente;
+CREATE POLICY abonamente_select ON public.abonamente
+  FOR SELECT TO authenticated
+  USING (
+    public.is_admin()
+    OR public.is_profesor_al(cursant_id)
+    OR public.is_scoala_a_copilului(cursant_id)
+    OR public.is_parinte_al(cursant_id)
+  );
+
+DROP POLICY IF EXISTS sedinte_select ON public.sedinte;
+CREATE POLICY sedinte_select ON public.sedinte
+  FOR SELECT TO authenticated
+  USING (
+    public.is_admin()
+    OR public.is_profesor_al(cursant_id)
+    OR public.is_scoala_a_copilului(cursant_id)
+    OR public.is_parinte_al(cursant_id)
+  );
+
+DROP POLICY IF EXISTS plati_select ON public.plati;
+CREATE POLICY plati_select ON public.plati
+  FOR SELECT TO authenticated
+  USING (
+    public.is_admin()
+    OR public.is_scoala_a_copilului(cursant_id)
+    OR public.is_parinte_al(cursant_id)
+  );
+
+-- Școala nu modifică plăți.
+DROP POLICY IF EXISTS plati_write_admin ON public.plati;
+CREATE POLICY plati_write_admin ON public.plati
+  FOR ALL TO authenticated
+  USING (public.is_admin())
+  WITH CHECK (public.is_admin());
+
+DROP POLICY IF EXISTS profile_select_own_or_staff ON public.profile;
+CREATE POLICY profile_select_own_or_staff ON public.profile
+  FOR SELECT TO authenticated
+  USING (
+    id = auth.uid()
+    OR public.is_staff()
+    OR (
+      public.is_scoala()
+      AND scoala_id IS NOT NULL
+      AND scoala_id = public.scoala_id_curenta()
+    )
+  );
+
+DROP POLICY IF EXISTS profesor_cursanti_select ON public.profesor_cursanti;
+CREATE POLICY profesor_cursanti_select ON public.profesor_cursanti
+  FOR SELECT TO authenticated
+  USING (
+    public.is_admin()
+    OR profesor_id = auth.uid()
+    OR (
+      public.is_scoala()
+      AND public.is_scoala_a_copilului(cursant_id)
+    )
+  );
+
+-- Școli și grupe: până acum doar service role. Școala citește doar școala ei.
+GRANT SELECT ON public.scoli TO authenticated;
+GRANT SELECT ON public.grupe TO authenticated;
+
+DROP POLICY IF EXISTS scoli_select_scoala ON public.scoli;
+CREATE POLICY scoli_select_scoala ON public.scoli
+  FOR SELECT TO authenticated
+  USING (public.is_admin() OR id = public.scoala_id_curenta());
+
+DROP POLICY IF EXISTS grupe_select_scoala ON public.grupe;
+CREATE POLICY grupe_select_scoala ON public.grupe
+  FOR SELECT TO authenticated
+  USING (
+    public.is_admin()
+    OR scoala_id = public.scoala_id_curenta()
+    OR (public.jwt_rol() = 'profesor' AND profesor_id = auth.uid())
+  );
+
+REVOKE ALL ON FUNCTION public.scoala_id_curenta() FROM PUBLIC, anon;
+REVOKE ALL ON FUNCTION public.is_scoala_a_copilului(UUID) FROM PUBLIC, anon;
+GRANT EXECUTE ON FUNCTION public.is_scoala() TO authenticated;
+GRANT EXECUTE ON FUNCTION public.scoala_id_curenta() TO authenticated;
+GRANT EXECUTE ON FUNCTION public.is_scoala_a_copilului(UUID) TO authenticated;

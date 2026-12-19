@@ -13,6 +13,9 @@ export function cursantIdsVizibile(session: Session | null): string[] | null {
     const fromLocal = cursantIdsPentruProfesor(session.email)
     return [...new Set([...fromDb, ...fromLocal])]
   }
+  if (session.rol === 'scoala') {
+    return ['c1', 'c2', 'c3', 'c4', 'c5', 'c6']
+  }
   return []
 }
 
@@ -34,6 +37,6 @@ export function poateAccesaCursant(session: Session | null, cursantId: string): 
 
 export function getStaffSession(): Session | null {
   const s = getSession()
-  if (s?.rol === 'admin' || s?.rol === 'profesor') return s
+  if (s?.rol === 'admin' || s?.rol === 'profesor' || s?.rol === 'scoala') return s
   return null
 }

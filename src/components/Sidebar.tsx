@@ -25,15 +25,15 @@ const navItems: {
   href: string
   label: string
   icon: typeof LayoutDashboard
-  roles?: Array<'admin' | 'profesor'>
+  roles?: Array<'admin' | 'profesor' | 'scoala'>
   /** Vizibil doar dacă profesorul are permisiunea (adminul o are mereu). */
   permisiune?: 'vede_autodidact'
 }[] = [
   { href: '/admin', label: 'Dashboard', icon: LayoutDashboard },
   { href: '/cursanti', label: 'Cursanți', icon: Users },
-  { href: '/grupe', label: 'Grupe', icon: Layers, roles: ['profesor'] },
+  { href: '/grupe', label: 'Grupe', icon: Layers, roles: ['profesor', 'scoala'] },
   { href: '/cursuri', label: 'Lecții', icon: BookOpen },
-  { href: '/autodidact', label: 'Autodidact', icon: Rocket, permisiune: 'vede_autodidact' },
+  { href: '/autodidact', label: 'Autodidact', icon: Rocket, permisiune: 'vede_autodidact', roles: ['admin', 'profesor'] },
   { href: '/abonamente', label: 'Abonamente & Plăți', icon: CreditCard },
   { href: '/cereri', label: 'Cereri', icon: Inbox, roles: ['admin'] },
   { href: '/feedback', label: 'Feedback', icon: MessageSquareHeart, roles: ['admin'] },
@@ -46,14 +46,14 @@ export default function Sidebar() {
   const router = useRouter()
   const [adminName, setAdminName] = useState('')
   const [rolLabel, setRolLabel] = useState('Admin')
-  const [rol, setRol] = useState<'admin' | 'profesor' | null>(null)
+  const [rol, setRol] = useState<'admin' | 'profesor' | 'scoala' | null>(null)
 
   useEffect(() => {
     const s = getSession()
-    if (s?.rol === 'admin' || s?.rol === 'profesor') {
+    if (s?.rol === 'admin' || s?.rol === 'profesor' || s?.rol === 'scoala') {
       setAdminName(s.nume)
       setRol(s.rol)
-      setRolLabel(s.rol === 'profesor' ? 'Profesor' : 'Admin')
+      setRolLabel(s.rol === 'profesor' ? 'Profesor' : s.rol === 'scoala' ? 'Școală' : 'Admin')
     }
   }, [])
 
@@ -72,7 +72,7 @@ export default function Sidebar() {
           <div>
             <h1 className="font-bold text-lg leading-tight">Code Maker Club</h1>
             <p className="text-slate-400 text-xs">
-              {rol === 'profesor' ? 'Profesor' : adminName || rolLabel}
+              {rol === 'profesor' ? 'Profesor' : rol === 'scoala' ? 'Școală' : adminName || rolLabel}
             </p>
           </div>
         </div>

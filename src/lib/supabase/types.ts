@@ -1,4 +1,4 @@
-export type RolDb = 'admin' | 'profesor' | 'elev' | 'parinte'
+export type RolDb = 'admin' | 'profesor' | 'elev' | 'parinte' | 'scoala'
 
 export type CursantRow = {
   id: string
@@ -397,6 +397,9 @@ export type Database = {
       is_profesor_al: { Args: { p_cursant_id: string }; Returns: boolean }
       is_parinte_al: { Args: { p_cursant_id: string }; Returns: boolean }
       elev_cursant_id: { Args: Record<string, never>; Returns: string }
+      is_scoala: { Args: Record<string, never>; Returns: boolean }
+      scoala_id_curenta: { Args: Record<string, never>; Returns: string }
+      is_scoala_a_copilului: { Args: { p_cursant_id: string }; Returns: boolean }
     }
     Enums: Record<string, never>
     CompositeTypes: Record<string, never>

@@ -28,6 +28,15 @@ function persistFromAuth(auth: NonNullable<Awaited<ReturnType<typeof getAuthSess
       cursant_ids: auth.cursant_ids,
     }
   }
+  if (auth.rol === 'scoala') {
+    return {
+      rol: 'scoala',
+      email: auth.email,
+      nume: auth.nume,
+      userId: auth.userId,
+      scoala_id: auth.scoala_id,
+    }
+  }
   if (auth.rol === 'parinte') {
     return {
       rol: 'parinte',

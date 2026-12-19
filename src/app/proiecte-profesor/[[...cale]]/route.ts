@@ -32,7 +32,7 @@ async function doarPersonal(): Promise<NextResponse | null> {
     .eq('id', auth.user.id)
     .maybeSingle()
 
-  if (profil?.rol === 'admin' || profil?.rol === 'profesor') return null
+  if (profil?.rol === 'admin' || profil?.rol === 'profesor' || profil?.rol === 'scoala') return null
   return NextResponse.json({ error: 'Acces interzis.' }, { status: 403 })
 }
 

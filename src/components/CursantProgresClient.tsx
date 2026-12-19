@@ -14,6 +14,7 @@ import ModulActivSelect from '@/components/ModulActivSelect'
 import InscrieriCursuriPanel from '@/components/InscrieriCursuriPanel'
 import { getProgresCursantAction, type ProgresCursantData } from '@/app/actions/progres'
 import { isSupabaseConfiguredClient } from '@/lib/supabase/publicFlag'
+import { getSession } from '@/lib/auth'
 
 interface Cursant {
   id: string
@@ -47,6 +48,7 @@ export default function CursantProgresClient({ cursant }: { cursant: Cursant }) 
   const [remote, setRemote] = useState<ProgresCursantData | null>(null)
   const [remoteLoading, setRemoteLoading] = useState(useSupabase)
   const ani = varstaAni(cursant.data_nastere)
+  const doarCitire = getSession()?.rol === 'scoala'
 
   const refreshRemote = useCallback(async () => {
     if (!useSupabase) return
@@ -181,12 +183,14 @@ export default function CursantProgresClient({ cursant }: { cursant: Cursant }) 
             </p>
           )}
         </div>
-        <Link
-          href={`/cursanti/${cursant.id}/editeaza`}
-          className="flex items-center gap-2 border border-slate-200 hover:bg-slate-50 text-slate-700 px-4 py-2.5 rounded-xl font-medium transition-colors"
-        >
-          <Edit size={16} /> Editează
-        </Link>
+        {doarCitire ? null : (
+          <Link
+            href={`/cursanti/${cursant.id}/editeaza`}
+            className="flex items-center gap-2 border border-slate-200 hover:bg-slate-50 text-slate-700 px-4 py-2.5 rounded-xl font-medium transition-colors"
+          >
+            <Edit size={16} /> Editează
+          </Link>
+        )}
       </div>
 
       <div className="bg-white rounded-2xl shadow-sm border border-slate-100 mb-6 overflow-hidden">
@@ -227,12 +231,13 @@ export default function CursantProgresClient({ cursant }: { cursant: Cursant }) 
         </div>
       </div>
 
-      {useSupabase && <AutodidactPanel cursantId={cursant.id} />}
+      {useSupabase && !doarCitire && <AutodidactPanel cursantId={cursant.id} />}
 
       <InscrieriCursuriPanel
         cursantId={cursant.id}
         onChange={refreshAll}
         inscrieriActive={useSupabase ? inscrieriActiveSet : undefined}
+        readOnly={doarCitire}
       />
 
       {cursuriCursant.length === 0 ? (
@@ -271,14 +276,16 @@ export default function CursantProgresClient({ cursant }: { cursant: Cursant }) 
                 </div>
 
                 <div className="p-5 space-y-5">
-                  <ModulActivSelect
-                    cursantId={cursant.id}
-                    cursNume={curs.nume}
-                    inscriereId={curs.inscriere.id}
-                    module={curs.module.map(m => ({ id: m.id, nume: m.nume }))}
-                    value={modulActivId}
-                    onChange={refreshAll}
-                  />
+                  {doarCitire ? null : (
+                    <ModulActivSelect
+                      cursantId={cursant.id}
+                      cursNume={curs.nume}
+                      inscriereId={curs.inscriere.id}
+                      module={curs.module.map(m => ({ id: m.id, nume: m.nume }))}
+                      value={modulActivId}
+                      onChange={refreshAll}
+                    />
+                  )}
 
                   {curs.module.map(modul => {
                     const isActiv = modul.id === modulActivId
@@ -305,6 +312,7 @@ export default function CursantProgresClient({ cursant }: { cursant: Cursant }) 
                           modulActivId={modulActivId}
                           culoareCurs={curs.culoare}
                           progresRemote={useSupabase ? progresRemoteMap : undefined}
+                          readOnly={doarCitire}
                           onBifare={r => {
                             setLastBifare(r)
                             refreshAll()

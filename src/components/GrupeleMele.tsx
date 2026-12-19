@@ -5,11 +5,16 @@ import Link from 'next/link'
 import { ChevronDown, ChevronRight } from 'lucide-react'
 import {
   grupeleMeleAction,
+  grupeleScoliiAction,
   profesorAdaugaGrupaAction,
   profesorPuneCopilAction,
   profesorStergeGrupaAction,
+  scoalaPuneCopilInGrupaAction,
   type GrupeleMele,
 } from '@/app/actions/scoli'
+import { getSession } from '@/lib/auth'
+import { isSupabaseConfiguredClient } from '@/lib/supabase/publicFlag'
+import { getDemoScoala, mutaCopilDemo } from '@/lib/demoScoala'
 import ConfirmButton from '@/components/ConfirmButton'
 import { culoareSold } from '@/lib/soldSedinte'
 
@@ -29,9 +34,31 @@ export default function GrupeleMele() {
   const [nume, setNume] = useState('')
   const [error, setError] = useState<string | null>(null)
   const [saving, setSaving] = useState(false)
+  const [esteScoala, setEsteScoala] = useState(false)
 
   const refresh = async () => {
-    const r = await grupeleMeleAction()
+    const s = getSession()
+    const scoala = s?.rol === 'scoala'
+    setEsteScoala(scoala)
+    if (!isSupabaseConfiguredClient()) {
+      if (!scoala) {
+        setData(null)
+        setLoaded(true)
+        return
+      }
+      const d = getDemoScoala().detaliu
+      setData({
+        scoalaNume: d.nume,
+        grupe: d.grupe.map(g => ({ id: g.id, nume: `${g.nume} · ${g.profesor}` })),
+        copii: [
+          ...d.grupe.flatMap(g => g.copii.map(c => ({ id: c.id, nume: c.nume, grupa_id: g.id, ramase: c.ramase }))),
+          ...d.faraGrupa.map(c => ({ id: c.id, nume: c.nume, grupa_id: null, ramase: c.ramase })),
+        ],
+      })
+      setLoaded(true)
+      return
+    }
+    const r = scoala ? await grupeleScoliiAction() : await grupeleMeleAction()
     if (r.ok) setData(r.data)
     else setError(r.error)
     setLoaded(true)
@@ -43,7 +70,16 @@ export default function GrupeleMele() {
 
   async function muta(cursantId: string, grupaId: string | null) {
     setError(null)
-    const r = await profesorPuneCopilAction(cursantId, grupaId)
+    if (!isSupabaseConfiguredClient()) {
+      if (grupaId) mutaCopilDemo(cursantId, grupaId)
+      await refresh()
+      return
+    }
+    const r = esteScoala
+      ? grupaId
+        ? await scoalaPuneCopilInGrupaAction(cursantId, grupaId)
+        : { ok: false as const, error: 'Alege o grupă a școlii.' }
+      : await profesorPuneCopilAction(cursantId, grupaId)
     if (!r.ok) setError(r.error)
     await refresh()
   }
@@ -65,16 +101,20 @@ export default function GrupeleMele() {
       <div className="mb-8">
         <h1 className="text-3xl font-bold text-slate-900">Grupe</h1>
         <p className="text-slate-500 mt-1">
-          {data.scoalaNume}. Copiii pe care îi adaugi la Cursanți apar aici, fără grupă.
+          {esteScoala
+            ? `${data.scoalaNume}. Vezi toate grupele școlii și mută copiii între ele.`
+            : `${data.scoalaNume}. Copiii pe care îi adaugi la Cursanți apar aici, fără grupă.`}
         </p>
       </div>
 
       {error ? <p className="text-sm text-red-600 mb-4">{error}</p> : null}
 
       <section className={card}>
-        <h2 className="font-bold text-slate-900 text-lg mb-4">Grupele mele</h2>
+        <h2 className="font-bold text-slate-900 text-lg mb-4">{esteScoala ? 'Grupele școlii' : 'Grupele mele'}</h2>
         {data.grupe.length === 0 ? (
-          <p className="text-sm text-slate-400 mb-4">Nu ai nicio grupă. Adaugă prima mai jos.</p>
+          <p className="text-sm text-slate-400 mb-4">
+            {esteScoala ? 'Nicio grupă încă.' : 'Nu ai nicio grupă. Adaugă prima mai jos.'}
+          </p>
         ) : (
           <ul className="space-y-2 mb-4">
             {data.grupe.map(g => {
@@ -106,12 +146,14 @@ export default function GrupeleMele() {
                               <span className="w-5 text-xs font-semibold text-slate-400 tabular-nums">{i + 1}</span>
                               <span className="text-sm text-slate-900 min-w-0 flex-1">{c.nume}</span>
                               <SedinteRamase n={c.ramase} />
-                              <Link
-                                href={`/cursanti/${c.id}`}
-                                className="text-xs font-medium text-blue-600 hover:underline whitespace-nowrap"
-                              >
-                                Progres
-                              </Link>
+                              {esteScoala ? null : (
+                                <Link
+                                  href={`/cursanti/${c.id}`}
+                                  className="text-xs font-medium text-blue-600 hover:underline whitespace-nowrap"
+                                >
+                                  Progres
+                                </Link>
+                              )}
                               <select
                                 value={g.id}
                                 onChange={e => void muta(c.id, e.target.value === '__fara' ? null : e.target.value)}
@@ -122,40 +164,44 @@ export default function GrupeleMele() {
                                     {x.nume}
                                   </option>
                                 ))}
-                                <option value="__fara">Fără grupă</option>
+                                {esteScoala ? null : <option value="__fara">Fără grupă</option>}
                               </select>
                             </li>
                           ))}
                         </ul>
                       )}
-                      <select
-                        value=""
-                        onChange={e => {
-                          if (e.target.value) void muta(e.target.value, g.id)
-                        }}
-                        className="mt-3 block rounded-lg border border-slate-200 px-2 py-1.5 text-xs bg-white"
-                      >
-                        <option value="">
-                          {faraGrupa.length === 0 ? 'Niciun copil fără grupă' : '+ Adaugă un copil fără grupă'}
-                        </option>
-                        {faraGrupa.map(c => (
-                          <option key={c.id} value={c.id}>
-                            {c.nume}
-                          </option>
-                        ))}
-                      </select>
-                      <div className="mt-3">
-                        <ConfirmButton
-                          label="Șterge grupa"
-                          intrebare={`Ștergi ${g.nume}? Copiii rămân la tine, fără grupă.`}
-                          onConfirm={() => {
-                            void profesorStergeGrupaAction(g.id).then(async r => {
-                              if (!r.ok) setError(r.error)
-                              await refresh()
-                            })
-                          }}
-                        />
-                      </div>
+                      {esteScoala ? null : (
+                        <>
+                          <select
+                            value=""
+                            onChange={e => {
+                              if (e.target.value) void muta(e.target.value, g.id)
+                            }}
+                            className="mt-3 block rounded-lg border border-slate-200 px-2 py-1.5 text-xs bg-white"
+                          >
+                            <option value="">
+                              {faraGrupa.length === 0 ? 'Niciun copil fără grupă' : '+ Adaugă un copil fără grupă'}
+                            </option>
+                            {faraGrupa.map(c => (
+                              <option key={c.id} value={c.id}>
+                                {c.nume}
+                              </option>
+                            ))}
+                          </select>
+                          <div className="mt-3">
+                            <ConfirmButton
+                              label="Șterge grupa"
+                              intrebare={`Ștergi ${g.nume}? Copiii rămân la tine, fără grupă.`}
+                              onConfirm={() => {
+                                void profesorStergeGrupaAction(g.id).then(async r => {
+                                  if (!r.ok) setError(r.error)
+                                  await refresh()
+                                })
+                              }}
+                            />
+                          </div>
+                        </>
+                      )}
                     </div>
                   ) : null}
                 </li>
@@ -164,6 +210,7 @@ export default function GrupeleMele() {
           </ul>
         )}
 
+        {esteScoala ? null : (
         <form
           className="flex flex-wrap gap-2"
           onSubmit={e => {
@@ -196,12 +243,17 @@ export default function GrupeleMele() {
             Adaugă grupa
           </button>
         </form>
+        )}
       </section>
 
       {faraGrupa.length > 0 ? (
         <section className={card}>
           <h2 className="font-bold text-slate-900 text-lg mb-1">Fără grupă</h2>
-          <p className="text-sm text-slate-400 mb-4">Copii adăugați de tine, încă neașezați pe grupe.</p>
+          <p className="text-sm text-slate-400 mb-4">
+            {esteScoala
+              ? 'Copii din școală, încă neașezați pe grupe.'
+              : 'Copii adăugați de tine, încă neașezați pe grupe.'}
+          </p>
           <ul className="divide-y divide-slate-100">
             {faraGrupa.map((c, i) => (
               <li key={c.id} className="flex flex-wrap items-center justify-between gap-3 py-2">
@@ -209,12 +261,14 @@ export default function GrupeleMele() {
                   <span className="w-5 text-xs font-semibold text-slate-400 tabular-nums">{i + 1}</span>
                   <span className="text-sm font-medium text-slate-900">{c.nume}</span>
                   <SedinteRamase n={c.ramase} />
-                  <Link
-                    href={`/cursanti/${c.id}`}
-                    className="text-xs font-medium text-blue-600 hover:underline whitespace-nowrap"
-                  >
-                    Progres
-                  </Link>
+                  {esteScoala ? null : (
+                    <Link
+                      href={`/cursanti/${c.id}`}
+                      className="text-xs font-medium text-blue-600 hover:underline whitespace-nowrap"
+                    >
+                      Progres
+                    </Link>
+                  )}
                 </div>
                 {data.grupe.length > 0 ? (
                   <select

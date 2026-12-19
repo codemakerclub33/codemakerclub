@@ -2,9 +2,12 @@
 
 import { useEffect, useState } from 'react'
 import Link from 'next/link'
+import { useRouter } from 'next/navigation'
 import { School } from 'lucide-react'
-import { adaugaScoalaAction, listScoliAction, type ScoalaLista } from '@/app/actions/scoli'
+import { adaugaScoalaAction, listScoliAction, scoalaMeaAction, type ScoalaLista } from '@/app/actions/scoli'
 import { isSupabaseConfiguredClient } from '@/lib/supabase/publicFlag'
+import { getSession } from '@/lib/auth'
+import { DEMO_SCOALA_ID, getDemoScoala } from '@/lib/demoScoala'
 
 const CULORI_ICON = [
   'bg-blue-100 text-blue-700',
@@ -30,6 +33,7 @@ const grupeText = (n: number) => (n === 1 ? '1 grupă' : `${n} grupe`)
 const copiiText = (n: number) => (n === 1 ? '1 copil' : `${n} copii`)
 
 export default function ScoliPanel() {
+  const router = useRouter()
   const [scoli, setScoli] = useState<ScoalaLista[]>([])
   const [loading, setLoading] = useState(true)
   const [nume, setNume] = useState('')
@@ -45,12 +49,26 @@ export default function ScoliPanel() {
   }
 
   useEffect(() => {
+    const s = getSession()
+    if (s?.rol === 'scoala') {
+      if (!isSupabaseConfiguredClient()) {
+        router.replace(`/scoli/${s.scoala_id || DEMO_SCOALA_ID}`)
+        return
+      }
+      void scoalaMeaAction().then(r => {
+        router.replace(r.ok ? `/scoli/${r.scoalaId}` : '/admin')
+      })
+      return
+    }
     if (!isSupabaseConfiguredClient()) {
+      const d = getDemoScoala().detaliu
+      const copii = d.grupe.reduce((n, g) => n + g.copii.length, 0) + d.faraGrupa.length
+      setScoli([{ id: d.id, nume: d.nume, profesori: d.profesori.length, grupe: d.grupe.length, copii }])
       setLoading(false)
       return
     }
     void refresh()
-  }, [])
+  }, [router])
 
   const onSubmit = async (e: React.FormEvent) => {
     e.preventDefault()

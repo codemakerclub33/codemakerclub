@@ -24,6 +24,14 @@ export const PERMISIUNI_TOATE: PermisiuniProfesor = {
   vede_autodidact: true,
 }
 
+/** Contul de școală vede, nu scrie. */
+export const PERMISIUNI_SCOALA: PermisiuniProfesor = {
+  adauga_elevi: false,
+  plati: false,
+  autodidact_platit: false,
+  vede_autodidact: false,
+}
+
 export const ETICHETE_PERMISIUNI: Array<{ cheie: keyof PermisiuniProfesor; eticheta: string }> = [
   { cheie: 'adauga_elevi', eticheta: 'Poate adăuga elevi' },
   { cheie: 'plati', eticheta: 'Poate înregistra plăți și abonamente (ședințe)' },

@@ -7,6 +7,8 @@ import AdaugaPlataButton from '@/components/AdaugaPlataButton'
 import CursantAvatar from '@/components/CursantAvatar'
 import { listAbonamenteAction, type AbonamenteDate } from '@/app/actions/abonamente'
 import { isSupabaseConfiguredClient } from '@/lib/supabase/publicFlag'
+import { getSession } from '@/lib/auth'
+import { copiiDemoScoala, getDemoScoala } from '@/lib/demoScoala'
 import { calculeazaSoldCursant, culoareSold } from '@/lib/soldSedinte'
 import {
   LUNI_RO,
@@ -27,6 +29,39 @@ export default function AbonamenteLista() {
 
   const refresh = async () => {
     if (!useSupabase) {
+      const s = getSession()
+      if (s?.rol === 'scoala') {
+        const copii = copiiDemoScoala()
+        const plati = getDemoScoala().detaliu.plati
+        setDate({
+          cursanti: copii.map(c => ({
+            id: c.id,
+            nume: c.nume,
+            prenume: c.prenume,
+            email_parinte: c.email_parinte,
+            activ: c.activ,
+          })),
+          abonamente: copii.map(c => ({
+            id: `a-${c.id}`,
+            cursant_id: c.id,
+            tip: 'lunar' as const,
+            sedinte_incluse: 4,
+            pret: 300,
+            data_start: '2026-12-01',
+            activ: true,
+          })),
+          sedinte: [],
+          plati: plati.map(p => ({
+            id: p.id,
+            cursant_id: p.cursant_id,
+            abonament_id: null,
+            suma: p.suma,
+            data_plata: p.data_plata,
+            metoda: p.metoda,
+            nota: p.nota,
+          })),
+        })
+      }
       setLoading(false)
       return
     }

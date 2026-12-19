@@ -10,6 +10,9 @@ import {
   type DetaliiCursantAbonament,
 } from '@/app/actions/abonamente'
 import { calculeazaSoldCursant, culoareSold } from '@/lib/soldSedinte'
+import { isSupabaseConfiguredClient } from '@/lib/supabase/publicFlag'
+import { getSession } from '@/lib/auth'
+import { copiiDemoScoala, getDemoScoala } from '@/lib/demoScoala'
 
 export default function CursantAbonamentDetail({ cursantId }: { cursantId: string }) {
   const [data, setData] = useState<DetaliiCursantAbonament | null>(null)
@@ -17,6 +20,49 @@ export default function CursantAbonamentDetail({ cursantId }: { cursantId: strin
   const [loading, setLoading] = useState(true)
 
   const refresh = useCallback(async () => {
+    if (!isSupabaseConfiguredClient()) {
+      const s = getSession()
+      const copil = s?.rol === 'scoala' ? copiiDemoScoala().find(c => c.id === cursantId) : null
+      if (!copil) {
+        setError('Cursantul nu a fost găsit.')
+        setLoading(false)
+        return
+      }
+      const plati = getDemoScoala().detaliu.plati.filter(p => p.cursant_id === cursantId)
+      setData({
+        cursant: {
+          id: copil.id,
+          nume: copil.nume,
+          prenume: copil.prenume,
+          email_parinte: copil.email_parinte,
+        },
+        abonamente: [
+          {
+            id: `a-${copil.id}`,
+            cursant_id: copil.id,
+            tip: 'lunar',
+            sedinte_incluse: 4,
+            pret: 300,
+            data_start: '2026-12-01',
+            activ: true,
+          },
+        ],
+        sedinte: [],
+        plati: plati.map(p => ({
+          id: p.id,
+          cursant_id: p.cursant_id,
+          abonament_id: null,
+          suma: p.suma,
+          data_plata: p.data_plata,
+          metoda: p.metoda,
+          nota: p.nota,
+        })),
+        esteAdmin: false,
+      })
+      setError(null)
+      setLoading(false)
+      return
+    }
     const r = await getDetaliiCursantAbonamentAction(cursantId)
     if (r.ok) {
       setData(r.data)

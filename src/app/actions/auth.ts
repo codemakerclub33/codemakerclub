@@ -21,6 +21,13 @@ export type AuthSessionPayload =
       cursant_ids: string[]
     }
   | {
+      rol: 'scoala'
+      email: string
+      nume: string
+      userId: string
+      scoala_id: string
+    }
+  | {
       rol: 'parinte'
       email: string
       nume: string
@@ -47,7 +54,7 @@ async function buildSession(userId: string): Promise<AuthActionResult> {
   const client = admin ?? supabase
   const { data: profile, error } = await client
     .from('profile')
-    .select('id, rol, cursant_id, nume_afisat')
+    .select('id, rol, cursant_id, nume_afisat, scoala_id')
     .eq('id', userId)
     .maybeSingle()
 
@@ -91,6 +98,22 @@ async function buildSession(userId: string): Promise<AuthActionResult> {
         nume: profile.nume_afisat || email,
         userId,
         cursant_ids: linkErr ? [] : (links ?? []).map(l => l.cursant_id),
+      },
+    }
+  }
+
+  if (rol === 'scoala') {
+    if (!profile.scoala_id) {
+      return { ok: false, error: 'Contul de școală nu e legat de o școală.' }
+    }
+    return {
+      ok: true,
+      session: {
+        rol: 'scoala',
+        email,
+        nume: profile.nume_afisat || email,
+        userId,
+        scoala_id: profile.scoala_id,
       },
     }
   }

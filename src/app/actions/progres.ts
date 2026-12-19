@@ -33,7 +33,7 @@ async function verificaAcces(
 
   const { data: profile } = await client
     .from('profile')
-    .select('rol, cursant_id')
+    .select('rol, cursant_id, scoala_id')
     .eq('id', auth.user.id)
     .maybeSingle()
 
@@ -51,6 +51,19 @@ async function verificaAcces(
       .eq('cursant_id', cursantId)
       .maybeSingle()
     if (!link) return { ok: false, error: 'Nu ai acces la acest cursant.' }
+    return { ok: true, userId: auth.user.id, client, rol: profile.rol }
+  }
+
+  if (mode === 'read' && profile.rol === 'scoala') {
+    if (!profile.scoala_id) return { ok: false, error: 'Nu ai acces la acest cursant.' }
+    const { data: copil } = await client
+      .from('cursanti')
+      .select('scoala_id')
+      .eq('id', cursantId)
+      .maybeSingle()
+    if (!copil || copil.scoala_id !== profile.scoala_id) {
+      return { ok: false, error: 'Nu ai acces la acest cursant.' }
+    }
     return { ok: true, userId: auth.user.id, client, rol: profile.rol }
   }
 

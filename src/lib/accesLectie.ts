@@ -32,7 +32,7 @@ export async function verificaAccesLectie(modulId: string, ordine: number): Prom
     .maybeSingle()
   if (!profil) return { ok: false, status: 403, error: 'Acces interzis.' }
 
-  if (profil.rol === 'admin' || profil.rol === 'profesor') return { ok: true }
+  if (profil.rol === 'admin' || profil.rol === 'profesor' || profil.rol === 'scoala') return { ok: true }
   if (profil.rol !== 'elev' || !profil.cursant_id) {
     return { ok: false, status: 403, error: 'Lecția nu este deblocată.' }
   }

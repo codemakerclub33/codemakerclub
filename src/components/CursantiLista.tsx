@@ -12,6 +12,7 @@ import { listCursantiAction } from '@/app/actions/cursanti'
 import { getAuthSessionAction } from '@/app/actions/auth'
 import { isSupabaseConfiguredClient } from '@/lib/supabase/publicFlag'
 import { culoareSold } from '@/lib/soldSedinte'
+import { copiiDemoScoala } from '@/lib/demoScoala'
 
 export default function CursantiLista() {
   const [ready, setReady] = useState(false)
@@ -23,6 +24,7 @@ export default function CursantiLista() {
   const [doarEpuizate, setDoarEpuizate] = useState(false)
   const [tick, setTick] = useState(0)
   const [isProfesor, setIsProfesor] = useState(false)
+  const [isScoala, setIsScoala] = useState(false)
   const perm = usePermisiuni()
   const [remoteCursanti, setRemoteCursanti] = useState<Cursant[] | null>(null)
   const [remoteInscrieri, setRemoteInscrieri] = useState<
@@ -43,6 +45,7 @@ export default function CursantiLista() {
     setReady(true)
     setTick(t => t + 1)
     setIsProfesor(getStaffSession()?.rol === 'profesor')
+    setIsScoala(getStaffSession()?.rol === 'scoala')
 
     if (!isSupabaseConfiguredClient()) {
       setSupabaseLoading(false)
@@ -51,6 +54,7 @@ export default function CursantiLista() {
 
     void (async () => {
       const auth = await getAuthSessionAction()
+      if (auth?.rol === 'scoala') setIsScoala(true)
       if (auth?.rol === 'profesor') {
         try {
           const raw = localStorage.getItem('ckp-session-v1')
@@ -97,7 +101,9 @@ export default function CursantiLista() {
     if (isSupabaseConfiguredClient()) {
       return remoteCursanti ?? []
     }
-    return filtreazaDupaVizibilitate(getCursanti(), getStaffSession())
+    const session = getStaffSession()
+    if (session?.rol === 'scoala') return copiiDemoScoala()
+    return filtreazaDupaVizibilitate(getCursanti(), session)
   }, [ready, tick, remoteCursanti])
 
   const inscrieri = useMemo(() => {
@@ -207,7 +213,9 @@ export default function CursantiLista() {
           <p className="text-slate-500 mt-1">
             {isProfesor
               ? 'Doar cursanții asignați'
-              : 'Evidența elevilor și înscrierilor'}
+              : isScoala
+                ? 'Copiii școlii tale'
+                : 'Evidența elevilor și înscrierilor'}
           </p>
         </div>
         {perm?.adauga_elevi && (
@@ -505,13 +513,17 @@ export default function CursantiLista() {
                           >
                             Progres
                           </Link>
-                          <span className="text-slate-200">|</span>
-                          <Link
-                            href={`/cursanti/${c.id}/editeaza`}
-                            className="text-sm text-slate-500 hover:text-slate-700 font-medium hover:underline"
-                          >
-                            Editează
-                          </Link>
+                          {isScoala ? null : (
+                            <>
+                              <span className="text-slate-200">|</span>
+                              <Link
+                                href={`/cursanti/${c.id}/editeaza`}
+                                className="text-sm text-slate-500 hover:text-slate-700 font-medium hover:underline"
+                              >
+                                Editează
+                              </Link>
+                            </>
+                          )}
                         </div>
                       </td>
                     </tr>

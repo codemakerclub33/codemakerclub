@@ -5,7 +5,7 @@ import { createClient } from '@/lib/supabase/server'
 import { isSupabaseAdminConfigured, isSupabaseConfigured } from '@/lib/supabase/env'
 import { module as moduleCurriculum } from '@/lib/mockData'
 import { incarcaPermisiuni } from '@/lib/permisiuniServer'
-import { PERMISIUNI_TOATE, type PermisiuniProfesor } from '@/lib/permisiuni'
+import { PERMISIUNI_SCOALA, PERMISIUNI_TOATE, type PermisiuniProfesor } from '@/lib/permisiuni'
 import { adaugaZile, dataSfarsitAcces, esteActiv, pretAutodidact, ZILE_ACCES } from '@/lib/autodidact'
 
 /**
@@ -19,7 +19,7 @@ async function verificaAcces() {
   const { data: auth } = await supabase.auth.getUser()
   if (!auth.user) return { ok: false as const, error: 'Neautentificat.' }
   const admin = createAdminClient()
-  const { data: profile } = await admin.from('profile').select('rol').eq('id', auth.user.id).maybeSingle()
+  const { data: profile } = await admin.from('profile').select('rol, scoala_id').eq('id', auth.user.id).maybeSingle()
   if (profile?.rol === 'admin') {
     return { ok: true as const, admin, userId: auth.user.id, rol: 'admin' as const, cursantIds: null as string[] | null, permisiuni: PERMISIUNI_TOATE as PermisiuniProfesor }
   }
@@ -31,6 +31,19 @@ async function verificaAcces() {
     const cursantIds = (links ?? []).map(l => l.cursant_id as string)
     const permisiuni = await incarcaPermisiuni(admin, auth.user.id)
     return { ok: true as const, admin, userId: auth.user.id, rol: 'profesor' as const, cursantIds, permisiuni }
+  }
+  if (profile?.rol === 'scoala') {
+    if (!profile.scoala_id) return { ok: false as const, error: 'Contul de școală nu e legat de o școală.' }
+    const { data: copii } = await admin.from('cursanti').select('id').eq('scoala_id', profile.scoala_id)
+    const cursantIds = (copii ?? []).map(c => c.id as string)
+    return {
+      ok: true as const,
+      admin,
+      userId: auth.user.id,
+      rol: 'scoala' as const,
+      cursantIds,
+      permisiuni: PERMISIUNI_SCOALA,
+    }
   }
   return { ok: false as const, error: 'Acces interzis.' }
 }
@@ -263,6 +276,7 @@ export async function inregistreazaPlataAction(
 ): Promise<{ ok: true } | { ok: false; error: string }> {
   const acces = await verificaAcces()
   if (!acces.ok) return acces
+  if (acces.rol === 'scoala') return { ok: false, error: 'Contul de școală nu poate modifica plățile.' }
   const { admin } = acces
   if (!acces.permisiuni.plati) return { ok: false, error: 'Nu ai permisiunea să înregistrezi plăți.' }
 

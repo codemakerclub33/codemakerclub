@@ -75,6 +75,14 @@ export default function LoginForm() {
           userId: r.session.userId,
           cursant_ids: r.session.cursant_ids,
         })
+      } else if (r.session.rol === 'scoala') {
+        persistSession({
+          rol: 'scoala',
+          email: r.session.email,
+          nume: r.session.nume,
+          userId: r.session.userId,
+          scoala_id: r.session.scoala_id,
+        })
       } else {
         setError('Rol invalid pentru login adult.')
         return
