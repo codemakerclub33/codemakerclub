@@ -7,10 +7,9 @@ import { isSupabaseAdminConfigured, isSupabaseConfigured } from '@/lib/supabase/
 import {
   poateMutaCopilIntreGrupe,
   poateVedeaScoala,
-  scoalaPoateVedeaPlata,
   type ActorAcces,
 } from '@/lib/accesScoala'
-import { idsPlatiAutodidact } from '@/lib/platiAutodidact'
+import { idsPlatiAutodidact, platiVizibileScolii } from '@/lib/platiAutodidact'
 
 const UUID = /^[0-9a-f-]{36}$/i
 
@@ -293,11 +292,10 @@ export async function detaliuScoalaAction(scoalaId: string): Promise<
       .in('cursant_id', copii.map(c => c.id))
     if (platiErr) return { ok: false, error: mesajDb(platiErr.message) }
     const copilDupaId = new Map(copii.map(c => [c.id, c]))
-    const platiAutodidact = esteAdmin
-      ? new Set<string>()
-      : await idsPlatiAutodidact(admin, copii.map(c => c.id))
-    plati = (randuri ?? [])
-      .filter(p => esteAdmin || scoalaPoateVedeaPlata(p, platiAutodidact))
+    const randuriVizibile = esteAdmin
+      ? (randuri ?? [])
+      : platiVizibileScolii(randuri ?? [], await idsPlatiAutodidact(admin, copii.map(c => c.id)))
+    plati = randuriVizibile
       .map(p => {
         const c = copilDupaId.get(p.cursant_id)
         return {

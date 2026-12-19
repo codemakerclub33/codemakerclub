@@ -6,8 +6,7 @@ import { isSupabaseAdminConfigured, isSupabaseConfigured } from '@/lib/supabase/
 import { module as moduleCurriculum } from '@/lib/mockData'
 import { incarcaPermisiuni } from '@/lib/permisiuniServer'
 import { PERMISIUNI_SCOALA, PERMISIUNI_TOATE, type PermisiuniProfesor } from '@/lib/permisiuni'
-import { scoalaPoateVedeaPlata } from '@/lib/accesScoala'
-import { idsPlatiAutodidact } from '@/lib/platiAutodidact'
+import { idsPlatiAutodidact, platiVizibileScolii } from '@/lib/platiAutodidact'
 import { adaugaZile, dataSfarsitAcces, esteActiv, pretAutodidact, ZILE_ACCES } from '@/lib/autodidact'
 
 /**
@@ -128,8 +127,10 @@ export async function listAbonamenteAction(): Promise<
       ).order('data_plata', { ascending: false }),
     ])
 
-  const platiAutodidact =
-    acces.rol === 'scoala' ? await idsPlatiAutodidact(admin, cursantIds) : new Set<string>()
+  const platiScoala =
+    acces.rol === 'scoala'
+      ? platiVizibileScolii(plati ?? [], await idsPlatiAutodidact(admin, cursantIds))
+      : (plati ?? [])
 
   return {
     ok: true,
@@ -137,9 +138,7 @@ export async function listAbonamenteAction(): Promise<
       cursanti: cursanti ?? [],
       abonamente: abonamente ?? [],
       sedinte: sedinte ?? [],
-      plati: (plati ?? []).filter(
-        p => acces.rol !== 'scoala' || scoalaPoateVedeaPlata(p, platiAutodidact),
-      ),
+      plati: platiScoala,
     },
   }
 }
@@ -189,8 +188,10 @@ export async function getDetaliiCursantAbonamentAction(
         .order('data_plata', { ascending: false }),
     ])
 
-  const platiAutodidact =
-    acces.rol === 'scoala' ? await idsPlatiAutodidact(admin, [cursantId]) : new Set<string>()
+  const platiScoala =
+    acces.rol === 'scoala'
+      ? platiVizibileScolii(plati ?? [], await idsPlatiAutodidact(admin, [cursantId]))
+      : (plati ?? [])
 
   return {
     ok: true,
@@ -201,9 +202,7 @@ export async function getDetaliiCursantAbonamentAction(
         acces.rol === 'scoala'
           ? (sedinte ?? []).map(s => ({ ...s, nota: null }))
           : (sedinte ?? []),
-      plati: (plati ?? []).filter(
-        p => acces.rol !== 'scoala' || scoalaPoateVedeaPlata(p, platiAutodidact),
-      ),
+      plati: platiScoala,
       esteAdmin: acces.rol === 'admin',
     },
   }
