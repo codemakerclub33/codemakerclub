@@ -162,7 +162,7 @@ export default function CursantAbonamentDetail({ cursantId }: { cursantId: strin
         <div className="bg-white rounded-2xl p-6 shadow-sm border border-slate-100">
           <p className="text-slate-600 font-medium mb-2">Total plătit</p>
           <p className="text-3xl font-bold text-slate-900">{plati.reduce((s, p) => s + p.suma, 0)} lei</p>
-          <p className="text-slate-400 text-sm mt-1">{plati.length} încasări</p>
+          <p className="text-slate-400 text-sm mt-1">{plati.length === 1 ? '1 încasare' : `${plati.length} încasări`}</p>
         </div>
       </div>
 

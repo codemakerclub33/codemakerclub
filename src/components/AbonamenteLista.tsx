@@ -217,7 +217,7 @@ export default function AbonamenteLista() {
           <p className="text-2xl font-bold text-slate-900">{totalIncasat} lei</p>
           <p className="text-slate-700 text-sm font-medium mt-0.5">Total încasat</p>
           <p className="text-slate-400 text-xs mt-0.5">
-            {perioadaLabel} · {platiPerioada.length} încasări
+            {perioadaLabel} · {platiPerioada.length === 1 ? '1 încasare' : `${platiPerioada.length} încasări`}
           </p>
         </div>
 

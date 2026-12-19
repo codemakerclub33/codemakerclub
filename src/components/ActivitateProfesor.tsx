@@ -65,7 +65,7 @@ export default function ActivitateProfesor({ profesorId }: { profesorId: string 
   const carduri = prof
     ? [
         { icon: UserPlus, label: 'Copii înregistrați', val: prof.copii_inregistrati, sub: `${prof.copii_asignati} asignați în total` },
-        { icon: Banknote, label: 'Total încasat', val: `${prof.incasat} lei`, sub: `${prof.nr_plati} încasări primite de el` },
+        { icon: Banknote, label: 'Total încasat', val: `${prof.incasat} lei`, sub: `${prof.nr_plati === 1 ? '1 încasare' : `${prof.nr_plati} încasări`} primite de el` },
         { icon: CreditCard, label: 'Ședințe încărcate', val: prof.sedinte_incarcate, sub: 'prin încasările înregistrate de el' },
         { icon: CalendarCheck, label: 'Ședințe efectuate', val: prof.sedinte_efectuate, sub: 'bifate personal de el' },
       ]

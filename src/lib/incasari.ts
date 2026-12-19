@@ -216,7 +216,7 @@ export function descarcaPdfActivitateProfesor(opts: {
   <p class="sub">${esc(p.nume)}${p.email ? ` · ${esc(p.email)}` : ''} · ${perioada}</p>
   <div class="sum">
     <div>Copii înregistrați<br/><strong>${p.copii_inregistrati}</strong><br/><small>${p.copii_asignati} asignați în total</small></div>
-    <div>Total încasat<br/><strong>${p.incasat} lei</strong><br/><small>${p.nr_plati} încasări</small></div>
+    <div>Total încasat<br/><strong>${p.incasat} lei</strong><br/><small>${p.nr_plati === 1 ? '1 încasare' : `${p.nr_plati} încasări`}</small></div>
     <div>Ședințe încărcate<br/><strong>${p.sedinte_incarcate}</strong></div>
     <div>Ședințe efectuate<br/><strong>${p.sedinte_efectuate}</strong></div>
   </div>
