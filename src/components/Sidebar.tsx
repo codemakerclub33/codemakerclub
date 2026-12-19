@@ -48,6 +48,7 @@ export default function Sidebar() {
   const [adminName, setAdminName] = useState('')
   const [rolLabel, setRolLabel] = useState('Admin')
   const [rol, setRol] = useState<'admin' | 'profesor' | 'scoala' | null>(null)
+  const [scoalaId, setScoalaId] = useState('')
 
   useEffect(() => {
     const s = getSession()
@@ -55,6 +56,7 @@ export default function Sidebar() {
       setAdminName(s.nume)
       setRol(s.rol)
       setRolLabel(s.rol === 'profesor' ? 'Profesor' : s.rol === 'scoala' ? s.nume || 'Școală' : 'Admin')
+      if (s.rol === 'scoala' && s.scoala_id) setScoalaId(s.scoala_id)
     }
   }, [])
 
@@ -81,6 +83,7 @@ export default function Sidebar() {
 
       <nav className="flex-1 p-4 space-y-1">
         {visibleNav.map(({ href, label, icon: Icon }) => {
+          const destinatie = href === '/scoli' && rol === 'scoala' && scoalaId ? `/scoli/${scoalaId}` : href
           const active =
             href === '/admin'
               ? pathname === '/admin'
@@ -88,7 +91,7 @@ export default function Sidebar() {
           return (
             <Link
               key={href}
-              href={href}
+              href={destinatie}
               className={`flex items-center gap-3 px-4 py-3 rounded-xl transition-all group ${
                 active
                   ? 'bg-blue-600 text-white shadow-lg shadow-blue-600/30'

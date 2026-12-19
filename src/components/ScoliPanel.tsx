@@ -36,6 +36,7 @@ export default function ScoliPanel() {
   const router = useRouter()
   const [scoli, setScoli] = useState<ScoalaLista[]>([])
   const [loading, setLoading] = useState(true)
+  const [esteScoala, setEsteScoala] = useState<boolean | null>(null)
   const [nume, setNume] = useState('')
   const [error, setError] = useState<string | null>(null)
   const [saving, setSaving] = useState(false)
@@ -49,17 +50,24 @@ export default function ScoliPanel() {
   }
 
   useEffect(() => {
+    let anulat = false
     const s = getSession()
     if (s?.rol === 'scoala') {
-      if (!isSupabaseConfiguredClient()) {
-        router.replace(`/scoli/${s.scoala_id || DEMO_SCOALA_ID}`)
+      setEsteScoala(true)
+      const idSesiune = s.scoala_id || (!isSupabaseConfiguredClient() ? DEMO_SCOALA_ID : '')
+      if (idSesiune) {
+        router.replace(`/scoli/${idSesiune}`)
         return
       }
       void scoalaMeaAction().then(r => {
-        router.replace(r.ok ? `/scoli/${r.scoalaId}` : '/admin')
+        if (anulat || !r.ok) return
+        router.replace(`/scoli/${r.scoalaId}`)
       })
-      return
+      return () => {
+        anulat = true
+      }
     }
+    setEsteScoala(false)
     if (!isSupabaseConfiguredClient()) {
       const d = getDemoScoala().detaliu
       const copii = d.grupe.reduce((n, g) => n + g.copii.length, 0) + d.faraGrupa.length
@@ -68,6 +76,9 @@ export default function ScoliPanel() {
       return
     }
     void refresh()
+    return () => {
+      anulat = true
+    }
   }, [router])
 
   const onSubmit = async (e: React.FormEvent) => {
@@ -82,6 +93,10 @@ export default function ScoliPanel() {
     }
     setNume('')
     await refresh()
+  }
+
+  if (esteScoala !== false) {
+    return <p className="text-sm text-slate-400">Se încarcă…</p>
   }
 
   return (
