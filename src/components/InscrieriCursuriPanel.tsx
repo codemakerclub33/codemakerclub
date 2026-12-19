@@ -11,13 +11,14 @@ interface Props {
   onChange: () => void
   /** Cursuri active (din Supabase) — dacă e furnizat, panoul nu mai citește mock store */
   inscrieriActive?: Set<string>
+  readOnly?: boolean
 }
 
 function isUuid(id: string): boolean {
   return /^[0-9a-f-]{36}$/i.test(id)
 }
 
-export default function InscrieriCursuriPanel({ cursantId, onChange, inscrieriActive }: Props) {
+export default function InscrieriCursuriPanel({ cursantId, onChange, inscrieriActive, readOnly }: Props) {
   const useSupabase = isSupabaseConfiguredClient() && isUuid(cursantId)
   const [loading, setLoading] = useState<string | null>(null)
   const [error, setError] = useState<string | null>(null)
@@ -32,6 +33,7 @@ export default function InscrieriCursuriPanel({ cursantId, onChange, inscrieriAc
         )
 
   const onToggle = async (cursId: string) => {
+    if (readOnly) return
     setError(null)
     if (useSupabase) {
       setLoading(cursId)
@@ -61,7 +63,7 @@ export default function InscrieriCursuriPanel({ cursantId, onChange, inscrieriAc
             <button
               key={c.id}
               type="button"
-              disabled={loading === c.id}
+              disabled={readOnly || loading === c.id}
               onClick={() => onToggle(c.id)}
               className="px-3.5 py-2 rounded-xl text-sm font-medium border-2 transition-all disabled:opacity-50"
               style={

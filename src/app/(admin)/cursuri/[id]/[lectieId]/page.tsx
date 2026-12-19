@@ -1,5 +1,7 @@
 import { cursuri, module, lectii } from '@/lib/mockData'
 import { getLectieMarkdown } from '@/lib/lectiiContent'
+import { verificaAccesLectie } from '@/lib/accesLectie'
+import { isSupabaseAdminConfigured, isSupabaseConfigured } from '@/lib/supabase/env'
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
 import { ArrowLeft, ArrowRight, Eye } from 'lucide-react'
@@ -18,6 +20,11 @@ export default async function ProfesorLectiePage({
 
   const modul = module.find(m => m.id === lectie.modul_id)
   if (!modul || modul.curs_id !== cursId) notFound()
+
+  if (isSupabaseConfigured() && isSupabaseAdminConfigured()) {
+    const acces = await verificaAccesLectie(modul.id, lectie.ordine)
+    if (!acces.ok) notFound()
+  }
 
   const markdown = getLectieMarkdown(modul.id, lectie.ordine)
 

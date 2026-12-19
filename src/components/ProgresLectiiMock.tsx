@@ -25,6 +25,7 @@ interface Props {
   onBifare?: (result: BifareResult) => void
   /** Progres deja bifat, citit din Supabase (dacă e disponibil, evită mock store) */
   progresRemote?: Record<string, { bifat: boolean; data_bifat: string | null }>
+  readOnly?: boolean
 }
 
 function isUuid(id: string): boolean {
@@ -38,6 +39,7 @@ export default function ProgresLectiiMock({
   culoareCurs,
   onBifare,
   progresRemote,
+  readOnly,
 }: Props) {
   const useSupabase = isSupabaseConfiguredClient() && isUuid(cursantId)
   const [progres, setProgres] = useState<Record<string, boolean>>({})
@@ -74,7 +76,7 @@ export default function ProgresLectiiMock({
   }, [syncFromStore])
 
   const toggle = async (lectieId: string) => {
-    if (loading) return
+    if (readOnly || loading) return
     setError(null)
 
     const alreadyOn = progres[lectieId] ?? false
@@ -116,12 +118,11 @@ export default function ProgresLectiiMock({
         const bifat = progres[lectie.id] ?? false
         const dinModulActiv = modulActivId === lectie.modul_id
         const isLoading = loading === lectie.id
-
         return (
           <button
             key={lectie.id}
             onClick={() => toggle(lectie.id)}
-            disabled={isLoading || (!dinModulActiv && !bifat)}
+            disabled={readOnly || isLoading || (!dinModulActiv && !bifat)}
             title={
               !dinModulActiv && !bifat
                 ? 'Asociază acest modul ca să poți bifa lecțiile'

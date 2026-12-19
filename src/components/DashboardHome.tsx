@@ -12,10 +12,12 @@ import { getAuthSessionAction } from '@/app/actions/auth'
 import { listStaffAction } from '@/app/actions/profesori'
 import { sedinteEfectuateLunaCurentaAction } from '@/app/actions/activitate'
 import { isSupabaseConfiguredClient } from '@/lib/supabase/publicFlag'
+import { copiiDemoScoala, getDemoScoala } from '@/lib/demoScoala'
 
 export default function DashboardHome() {
   const [ready, setReady] = useState(false)
   const [isProfesor, setIsProfesor] = useState(false)
+  const [isScoala, setIsScoala] = useState(false)
   const [remoteCursanti, setRemoteCursanti] = useState<Cursant[] | null>(null)
   const [remoteInscrieri, setRemoteInscrieri] = useState<
     Array<{ cursant_id: string; curs_id: string; activ: boolean }>
@@ -27,6 +29,7 @@ export default function DashboardHome() {
   useEffect(() => {
     setReady(true)
     setIsProfesor(getStaffSession()?.rol === 'profesor')
+    setIsScoala(getStaffSession()?.rol === 'scoala')
 
     if (!isSupabaseConfiguredClient()) {
       setSupabaseLoading(false)
@@ -36,6 +39,7 @@ export default function DashboardHome() {
     void (async () => {
       const auth = await getAuthSessionAction()
       const eProfesor = auth?.rol === 'profesor'
+      if (auth?.rol === 'scoala') setIsScoala(true)
       if (eProfesor) {
         setIsProfesor(true)
         try {
@@ -93,7 +97,9 @@ export default function DashboardHome() {
     const store = getStore()
     const visible = isSupabaseConfiguredClient()
       ? (remoteCursanti ?? [])
-      : filtreazaDupaVizibilitate(getCursanti(), session)
+      : session?.rol === 'scoala'
+        ? copiiDemoScoala()
+        : filtreazaDupaVizibilitate(getCursanti(), session)
     const visibleActivi = visible.filter(c => c.activ)
     const ids = new Set(visible.map(c => c.id))
     const inscSource = isSupabaseConfiguredClient() ? remoteInscrieri : store.inscrieri
@@ -102,8 +108,8 @@ export default function DashboardHome() {
 
     const cards = [
       {
-        label: isProfesor ? 'Cursanți activi' : 'Total Cursanți',
-        value: isProfesor ? visibleActivi.length : visible.length,
+        label: isProfesor || isScoala ? 'Cursanți activi' : 'Total Cursanți',
+        value: isProfesor || isScoala ? visibleActivi.length : visible.length,
         icon: Users,
         color: 'text-blue-500',
         bg: 'bg-blue-50',
@@ -133,8 +139,8 @@ export default function DashboardHome() {
         ? []
         : [
             {
-              label: 'Total profesori',
-              value: totalProfesori,
+              label: isScoala ? 'Profesori' : 'Total profesori',
+              value: isScoala && !isSupabaseConfiguredClient() ? getDemoScoala().detaliu.profesori.length : totalProfesori,
               icon: GraduationCap,
               color: 'text-rose-500',
               bg: 'bg-rose-50',
@@ -144,7 +150,7 @@ export default function DashboardHome() {
 
     const recenti = [...visible].reverse().slice(0, 5)
     return { cards, recenti, insc }
-  }, [ready, isProfesor, remoteCursanti, remoteInscrieri, totalProfesori, sedinteLuna])
+  }, [ready, isProfesor, isScoala, remoteCursanti, remoteInscrieri, totalProfesori, sedinteLuna])
 
   if (!ready || supabaseLoading) {
     return <p className="text-slate-400">Se încarcă…</p>
@@ -157,7 +163,9 @@ export default function DashboardHome() {
         <p className="text-slate-500 mt-1">
           {isProfesor
             ? 'Statistici pentru cursanții tăi'
-            : 'Bun venit în platforma Code Maker Club'}
+            : isScoala
+              ? 'Statistici pentru școala ta'
+              : 'Bun venit în platforma Code Maker Club'}
         </p>
       </div>
 
@@ -180,7 +188,7 @@ export default function DashboardHome() {
       <div className="bg-white rounded-2xl shadow-sm border border-slate-100 p-6">
         <div className="flex items-center justify-between mb-6">
           <h2 className="text-xl font-bold text-slate-900">
-            {isProfesor ? 'Cursanți activi' : 'Cursanți recenți'}
+            {isProfesor || isScoala ? 'Cursanți activi' : 'Cursanți recenți'}
           </h2>
           <Link href="/cursanti" className="text-blue-600 hover:text-blue-700 text-sm font-medium">
             Vezi toți →

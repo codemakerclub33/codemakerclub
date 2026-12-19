@@ -9,7 +9,7 @@ export default function AdminLayout({
   children: React.ReactNode
 }) {
   return (
-    <RequireAuth roles={['admin', 'profesor']}>
+    <RequireAuth roles={['admin', 'profesor', 'scoala']}>
       <div className="flex min-h-screen">
         <Sidebar />
         <main className="flex-1 ml-64 p-8">{children}</main>

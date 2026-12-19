@@ -403,11 +403,11 @@ export async function listCursantiAction(): Promise<
 
   const { data: profile } = await client
     .from('profile')
-    .select('rol')
+    .select('rol, scoala_id')
     .eq('id', auth.user.id)
     .maybeSingle()
 
-  if (!profile || (profile.rol !== 'admin' && profile.rol !== 'profesor')) {
+  if (!profile || (profile.rol !== 'admin' && profile.rol !== 'profesor' && profile.rol !== 'scoala')) {
     return { ok: false as const, error: 'Acces interzis', data: [], inscrieri: [], solduri: {} }
   }
 
@@ -435,6 +435,17 @@ export async function listCursantiAction(): Promise<
       .from('cursanti')
       .select('id, nume, prenume, email_parinte, telefon_parinte, data_nastere, data_inscriere, activ')
       .in('id', ids)
+      .order('created_at', { ascending: false })
+    if (error) return { ok: false as const, error: error.message, data: [], inscrieri: [], solduri: {} }
+    cursantRows = data ?? []
+  } else if (profile.rol === 'scoala') {
+    if (!profile.scoala_id) {
+      return { ok: false as const, error: 'Contul de școală nu e legat de o școală.', data: [], inscrieri: [], solduri: {} }
+    }
+    const { data, error } = await client
+      .from('cursanti')
+      .select('id, nume, prenume, email_parinte, telefon_parinte, data_nastere, data_inscriere, activ')
+      .eq('scoala_id', profile.scoala_id)
       .order('created_at', { ascending: false })
     if (error) return { ok: false as const, error: error.message, data: [], inscrieri: [], solduri: {} }
     cursantRows = data ?? []
@@ -528,11 +539,11 @@ export async function getCursantAction(cursantId: string): Promise<
 
   const { data: profile } = await client
     .from('profile')
-    .select('rol')
+    .select('rol, scoala_id')
     .eq('id', auth.user.id)
     .maybeSingle()
 
-  if (!profile || (profile.rol !== 'admin' && profile.rol !== 'profesor')) {
+  if (!profile || (profile.rol !== 'admin' && profile.rol !== 'profesor' && profile.rol !== 'scoala')) {
     return { ok: false, error: 'Acces interzis', denied: true }
   }
 
@@ -544,6 +555,18 @@ export async function getCursantAction(cursantId: string): Promise<
       .eq('cursant_id', cursantId)
       .maybeSingle()
     if (!link) return { ok: false, error: 'Nu ai acces la acest cursant.', denied: true }
+  }
+
+  if (profile.rol === 'scoala') {
+    if (!profile.scoala_id) return { ok: false, error: 'Nu ai acces la acest cursant.', denied: true }
+    const { data: copil } = await client
+      .from('cursanti')
+      .select('id, scoala_id')
+      .eq('id', cursantId)
+      .maybeSingle()
+    if (!copil || copil.scoala_id !== profile.scoala_id) {
+      return { ok: false, error: 'Nu ai acces la acest cursant.', denied: true }
+    }
   }
 
   const { data, error } = await client
@@ -755,8 +778,24 @@ export async function getProfesoriCursantAction(
   if (!au.user) return { ok: false, error: 'Neautentificat', profesor_ids: [] }
   const admin = isSupabaseAdminConfigured() ? createAdminClient() : sb
   const { data: rolCurent } = await admin.from('profile').select('rol').eq('id', au.user.id).maybeSingle()
-  if (rolCurent?.rol !== 'admin' && rolCurent?.rol !== 'profesor') {
+  if (!rolCurent || (rolCurent.rol !== 'admin' && rolCurent.rol !== 'profesor' && rolCurent.rol !== 'scoala')) {
     return { ok: false, error: 'Acces interzis', profesor_ids: [] }
+  }
+  if (rolCurent.rol === 'profesor') {
+    const { data: link } = await admin
+      .from('profesor_cursanti')
+      .select('cursant_id')
+      .eq('profesor_id', au.user.id)
+      .eq('cursant_id', cursantId)
+      .maybeSingle()
+    if (!link) return { ok: false, error: 'Nu ai acces la acest cursant.', profesor_ids: [] }
+  }
+  if (rolCurent.rol === 'scoala') {
+    const { data: me } = await admin.from('profile').select('scoala_id').eq('id', au.user.id).maybeSingle()
+    const { data: copil } = await admin.from('cursanti').select('scoala_id').eq('id', cursantId).maybeSingle()
+    if (!me?.scoala_id || copil?.scoala_id !== me.scoala_id) {
+      return { ok: false, error: 'Nu ai acces la acest cursant.', profesor_ids: [] }
+    }
   }
   const { data, error } = await admin
     .from('profesor_cursanti')

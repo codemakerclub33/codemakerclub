@@ -6,9 +6,12 @@ import { useRouter } from 'next/navigation'
 import { Banknote, ChevronDown, ChevronRight, Download, Users, UserRound } from 'lucide-react'
 import {
   adaugaGrupaAction,
+  creeazaContScoalaAction,
   detaliuScoalaAction,
   puneCopilInGrupaAction,
   puneProfesorInScoalaAction,
+  reseteazaParolaScoalaAction,
+  scoalaPuneCopilInGrupaAction,
   scoateCopilDinScoalaAction,
   scoateProfesorDinScoalaAction,
   stergeGrupaAction,
@@ -17,6 +20,17 @@ import {
 } from '@/app/actions/scoli'
 import ConfirmButton from '@/components/ConfirmButton'
 import { culoareSold } from '@/lib/soldSedinte'
+import { scoalaPoateVedeaPlata } from '@/lib/accesScoala'
+import { getSession } from '@/lib/auth'
+import { isSupabaseConfiguredClient } from '@/lib/supabase/publicFlag'
+import {
+  creeazaContDemoScoala,
+  DEMO_SCOALA_ID,
+  getDemoScoala,
+  idsPlatiAutodidactDemo,
+  mutaCopilDemo,
+  reseteazaParolaDemoScoala,
+} from '@/lib/demoScoala'
 import {
   LUNI_RO,
   aniDisponibili,
@@ -58,14 +72,49 @@ export default function ScoalaDetaliu({ scoalaId }: { scoalaId: string }) {
   const [profesorId, setProfesorId] = useState('')
   const [grupaNume, setGrupaNume] = useState('')
   const [grupaProfesor, setGrupaProfesor] = useState('')
+  const [esteAdmin, setEsteAdmin] = useState(true)
+  const [contEmail, setContEmail] = useState('')
+  const [contParola, setContParola] = useState('')
+  const [parolaNoua, setParolaNoua] = useState('')
+  const [contSaving, setContSaving] = useState(false)
   const acum = new Date()
   const [luna, setLuna] = useState(acum.getMonth())
   const [an, setAn] = useState(acum.getFullYear())
 
   const refresh = async () => {
+    const s = getSession()
+    setEsteAdmin(s?.rol !== 'scoala')
+    if (!isSupabaseConfiguredClient()) {
+      if (scoalaId !== DEMO_SCOALA_ID) {
+        setError('Școala nu a fost găsită.')
+        setData(null)
+        setLoading(false)
+        return
+      }
+      if (s?.rol === 'scoala' && s.scoala_id !== scoalaId) {
+        setError('Nu ai acces la această școală.')
+        setData(null)
+        setLoading(false)
+        return
+      }
+      const demo = getDemoScoala()
+      const detaliu = {
+        ...demo.detaliu,
+        profesoriLiberi: s?.rol === 'scoala' ? [] : demo.detaliu.profesoriLiberi,
+        copiiAtelier: s?.rol === 'scoala' ? [] : demo.detaliu.copiiAtelier,
+        contScoala: s?.rol === 'scoala' ? null : demo.detaliu.contScoala,
+        plati: s?.rol === 'scoala' ? demo.detaliu.plati.filter(p => scoalaPoateVedeaPlata(p, idsPlatiAutodidactDemo())) : demo.detaliu.plati,
+      }
+      setData(detaliu)
+      setDeschise(prev => (Object.keys(prev).length ? prev : Object.fromEntries(detaliu.grupe.map(g => [g.id, true]))))
+      setError(null)
+      setLoading(false)
+      return
+    }
     const r = await detaliuScoalaAction(scoalaId)
     if (r.ok) {
       setData(r.data)
+      setDeschise(prev => (Object.keys(prev).length ? prev : Object.fromEntries(r.data.grupe.map(g => [g.id, true]))))
       setError(null)
     } else {
       setError(r.error)
@@ -89,6 +138,16 @@ export default function ScoalaDetaliu({ scoalaId }: { scoalaId: string }) {
     return true
   }
 
+  async function mutaCopil(cursantId: string, grupaId: string) {
+    if (!isSupabaseConfiguredClient()) {
+      mutaCopilDemo(cursantId, grupaId)
+      await refresh()
+      return true
+    }
+    if (esteAdmin) return actiune(puneCopilInGrupaAction(grupaId, cursantId))
+    return actiune(scoalaPuneCopilInGrupaAction(cursantId, grupaId))
+  }
+
   if (loading && !data) return <p className="text-sm text-slate-400">Se încarcă…</p>
   if (!data) return <p className="text-sm text-red-600">{error || 'Școala nu a fost găsită.'}</p>
 
@@ -100,9 +159,11 @@ export default function ScoalaDetaliu({ scoalaId }: { scoalaId: string }) {
 
   return (
     <div>
-      <Link href="/scoli" className="text-sm text-blue-600 hover:underline">
-        ← Școli
-      </Link>
+      {esteAdmin ? (
+        <Link href="/scoli" className="text-sm text-blue-600 hover:underline">
+          ← Școli
+        </Link>
+      ) : null}
       <div className="mt-3 mb-8 flex items-start justify-between gap-4">
         <div>
           <h1 className="text-3xl font-bold text-slate-900">{data.nume}</h1>
@@ -110,17 +171,19 @@ export default function ScoalaDetaliu({ scoalaId }: { scoalaId: string }) {
             {profesoriText(data.profesori.length)} · {grupeText(data.grupe.length)} · {copiiText(totalCopii)}
           </p>
         </div>
-        <ConfirmButton
-          label="Șterge școala"
-          intrebare="Ștergi școala? Copiii se întorc la atelier."
-          className="text-sm text-red-600 hover:underline"
-          onConfirm={() => {
-            void stergeScoalaAction(data.id).then(rez => {
-              if (!rez.ok) setError(rez.error)
-              else router.push('/scoli')
-            })
-          }}
-        />
+        {esteAdmin ? (
+          <ConfirmButton
+            label="Șterge școala"
+            intrebare="Ștergi școala? Copiii se întorc la atelier."
+            className="text-sm text-red-600 hover:underline"
+            onConfirm={() => {
+              void stergeScoalaAction(data.id).then(rez => {
+                if (!rez.ok) setError(rez.error)
+                else router.push('/scoli')
+              })
+            }}
+          />
+        ) : null}
       </div>
 
       {error ? <p className="text-sm text-red-600 mb-4">{error}</p> : null}
@@ -218,43 +281,180 @@ export default function ScoalaDetaliu({ scoalaId }: { scoalaId: string }) {
                     {grupeText(p.grupe)} · {copiiText(p.copii)}
                   </p>
                 </div>
-                <ConfirmButton
-                  label="Scoate din școală"
-                  intrebare={`Scoți pe ${p.nume} din școală? Contul rămâne.`}
-                  confirmLabel="Da, scoate"
-                  onConfirm={() => void actiune(scoateProfesorDinScoalaAction(data.id, p.id))}
-                />
+                {esteAdmin ? (
+                  <ConfirmButton
+                    label="Scoate din școală"
+                    intrebare={`Scoți pe ${p.nume} din școală? Contul rămâne.`}
+                    confirmLabel="Da, scoate"
+                    onConfirm={() => void actiune(scoateProfesorDinScoalaAction(data.id, p.id))}
+                  />
+                ) : null}
               </li>
             ))}
           </ul>
         )}
-        <form
-          className="flex flex-wrap gap-2"
-          onSubmit={e => {
-            e.preventDefault()
-            if (!profesorId) return
-            void actiune(puneProfesorInScoalaAction(data.id, profesorId)).then(ok => {
-              if (ok) setProfesorId('')
-            })
-          }}
-        >
-          <select
-            value={profesorId}
-            onChange={e => setProfesorId(e.target.value)}
-            className="rounded-xl border border-slate-200 px-3 py-2 text-sm min-w-[240px]"
+        {esteAdmin ? (
+          <form
+            className="flex flex-wrap gap-2"
+            onSubmit={e => {
+              e.preventDefault()
+              if (!profesorId) return
+              void actiune(puneProfesorInScoalaAction(data.id, profesorId)).then(ok => {
+                if (ok) setProfesorId('')
+              })
+            }}
           >
-            <option value="">Alege un profesor fără școală</option>
-            {data.profesoriLiberi.map(p => (
-              <option key={p.id} value={p.id}>
-                {p.nume}
-              </option>
-            ))}
-          </select>
-          <button type="submit" className="text-sm font-semibold bg-blue-600 text-white rounded-xl px-4 py-2">
-            Pune în școală
-          </button>
-        </form>
+            <select
+              value={profesorId}
+              onChange={e => setProfesorId(e.target.value)}
+              className="rounded-xl border border-slate-200 px-3 py-2 text-sm min-w-[240px]"
+            >
+              <option value="">Alege un profesor fără școală</option>
+              {data.profesoriLiberi.map(p => (
+                <option key={p.id} value={p.id}>
+                  {p.nume}
+                </option>
+              ))}
+            </select>
+            <button type="submit" className="text-sm font-semibold bg-blue-600 text-white rounded-xl px-4 py-2">
+              Pune în școală
+            </button>
+          </form>
+        ) : null}
       </section>
+
+      {esteAdmin ? (
+        <section className={card}>
+          <h2 className="font-bold text-slate-900 text-lg mb-1">Cont școală</h2>
+          <p className="text-sm text-slate-400 mb-4">
+            Opțional. Dacă școala are un singur profesor, ajunge contul profesorului.
+          </p>
+          {data.contScoala ? (
+            <div className="space-y-4">
+              <label className="block max-w-md">
+                <span className="text-sm font-medium text-slate-700 mb-1.5 block">Email</span>
+                <input
+                  value={data.contScoala.email}
+                  readOnly
+                  className="w-full rounded-xl border border-slate-200 px-4 py-2.5 bg-slate-50 text-sm"
+                />
+              </label>
+              <form
+                className="flex flex-wrap gap-2 items-end"
+                onSubmit={e => {
+                  e.preventDefault()
+                  setContSaving(true)
+                  const done = () => {
+                    setContSaving(false)
+                    setParolaNoua('')
+                  }
+                  if (!isSupabaseConfiguredClient()) {
+                    if (parolaNoua.length < 8) {
+                      setError('Parola trebuie să aibă minim 8 caractere.')
+                      setContSaving(false)
+                      return
+                    }
+                    reseteazaParolaDemoScoala(parolaNoua)
+                    setError(null)
+                    done()
+                    return
+                  }
+                  void reseteazaParolaScoalaAction({ scoalaId: data.id, parola: parolaNoua }).then(r => {
+                    if (!r.ok) setError(r.error)
+                    else setError(null)
+                    done()
+                  })
+                }}
+              >
+                <label className="block min-w-[220px]">
+                  <span className="text-sm font-medium text-slate-700 mb-1.5 block">Parolă nouă</span>
+                  <input
+                    type="password"
+                    value={parolaNoua}
+                    onChange={e => setParolaNoua(e.target.value)}
+                    className="w-full rounded-xl border border-slate-200 px-4 py-2.5 text-sm"
+                    minLength={8}
+                    required
+                  />
+                </label>
+                <button
+                  type="submit"
+                  disabled={contSaving}
+                  className="text-sm font-semibold bg-blue-600 text-white rounded-xl px-4 py-2.5 disabled:opacity-50"
+                >
+                  Resetează parola
+                </button>
+              </form>
+            </div>
+          ) : (
+            <form
+              className="space-y-3 max-w-md"
+              onSubmit={e => {
+                e.preventDefault()
+                setContSaving(true)
+                if (!isSupabaseConfiguredClient()) {
+                  const r = creeazaContDemoScoala(contEmail.trim().toLowerCase(), contParola)
+                  setContSaving(false)
+                  if (!r.ok) {
+                    setError(r.error)
+                    return
+                  }
+                  setContEmail('')
+                  setContParola('')
+                  setError(null)
+                  void refresh()
+                  return
+                }
+                void creeazaContScoalaAction({
+                  scoalaId: data.id,
+                  email: contEmail,
+                  parola: contParola,
+                }).then(r => {
+                  setContSaving(false)
+                  if (!r.ok) {
+                    setError(r.error)
+                    return
+                  }
+                  setContEmail('')
+                  setContParola('')
+                  setError(null)
+                  void refresh()
+                })
+              }}
+            >
+              <p className="text-sm text-slate-500">Niciun cont de școală. Contul poate rămâne gol.</p>
+              <label className="block">
+                <span className="text-sm font-medium text-slate-700 mb-1.5 block">Email</span>
+                <input
+                  type="email"
+                  value={contEmail}
+                  onChange={e => setContEmail(e.target.value)}
+                  className="w-full rounded-xl border border-slate-200 px-4 py-2.5 text-sm"
+                  required
+                />
+              </label>
+              <label className="block">
+                <span className="text-sm font-medium text-slate-700 mb-1.5 block">Parolă</span>
+                <input
+                  type="password"
+                  value={contParola}
+                  onChange={e => setContParola(e.target.value)}
+                  className="w-full rounded-xl border border-slate-200 px-4 py-2.5 text-sm"
+                  minLength={8}
+                  required
+                />
+              </label>
+              <button
+                type="submit"
+                disabled={contSaving}
+                className="text-sm font-semibold bg-blue-600 text-white rounded-xl px-4 py-2.5 disabled:opacity-50"
+              >
+                Creează cont
+              </button>
+            </form>
+          )}
+        </section>
+      ) : null}
 
       <section className={card}>
         <h2 className="font-bold text-slate-900 text-lg mb-4">Grupe</h2>
@@ -291,12 +491,14 @@ export default function ScoalaDetaliu({ scoalaId }: { scoalaId: string }) {
                               <span className="w-5 text-xs font-semibold text-slate-400 tabular-nums">{i + 1}</span>
                               <span className="text-sm text-slate-900 min-w-0 flex-1">{c.nume}</span>
                               <SedinteRamase n={c.ramase} />
-                              <Link
-                                href={`/cursanti/${c.id}`}
-                                className="text-xs font-medium text-blue-600 hover:underline whitespace-nowrap"
-                              >
-                                Progres
-                              </Link>
+                              {esteAdmin ? (
+                                <Link
+                                  href={`/cursanti/${c.id}`}
+                                  className="text-xs font-medium text-blue-600 hover:underline whitespace-nowrap"
+                                >
+                                  Progres
+                                </Link>
+                              ) : null}
                               <select
                                 value={g.id}
                                 onChange={e => {
@@ -304,7 +506,7 @@ export default function ScoalaDetaliu({ scoalaId }: { scoalaId: string }) {
                                   if (v === '__scoate') {
                                     void actiune(scoateCopilDinScoalaAction(c.id))
                                   } else {
-                                    void actiune(puneCopilInGrupaAction(v, c.id))
+                                    void mutaCopil(c.id, v)
                                   }
                                 }}
                                 className="rounded-lg border border-slate-200 px-2 py-1 text-xs bg-white"
@@ -314,37 +516,41 @@ export default function ScoalaDetaliu({ scoalaId }: { scoalaId: string }) {
                                     {x.nume}
                                   </option>
                                 ))}
-                                <option value="__scoate">Scoate din școală</option>
+                                {esteAdmin ? <option value="__scoate">Scoate din școală</option> : null}
                               </select>
                             </li>
                           ))}
                         </ul>
                       )}
-                      <select
-                        value=""
-                        onChange={e => {
-                          if (e.target.value) void actiune(puneCopilInGrupaAction(g.id, e.target.value))
-                        }}
-                        className="mt-3 block rounded-lg border border-slate-200 px-2 py-1.5 text-xs bg-white"
-                      >
-                        <option value="">
-                          {data.copiiAtelier.length === 0
-                            ? 'Nu mai sunt copii de la atelier'
-                            : '+ Adaugă un copil de la atelier'}
-                        </option>
-                        {data.copiiAtelier.map(c => (
-                          <option key={c.id} value={c.id}>
-                            {c.nume}
-                          </option>
-                        ))}
-                      </select>
-                      <div className="mt-3">
-                        <ConfirmButton
-                          label="Șterge grupa"
-                          intrebare={`Ștergi ${g.nume}? Copiii rămân în școală și la profesor, fără grupă.`}
-                          onConfirm={() => void actiune(stergeGrupaAction(g.id))}
-                        />
-                      </div>
+                      {esteAdmin ? (
+                        <>
+                          <select
+                            value=""
+                            onChange={e => {
+                              if (e.target.value) void actiune(puneCopilInGrupaAction(g.id, e.target.value))
+                            }}
+                            className="mt-3 block rounded-lg border border-slate-200 px-2 py-1.5 text-xs bg-white"
+                          >
+                            <option value="">
+                              {data.copiiAtelier.length === 0
+                                ? 'Nu mai sunt copii de la atelier'
+                                : '+ Adaugă un copil de la atelier'}
+                            </option>
+                            {data.copiiAtelier.map(c => (
+                              <option key={c.id} value={c.id}>
+                                {c.nume}
+                              </option>
+                            ))}
+                          </select>
+                          <div className="mt-3">
+                            <ConfirmButton
+                              label="Șterge grupa"
+                              intrebare={`Ștergi ${g.nume}? Copiii rămân în școală și la profesor, fără grupă.`}
+                              onConfirm={() => void actiune(stergeGrupaAction(g.id))}
+                            />
+                          </div>
+                        </>
+                      ) : null}
                     </div>
                   ) : null}
                 </li>
@@ -352,7 +558,7 @@ export default function ScoalaDetaliu({ scoalaId }: { scoalaId: string }) {
             })}
           </ul>
         )}
-        {data.profesori.length > 0 ? (
+        {esteAdmin && data.profesori.length > 0 ? (
           <form
             className="flex flex-wrap gap-2"
             onSubmit={e => {
@@ -405,19 +611,21 @@ export default function ScoalaDetaliu({ scoalaId }: { scoalaId: string }) {
                   <span className="text-sm font-medium text-slate-900">{c.nume}</span>
                   <SedinteRamase n={c.ramase} />
                   <span className="text-xs text-slate-400">{c.profesor}</span>
-                  <Link
-                    href={`/cursanti/${c.id}`}
-                    className="text-xs font-medium text-blue-600 hover:underline whitespace-nowrap"
-                  >
-                    Progres
-                  </Link>
+                  {esteAdmin ? (
+                    <Link
+                      href={`/cursanti/${c.id}`}
+                      className="text-xs font-medium text-blue-600 hover:underline whitespace-nowrap"
+                    >
+                      Progres
+                    </Link>
+                  ) : null}
                 </div>
                 <div className="flex items-center gap-3">
                   {data.grupe.length > 0 ? (
                     <select
                       value=""
                       onChange={e => {
-                        if (e.target.value) void actiune(puneCopilInGrupaAction(e.target.value, c.id))
+                        if (e.target.value) void mutaCopil(c.id, e.target.value)
                       }}
                       className="rounded-lg border border-slate-200 px-2 py-1 text-xs bg-white"
                     >
@@ -429,12 +637,14 @@ export default function ScoalaDetaliu({ scoalaId }: { scoalaId: string }) {
                       ))}
                     </select>
                   ) : null}
-                  <ConfirmButton
-                    label="Scoate din școală"
-                    intrebare={`Scoți pe ${c.nume}? Se întoarce la atelier.`}
-                    confirmLabel="Da, scoate"
-                    onConfirm={() => void actiune(scoateCopilDinScoalaAction(c.id))}
-                  />
+                  {esteAdmin ? (
+                    <ConfirmButton
+                      label="Scoate din școală"
+                      intrebare={`Scoți pe ${c.nume}? Se întoarce la atelier.`}
+                      confirmLabel="Da, scoate"
+                      onConfirm={() => void actiune(scoateCopilDinScoalaAction(c.id))}
+                    />
+                  ) : null}
                 </div>
               </li>
             ))}

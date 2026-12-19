@@ -78,8 +78,8 @@ export function mesajWhatsAppLogin(opts: {
   ].join('\n')
 }
 
-export function destinateDupaLogin(rol: 'admin' | 'profesor' | 'parinte' | 'elev'): string {
-  if (rol === 'admin' || rol === 'profesor') return '/admin'
+export function destinateDupaLogin(rol: 'admin' | 'profesor' | 'parinte' | 'elev' | 'scoala'): string {
+  if (rol === 'admin' || rol === 'profesor' || rol === 'scoala') return '/admin'
   if (rol === 'parinte') return '/parinte'
   return '/invata'
 }

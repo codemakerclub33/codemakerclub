@@ -14,6 +14,7 @@ export type AccesLectie =
  * Conținutul lecțiilor (text și audio) este plătit: doar personalul (admin/profesor), sau
  * elevul care are lecția deblocată de profesor (cu sold de ședințe peste pragul de blocare)
  * ori un acces Autodidact valid la modulul respectiv.
+ * Contul de școală nu deschide lecțiile.
  */
 export async function verificaAccesLectie(modulId: string, ordine: number): Promise<AccesLectie> {
   if (!isSupabaseConfigured() || !isSupabaseAdminConfigured()) {
@@ -25,14 +26,16 @@ export async function verificaAccesLectie(modulId: string, ordine: number): Prom
   if (!auth.user) return { ok: false, status: 401, error: 'Neautentificat.' }
 
   const admin = createAdminClient()
-  const { data: profil } = await admin
+  const { data: profil, error: profilErr } = await admin
     .from('profile')
     .select('rol, cursant_id')
     .eq('id', auth.user.id)
     .maybeSingle()
+  if (profilErr) return { ok: false, status: 503, error: 'Serviciu indisponibil.' }
   if (!profil) return { ok: false, status: 403, error: 'Acces interzis.' }
 
   if (profil.rol === 'admin' || profil.rol === 'profesor') return { ok: true }
+  if (profil.rol === 'scoala') return { ok: false, status: 403, error: 'Acces interzis.' }
   if (profil.rol !== 'elev' || !profil.cursant_id) {
     return { ok: false, status: 403, error: 'Lecția nu este deblocată.' }
   }

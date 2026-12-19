@@ -8,6 +8,7 @@ import { getCursantAction } from '@/app/actions/cursanti'
 import { getAuthSessionAction } from '@/app/actions/auth'
 import { getStaffSession, poateAccesaCursant } from '@/lib/vizibilitateCursanti'
 import { isSupabaseConfiguredClient } from '@/lib/supabase/publicFlag'
+import { copiiDemoScoala } from '@/lib/demoScoala'
 
 const SESSION_KEY = 'ckp-session-v1'
 
@@ -73,6 +74,25 @@ export default function CursantProgresPagina({
 
       // Demo / mock
       const session = getStaffSession()
+      if (session?.rol === 'scoala') {
+        const demo = copiiDemoScoala().find(c => c.id === id)
+        if (!demo) {
+          setDenied(true)
+          setCursant(null)
+          return
+        }
+        setDenied(false)
+        setCursant({
+          id: demo.id,
+          nume: demo.nume,
+          prenume: demo.prenume,
+          email_parinte: demo.email_parinte,
+          telefon_parinte: demo.telefon_parinte,
+          data_inscriere: demo.data_inscriere,
+          activ: demo.activ,
+        })
+        return
+      }
       if (!poateAccesaCursant(session, id)) {
         setDenied(true)
         setCursant(null)

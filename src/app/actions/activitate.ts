@@ -259,10 +259,10 @@ export async function sedinteEfectuateLunaCurentaAction(): Promise<
   const admin = createAdminClient()
   const { data: profile } = await admin
     .from('profile')
-    .select('rol')
+    .select('rol, scoala_id')
     .eq('id', auth.user.id)
     .maybeSingle()
-  if (profile?.rol !== 'profesor' && profile?.rol !== 'admin') {
+  if (profile?.rol !== 'profesor' && profile?.rol !== 'admin' && profile?.rol !== 'scoala') {
     return { ok: false, error: 'Acces interzis.', count: 0 }
   }
 
@@ -277,6 +277,13 @@ export async function sedinteEfectuateLunaCurentaAction(): Promise<
     .lt('data', end)
   // Profesor: doar ale lui. Admin: toate (inclusiv cele bifate de admin).
   if (profile.rol === 'profesor') q = q.eq('creat_de', auth.user.id)
+  if (profile.rol === 'scoala') {
+    if (!profile.scoala_id) return { ok: false, error: 'Acces interzis.', count: 0 }
+    const { data: copii } = await admin.from('cursanti').select('id').eq('scoala_id', profile.scoala_id)
+    const ids = (copii ?? []).map(c => c.id)
+    if (ids.length === 0) return { ok: true, count: 0 }
+    q = q.in('cursant_id', ids)
+  }
   const { count, error } = await q
 
   if (error) return { ok: false, error: error.message, count: 0 }

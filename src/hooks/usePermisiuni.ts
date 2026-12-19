@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react'
 import { permisiuniMeleAction } from '@/app/actions/profesori'
 import { getSession } from '@/lib/auth'
-import { PERMISIUNI_TOATE, type PermisiuniProfesor } from '@/lib/permisiuni'
+import { PERMISIUNI_SCOALA, PERMISIUNI_TOATE, type PermisiuniProfesor } from '@/lib/permisiuni'
 import { isSupabaseConfiguredClient } from '@/lib/supabase/publicFlag'
 
 type Stare = { rol: 'admin' | 'profesor'; permisiuni: PermisiuniProfesor } | null
@@ -26,6 +26,14 @@ export function usePermisiuni(): PermisiuniProfesor | null {
   useEffect(() => {
     let anulat = false
     const s = getSession()
+    if (s?.rol === 'scoala') {
+      void Promise.resolve().then(() => {
+        if (!anulat) setP(PERMISIUNI_SCOALA)
+      })
+      return () => {
+        anulat = true
+      }
+    }
     if (s?.rol === 'admin' || !isSupabaseConfiguredClient()) {
       void Promise.resolve().then(() => {
         if (!anulat) setP(PERMISIUNI_TOATE)

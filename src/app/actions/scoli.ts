@@ -1,8 +1,15 @@
 'use server'
 
+import { gasesteUtilizatorDupaEmail } from '@/lib/supabase/authUsers'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { createClient } from '@/lib/supabase/server'
 import { isSupabaseAdminConfigured, isSupabaseConfigured } from '@/lib/supabase/env'
+import {
+  poateMutaCopilIntreGrupe,
+  poateVedeaScoala,
+  type ActorAcces,
+} from '@/lib/accesScoala'
+import { idsPlatiAutodidact, platiVizibileScolii } from '@/lib/platiAutodidact'
 
 const UUID = /^[0-9a-f-]{36}$/i
 
@@ -39,6 +46,75 @@ async function requireAdmin(): Promise<{ ok: true } | { ok: false; error: string
   const { data: profile } = await admin.from('profile').select('rol').eq('id', auth.user.id).maybeSingle()
   if (profile?.rol !== 'admin') return { ok: false, error: 'Doar adminul poate gestiona școlile.' }
   return { ok: true }
+}
+
+async function requireScoala(): Promise<
+  { ok: true; userId: string; scoalaId: string } | { ok: false; error: string }
+> {
+  if (!isSupabaseConfigured() || !isSupabaseAdminConfigured()) {
+    return { ok: false, error: 'Supabase nu e configurat complet.' }
+  }
+  const supabase = await createClient()
+  const { data: auth } = await supabase.auth.getUser()
+  if (!auth.user) return { ok: false, error: 'Trebuie să fii autentificat.' }
+  const admin = createAdminClient()
+  const { data: profile, error: profileErr } = await admin
+    .from('profile')
+    .select('rol, scoala_id')
+    .eq('id', auth.user.id)
+    .maybeSingle()
+  if (profileErr) return { ok: false, error: mesajDb(profileErr.message) }
+  if (profile?.rol !== 'scoala' || !profile.scoala_id) {
+    return { ok: false, error: 'Nu ești contul unei școli.' }
+  }
+  return { ok: true, userId: auth.user.id, scoalaId: profile.scoala_id }
+}
+
+async function actorCurent(): Promise<{ ok: true; actor: ActorAcces } | { ok: false; error: string }> {
+  if (!isSupabaseConfigured() || !isSupabaseAdminConfigured()) {
+    return { ok: false, error: 'Supabase nu e configurat complet.' }
+  }
+  const supabase = await createClient()
+  const { data: auth } = await supabase.auth.getUser()
+  if (!auth.user) return { ok: false, error: 'Trebuie să fii autentificat.' }
+  const admin = createAdminClient()
+  const { data: profile } = await admin
+    .from('profile')
+    .select('rol, scoala_id')
+    .eq('id', auth.user.id)
+    .maybeSingle()
+  if (profile?.rol === 'admin') return { ok: true, actor: { rol: 'admin' } }
+  if (profile?.rol === 'scoala' && profile.scoala_id) {
+    return { ok: true, actor: { rol: 'scoala', userId: auth.user.id, scoalaId: profile.scoala_id } }
+  }
+  if (profile?.rol === 'profesor') {
+    const { data: links } = await admin.from('profesor_cursanti').select('cursant_id').eq('profesor_id', auth.user.id)
+    return {
+      ok: true,
+      actor: {
+        rol: 'profesor',
+        userId: auth.user.id,
+        scoalaId: profile.scoala_id ?? null,
+        cursantIds: (links ?? []).map(l => l.cursant_id),
+      },
+    }
+  }
+  return { ok: false, error: 'Acces interzis.' }
+}
+
+async function emailContScoala(
+  admin: ReturnType<typeof createAdminClient>,
+  scoalaId: string,
+): Promise<{ id: string; email: string } | null> {
+  const { data: cont } = await admin
+    .from('profile')
+    .select('id')
+    .eq('rol', 'scoala')
+    .eq('scoala_id', scoalaId)
+    .maybeSingle()
+  if (!cont) return null
+  const { data } = await admin.auth.admin.getUserById(cont.id)
+  return { id: cont.id, email: data.user?.email ?? '' }
 }
 
 function mesajDb(message: string) {
@@ -151,6 +227,7 @@ export type DetaliuScoala = {
   faraGrupa: CopilFaraGrupa[]
   copiiAtelier: { id: string; nume: string }[]
   plati: PlataScoala[]
+  contScoala: { email: string } | null
 }
 
 export type PlataScoala = {
@@ -167,10 +244,14 @@ export type PlataScoala = {
 export async function detaliuScoalaAction(scoalaId: string): Promise<
   { ok: true; data: DetaliuScoala } | { ok: false; error: string }
 > {
-  const gate = await requireAdmin()
-  if (!gate.ok) return gate
+  const cine = await actorCurent()
+  if (!cine.ok) return cine
   if (!UUID.test(scoalaId)) return { ok: false, error: 'Școală invalidă.' }
+  if (!poateVedeaScoala(cine.actor, scoalaId) || cine.actor.rol === 'profesor') {
+    return { ok: false, error: 'Nu ai acces la această școală.' }
+  }
   const admin = createAdminClient()
+  const esteAdmin = cine.actor.rol === 'admin'
 
   const { data: scoala, error } = await admin.from('scoli').select('id, nume').eq('id', scoalaId).maybeSingle()
   if (error) return { ok: false, error: mesajDb(error.message) }
@@ -180,7 +261,9 @@ export async function detaliuScoalaAction(scoalaId: string): Promise<
     admin.from('profile').select('id, nume_afisat, scoala_id').eq('rol', 'profesor').order('nume_afisat'),
     admin.from('grupe').select('id, nume, profesor_id').eq('scoala_id', scoalaId).order('nume'),
     admin.from('cursanti').select('id, prenume, nume, grupa_id, creat_de').eq('scoala_id', scoalaId).order('prenume'),
-    admin.from('cursanti').select('id, prenume, nume').is('scoala_id', null).eq('activ', true).order('prenume'),
+    esteAdmin
+      ? admin.from('cursanti').select('id, prenume, nume').is('scoala_id', null).eq('activ', true).order('prenume')
+      : Promise.resolve({ data: [] as Array<{ id: string; prenume: string; nume: string }>, error: null }),
   ])
   if (profesori.error) return { ok: false, error: mesajDb(profesori.error.message) }
   if (grupe.error) return { ok: false, error: mesajDb(grupe.error.message) }
@@ -209,19 +292,23 @@ export async function detaliuScoalaAction(scoalaId: string): Promise<
       .in('cursant_id', copii.map(c => c.id))
     if (platiErr) return { ok: false, error: mesajDb(platiErr.message) }
     const copilDupaId = new Map(copii.map(c => [c.id, c]))
-    plati = (randuri ?? []).map(p => {
-      const c = copilDupaId.get(p.cursant_id)
-      return {
-        id: p.id,
-        cursant_id: p.cursant_id,
-        suma: Number(p.suma),
-        data_plata: p.data_plata,
-        metoda: p.metoda,
-        nota: p.nota,
-        prenume: c?.prenume ?? '',
-        nume: c?.nume ?? '',
-      }
-    })
+    const randuriVizibile = esteAdmin
+      ? (randuri ?? [])
+      : platiVizibileScolii(randuri ?? [], await idsPlatiAutodidact(admin, copii.map(c => c.id)))
+    plati = randuriVizibile
+      .map(p => {
+        const c = copilDupaId.get(p.cursant_id)
+        return {
+          id: p.id,
+          cursant_id: p.cursant_id,
+          suma: Number(p.suma),
+          data_plata: p.data_plata,
+          metoda: p.metoda,
+          nota: p.nota,
+          prenume: c?.prenume ?? '',
+          nume: c?.nume ?? '',
+        }
+      })
   }
 
   let ramase = new Map<string, number | null>()
@@ -251,11 +338,13 @@ export async function detaliuScoalaAction(scoalaId: string): Promise<
         const copiiLui = copii.filter(c => profesorulCopilului.get(c.id) === p.id)
         return { id: p.id, nume: p.nume_afisat || 'Profesor', grupe: ale.length, copii: copiiLui.length }
       }),
-      profesoriLiberi: (profesori.data ?? [])
-        .filter(p => !p.scoala_id)
-        .map(p => ({ id: p.id, nume: p.nume_afisat || 'Profesor' })),
+      profesoriLiberi: esteAdmin
+        ? (profesori.data ?? [])
+            .filter(p => !p.scoala_id)
+            .map(p => ({ id: p.id, nume: p.nume_afisat || 'Profesor' }))
+        : [],
       grupe: grupeScoala,
-      copiiAtelier: (atelier.data ?? []).map(c => ({ id: c.id, nume: numeCopil(c) })),
+      copiiAtelier: esteAdmin ? (atelier.data ?? []).map(c => ({ id: c.id, nume: numeCopil(c) })) : [],
       faraGrupa: copii
         .filter(c => !c.grupa_id)
         .map(c => ({
@@ -265,6 +354,7 @@ export async function detaliuScoalaAction(scoalaId: string): Promise<
           ramase: ramase.get(c.id) ?? null,
         })),
       plati,
+      contScoala: esteAdmin ? await emailContScoala(admin, scoalaId).then(c => (c ? { email: c.email } : null)) : null,
     },
   }
 }
@@ -421,7 +511,126 @@ export async function stergeScoalaAction(scoalaId: string): Promise<{ ok: true }
   if (profesorIds.length > 0 && copiiIds.length > 0) {
     await admin.from('profesor_cursanti').delete().in('profesor_id', profesorIds).in('cursant_id', copiiIds)
   }
+  const cont = await emailContScoala(admin, scoalaId)
+  if (cont) {
+    const { error: contErr } = await admin.auth.admin.deleteUser(cont.id)
+    if (contErr) return { ok: false, error: contErr.message }
+  }
   const { error } = await admin.from('scoli').delete().eq('id', scoalaId)
+  if (error) return { ok: false, error: mesajDb(error.message) }
+  return { ok: true }
+}
+
+export async function scoalaMeaAction(): Promise<
+  { ok: true; scoalaId: string } | { ok: false; error: string }
+> {
+  const gate = await requireScoala()
+  if (!gate.ok) return gate
+  return { ok: true, scoalaId: gate.scoalaId }
+}
+
+export async function creeazaContScoalaAction(input: {
+  scoalaId: string
+  email: string
+  parola: string
+}): Promise<{ ok: true; email: string } | { ok: false; error: string }> {
+  const gate = await requireAdmin()
+  if (!gate.ok) return gate
+  if (!UUID.test(input.scoalaId)) return { ok: false, error: 'Școală invalidă.' }
+  const email = input.email.trim().toLowerCase()
+  const parola = input.parola
+  if (!email.includes('@')) return { ok: false, error: 'Email invalid.' }
+  if (parola.length < 8) return { ok: false, error: 'Parola trebuie să aibă minim 8 caractere.' }
+
+  const admin = createAdminClient()
+  const { data: scoala } = await admin.from('scoli').select('id, nume').eq('id', input.scoalaId).maybeSingle()
+  if (!scoala) return { ok: false, error: 'Școala nu a fost găsită.' }
+  if (await emailContScoala(admin, input.scoalaId)) {
+    return { ok: false, error: 'Școala are deja un cont.' }
+  }
+  if (await gasesteUtilizatorDupaEmail(admin, email)) {
+    return { ok: false, error: 'Există deja un cont cu acest email.' }
+  }
+
+  const { data, error } = await admin.auth.admin.createUser({
+    email,
+    password: parola,
+    email_confirm: true,
+    app_metadata: { rol: 'scoala' },
+    user_metadata: { nume: scoala.nume },
+  })
+  if (error || !data.user) return { ok: false, error: error?.message ?? 'Nu am putut crea contul.' }
+
+  const { error: pErr } = await admin.from('profile').insert({
+    id: data.user.id,
+    rol: 'scoala',
+    cursant_id: null,
+    nume_afisat: scoala.nume,
+    scoala_id: scoala.id,
+  })
+  if (pErr) {
+    await admin.auth.admin.deleteUser(data.user.id)
+    if (/profile_un_cont_scoala|duplicate/i.test(pErr.message)) {
+      return { ok: false, error: 'Școala are deja un cont.' }
+    }
+    return { ok: false, error: mesajDb(pErr.message) }
+  }
+  return { ok: true, email }
+}
+
+export async function reseteazaParolaScoalaAction(input: {
+  scoalaId: string
+  parola: string
+}): Promise<{ ok: true } | { ok: false; error: string }> {
+  const gate = await requireAdmin()
+  if (!gate.ok) return gate
+  if (!UUID.test(input.scoalaId)) return { ok: false, error: 'Școală invalidă.' }
+  if (input.parola.length < 8) return { ok: false, error: 'Parola trebuie să aibă minim 8 caractere.' }
+  const admin = createAdminClient()
+  const cont = await emailContScoala(admin, input.scoalaId)
+  if (!cont) return { ok: false, error: 'Școala nu are încă un cont.' }
+  const { error } = await admin.auth.admin.updateUserById(cont.id, { password: input.parola })
+  if (error) return { ok: false, error: error.message }
+  return { ok: true }
+}
+
+export async function scoalaPuneCopilInGrupaAction(
+  cursantId: string,
+  grupaId: string,
+): Promise<{ ok: true } | { ok: false; error: string }> {
+  const gate = await requireScoala()
+  if (!gate.ok) return gate
+  if (!UUID.test(cursantId) || !UUID.test(grupaId)) return { ok: false, error: 'Date invalide.' }
+  const admin = createAdminClient()
+  const { data: copil, error: copilErr } = await admin
+    .from('cursanti')
+    .select('id, scoala_id')
+    .eq('id', cursantId)
+    .maybeSingle()
+  if (copilErr) return { ok: false, error: mesajDb(copilErr.message) }
+  const { data: grupa, error: grupaErr } = await admin
+    .from('grupe')
+    .select('id, scoala_id, profesor_id')
+    .eq('id', grupaId)
+    .maybeSingle()
+  if (grupaErr) return { ok: false, error: mesajDb(grupaErr.message) }
+  if (!copil) return { ok: false, error: 'Copilul nu a fost găsit.' }
+  if (!grupa) return { ok: false, error: 'Grupa nu a fost găsită.' }
+  if (
+    !poateMutaCopilIntreGrupe(
+      { rol: 'scoala', userId: gate.userId, scoalaId: gate.scoalaId },
+      { id: copil.id, scoalaId: copil.scoala_id ?? null },
+      { id: grupa.id, scoalaId: grupa.scoala_id },
+    )
+  ) {
+    return { ok: false, error: 'Poți muta doar copiii școlii tale, între grupele aceleiași școli.' }
+  }
+
+  const { error } = await admin.rpc('scoala_muta_copil_in_grupa', {
+    p_scoala_id: gate.scoalaId,
+    p_cursant_id: cursantId,
+    p_grupa_id: grupaId,
+  })
   if (error) return { ok: false, error: mesajDb(error.message) }
   return { ok: true }
 }
@@ -430,6 +639,48 @@ export type GrupeleMele = {
   scoalaNume: string
   grupe: { id: string; nume: string }[]
   copii: { id: string; nume: string; grupa_id: string | null; ramase: number | null }[]
+}
+
+export async function grupeleScoliiAction(): Promise<
+  { ok: true; data: GrupeleMele | null } | { ok: false; error: string }
+> {
+  const gate = await requireScoala()
+  if (!gate.ok) return gate
+  const admin = createAdminClient()
+  const [{ data: scoala }, { data: grupe }, { data: copii }] = await Promise.all([
+    admin.from('scoli').select('nume').eq('id', gate.scoalaId).maybeSingle(),
+    admin.from('grupe').select('id, nume, profesor_id').eq('scoala_id', gate.scoalaId).order('nume'),
+    admin.from('cursanti').select('id, prenume, nume, grupa_id').eq('scoala_id', gate.scoalaId).order('prenume'),
+  ])
+  const randuri = copii ?? []
+  let ramase = new Map<string, number | null>()
+  try {
+    ramase = await solduriRamase(admin, randuri.map(c => c.id))
+  } catch (e) {
+    return { ok: false, error: mesajDb(e instanceof Error ? e.message : 'Nu am putut citi ședințele.') }
+  }
+  const numeProf = new Map<string, string>()
+  const profIds = [...new Set((grupe ?? []).map(g => g.profesor_id).filter((id): id is string => Boolean(id)))]
+  if (profIds.length > 0) {
+    const { data: profs } = await admin.from('profile').select('id, nume_afisat').in('id', profIds)
+    for (const p of profs ?? []) numeProf.set(p.id, p.nume_afisat || 'Profesor')
+  }
+  return {
+    ok: true,
+    data: {
+      scoalaNume: scoala?.nume || 'Școala ta',
+      grupe: (grupe ?? []).map(g => ({
+        id: g.id,
+        nume: g.profesor_id ? `${g.nume} · ${numeProf.get(g.profesor_id) || 'Profesor'}` : g.nume,
+      })),
+      copii: randuri.map(c => ({
+        id: c.id,
+        nume: `${c.prenume} ${c.nume}`.trim(),
+        grupa_id: c.grupa_id ?? null,
+        ramase: ramase.get(c.id) ?? null,
+      })),
+    },
+  }
 }
 
 export async function grupeleMeleAction(): Promise<

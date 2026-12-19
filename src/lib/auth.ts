@@ -21,16 +21,17 @@ export {
   numarWhatsApp,
 } from './authHelpers'
 
-export type Rol = 'admin' | 'parinte' | 'elev' | 'profesor'
+export type Rol = 'admin' | 'parinte' | 'elev' | 'profesor' | 'scoala'
 
 export type Session =
   | { rol: 'admin'; email: string; nume: string; userId?: string }
   | { rol: 'profesor'; email: string; nume: string; userId?: string; cursant_ids: string[] }
+  | { rol: 'scoala'; email: string; nume: string; userId?: string; scoala_id: string }
   | { rol: 'parinte'; email: string; nume: string; cursant_ids: string[] }
   | { rol: 'elev'; username: string; cursant_id: string; prenume: string; nume: string }
 
 export type ContEmail = {
-  tip: 'admin' | 'parinte' | 'profesor'
+  tip: 'admin' | 'parinte' | 'profesor' | 'scoala'
   email: string
   parola: string
   nume: string
@@ -203,9 +204,33 @@ const EROARE_DEMO = 'Autentificarea nu este disponibilă momentan. Încearcă ma
 export function loginEmail(email: string, parola: string): LoginResult {
   if (DEMO_INTERZIS) return { ok: false, error: EROARE_DEMO }
   const creds = getCreds()
-  const cont = creds.email.find(
+  let cont = creds.email.find(
     e => e.email.toLowerCase() === email.trim().toLowerCase() && e.parola === parola
   )
+  if (!cont) {
+    try {
+      const raw = localStorage.getItem('ckp-demo-scoala-v1')
+      if (raw) {
+        const demo = JSON.parse(raw) as { contEmail?: string | null; contParola?: string | null; detaliu?: { nume?: string } }
+        if (
+          demo.contEmail &&
+          demo.contParola &&
+          demo.contEmail.toLowerCase() === email.trim().toLowerCase() &&
+          demo.contParola === parola
+        ) {
+          cont = {
+            tip: 'scoala',
+            email: demo.contEmail,
+            parola: demo.contParola,
+            nume: demo.detaliu?.nume || 'Școală',
+            cursant_ids: [],
+          }
+        }
+      }
+    } catch {
+      /* ignore */
+    }
+  }
   if (!cont) return { ok: false, error: 'Email sau parolă greșită.' }
 
   let session: Session
@@ -217,6 +242,13 @@ export function loginEmail(email: string, parola: string): LoginResult {
       email: cont.email,
       nume: cont.nume,
       cursant_ids: cont.cursant_ids,
+    }
+  } else if (cont.tip === 'scoala') {
+    session = {
+      rol: 'scoala',
+      email: cont.email,
+      nume: cont.nume,
+      scoala_id: '11111111-1111-4111-8111-111111111111',
     }
   } else {
     session = {

@@ -22,11 +22,11 @@ async function requireStaff(): Promise<
   const admin = createAdminClient()
   const { data: profile } = await admin
     .from('profile')
-    .select('rol')
+    .select('rol, scoala_id')
     .eq('id', auth.user.id)
     .maybeSingle()
 
-  if (!profile || (profile.rol !== 'admin' && profile.rol !== 'profesor')) {
+  if (!profile || (profile.rol !== 'admin' && profile.rol !== 'profesor' && profile.rol !== 'scoala')) {
     return { ok: false, error: 'Acces interzis.' }
   }
   return { ok: true, userId: auth.user.id, rol: profile.rol }
@@ -82,8 +82,22 @@ export async function listStaffAction(): Promise<
 
   const byId = new Map((await listeazaTotiUtilizatorii(admin)).map(u => [u.id, u]))
 
+  let scoalaId: string | null = null
+  if (gate.rol === 'scoala') {
+    const { data: me } = await admin.from('profile').select('scoala_id').eq('id', gate.userId).maybeSingle()
+    scoalaId = me?.scoala_id ?? null
+    if (!scoalaId) return { ok: false, error: 'Acces interzis.', data: [] }
+  }
+
+  let scoalaProfesori: Set<string> | null = null
+  if (scoalaId) {
+    const { data: profs } = await admin.from('profile').select('id').eq('rol', 'profesor').eq('scoala_id', scoalaId)
+    scoalaProfesori = new Set((profs ?? []).map(p => p.id))
+  }
+
   const data: StaffMember[] = (profiles ?? [])
     .filter(p => p.rol === 'admin' || p.rol === 'profesor')
+    .filter(p => (scoalaProfesori ? scoalaProfesori.has(p.id) : true))
     .map(p => {
       const u = byId.get(p.id)
       const isAdmin = p.rol === 'admin'
@@ -93,7 +107,7 @@ export async function listStaffAction(): Promise<
         email:
           gate.rol === 'admin'
             ? isAdmin ? '' : (u?.email ?? '—')
-            : p.id === gate.userId ? (u?.email ?? '') : '',
+            : gate.rol === 'profesor' && p.id === gate.userId ? (u?.email ?? '') : '',
         nume: p.nume_afisat || (isAdmin ? 'Admin' : u?.email) || '—',
         rol: p.rol as 'admin' | 'profesor',
         ...(gate.rol === 'admin' && !isAdmin ? { permisiuni: normalizeazaPermisiuni(p.permisiuni) } : {}),
@@ -158,6 +172,7 @@ export async function permisiuniMeleAction(): Promise<
 > {
   const gate = await requireStaff()
   if (!gate.ok) return gate
+  if (gate.rol === 'scoala') return { ok: false, error: 'Acces interzis.' }
   if (gate.rol === 'admin') return { ok: true, rol: 'admin', permisiuni: PERMISIUNI_TOATE }
   const permisiuni = await incarcaPermisiuni(createAdminClient(), gate.userId)
   return { ok: true, rol: 'profesor', permisiuni }
