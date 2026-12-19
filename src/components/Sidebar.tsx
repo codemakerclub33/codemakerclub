@@ -54,7 +54,7 @@ export default function Sidebar() {
     if (s?.rol === 'admin' || s?.rol === 'profesor' || s?.rol === 'scoala') {
       setAdminName(s.nume)
       setRol(s.rol)
-      setRolLabel(s.rol === 'profesor' ? 'Profesor' : s.rol === 'scoala' ? 'Școală' : 'Admin')
+      setRolLabel(s.rol === 'profesor' ? 'Profesor' : s.rol === 'scoala' ? s.nume || 'Școală' : 'Admin')
     }
   }, [])
 
@@ -73,7 +73,7 @@ export default function Sidebar() {
           <div>
             <h1 className="font-bold text-lg leading-tight">Code Maker Club</h1>
             <p className="text-slate-400 text-xs">
-              {rol === 'profesor' ? 'Profesor' : rol === 'scoala' ? 'Școală' : adminName || rolLabel}
+              {rol === 'profesor' ? 'Profesor' : rol === 'scoala' ? adminName || 'Școală' : adminName || rolLabel}
             </p>
           </div>
         </div>
