@@ -122,14 +122,14 @@ export function descarcaPdfIncasari(opts: {
     <div>Cash<br/><strong>${peMetode.cash} lei</strong></div>
     <div>Transfer<br/><strong>${peMetode.transfer} lei</strong></div>
     <div>Card<br/><strong>${peMetode.card} lei</strong></div>
-    <div>Plăți<br/><strong>${opts.plati.length}</strong></div>
+    <div>Încasări<br/><strong>${opts.plati.length}</strong></div>
   </div>
   <table>
     <thead>
       <tr><th>Data</th><th>Cursant</th><th>Metodă</th><th style="text-align:right">Sumă</th><th>Notă</th></tr>
     </thead>
     <tbody>
-      ${rows || '<tr><td colspan="5">Nicio plată în această perioadă.</td></tr>'}
+      ${rows || '<tr><td colspan="5">Nicio încasare în această perioadă.</td></tr>'}
     </tbody>
   </table>
 </body>
@@ -216,7 +216,7 @@ export function descarcaPdfActivitateProfesor(opts: {
   <p class="sub">${esc(p.nume)}${p.email ? ` · ${esc(p.email)}` : ''} · ${perioada}</p>
   <div class="sum">
     <div>Copii înregistrați<br/><strong>${p.copii_inregistrati}</strong><br/><small>${p.copii_asignati} asignați în total</small></div>
-    <div>Total încasat<br/><strong>${p.incasat} lei</strong><br/><small>${p.nr_plati} plăți</small></div>
+    <div>Total încasat<br/><strong>${p.incasat} lei</strong><br/><small>${p.nr_plati} încasări</small></div>
     <div>Ședințe încărcate<br/><strong>${p.sedinte_incarcate}</strong></div>
     <div>Ședințe efectuate<br/><strong>${p.sedinte_efectuate}</strong></div>
   </div>
