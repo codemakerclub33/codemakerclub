@@ -106,14 +106,23 @@ export default function DashboardHome() {
     const insc = inscSource.filter(i => ids.has(i.cursant_id))
     const cursuriCuInscrieri = new Set(insc.filter(i => i.activ).map(i => i.curs_id)).size
 
+    const cardCursanti = {
+      label: isProfesor || isScoala ? 'Cursanți activi' : 'Total Cursanți',
+      value: isProfesor || isScoala ? visibleActivi.length : visible.length,
+      icon: Users,
+      color: 'text-blue-500',
+      bg: 'bg-blue-50',
+    }
+    const cardProfesori = {
+      label: isScoala ? 'Profesori' : 'Total profesori',
+      value: isScoala && !isSupabaseConfiguredClient() ? getDemoScoala().detaliu.profesori.length : totalProfesori,
+      icon: GraduationCap,
+      color: 'text-rose-500',
+      bg: 'bg-rose-50',
+    }
     const cards = [
-      {
-        label: isProfesor || isScoala ? 'Cursanți activi' : 'Total Cursanți',
-        value: isProfesor || isScoala ? visibleActivi.length : visible.length,
-        icon: Users,
-        color: 'text-blue-500',
-        bg: 'bg-blue-50',
-      },
+      ...(isScoala ? [cardProfesori] : []),
+      cardCursanti,
       {
         label: isProfesor ? 'Cursuri active' : 'Cursuri disponibile',
         value: isProfesor ? cursuriCuInscrieri : cursuri.length,
@@ -135,17 +144,7 @@ export default function DashboardHome() {
         color: 'text-amber-500',
         bg: 'bg-amber-50',
       },
-      ...(isProfesor
-        ? []
-        : [
-            {
-              label: isScoala ? 'Profesori' : 'Total profesori',
-              value: isScoala && !isSupabaseConfiguredClient() ? getDemoScoala().detaliu.profesori.length : totalProfesori,
-              icon: GraduationCap,
-              color: 'text-rose-500',
-              bg: 'bg-rose-50',
-            },
-          ]),
+      ...(isProfesor || isScoala ? [] : [cardProfesori]),
     ]
 
     const recenti = [...visible].reverse().slice(0, 5)

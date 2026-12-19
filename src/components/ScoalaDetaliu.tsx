@@ -58,6 +58,22 @@ function platiText(n: number) {
   return n === 1 ? '1 plată' : `${n} plăți`
 }
 
+function profesorPentruCopilDemo(detaliu: DetaliuScoala, cursantId: string): string | null {
+  for (const grupa of detaliu.grupe) {
+    if (grupa.copii.some(c => c.id === cursantId)) return grupa.profesor_id
+  }
+  const fara = detaliu.faraGrupa.find(c => c.id === cursantId)
+  if (!fara) return null
+  return detaliu.profesori.find(p => p.nume === fara.profesor)?.id ?? null
+}
+
+function platiCuProfesor(detaliu: DetaliuScoala): DetaliuScoala['plati'] {
+  return detaliu.plati.map(p => ({
+    ...p,
+    profesor_id: p.profesor_id ?? profesorPentruCopilDemo(detaliu, p.cursant_id),
+  }))
+}
+
 function SedinteRamase({ n }: { n: number | null }) {
   if (n == null) return <span className="text-xs text-slate-300">—</span>
   const text = n === 1 ? '1 rămasă' : `${n} rămase`
@@ -104,7 +120,9 @@ export default function ScoalaDetaliu({ scoalaId }: { scoalaId: string }) {
         profesoriLiberi: s?.rol === 'scoala' ? [] : demo.detaliu.profesoriLiberi,
         copiiAtelier: s?.rol === 'scoala' ? [] : demo.detaliu.copiiAtelier,
         contScoala: s?.rol === 'scoala' ? null : demo.detaliu.contScoala,
-        plati: s?.rol === 'scoala' ? demo.detaliu.plati.filter(p => scoalaPoateVedeaPlata(p, idsPlatiAutodidactDemo())) : demo.detaliu.plati,
+        plati: platiCuProfesor(demo.detaliu).filter(
+          p => s?.rol !== 'scoala' || scoalaPoateVedeaPlata(p, idsPlatiAutodidactDemo()),
+        ),
       }
       setData(detaliu)
       setDeschise(prev => (Object.keys(prev).length ? prev : Object.fromEntries(detaliu.grupe.map(g => [g.id, true]))))
@@ -157,6 +175,16 @@ export default function ScoalaDetaliu({ scoalaId }: { scoalaId: string }) {
   const incasatLuna = totalSiPeMetode(platiLuna).total
   const incasatTotal = data.plati.reduce((s, p) => s + p.suma, 0)
   const ani = aniDisponibili(data.plati)
+  const incasariProfesori = data.profesori.map(profesor => {
+    const aleLui = data.plati.filter(p => p.profesor_id === profesor.id)
+    const aleLuiLuna = filtreazaPlatiPerioada(aleLui, luna, an)
+    return {
+      id: profesor.id,
+      nume: profesor.nume,
+      luna: totalSiPeMetode(aleLuiLuna).total,
+      total: aleLui.reduce((s, p) => s + p.suma, 0),
+    }
+  })
 
   return (
     <div>
@@ -267,6 +295,34 @@ export default function ScoalaDetaliu({ scoalaId }: { scoalaId: string }) {
           </div>
         ))}
       </div>
+
+      <section className={`${card} mb-6`}>
+        <h2 className="font-bold text-slate-900 text-lg mb-1">Încasări pe profesor</h2>
+        <p className="text-sm text-slate-400 mb-4">
+          Sumele copiilor fiecărui profesor din școală, pentru luna aleasă și în total.
+        </p>
+        {incasariProfesori.length === 0 ? (
+          <p className="text-sm text-slate-400">Niciun profesor în școala asta.</p>
+        ) : (
+          <ul className="space-y-2">
+            {incasariProfesori.map(p => (
+              <li key={p.id} className="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-slate-50 px-4 py-3">
+                <p className="text-sm font-semibold text-slate-900">{p.nume}</p>
+                <div className="flex gap-6 text-sm">
+                  <p>
+                    <span className="text-slate-400">{LUNI_RO[luna]} · </span>
+                    <span className="font-semibold text-slate-900">{lei(p.luna)}</span>
+                  </p>
+                  <p>
+                    <span className="text-slate-400">Total · </span>
+                    <span className="font-semibold text-slate-900">{lei(p.total)}</span>
+                  </p>
+                </div>
+              </li>
+            ))}
+          </ul>
+        )}
+      </section>
 
       <section className={card}>
         <h2 className="font-bold text-slate-900 text-lg mb-4">Profesori</h2>

@@ -233,6 +233,7 @@ export type DetaliuScoala = {
 export type PlataScoala = {
   id: string
   cursant_id: string
+  profesor_id: string | null
   suma: number
   data_plata: string
   metoda: 'cash' | 'transfer' | 'card'
@@ -298,9 +299,13 @@ export async function detaliuScoalaAction(scoalaId: string): Promise<
     plati = randuriVizibile
       .map(p => {
         const c = copilDupaId.get(p.cursant_id)
+        const profesorId = profesorulCopilului.get(p.cursant_id) ?? null
+        const profesorAlScolii =
+          profesorId && profesoriScoala.some(prof => prof.id === profesorId) ? profesorId : null
         return {
           id: p.id,
           cursant_id: p.cursant_id,
+          profesor_id: profesorAlScolii,
           suma: Number(p.suma),
           data_plata: p.data_plata,
           metoda: p.metoda,
