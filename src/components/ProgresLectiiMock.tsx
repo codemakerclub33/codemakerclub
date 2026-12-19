@@ -1,7 +1,6 @@
 'use client'
 
 import { useCallback, useEffect, useState } from 'react'
-import Link from 'next/link'
 import { Check, AlertTriangle } from 'lucide-react'
 import {
   bifareLectie,
@@ -10,7 +9,6 @@ import {
 } from '@/lib/mockStore'
 import { bifareLectieAction } from '@/app/actions/progres'
 import { isSupabaseConfiguredClient } from '@/lib/supabase/publicFlag'
-import { module as moduleCurriculum } from '@/lib/mockData'
 
 interface Lectie {
   id: string
@@ -120,45 +118,6 @@ export default function ProgresLectiiMock({
         const bifat = progres[lectie.id] ?? false
         const dinModulActiv = modulActivId === lectie.modul_id
         const isLoading = loading === lectie.id
-        const cursId = moduleCurriculum.find(m => m.id === lectie.modul_id)?.curs_id
-
-        if (readOnly && cursId) {
-          return (
-            <Link
-              key={lectie.id}
-              href={`/cursuri/${cursId}/${lectie.id}?cursant=${cursantId}`}
-              className="w-full flex items-center gap-3 p-3 rounded-xl border-2 text-left transition-all"
-              style={
-                bifat
-                  ? { borderColor: culoareCurs, backgroundColor: `${culoareCurs}15` }
-                  : { borderColor: '#f1f5f9', backgroundColor: '#f8fafc' }
-              }
-            >
-              <div
-                className="w-6 h-6 rounded-full border-2 flex items-center justify-center flex-shrink-0"
-                style={
-                  bifat
-                    ? { backgroundColor: culoareCurs, borderColor: culoareCurs }
-                    : { borderColor: '#cbd5e1', backgroundColor: 'white' }
-                }
-              >
-                {bifat && <Check size={13} strokeWidth={3} color="white" />}
-              </div>
-              <span className={`text-sm font-medium ${bifat ? 'line-through opacity-60 text-slate-500' : 'text-slate-700'}`}>
-                Lecția {lectie.ordine}: {lectie.titlu}
-              </span>
-              {!dinModulActiv && (
-                <span className="ml-auto text-[10px] uppercase tracking-wide text-slate-400">alt modul</span>
-              )}
-              {bifat && dateBifat[lectie.id] && (
-                <span className="ml-auto text-xs text-slate-400 flex-shrink-0">
-                  {new Date(dateBifat[lectie.id]!).toLocaleDateString('ro-RO')}
-                </span>
-              )}
-            </Link>
-          )
-        }
-
         return (
           <button
             key={lectie.id}

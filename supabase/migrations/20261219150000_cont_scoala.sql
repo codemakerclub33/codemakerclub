@@ -150,8 +150,11 @@ CREATE POLICY plati_select ON public.plati
   FOR SELECT TO authenticated
   USING (
     public.is_admin()
-    OR public.is_scoala_a_copilului(cursant_id)
     OR public.is_parinte_al(cursant_id)
+    OR (
+      public.is_scoala_a_copilului(cursant_id)
+      AND (nota IS NULL OR nota NOT LIKE 'Autodidact%')
+    )
   );
 
 -- Școala nu modifică plăți.

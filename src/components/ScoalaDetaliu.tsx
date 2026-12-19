@@ -20,6 +20,7 @@ import {
 } from '@/app/actions/scoli'
 import ConfirmButton from '@/components/ConfirmButton'
 import { culoareSold } from '@/lib/soldSedinte'
+import { scoalaPoateVedeaPlata } from '@/lib/accesScoala'
 import { getSession } from '@/lib/auth'
 import { isSupabaseConfiguredClient } from '@/lib/supabase/publicFlag'
 import {
@@ -101,6 +102,7 @@ export default function ScoalaDetaliu({ scoalaId }: { scoalaId: string }) {
         profesoriLiberi: s?.rol === 'scoala' ? [] : demo.detaliu.profesoriLiberi,
         copiiAtelier: s?.rol === 'scoala' ? [] : demo.detaliu.copiiAtelier,
         contScoala: s?.rol === 'scoala' ? null : demo.detaliu.contScoala,
+        plati: s?.rol === 'scoala' ? demo.detaliu.plati.filter(p => scoalaPoateVedeaPlata(p.nota)) : demo.detaliu.plati,
       }
       setData(detaliu)
       setDeschise(prev => (Object.keys(prev).length ? prev : Object.fromEntries(detaliu.grupe.map(g => [g.id, true]))))

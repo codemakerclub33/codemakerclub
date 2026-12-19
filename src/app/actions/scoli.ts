@@ -7,6 +7,7 @@ import { isSupabaseAdminConfigured, isSupabaseConfigured } from '@/lib/supabase/
 import {
   poateMutaCopilIntreGrupe,
   poateVedeaScoala,
+  scoalaPoateVedeaPlata,
   type ActorAcces,
 } from '@/lib/accesScoala'
 
@@ -291,19 +292,21 @@ export async function detaliuScoalaAction(scoalaId: string): Promise<
       .in('cursant_id', copii.map(c => c.id))
     if (platiErr) return { ok: false, error: mesajDb(platiErr.message) }
     const copilDupaId = new Map(copii.map(c => [c.id, c]))
-    plati = (randuri ?? []).map(p => {
-      const c = copilDupaId.get(p.cursant_id)
-      return {
-        id: p.id,
-        cursant_id: p.cursant_id,
-        suma: Number(p.suma),
-        data_plata: p.data_plata,
-        metoda: p.metoda,
-        nota: p.nota,
-        prenume: c?.prenume ?? '',
-        nume: c?.nume ?? '',
-      }
-    })
+    plati = (randuri ?? [])
+      .filter(p => esteAdmin || scoalaPoateVedeaPlata(p.nota))
+      .map(p => {
+        const c = copilDupaId.get(p.cursant_id)
+        return {
+          id: p.id,
+          cursant_id: p.cursant_id,
+          suma: Number(p.suma),
+          data_plata: p.data_plata,
+          metoda: p.metoda,
+          nota: p.nota,
+          prenume: c?.prenume ?? '',
+          nume: c?.nume ?? '',
+        }
+      })
   }
 
   let ramase = new Map<string, number | null>()

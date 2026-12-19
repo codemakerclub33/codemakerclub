@@ -9,6 +9,7 @@ import { listAbonamenteAction, type AbonamenteDate } from '@/app/actions/aboname
 import { isSupabaseConfiguredClient } from '@/lib/supabase/publicFlag'
 import { getSession } from '@/lib/auth'
 import { copiiDemoScoala, getDemoScoala } from '@/lib/demoScoala'
+import { scoalaPoateVedeaPlata } from '@/lib/accesScoala'
 import { calculeazaSoldCursant, culoareSold } from '@/lib/soldSedinte'
 import {
   LUNI_RO,
@@ -32,7 +33,7 @@ export default function AbonamenteLista() {
       const s = getSession()
       if (s?.rol === 'scoala') {
         const copii = copiiDemoScoala()
-        const plati = getDemoScoala().detaliu.plati
+        const plati = getDemoScoala().detaliu.plati.filter(p => scoalaPoateVedeaPlata(p.nota))
         setDate({
           cursanti: copii.map(c => ({
             id: c.id,

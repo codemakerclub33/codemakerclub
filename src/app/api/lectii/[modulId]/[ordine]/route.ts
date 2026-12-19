@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server'
 import { getLectieMarkdown } from '@/lib/lectiiContent'
-import { cursantIdDinCerere, verificaAccesLectie } from '@/lib/accesLectie'
+import { verificaAccesLectie } from '@/lib/accesLectie'
 
 const NO_STORE = { 'Cache-Control': 'private, no-store' }
 
@@ -9,7 +9,7 @@ function raspuns(body: unknown, status = 200) {
 }
 
 export async function GET(
-  req: Request,
+  _req: Request,
   ctx: { params: Promise<{ modulId: string; ordine: string }> },
 ) {
   const { modulId, ordine } = await ctx.params
@@ -18,7 +18,7 @@ export async function GET(
     return raspuns({ error: 'Parametri invalizi' }, 400)
   }
 
-  const acces = await verificaAccesLectie(modulId, n, { cursantId: cursantIdDinCerere(req) })
+  const acces = await verificaAccesLectie(modulId, n)
   if (!acces.ok) return raspuns({ error: acces.error, motiv: acces.motiv }, acces.status)
 
   const markdown = getLectieMarkdown(modulId, n)

@@ -6,6 +6,7 @@ import { isSupabaseAdminConfigured, isSupabaseConfigured } from '@/lib/supabase/
 import { module as moduleCurriculum } from '@/lib/mockData'
 import { incarcaPermisiuni } from '@/lib/permisiuniServer'
 import { PERMISIUNI_SCOALA, PERMISIUNI_TOATE, type PermisiuniProfesor } from '@/lib/permisiuni'
+import { scoalaPoateVedeaPlata } from '@/lib/accesScoala'
 import { adaugaZile, dataSfarsitAcces, esteActiv, pretAutodidact, ZILE_ACCES } from '@/lib/autodidact'
 
 /**
@@ -132,7 +133,7 @@ export async function listAbonamenteAction(): Promise<
       cursanti: cursanti ?? [],
       abonamente: abonamente ?? [],
       sedinte: sedinte ?? [],
-      plati: plati ?? [],
+      plati: (plati ?? []).filter(p => acces.rol !== 'scoala' || scoalaPoateVedeaPlata(p.nota)),
     },
   }
 }
@@ -188,7 +189,7 @@ export async function getDetaliiCursantAbonamentAction(
       cursant: cursant ?? null,
       abonamente: abonamente ?? [],
       sedinte: sedinte ?? [],
-      plati: plati ?? [],
+      plati: (plati ?? []).filter(p => acces.rol !== 'scoala' || scoalaPoateVedeaPlata(p.nota)),
       esteAdmin: acces.rol === 'admin',
     },
   }

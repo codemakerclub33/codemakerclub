@@ -68,16 +68,20 @@ export function scoalaPoateVedeaContactParinte(actor: ActorAcces, copil: CopilAc
   return actor.rol === 'scoala' && poateVedeaCursant(actor, copil)
 }
 
-/**
- * Școala deschide lecții și fișierele de proiect doar în citire.
- * Fără copil în cerere: contul trebuie legat de o școală (meniul Lecții).
- * Cu copil: copilul trebuie să fie al școlii ei.
- */
-export function scoalaPoateDeschideLectie(
-  actor: Extract<ActorAcces, { rol: 'scoala' }>,
-  copil?: CopilAcces | null,
-): boolean {
-  if (!actor.scoalaId) return false
-  if (!copil) return true
-  return poateVedeaCursant(actor, copil)
+/** Contul de școală vede administrarea, nu lecțiile și nici fișierele de proiect. */
+export function scoalaPoateDeschideLectie(): boolean {
+  return false
+}
+
+export function scoalaPoateDeschideProiecteProfesor(): boolean {
+  return false
+}
+
+/** Plățile Autodidact au nota care începe cu „Autodidact”. */
+export function estePlataAutodidact(nota: string | null | undefined): boolean {
+  return typeof nota === 'string' && nota.startsWith('Autodidact')
+}
+
+export function scoalaPoateVedeaPlata(nota: string | null | undefined): boolean {
+  return !estePlataAutodidact(nota)
 }

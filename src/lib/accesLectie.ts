@@ -5,31 +5,18 @@ import { lectii, module as moduleCurriculum } from '@/lib/mockData'
 import { esteActiv } from '@/lib/autodidact'
 import { calculeazaSoldCursant, lectiiBlocateDeSold } from '@/lib/soldSedinte'
 import { lectiePentruTts } from '@/lib/ttsRegistry'
-import { scoalaPoateDeschideLectie } from '@/lib/accesScoala'
 
 export type AccesLectie =
   | { ok: true }
   | { ok: false; status: number; error: string; motiv?: 'sold' }
 
-const UUID = /^[0-9a-f-]{36}$/i
-
-export function cursantIdDinCerere(request: Request): string | null {
-  const id = new URL(request.url).searchParams.get('cursant')
-  if (!id || !UUID.test(id)) return null
-  return id
-}
-
 /**
- * Conținutul lecțiilor (text și audio) este plătit: doar personalul (admin/profesor),
- * școala în citire (copiii școlii ei, sau programa clubului), sau
+ * Conținutul lecțiilor (text și audio) este plătit: doar personalul (admin/profesor), sau
  * elevul care are lecția deblocată de profesor (cu sold de ședințe peste pragul de blocare)
  * ori un acces Autodidact valid la modulul respectiv.
+ * Contul de școală nu deschide lecțiile.
  */
-export async function verificaAccesLectie(
-  modulId: string,
-  ordine: number,
-  opts?: { cursantId?: string | null },
-): Promise<AccesLectie> {
+export async function verificaAccesLectie(modulId: string, ordine: number): Promise<AccesLectie> {
   if (!isSupabaseConfigured() || !isSupabaseAdminConfigured()) {
     return { ok: false, status: 503, error: 'Serviciu indisponibil.' }
   }
@@ -41,35 +28,14 @@ export async function verificaAccesLectie(
   const admin = createAdminClient()
   const { data: profil, error: profilErr } = await admin
     .from('profile')
-    .select('rol, cursant_id, scoala_id')
+    .select('rol, cursant_id')
     .eq('id', auth.user.id)
     .maybeSingle()
   if (profilErr) return { ok: false, status: 503, error: 'Serviciu indisponibil.' }
   if (!profil) return { ok: false, status: 403, error: 'Acces interzis.' }
 
   if (profil.rol === 'admin' || profil.rol === 'profesor') return { ok: true }
-
-  if (profil.rol === 'scoala') {
-    if (!profil.scoala_id) return { ok: false, status: 403, error: 'Acces interzis.' }
-    const actor = { rol: 'scoala' as const, userId: auth.user.id, scoalaId: profil.scoala_id }
-    const cursantId = opts?.cursantId ?? null
-    if (!cursantId) {
-      return scoalaPoateDeschideLectie(actor) ? { ok: true } : { ok: false, status: 403, error: 'Acces interzis.' }
-    }
-    const { data: copil, error: copilErr } = await admin
-      .from('cursanti')
-      .select('id, scoala_id')
-      .eq('id', cursantId)
-      .maybeSingle()
-    if (copilErr) return { ok: false, status: 503, error: 'Serviciu indisponibil.' }
-    if (
-      !copil ||
-      !scoalaPoateDeschideLectie(actor, { id: copil.id, scoalaId: copil.scoala_id ?? null })
-    ) {
-      return { ok: false, status: 403, error: 'Acces interzis.' }
-    }
-    return { ok: true }
-  }
+  if (profil.rol === 'scoala') return { ok: false, status: 403, error: 'Acces interzis.' }
   if (profil.rol !== 'elev' || !profil.cursant_id) {
     return { ok: false, status: 403, error: 'Lecția nu este deblocată.' }
   }
@@ -132,9 +98,7 @@ export async function refuzAccesTts(request: Request): Promise<Response | null> 
   const headers = { 'Cache-Control': 'private, no-store' }
   const lectie = lectiePentruTts(new URL(request.url))
   if (!lectie) return Response.json({ error: 'Lecție inexistentă.' }, { status: 404, headers })
-  const acces = await verificaAccesLectie(lectie.modulId, lectie.ordine, {
-    cursantId: cursantIdDinCerere(request),
-  })
+  const acces = await verificaAccesLectie(lectie.modulId, lectie.ordine)
   if (acces.ok) return null
   return Response.json({ error: acces.error, motiv: acces.motiv }, { status: acces.status, headers })
 }
