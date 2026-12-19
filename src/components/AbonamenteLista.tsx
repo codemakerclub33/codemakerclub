@@ -8,7 +8,7 @@ import CursantAvatar from '@/components/CursantAvatar'
 import { listAbonamenteAction, type AbonamenteDate } from '@/app/actions/abonamente'
 import { isSupabaseConfiguredClient } from '@/lib/supabase/publicFlag'
 import { getSession } from '@/lib/auth'
-import { copiiDemoScoala, getDemoScoala } from '@/lib/demoScoala'
+import { copiiDemoScoala, getDemoScoala, idsPlatiAutodidactDemo } from '@/lib/demoScoala'
 import { scoalaPoateVedeaPlata } from '@/lib/accesScoala'
 import { calculeazaSoldCursant, culoareSold } from '@/lib/soldSedinte'
 import {
@@ -33,7 +33,7 @@ export default function AbonamenteLista() {
       const s = getSession()
       if (s?.rol === 'scoala') {
         const copii = copiiDemoScoala()
-        const plati = getDemoScoala().detaliu.plati.filter(p => scoalaPoateVedeaPlata(p.nota))
+        const plati = getDemoScoala().detaliu.plati.filter(p => scoalaPoateVedeaPlata(p, idsPlatiAutodidactDemo()))
         setDate({
           cursanti: copii.map(c => ({
             id: c.id,

@@ -92,10 +92,12 @@ export default function CursantProgresClient({ cursant }: { cursant: Cursant }) 
 
   const progresRows = useMemo(
     () =>
-      useSupabase
-        ? remote?.progres ?? []
-        : store.progres.filter(p => p.cursant_id === cursant.id),
-    [useSupabase, remote, store, cursant.id],
+      doarCitire
+        ? []
+        : useSupabase
+          ? remote?.progres ?? []
+          : store.progres.filter(p => p.cursant_id === cursant.id),
+    [doarCitire, useSupabase, remote, store, cursant.id],
   )
 
   const progresRemoteMap = useMemo(() => {
@@ -115,13 +117,15 @@ export default function CursantProgresClient({ cursant }: { cursant: Cursant }) 
     .map(i => {
       const curs = cursuri.find(c => c.id === i.curs_id)
       if (!curs) return null
-      const moduleCurs = module
-        .filter(m => m.curs_id === curs.id)
-        .sort((a, b) => a.ordine - b.ordine)
-        .map(m => ({
-          ...m,
-          lectii: lectii.filter(l => l.modul_id === m.id).sort((a, b) => a.ordine - b.ordine),
-        }))
+      const moduleCurs = doarCitire
+        ? []
+        : module
+            .filter(m => m.curs_id === curs.id)
+            .sort((a, b) => a.ordine - b.ordine)
+            .map(m => ({
+              ...m,
+              lectii: lectii.filter(l => l.modul_id === m.id).sort((a, b) => a.ordine - b.ordine),
+            }))
       return { ...curs, module: moduleCurs, inscriere: i }
     })
     .filter(Boolean) as Array<{
@@ -142,7 +146,26 @@ export default function CursantProgresClient({ cursant }: { cursant: Cursant }) 
     0
   )
   const lectiiParcurse = progresRows.filter(p => p.bifat).length
-  const procentGlobal = totalLectii > 0 ? Math.round((lectiiParcurse / totalLectii) * 100) : 0
+  const procentDemoScoala = (() => {
+    if (!doarCitire || useSupabase) return 0
+    const bifate = new Set(
+      store.progres.filter(p => p.cursant_id === cursant.id && p.bifat).map(p => p.lectie_id),
+    )
+    let total = 0
+    let facute = 0
+    for (const curs of cursuriCursant) {
+      const moduleIds = new Set(module.filter(m => m.curs_id === curs.id).map(m => m.id))
+      const lectiiCurs = lectii.filter(l => moduleIds.has(l.modul_id))
+      total += lectiiCurs.length
+      facute += lectiiCurs.filter(l => bifate.has(l.id)).length
+    }
+    return total > 0 ? Math.round((facute / total) * 100) : 0
+  })()
+  const procentGlobal = doarCitire
+    ? (useSupabase ? (remote?.procent_global ?? 0) : procentDemoScoala)
+    : totalLectii > 0
+      ? Math.round((lectiiParcurse / totalLectii) * 100)
+      : 0
 
   const refreshAll = () => {
     setTick(t => t + 1)
@@ -206,9 +229,11 @@ export default function CursantProgresClient({ cursant }: { cursant: Cursant }) 
                 style={{ width: `${procentGlobal}%` }}
               />
             </div>
-            <p className="text-slate-400 text-sm mt-3">
-              {lectiiParcurse} din {totalLectii} lecții
-            </p>
+            {doarCitire ? null : (
+              <p className="text-slate-400 text-sm mt-3">
+                {lectiiParcurse} din {totalLectii} lecții
+              </p>
+            )}
           </div>
 
           <AbonamentNotificariPanel
@@ -233,12 +258,13 @@ export default function CursantProgresClient({ cursant }: { cursant: Cursant }) 
 
       {useSupabase && !doarCitire && <AutodidactPanel cursantId={cursant.id} />}
 
-      <InscrieriCursuriPanel
-        cursantId={cursant.id}
-        onChange={refreshAll}
-        inscrieriActive={useSupabase ? inscrieriActiveSet : undefined}
-        readOnly={doarCitire}
-      />
+      {doarCitire ? null : (
+        <InscrieriCursuriPanel
+          cursantId={cursant.id}
+          onChange={refreshAll}
+          inscrieriActive={useSupabase ? inscrieriActiveSet : undefined}
+        />
+      )}
 
       {cursuriCursant.length === 0 ? (
         <div className="bg-white rounded-2xl shadow-sm border border-slate-100 p-12 text-center">
@@ -252,7 +278,23 @@ export default function CursantProgresClient({ cursant }: { cursant: Cursant }) 
               (s, m) => s + m.lectii.filter(l => progresRemoteMap[l.id]?.bifat).length,
               0,
             )
-            const procentCurs = totalCurs > 0 ? Math.round((parcurseCurs / totalCurs) * 100) : 0
+            const procentCurs = doarCitire
+              ? useSupabase
+                ? (remote?.procente_cursuri?.[curs.id] ?? 0)
+                : (() => {
+                    const bifate = new Set(
+                      store.progres
+                        .filter(p => p.cursant_id === cursant.id && p.bifat)
+                        .map(p => p.lectie_id),
+                    )
+                    const moduleIds = new Set(module.filter(m => m.curs_id === curs.id).map(m => m.id))
+                    const lectiiCurs = lectii.filter(l => moduleIds.has(l.modul_id))
+                    const facute = lectiiCurs.filter(l => bifate.has(l.id)).length
+                    return lectiiCurs.length > 0 ? Math.round((facute / lectiiCurs.length) * 100) : 0
+                  })()
+              : totalCurs > 0
+                ? Math.round((parcurseCurs / totalCurs) * 100)
+                : 0
             const modulActivId = curs.inscriere.modul_activ_id
 
             return (
@@ -265,9 +307,11 @@ export default function CursantProgresClient({ cursant }: { cursant: Cursant }) 
                     <div className="w-3 h-8 rounded-full" style={{ backgroundColor: curs.culoare }} />
                     <div>
                       <h3 className="font-bold text-slate-900">{curs.nume}</h3>
-                      <p className="text-slate-400 text-sm">
-                        {parcurseCurs}/{totalCurs} lecții
-                      </p>
+                      {doarCitire ? null : (
+                        <p className="text-slate-400 text-sm">
+                          {parcurseCurs}/{totalCurs} lecții
+                        </p>
+                      )}
                     </div>
                   </div>
                   <span className="font-bold text-lg" style={{ color: curs.culoare }}>
@@ -275,8 +319,8 @@ export default function CursantProgresClient({ cursant }: { cursant: Cursant }) 
                   </span>
                 </div>
 
+                {doarCitire ? null : (
                 <div className="p-5 space-y-5">
-                  {doarCitire ? null : (
                     <ModulActivSelect
                       cursantId={cursant.id}
                       cursNume={curs.nume}
@@ -285,7 +329,6 @@ export default function CursantProgresClient({ cursant }: { cursant: Cursant }) 
                       value={modulActivId}
                       onChange={refreshAll}
                     />
-                  )}
 
                   {curs.module.map(modul => {
                     const isActiv = modul.id === modulActivId
@@ -322,6 +365,7 @@ export default function CursantProgresClient({ cursant }: { cursant: Cursant }) 
                     )
                   })}
                 </div>
+                )}
               </div>
             )
           })}

@@ -12,7 +12,8 @@ import {
 import { calculeazaSoldCursant, culoareSold } from '@/lib/soldSedinte'
 import { isSupabaseConfiguredClient } from '@/lib/supabase/publicFlag'
 import { getSession } from '@/lib/auth'
-import { copiiDemoScoala, getDemoScoala } from '@/lib/demoScoala'
+import { copiiDemoScoala, getDemoScoala, idsPlatiAutodidactDemo } from '@/lib/demoScoala'
+import { scoalaPoateVedeaPlata } from '@/lib/accesScoala'
 
 export default function CursantAbonamentDetail({ cursantId }: { cursantId: string }) {
   const [data, setData] = useState<DetaliiCursantAbonament | null>(null)
@@ -28,7 +29,9 @@ export default function CursantAbonamentDetail({ cursantId }: { cursantId: strin
         setLoading(false)
         return
       }
-      const plati = getDemoScoala().detaliu.plati.filter(p => p.cursant_id === cursantId)
+      const plati = getDemoScoala().detaliu.plati.filter(
+        p => p.cursant_id === cursantId && scoalaPoateVedeaPlata(p, idsPlatiAutodidactDemo()),
+      )
       setData({
         cursant: {
           id: copil.id,
@@ -110,7 +113,7 @@ export default function CursantAbonamentDetail({ cursantId }: { cursantId: strin
           <p className="text-slate-500 mt-1">{cursant.email_parinte}</p>
         </div>
         <Link href={`/cursanti/${cursantId}`} className="text-sm text-blue-600 hover:underline font-medium">
-          Vezi progres lecții →
+          {getSession()?.rol === 'scoala' ? 'Vezi progresul →' : 'Vezi progres lecții →'}
         </Link>
       </div>
 

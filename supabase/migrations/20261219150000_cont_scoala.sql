@@ -114,13 +114,13 @@ CREATE POLICY inscrieri_select ON public.inscrieri
     OR public.is_parinte_al(cursant_id)
   );
 
+-- Școala nu citește bifele pe lecții. Procentul se calculează pe server.
 DROP POLICY IF EXISTS progres_select ON public.progres;
 CREATE POLICY progres_select ON public.progres
   FOR SELECT TO authenticated
   USING (
     public.is_admin()
     OR public.is_profesor_al(cursant_id)
-    OR public.is_scoala_a_copilului(cursant_id)
     OR cursant_id = public.elev_cursant_id()
     OR public.is_parinte_al(cursant_id)
   );
@@ -135,15 +135,32 @@ CREATE POLICY abonamente_select ON public.abonamente
     OR public.is_parinte_al(cursant_id)
   );
 
+-- RLS e pe rând: școala nu citește ședințele, deci nici lectie_id și nota.
+-- Soldul și istoricul de plăți rămân pe server, fără lecție și fără notă.
 DROP POLICY IF EXISTS sedinte_select ON public.sedinte;
 CREATE POLICY sedinte_select ON public.sedinte
   FOR SELECT TO authenticated
   USING (
     public.is_admin()
     OR public.is_profesor_al(cursant_id)
-    OR public.is_scoala_a_copilului(cursant_id)
     OR public.is_parinte_al(cursant_id)
   );
+
+-- Plata Autodidact se recunoaște după acces_autodidact.plata_id, nu după notă.
+CREATE OR REPLACE FUNCTION public.plata_este_autodidact(p_plata_id UUID)
+RETURNS BOOLEAN
+LANGUAGE sql
+STABLE
+SECURITY DEFINER
+SET search_path = public
+AS $$
+  SELECT auth.uid() IS NOT NULL
+    AND EXISTS (
+      SELECT 1
+      FROM public.acces_autodidact a
+      WHERE a.plata_id = p_plata_id
+    );
+$$;
 
 DROP POLICY IF EXISTS plati_select ON public.plati;
 CREATE POLICY plati_select ON public.plati
@@ -153,6 +170,7 @@ CREATE POLICY plati_select ON public.plati
     OR public.is_parinte_al(cursant_id)
     OR (
       public.is_scoala_a_copilului(cursant_id)
+      AND NOT public.plata_este_autodidact(id)
       AND (nota IS NULL OR nota NOT LIKE 'Autodidact%')
     )
   );
@@ -285,7 +303,9 @@ $$;
 REVOKE ALL ON FUNCTION public.scoala_id_curenta() FROM PUBLIC, anon;
 REVOKE ALL ON FUNCTION public.is_scoala_a_copilului(UUID) FROM PUBLIC, anon;
 REVOKE ALL ON FUNCTION public.scoala_muta_copil_in_grupa(UUID, UUID, UUID) FROM PUBLIC, anon, authenticated;
+REVOKE ALL ON FUNCTION public.plata_este_autodidact(UUID) FROM PUBLIC, anon;
 GRANT EXECUTE ON FUNCTION public.is_scoala() TO authenticated;
 GRANT EXECUTE ON FUNCTION public.scoala_id_curenta() TO authenticated;
 GRANT EXECUTE ON FUNCTION public.is_scoala_a_copilului(UUID) TO authenticated;
+GRANT EXECUTE ON FUNCTION public.plata_este_autodidact(UUID) TO authenticated;
 GRANT EXECUTE ON FUNCTION public.scoala_muta_copil_in_grupa(UUID, UUID, UUID) TO service_role;

@@ -27,6 +27,7 @@ import {
   creeazaContDemoScoala,
   DEMO_SCOALA_ID,
   getDemoScoala,
+  idsPlatiAutodidactDemo,
   mutaCopilDemo,
   reseteazaParolaDemoScoala,
 } from '@/lib/demoScoala'
@@ -102,7 +103,7 @@ export default function ScoalaDetaliu({ scoalaId }: { scoalaId: string }) {
         profesoriLiberi: s?.rol === 'scoala' ? [] : demo.detaliu.profesoriLiberi,
         copiiAtelier: s?.rol === 'scoala' ? [] : demo.detaliu.copiiAtelier,
         contScoala: s?.rol === 'scoala' ? null : demo.detaliu.contScoala,
-        plati: s?.rol === 'scoala' ? demo.detaliu.plati.filter(p => scoalaPoateVedeaPlata(p.nota)) : demo.detaliu.plati,
+        plati: s?.rol === 'scoala' ? demo.detaliu.plati.filter(p => scoalaPoateVedeaPlata(p, idsPlatiAutodidactDemo())) : demo.detaliu.plati,
       }
       setData(detaliu)
       setDeschise(prev => (Object.keys(prev).length ? prev : Object.fromEntries(detaliu.grupe.map(g => [g.id, true]))))

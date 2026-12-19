@@ -400,6 +400,7 @@ export type Database = {
       is_scoala: { Args: Record<string, never>; Returns: boolean }
       scoala_id_curenta: { Args: Record<string, never>; Returns: string }
       is_scoala_a_copilului: { Args: { p_cursant_id: string }; Returns: boolean }
+      plata_este_autodidact: { Args: { p_plata_id: string }; Returns: boolean }
       scoala_muta_copil_in_grupa: {
         Args: { p_scoala_id: string; p_cursant_id: string; p_grupa_id: string }
         Returns: undefined

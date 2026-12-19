@@ -79,6 +79,16 @@ function seed(): DemoScoalaStore {
           prenume: 'David',
           nume: 'Enache',
         },
+        {
+          id: 'pay-auto',
+          cursant_id: 'c1',
+          suma: 200,
+          data_plata: '2026-12-10',
+          metoda: 'card',
+          nota: 'taxă modul',
+          prenume: 'Maria',
+          nume: 'Stan',
+        },
       ],
       contScoala: null,
     },
@@ -101,6 +111,11 @@ export function getDemoScoala(): DemoScoalaStore {
 export function saveDemoScoala(store: DemoScoalaStore) {
   if (typeof window === 'undefined') return
   localStorage.setItem(KEY, JSON.stringify(store))
+}
+
+/** Plăți Autodidact din demo, legate după id, nu după notă. */
+export function idsPlatiAutodidactDemo(): Set<string> {
+  return new Set(['pay-auto'])
 }
 
 export function copiiDemoScoala(): Array<{

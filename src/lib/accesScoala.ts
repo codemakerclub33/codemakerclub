@@ -77,11 +77,16 @@ export function scoalaPoateDeschideProiecteProfesor(): boolean {
   return false
 }
 
-/** Plățile Autodidact au nota care începe cu „Autodidact”. */
-export function estePlataAutodidact(nota: string | null | undefined): boolean {
-  return typeof nota === 'string' && nota.startsWith('Autodidact')
+/** Contul de școală nu vede lecții bifate, titluri sau note de ședință. */
+export function scoalaPoateVedeaLectiiCopil(): boolean {
+  return false
 }
 
-export function scoalaPoateVedeaPlata(nota: string | null | undefined): boolean {
-  return !estePlataAutodidact(nota)
+/** Plata Autodidact e cea legată prin acces_autodidact.plata_id. Nota poate fi editată. */
+export function scoalaPoateVedeaPlata(
+  plata: { id: string; nota?: string | null },
+  platiAutodidact: ReadonlySet<string>,
+): boolean {
+  if (platiAutodidact.has(plata.id)) return false
+  return !(typeof plata.nota === 'string' && plata.nota.startsWith('Autodidact'))
 }

@@ -13,6 +13,7 @@ import {
   scoalaPoateScriePlati,
   scoalaPoateVedeaAutodidact,
   scoalaPoateVedeaContactParinte,
+  scoalaPoateVedeaLectiiCopil,
   scoalaPoateVedeaPlata,
 } from './accesScoala.ts'
 
@@ -75,11 +76,16 @@ describe('acces școală', () => {
     assert.equal(scoalaPoateEdita(), false)
   })
 
-  it('școala nu vede Autodidact, inclusiv plățile cu nota Autodidact', () => {
+  it('școala nu vede lecțiile copilului', () => {
+    assert.equal(scoalaPoateVedeaLectiiCopil(), false)
+  })
+
+  it('școala nu vede Autodidact, nici dacă nota plății a fost schimbată', () => {
+    const legate = new Set(['plata-auto'])
     assert.equal(scoalaPoateVedeaAutodidact(), false)
-    assert.equal(scoalaPoateVedeaPlata('Autodidact · Modul 1'), false)
-    assert.equal(scoalaPoateVedeaPlata('Autodidact'), false)
-    assert.equal(scoalaPoateVedeaPlata('ședințe'), true)
-    assert.equal(scoalaPoateVedeaPlata(null), true)
+    assert.equal(scoalaPoateVedeaPlata({ id: 'plata-auto', nota: 'alt text' }, legate), false)
+    assert.equal(scoalaPoateVedeaPlata({ id: 'plata-auto', nota: null }, legate), false)
+    assert.equal(scoalaPoateVedeaPlata({ id: 'plata-sedinte', nota: 'ședințe' }, legate), true)
+    assert.equal(scoalaPoateVedeaPlata({ id: 'plata-veche', nota: 'Autodidact · Modul 1' }, legate), false)
   })
 })

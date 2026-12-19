@@ -4,7 +4,7 @@ import { createAdminClient } from '@/lib/supabase/admin'
 import { createClient } from '@/lib/supabase/server'
 import { isSupabaseConfigured } from '@/lib/supabase/env'
 import { defaultModulPentruCurs } from '@/lib/curriculum'
-import { lectii } from '@/lib/mockData'
+import { lectii, module as moduleCurriculum } from '@/lib/mockData'
 import { mesajSedinteEpuizate } from '@/lib/notificari'
 import { trimiteEmailSedinteEpuizateReal } from '@/lib/emailResend'
 import { calculeazaSoldCursant } from '@/lib/soldSedinte'
@@ -125,6 +125,40 @@ export type ProgresCursantData = {
     data_start: string
     data_sfarsit: string
   }>
+  /** Doar pentru școală: procent pe curs, fără id-uri de lecție. */
+  procent_global?: number
+  procente_cursuri?: Record<string, number>
+}
+
+function procenteCursuri(
+  inscrieri: Array<{ curs_id: string; activ: boolean }>,
+  progres: Array<{ lectie_id: string; bifat: boolean }>,
+): { procent_global: number; procente_cursuri: Record<string, number> } {
+  const bifate = new Set(progres.filter(p => p.bifat).map(p => p.lectie_id))
+  const moduleDupaCurs = new Map<string, string[]>()
+  for (const m of moduleCurriculum) {
+    const lista = moduleDupaCurs.get(m.curs_id) ?? []
+    lista.push(m.id)
+    moduleDupaCurs.set(m.curs_id, lista)
+  }
+
+  const procente_cursuri: Record<string, number> = {}
+  let total = 0
+  let parcurse = 0
+  for (const inscriere of inscrieri.filter(i => i.activ)) {
+    const moduleIds = new Set(moduleDupaCurs.get(inscriere.curs_id) ?? [])
+    const lectiiCurs = lectii.filter(l => moduleIds.has(l.modul_id))
+    const facute = lectiiCurs.filter(l => bifate.has(l.id)).length
+    procente_cursuri[inscriere.curs_id] =
+      lectiiCurs.length > 0 ? Math.round((facute / lectiiCurs.length) * 100) : 0
+    total += lectiiCurs.length
+    parcurse += facute
+  }
+
+  return {
+    procent_global: total > 0 ? Math.round((parcurse / total) * 100) : 0,
+    procente_cursuri,
+  }
 }
 
 export async function getProgresCursantAction(
@@ -175,15 +209,19 @@ export async function getProgresCursantAction(
     }
   }
 
+  const esteScoala = acces.rol === 'scoala'
+  const procente = esteScoala ? procenteCursuri(inscrieri ?? [], progres ?? []) : null
+
   return {
     ok: true,
     data: {
       cursant: cursant ?? null,
       inscrieri: inscrieri ?? [],
-      progres: progres ?? [],
+      progres: esteScoala ? [] : (progres ?? []),
       abonament: ab,
-      sedinte: sedinte ?? [],
+      sedinte: esteScoala ? [] : (sedinte ?? []),
       autodidact: autodidactRows,
+      ...(procente ?? {}),
     },
   }
 }

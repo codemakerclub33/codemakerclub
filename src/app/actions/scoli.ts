@@ -10,6 +10,7 @@ import {
   scoalaPoateVedeaPlata,
   type ActorAcces,
 } from '@/lib/accesScoala'
+import { idsPlatiAutodidact } from '@/lib/platiAutodidact'
 
 const UUID = /^[0-9a-f-]{36}$/i
 
@@ -292,8 +293,11 @@ export async function detaliuScoalaAction(scoalaId: string): Promise<
       .in('cursant_id', copii.map(c => c.id))
     if (platiErr) return { ok: false, error: mesajDb(platiErr.message) }
     const copilDupaId = new Map(copii.map(c => [c.id, c]))
+    const platiAutodidact = esteAdmin
+      ? new Set<string>()
+      : await idsPlatiAutodidact(admin, copii.map(c => c.id))
     plati = (randuri ?? [])
-      .filter(p => esteAdmin || scoalaPoateVedeaPlata(p.nota))
+      .filter(p => esteAdmin || scoalaPoateVedeaPlata(p, platiAutodidact))
       .map(p => {
         const c = copilDupaId.get(p.cursant_id)
         return {

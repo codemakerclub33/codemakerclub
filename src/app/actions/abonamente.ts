@@ -7,6 +7,7 @@ import { module as moduleCurriculum } from '@/lib/mockData'
 import { incarcaPermisiuni } from '@/lib/permisiuniServer'
 import { PERMISIUNI_SCOALA, PERMISIUNI_TOATE, type PermisiuniProfesor } from '@/lib/permisiuni'
 import { scoalaPoateVedeaPlata } from '@/lib/accesScoala'
+import { idsPlatiAutodidact } from '@/lib/platiAutodidact'
 import { adaugaZile, dataSfarsitAcces, esteActiv, pretAutodidact, ZILE_ACCES } from '@/lib/autodidact'
 
 /**
@@ -127,13 +128,18 @@ export async function listAbonamenteAction(): Promise<
       ).order('data_plata', { ascending: false }),
     ])
 
+  const platiAutodidact =
+    acces.rol === 'scoala' ? await idsPlatiAutodidact(admin, cursantIds) : new Set<string>()
+
   return {
     ok: true,
     data: {
       cursanti: cursanti ?? [],
       abonamente: abonamente ?? [],
       sedinte: sedinte ?? [],
-      plati: (plati ?? []).filter(p => acces.rol !== 'scoala' || scoalaPoateVedeaPlata(p.nota)),
+      plati: (plati ?? []).filter(
+        p => acces.rol !== 'scoala' || scoalaPoateVedeaPlata(p, platiAutodidact),
+      ),
     },
   }
 }
@@ -183,13 +189,21 @@ export async function getDetaliiCursantAbonamentAction(
         .order('data_plata', { ascending: false }),
     ])
 
+  const platiAutodidact =
+    acces.rol === 'scoala' ? await idsPlatiAutodidact(admin, [cursantId]) : new Set<string>()
+
   return {
     ok: true,
     data: {
       cursant: cursant ?? null,
       abonamente: abonamente ?? [],
-      sedinte: sedinte ?? [],
-      plati: (plati ?? []).filter(p => acces.rol !== 'scoala' || scoalaPoateVedeaPlata(p.nota)),
+      sedinte:
+        acces.rol === 'scoala'
+          ? (sedinte ?? []).map(s => ({ ...s, nota: null }))
+          : (sedinte ?? []),
+      plati: (plati ?? []).filter(
+        p => acces.rol !== 'scoala' || scoalaPoateVedeaPlata(p, platiAutodidact),
+      ),
       esteAdmin: acces.rol === 'admin',
     },
   }
