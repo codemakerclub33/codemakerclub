@@ -50,3 +50,34 @@ export function scoalaPoateCreaConturi(): boolean {
 export function scoalaPoateAdministraScoala(): boolean {
   return false
 }
+
+export function scoalaPoateBifaLectii(): boolean {
+  return false
+}
+
+export function scoalaPoateEdita(): boolean {
+  return false
+}
+
+export function scoalaPoateVedeaAutodidact(): boolean {
+  return false
+}
+
+/** Contactul părintelui e vizibil doar pentru copiii școlii proprii. */
+export function scoalaPoateVedeaContactParinte(actor: ActorAcces, copil: CopilAcces): boolean {
+  return actor.rol === 'scoala' && poateVedeaCursant(actor, copil)
+}
+
+/**
+ * Școala deschide lecții și fișierele de proiect doar în citire.
+ * Fără copil în cerere: contul trebuie legat de o școală (meniul Lecții).
+ * Cu copil: copilul trebuie să fie al școlii ei.
+ */
+export function scoalaPoateDeschideLectie(
+  actor: Extract<ActorAcces, { rol: 'scoala' }>,
+  copil?: CopilAcces | null,
+): boolean {
+  if (!actor.scoalaId) return false
+  if (!copil) return true
+  return poateVedeaCursant(actor, copil)
+}

@@ -2,20 +2,8 @@
 -- Profesorul vede doar copiii lui. Școala vede doar școala ei.
 -- Scrierile de grupă ale școlii trec prin server (service role), ca la admin.
 
-DO $$
-DECLARE
-  r RECORD;
-BEGIN
-  FOR r IN
-    SELECT c.conname
-    FROM pg_constraint c
-    WHERE c.conrelid = 'public.profile'::regclass
-      AND c.contype = 'c'
-      AND pg_get_constraintdef(c.oid) ILIKE '%rol IN%'
-  LOOP
-    EXECUTE format('ALTER TABLE public.profile DROP CONSTRAINT IF EXISTS %I', r.conname);
-  END LOOP;
-END $$;
+-- Constraint-ul din init se numește profile_rol_check.
+ALTER TABLE public.profile DROP CONSTRAINT IF EXISTS profile_rol_check;
 
 ALTER TABLE public.profile
   ADD CONSTRAINT profile_rol_check
@@ -216,8 +204,85 @@ CREATE POLICY grupe_select_scoala ON public.grupe
     OR (public.jwt_rol() = 'profesor' AND profesor_id = auth.uid())
   );
 
+-- Școala nu vede accesurile Autodidact. Profesorul rămâne pe citirea din server.
+DROP POLICY IF EXISTS acces_autodidact_select ON public.acces_autodidact;
+CREATE POLICY acces_autodidact_select ON public.acces_autodidact
+  FOR SELECT TO authenticated
+  USING (public.is_admin() OR public.is_parinte_al(cursant_id));
+
+-- Mutarea unui copil între grupe: grupa și profesorii se schimbă împreună.
+CREATE OR REPLACE FUNCTION public.scoala_muta_copil_in_grupa(
+  p_scoala_id UUID,
+  p_cursant_id UUID,
+  p_grupa_id UUID
+)
+RETURNS VOID
+LANGUAGE plpgsql
+SECURITY INVOKER
+SET search_path = public
+AS $$
+DECLARE
+  v_copil_scoala UUID;
+  v_grupa_scoala UUID;
+  v_profesor UUID;
+  v_updated INT;
+BEGIN
+  IF p_scoala_id IS NULL OR p_cursant_id IS NULL OR p_grupa_id IS NULL THEN
+    RAISE EXCEPTION 'Date invalide';
+  END IF;
+
+  SELECT c.scoala_id INTO v_copil_scoala
+  FROM public.cursanti c
+  WHERE c.id = p_cursant_id
+  FOR UPDATE;
+  IF NOT FOUND THEN
+    RAISE EXCEPTION 'Copilul nu a fost găsit';
+  END IF;
+  IF v_copil_scoala IS DISTINCT FROM p_scoala_id THEN
+    RAISE EXCEPTION 'Copilul nu aparține școlii';
+  END IF;
+
+  SELECT g.scoala_id, g.profesor_id INTO v_grupa_scoala, v_profesor
+  FROM public.grupe g
+  WHERE g.id = p_grupa_id
+  FOR UPDATE;
+  IF NOT FOUND THEN
+    RAISE EXCEPTION 'Grupa nu a fost găsită';
+  END IF;
+  IF v_grupa_scoala IS DISTINCT FROM p_scoala_id THEN
+    RAISE EXCEPTION 'Grupa nu aparține școlii';
+  END IF;
+
+  UPDATE public.cursanti
+  SET grupa_id = p_grupa_id,
+      scoala_id = p_scoala_id
+  WHERE id = p_cursant_id
+    AND scoala_id = p_scoala_id;
+  GET DIAGNOSTICS v_updated = ROW_COUNT;
+  IF v_updated <> 1 THEN
+    RAISE EXCEPTION 'Mutarea copilului a eșuat';
+  END IF;
+
+  DELETE FROM public.profesor_cursanti pc
+  USING public.profile p
+  WHERE pc.cursant_id = p_cursant_id
+    AND pc.profesor_id = p.id
+    AND p.rol = 'profesor'
+    AND p.scoala_id = p_scoala_id
+    AND (v_profesor IS NULL OR pc.profesor_id <> v_profesor);
+
+  IF v_profesor IS NOT NULL THEN
+    INSERT INTO public.profesor_cursanti (profesor_id, cursant_id)
+    VALUES (v_profesor, p_cursant_id)
+    ON CONFLICT (profesor_id, cursant_id) DO NOTHING;
+  END IF;
+END;
+$$;
+
 REVOKE ALL ON FUNCTION public.scoala_id_curenta() FROM PUBLIC, anon;
 REVOKE ALL ON FUNCTION public.is_scoala_a_copilului(UUID) FROM PUBLIC, anon;
+REVOKE ALL ON FUNCTION public.scoala_muta_copil_in_grupa(UUID, UUID, UUID) FROM PUBLIC, anon, authenticated;
 GRANT EXECUTE ON FUNCTION public.is_scoala() TO authenticated;
 GRANT EXECUTE ON FUNCTION public.scoala_id_curenta() TO authenticated;
 GRANT EXECUTE ON FUNCTION public.is_scoala_a_copilului(UUID) TO authenticated;
+GRANT EXECUTE ON FUNCTION public.scoala_muta_copil_in_grupa(UUID, UUID, UUID) TO service_role;

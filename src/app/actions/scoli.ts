@@ -57,11 +57,12 @@ async function requireScoala(): Promise<
   const { data: auth } = await supabase.auth.getUser()
   if (!auth.user) return { ok: false, error: 'Trebuie să fii autentificat.' }
   const admin = createAdminClient()
-  const { data: profile } = await admin
+  const { data: profile, error: profileErr } = await admin
     .from('profile')
     .select('rol, scoala_id')
     .eq('id', auth.user.id)
     .maybeSingle()
+  if (profileErr) return { ok: false, error: mesajDb(profileErr.message) }
   if (profile?.rol !== 'scoala' || !profile.scoala_id) {
     return { ok: false, error: 'Nu ești contul unei școli.' }
   }
@@ -596,8 +597,18 @@ export async function scoalaPuneCopilInGrupaAction(
   if (!gate.ok) return gate
   if (!UUID.test(cursantId) || !UUID.test(grupaId)) return { ok: false, error: 'Date invalide.' }
   const admin = createAdminClient()
-  const { data: copil } = await admin.from('cursanti').select('id, scoala_id').eq('id', cursantId).maybeSingle()
-  const { data: grupa } = await admin.from('grupe').select('id, scoala_id, profesor_id').eq('id', grupaId).maybeSingle()
+  const { data: copil, error: copilErr } = await admin
+    .from('cursanti')
+    .select('id, scoala_id')
+    .eq('id', cursantId)
+    .maybeSingle()
+  if (copilErr) return { ok: false, error: mesajDb(copilErr.message) }
+  const { data: grupa, error: grupaErr } = await admin
+    .from('grupe')
+    .select('id, scoala_id, profesor_id')
+    .eq('id', grupaId)
+    .maybeSingle()
+  if (grupaErr) return { ok: false, error: mesajDb(grupaErr.message) }
   if (!copil) return { ok: false, error: 'Copilul nu a fost găsit.' }
   if (!grupa) return { ok: false, error: 'Grupa nu a fost găsită.' }
   if (
@@ -610,21 +621,12 @@ export async function scoalaPuneCopilInGrupaAction(
     return { ok: false, error: 'Poți muta doar copiii școlii tale, între grupele aceleiași școli.' }
   }
 
-  const { error } = await admin
-    .from('cursanti')
-    .update({ grupa_id: grupaId, scoala_id: gate.scoalaId })
-    .eq('id', cursantId)
-    .eq('scoala_id', gate.scoalaId)
+  const { error } = await admin.rpc('scoala_muta_copil_in_grupa', {
+    p_scoala_id: gate.scoalaId,
+    p_cursant_id: cursantId,
+    p_grupa_id: grupaId,
+  })
   if (error) return { ok: false, error: mesajDb(error.message) }
-
-  const { data: colegi } = await admin.from('profile').select('id').eq('rol', 'profesor').eq('scoala_id', gate.scoalaId)
-  const alti = (colegi ?? []).map(p => p.id).filter(id => id !== grupa.profesor_id)
-  if (alti.length > 0) {
-    await admin.from('profesor_cursanti').delete().eq('cursant_id', cursantId).in('profesor_id', alti)
-  }
-  if (grupa.profesor_id) {
-    await admin.from('profesor_cursanti').upsert({ profesor_id: grupa.profesor_id, cursant_id: cursantId })
-  }
   return { ok: true }
 }
 

@@ -5,8 +5,13 @@ import {
   poateVedeaCursant,
   poateVedeaScoala,
   scoalaPoateAdministraScoala,
+  scoalaPoateBifaLectii,
   scoalaPoateCreaConturi,
+  scoalaPoateDeschideLectie,
+  scoalaPoateEdita,
   scoalaPoateScriePlati,
+  scoalaPoateVedeaAutodidact,
+  scoalaPoateVedeaContactParinte,
 } from './accesScoala.ts'
 
 const profesorA = {
@@ -53,5 +58,24 @@ describe('acces școală', () => {
     assert.equal(scoalaPoateScriePlati(), false)
     assert.equal(scoalaPoateCreaConturi(), false)
     assert.equal(scoalaPoateAdministraScoala(), false)
+  })
+
+  it('școala vede contactul părintelui doar la copiii ei', () => {
+    assert.equal(scoalaPoateVedeaContactParinte(scoalaA, copilA), true)
+    assert.equal(scoalaPoateVedeaContactParinte(scoalaA, copilB), false)
+    assert.equal(scoalaPoateVedeaContactParinte(scoalaB, copilA), false)
+  })
+
+  it('școala deschide lecții doar pentru copiii ei și nu le bifează', () => {
+    assert.equal(scoalaPoateDeschideLectie(scoalaA), true)
+    assert.equal(scoalaPoateDeschideLectie(scoalaA, copilA), true)
+    assert.equal(scoalaPoateDeschideLectie(scoalaA, copilB), false)
+    assert.equal(scoalaPoateDeschideLectie(scoalaB, copilA), false)
+    assert.equal(scoalaPoateBifaLectii(), false)
+    assert.equal(scoalaPoateEdita(), false)
+  })
+
+  it('școala nu vede rândurile Autodidact', () => {
+    assert.equal(scoalaPoateVedeaAutodidact(), false)
   })
 })

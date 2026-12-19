@@ -1,9 +1,7 @@
 import { readFile, stat } from 'fs/promises'
 import path from 'path'
 import { NextResponse } from 'next/server'
-import { createAdminClient } from '@/lib/supabase/admin'
-import { createClient } from '@/lib/supabase/server'
-import { isSupabaseAdminConfigured, isSupabaseConfigured } from '@/lib/supabase/env'
+import { refuzAccesProiecteProfesor } from '@/lib/accesProiecteProfesor'
 
 const TIPURI: Record<string, string> = {
   '.html': 'text/html; charset=utf-8',
@@ -16,31 +14,11 @@ function radacina() {
   return path.join(process.cwd(), 'content', 'lectii', 'web', 'proiecte-profesor')
 }
 
-async function doarPersonal(): Promise<NextResponse | null> {
-  if (!isSupabaseConfigured() || !isSupabaseAdminConfigured()) return null
-
-  const supabase = await createClient()
-  const { data: auth } = await supabase.auth.getUser()
-  if (!auth.user) {
-    return NextResponse.json({ error: 'Neautentificat.' }, { status: 401 })
-  }
-
-  const admin = createAdminClient()
-  const { data: profil } = await admin
-    .from('profile')
-    .select('rol')
-    .eq('id', auth.user.id)
-    .maybeSingle()
-
-  if (profil?.rol === 'admin' || profil?.rol === 'profesor' || profil?.rol === 'scoala') return null
-  return NextResponse.json({ error: 'Acces interzis.' }, { status: 403 })
-}
-
 export async function GET(
-  _req: Request,
+  req: Request,
   ctx: { params: Promise<{ cale?: string[] }> },
 ) {
-  const refuz = await doarPersonal()
+  const refuz = await refuzAccesProiecteProfesor(req)
   if (refuz) return refuz
 
   const { cale } = await ctx.params

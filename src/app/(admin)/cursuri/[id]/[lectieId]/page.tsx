@@ -1,15 +1,25 @@
 import { cursuri, module, lectii } from '@/lib/mockData'
 import { getLectieMarkdown } from '@/lib/lectiiContent'
+import { verificaAccesLectie } from '@/lib/accesLectie'
+import { isSupabaseAdminConfigured, isSupabaseConfigured } from '@/lib/supabase/env'
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
 import { ArrowLeft, ArrowRight, Eye } from 'lucide-react'
 import LectieMarkdown from '@/components/LectieMarkdown'
 import AscultaLectie from '@/components/AscultaLectie'
 
+const UUID = /^[0-9a-f-]{36}$/i
+
+function hrefLectie(cursId: string, lectieId: string, cursantId: string | null) {
+  return cursantId ? `/cursuri/${cursId}/${lectieId}?cursant=${cursantId}` : `/cursuri/${cursId}/${lectieId}`
+}
+
 export default async function ProfesorLectiePage({
   params,
+  searchParams,
 }: {
   params: Promise<{ id: string; lectieId: string }>
+  searchParams: Promise<{ cursant?: string | string[] }>
 }) {
   const { id: cursId, lectieId } = await params
   const curs = cursuri.find(c => c.id === cursId)
@@ -18,6 +28,14 @@ export default async function ProfesorLectiePage({
 
   const modul = module.find(m => m.id === lectie.modul_id)
   if (!modul || modul.curs_id !== cursId) notFound()
+
+  const rawCursant = (await searchParams).cursant
+  const cursantId = typeof rawCursant === 'string' && UUID.test(rawCursant) ? rawCursant : null
+
+  if (isSupabaseConfigured() && isSupabaseAdminConfigured()) {
+    const acces = await verificaAccesLectie(modul.id, lectie.ordine, { cursantId })
+    if (!acces.ok) notFound()
+  }
 
   const markdown = getLectieMarkdown(modul.id, lectie.ordine)
 
@@ -69,7 +87,7 @@ export default async function ProfesorLectiePage({
       <nav className="flex items-center justify-between mt-6 gap-4">
         {prev ? (
           <Link
-            href={`/cursuri/${cursId}/${prev.id}`}
+            href={hrefLectie(cursId, prev.id, cursantId)}
             className="flex items-center gap-2 text-sm text-slate-600 hover:text-slate-900"
           >
             <ArrowLeft size={16} /> L{prev.ordine}. {prev.titlu}
@@ -79,7 +97,7 @@ export default async function ProfesorLectiePage({
         )}
         {next ? (
           <Link
-            href={`/cursuri/${cursId}/${next.id}`}
+            href={hrefLectie(cursId, next.id, cursantId)}
             className="flex items-center gap-2 text-sm font-medium text-white px-4 py-2 rounded-xl"
             style={{ backgroundColor: curs.culoare }}
           >

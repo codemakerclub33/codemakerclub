@@ -150,12 +150,16 @@ export async function getProgresCursantAction(
         .order('data', { ascending: false }),
     ])
 
-  // Tabel lipsă (migrare nerulată) → fără accesuri autodidact
-  const { data: autodidactRows } = await client
-    .from('acces_autodidact')
-    .select('id, modul_id, curs_id, data_start, data_sfarsit')
-    .eq('cursant_id', cursantId)
-    .order('data_sfarsit', { ascending: false })
+  // Școala nu vede Autodidact. Tabel lipsă (migrare nerulată) → fără accesuri.
+  let autodidactRows: ProgresCursantData['autodidact'] = []
+  if (acces.rol !== 'scoala') {
+    const { data } = await client
+      .from('acces_autodidact')
+      .select('id, modul_id, curs_id, data_start, data_sfarsit')
+      .eq('cursant_id', cursantId)
+      .order('data_sfarsit', { ascending: false })
+    autodidactRows = data ?? []
+  }
 
   let ab: ProgresCursantData['abonament'] = null
   const aboActiv = (abonamente ?? []).find(a => a.activ) ?? null
@@ -179,7 +183,7 @@ export async function getProgresCursantAction(
       progres: progres ?? [],
       abonament: ab,
       sedinte: sedinte ?? [],
-      autodidact: autodidactRows ?? [],
+      autodidact: autodidactRows,
     },
   }
 }
