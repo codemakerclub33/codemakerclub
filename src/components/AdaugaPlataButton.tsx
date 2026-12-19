@@ -127,7 +127,7 @@ export default function AdaugaPlataButton({ cursantId, numarCursant, onSaved }: 
         }}
         className="flex items-center gap-1.5 text-xs bg-emerald-600 text-white px-3 py-1.5 rounded-lg hover:bg-emerald-700 transition-colors font-medium"
       >
-        <Plus size={13} /> Înregistrează plată
+        <Plus size={13} /> Înregistrează încasare
       </button>
       )}
 
@@ -135,7 +135,7 @@ export default function AdaugaPlataButton({ cursantId, numarCursant, onSaved }: 
         <div className="fixed inset-0 bg-black/40 backdrop-blur-sm flex items-center justify-center z-50">
           <div className="bg-white rounded-2xl shadow-2xl p-6 w-full max-w-sm mx-4">
             <div className="flex items-center justify-between mb-5">
-              <h3 className="font-bold text-slate-900 text-lg">Înregistrează plată</h3>
+              <h3 className="font-bold text-slate-900 text-lg">Înregistrează încasare</h3>
               <button onClick={() => setOpen(false)} className="text-slate-400 hover:text-slate-600">
                 <X size={20} />
               </button>
@@ -284,7 +284,7 @@ export default function AdaugaPlataButton({ cursantId, numarCursant, onSaved }: 
               </div>
 
               <div>
-                <label className="block text-sm font-medium text-slate-700 mb-1.5">Data plății</label>
+                <label className="block text-sm font-medium text-slate-700 mb-1.5">Data încasării</label>
                 <input
                   type="date"
                   value={form.data_plata}
@@ -340,7 +340,7 @@ export default function AdaugaPlataButton({ cursantId, numarCursant, onSaved }: 
                 disabled={saving}
                 className="flex-1 bg-emerald-600 text-white py-3 rounded-xl font-medium hover:bg-emerald-700 transition-colors disabled:opacity-60"
               >
-                {saving ? 'Salvez…' : 'Salvează plata'}
+                {saving ? 'Salvez…' : 'Salvează încasarea'}
               </button>
               <button
                 onClick={() => setOpen(false)}

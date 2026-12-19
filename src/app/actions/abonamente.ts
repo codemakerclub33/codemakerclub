@@ -224,10 +224,10 @@ export async function modificaPlataAction(
 ): Promise<{ ok: true } | { ok: false; error: string }> {
   const acces = await verificaAcces()
   if (!acces.ok) return acces
-  if (acces.rol !== 'admin') return { ok: false, error: 'Doar adminul poate modifica plăți.' }
+  if (acces.rol !== 'admin') return { ok: false, error: 'Doar adminul poate modifica încasări.' }
   const { admin } = acces
 
-  if (!/^[0-9a-f-]{36}$/i.test(input.id)) return { ok: false, error: 'Plată invalidă.' }
+  if (!/^[0-9a-f-]{36}$/i.test(input.id)) return { ok: false, error: 'Încasare invalidă.' }
   if (!(input.suma > 0)) return { ok: false, error: 'Sumă invalidă.' }
   if (!DATA_ISO.test(input.data_plata)) return { ok: false, error: 'Dată invalidă.' }
   if (!['cash', 'transfer', 'card'].includes(input.metoda)) return { ok: false, error: 'Metodă invalidă.' }
@@ -240,7 +240,7 @@ export async function modificaPlataAction(
     .select('id, abonament_id')
     .eq('id', input.id)
     .maybeSingle()
-  if (!plata) return { ok: false, error: 'Plata nu a fost găsită.' }
+  if (!plata) return { ok: false, error: 'Încasarea nu a fost găsită.' }
 
   const { error } = await admin
     .from('plati')
@@ -290,9 +290,9 @@ export async function inregistreazaPlataAction(
 ): Promise<{ ok: true } | { ok: false; error: string }> {
   const acces = await verificaAcces()
   if (!acces.ok) return acces
-  if (acces.rol === 'scoala') return { ok: false, error: 'Contul de școală nu poate modifica plățile.' }
+  if (acces.rol === 'scoala') return { ok: false, error: 'Contul de școală nu poate modifica încasările.' }
   const { admin } = acces
-  if (!acces.permisiuni.plati) return { ok: false, error: 'Nu ai permisiunea să înregistrezi plăți.' }
+  if (!acces.permisiuni.plati) return { ok: false, error: 'Nu ai permisiunea să înregistrezi încasări.' }
 
   if (!/^[0-9a-f-]{36}$/i.test(input.cursant_id)) return { ok: false, error: 'Cursant invalid.' }
   if (!poateCursant(acces, input.cursant_id)) {
@@ -475,7 +475,7 @@ export async function inregistreazaAutodidactAction(
     })
     .select('id')
     .single()
-  if (plataErr || !plata) return { ok: false, error: plataErr?.message ?? 'Nu am putut salva plata.' }
+  if (plataErr || !plata) return { ok: false, error: plataErr?.message ?? 'Nu am putut salva încasarea.' }
 
   const { error: accesErr } = await admin.from('acces_autodidact').insert({
     cursant_id: input.cursant_id,

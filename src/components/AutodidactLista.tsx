@@ -108,7 +108,7 @@ export default function AutodidactLista() {
   async function anuleaza(r: AutodidactRand) {
     const mesaj = r.gratuit
       ? `Anulezi accesul gratuit al lui ${r.prenume} ${r.nume} la „${numeModul(r.modul_id)}”?`
-      : `Anulezi accesul lui ${r.prenume} ${r.nume} la „${numeModul(r.modul_id)}”? Se șterge și plata de ${r.pret} lei.`
+      : `Anulezi accesul lui ${r.prenume} ${r.nume} la „${numeModul(r.modul_id)}”? Se șterge și încasarea de ${r.pret} lei.`
     if (!window.confirm(mesaj)) return
     setBusyId(r.id)
     const res = await anuleazaAccesAutodidactAction(r.id)

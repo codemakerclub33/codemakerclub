@@ -34,7 +34,7 @@ export const PERMISIUNI_SCOALA: PermisiuniProfesor = {
 
 export const ETICHETE_PERMISIUNI: Array<{ cheie: keyof PermisiuniProfesor; eticheta: string }> = [
   { cheie: 'adauga_elevi', eticheta: 'Poate adăuga elevi' },
-  { cheie: 'plati', eticheta: 'Poate înregistra plăți și abonamente (ședințe)' },
+  { cheie: 'plati', eticheta: 'Poate înregistra încasări și abonamente (ședințe)' },
   { cheie: 'autodidact_platit', eticheta: 'Poate înregistra Autodidact plătit' },
   { cheie: 'vede_autodidact', eticheta: 'Vede pagina Autodidact (doar elevii lui)' },
 ]

@@ -153,7 +153,7 @@ export default function AbonamenteLista() {
     <div>
       <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
         <div>
-          <h1 className="text-3xl font-bold text-slate-900">Abonamente & Plăți</h1>
+          <h1 className="text-3xl font-bold text-slate-900">Abonamente</h1>
           <p className="text-slate-500 mt-1">Evidența financiară și sold ședințe</p>
         </div>
         <div className="flex flex-wrap items-end gap-2">
@@ -217,7 +217,7 @@ export default function AbonamenteLista() {
           <p className="text-2xl font-bold text-slate-900">{totalIncasat} lei</p>
           <p className="text-slate-700 text-sm font-medium mt-0.5">Total încasat</p>
           <p className="text-slate-400 text-xs mt-0.5">
-            {perioadaLabel} · {platiPerioada.length} plăți
+            {perioadaLabel} · {platiPerioada.length === 1 ? '1 încasare' : `${platiPerioada.length} încasări`}
           </p>
         </div>
 
@@ -446,13 +446,13 @@ export default function AbonamenteLista() {
 
       <div className="bg-white rounded-2xl shadow-sm border border-slate-100 p-6">
         <div className="flex flex-wrap items-center justify-between gap-3 mb-5">
-          <h2 className="font-bold text-slate-900 text-lg">Plăți — {perioadaLabel}</h2>
+          <h2 className="font-bold text-slate-900 text-lg">Încasări — {perioadaLabel}</h2>
           <p className="text-sm text-slate-400">{platiPerioada.length} înregistrări</p>
         </div>
         <div className="space-y-3">
           {platiPerioada.length === 0 ? (
             <p className="text-sm text-slate-400 py-6 text-center">
-              Nicio plată în {perioadaLabel}.
+              Nicio încasare în {perioadaLabel}.
             </p>
           ) : (
             [...platiPerioada]

@@ -134,7 +134,7 @@ export default function CursantAbonamentDetail({ cursantId }: { cursantId: strin
           </p>
           {sold < 0 && (
             <p className="text-red-600 text-xs font-semibold mt-2">
-              ⚠ Sold negativ — se corectează la următoarea plată
+              ⚠ Sold negativ — se corectează la următoarea încasare
             </p>
           )}
           {soldCritic && sold >= 0 && (
@@ -162,7 +162,7 @@ export default function CursantAbonamentDetail({ cursantId }: { cursantId: strin
         <div className="bg-white rounded-2xl p-6 shadow-sm border border-slate-100">
           <p className="text-slate-600 font-medium mb-2">Total plătit</p>
           <p className="text-3xl font-bold text-slate-900">{plati.reduce((s, p) => s + p.suma, 0)} lei</p>
-          <p className="text-slate-400 text-sm mt-1">{plati.length} plăți</p>
+          <p className="text-slate-400 text-sm mt-1">{plati.length === 1 ? '1 încasare' : `${plati.length} încasări`}</p>
         </div>
       </div>
 
@@ -170,7 +170,7 @@ export default function CursantAbonamentDetail({ cursantId }: { cursantId: strin
         <div className="p-5 border-b border-slate-100 flex items-center justify-between">
           <div className="flex items-center gap-2">
             <CreditCard size={18} className="text-slate-400" />
-            <h2 className="font-bold text-slate-900">Istoricul plăților</h2>
+            <h2 className="font-bold text-slate-900">Istoricul încasărilor</h2>
             <span className="text-slate-400 text-sm">({plati.length} total)</span>
           </div>
           <AdaugaPlataButton
@@ -182,7 +182,7 @@ export default function CursantAbonamentDetail({ cursantId }: { cursantId: strin
         </div>
         <div className="p-5 space-y-3">
           {plati.length === 0 ? (
-            <p className="text-slate-400 text-center py-6">Nicio plată înregistrată</p>
+            <p className="text-slate-400 text-center py-6">Nicio încasare înregistrată</p>
           ) : (
             plati.map(p => (
               <div key={p.id} className="flex items-center justify-between p-4 rounded-xl bg-slate-50">

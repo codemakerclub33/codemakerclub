@@ -35,7 +35,7 @@ const navItems: {
   { href: '/cursuri', label: 'Lecții', icon: BookOpen, roles: ['admin', 'profesor'] },
   { href: '/scoli', label: 'Școala', icon: School, roles: ['scoala'] },
   { href: '/autodidact', label: 'Autodidact', icon: Rocket, permisiune: 'vede_autodidact', roles: ['admin', 'profesor'] },
-  { href: '/abonamente', label: 'Abonamente & Plăți', icon: CreditCard },
+  { href: '/abonamente', label: 'Abonamente', icon: CreditCard },
   { href: '/cereri', label: 'Cereri', icon: Inbox, roles: ['admin'] },
   { href: '/feedback', label: 'Feedback', icon: MessageSquareHeart, roles: ['admin'] },
   { href: '/profesori', label: 'Profesori', icon: GraduationCap, roles: ['admin'] },

@@ -55,7 +55,7 @@ function lei(suma: number) {
 }
 
 function platiText(n: number) {
-  return n === 1 ? '1 plată' : `${n} plăți`
+  return n === 1 ? '1 încasare' : `${n} încasări`
 }
 
 function profesorPentruCopilDemo(detaliu: DetaliuScoala, cursantId: string): string | null {
