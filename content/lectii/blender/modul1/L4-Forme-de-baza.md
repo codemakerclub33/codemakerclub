@@ -98,6 +98,8 @@ Imediat după ce adaugi o formă, în **colțul stânga-jos** al viewport-ului a
 - [ ] Vezi punctul portocaliu mic al unui obiect (originea)  
 - [ ] Obiectul are nume în **Outliner**, dat cu **F2**  
 
+![Schița rachetei, văzută din față: vârf, corp, geam, aripi și flacără](/blender/racheta-l4-schita.png)
+
 ### 5) Complet — „Racheta spațială”
 Construiește pe rând (șterge mai întâi cubul de start, cu **X**):
 
