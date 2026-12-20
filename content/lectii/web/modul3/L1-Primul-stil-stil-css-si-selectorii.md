@@ -11,6 +11,8 @@
 ## Ce facem azi
 La final pagina ta `tema.html` este legată la un fișier `stil.css`, cu reguli pentru tag, pentru clasă și pentru id, cu selectori grupați, cu selectori „în interiorul” altor elemente și cu comentarii. Știi și ce se întâmplă când două reguli se bat: cine câștigă. Un site poate avea 20 de pagini. Dacă stilul stă în fiecare pagină, schimbi 20 de fișiere. Dacă stă într-un singur `stil.css`, schimbi un rând și **toate paginile se schimbă deodată**. Așa lucrează toți oamenii care fac site-uri.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -514,7 +516,7 @@ Faci un singur fișier de stil pentru mai multe pagini.
 
 ## Temă
 1. Termină stilul paginii `tema.html`: cel puțin o clasă, un id, o regulă cu virgulă, una „în interior” și comentarii. Salvează totul în `Prenume_Nume_W3_L1`.  
-2. Refă **4 exemple la alegere** din cele 8, scrise de mână (nu copiate).  
+2. Refă **4 exemple la alegere** din cele 8, scrise de tine, în VS Code (nu copiate).  
 3. **Exemple pentru acasă.** Încearcă amândouă:
 
 **Acasă 1 — Două clase pe același element.**

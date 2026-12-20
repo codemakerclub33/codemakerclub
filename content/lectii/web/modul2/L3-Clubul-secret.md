@@ -13,6 +13,8 @@ La final ai o pagină de **înscriere în clubul secret** al jocurilor: un formu
 
 > **Siguranță:** formularele noastre sunt **de exercițiu** și nu trimit nimic pe internet. Nu scriem **parole reale** (nici ale noastre, nici ale altcuiva), doar cuvinte de probă, de exemplu `test123`. Nu scriem adresa, telefonul sau numele complet; pentru nume folosim o **poreclă** sau un prenume inventat.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -317,7 +319,7 @@ Faci un formular mai bogat și mai ordonat.
 
 ## Temă
 1. Fă un formular „Fișa unui jucător” pentru un jucător **imaginar**: poreclă, joc preferat, mesaj. Pune în el un buton de trimitere și unul de ștergere și salvează în `Prenume_Nume_W2_L3`.  
-2. Refă **4 exemple la alegere** din cele 8, scrise de mână (nu copiate).  
+2. Refă **4 exemple la alegere** din cele 8, scrise de tine, în VS Code (nu copiate).  
 3. **Exemple pentru acasă.** Încearcă amândouă:
 
 **Acasă 1 — O valoare de început: `value`.**

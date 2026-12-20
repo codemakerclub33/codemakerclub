@@ -2,7 +2,7 @@ Lecția trei. Zarul și calculatorul: numere, text și calcule.
 
 Calculatorul este foarte bun la două lucruri: calcule și text. Azi înveți restul împărțirii, rotunjirile, numerele aleatoare, ca să arunci un zar, litere mari și mici, lungimea unui text și cum ceri o valoare de la utilizator cu prompt.
 
-Ce facem azi. La final ai un program care cere două numere și face cu ele cinci calcule, aruncă un zar și lucrează cu un text: îl scrie cu litere mari, îi numără literele și îi arată prima literă. Aproape orice program lucrează cu numere și cu text, iar dacă înțelegi cum se comportă fiecare, eviți greșeli ciudate.
+Ce facem azi. La final ai un program care cere două numere și face cu ele cinci calcule, aruncă un zar și lucrează cu un text: îl scrie cu litere mari, îi numără literele și îi arată prima literă. Aproape orice program lucrează cu numere și cu text, iar dacă înțelegi cum se comportă fiecare, eviți greșeli ciudate. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Procent dă restul împărțirii. Două steluțe ridică la putere. Math punct round, floor și ceil rotunjesc. Math punct random dă un număr aleator. Length, to upper case și to lower case lucrează cu textul. Includes, slice și replace caută, taie și înlocuiesc. Number transformă text în număr, iar prompt cere o valoare utilizatorului.
 

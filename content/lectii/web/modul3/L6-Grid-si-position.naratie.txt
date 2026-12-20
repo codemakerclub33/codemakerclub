@@ -2,7 +2,7 @@ Lecția șase. Capitole în grilă: Grid și meniul lipit sus.
 
 Flexbox așază elemente pe un singur rând. Grid le așază în rânduri și coloane, ca într-un tabel, dar fără tabel: este metoda potrivită pentru o pagină întreagă. Azi aranjezi capitolele paginii tale în coloane și lipești meniul sus, ca să rămână la vedere când derulezi. Lucrezi tot pe pagina ta, în același fișier de stil.
 
-Ce facem azi. La final pagina ta are o coloană în stânga și capitolele în două coloane, cu spațiu între ele, fișa pe scurt se întinde pe toată lățimea, iar meniul rămâne lipit sus când derulezi. Aproape toate paginile moderne folosesc o grilă, iar un meniu care rămâne la vedere te scutește de derulat înapoi până sus.
+Ce facem azi. La final pagina ta are o coloană în stânga și capitolele în două coloane, cu spațiu între ele, fișa pe scurt se întinde pe toată lățimea, iar meniul rămâne lipit sus când derulezi. Aproape toate paginile moderne folosesc o grilă, iar un meniu care rămâne la vedere te scutește de derulat înapoi până sus. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Display grid face un container grid, pe părinte. O coloană poate avea lățime fixă, iar alta ia restul. Grid template columns alege coloanele, iar fr este o parte din spațiul liber. Grid column de la unu la minus unu întinde un element pe toată lățimea. Position sticky lipește elementul sus la derulare, iar z index alege ordinea straturilor.
 

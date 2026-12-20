@@ -2,7 +2,7 @@ Lecția patru. Ghicește numărul: decizii, if, else și mai multe condiții.
 
 Până acum programele tale făceau mereu aceleași lucruri, de sus în jos. Un program adevărat alege: dacă ai ghicit numărul, te felicită; dacă nu, îți spune dacă ai greșit în sus sau în jos. Azi înveți if și else, adică dacă și altfel, else if pentru mai multe variante, cuvintele și, sau, nu din programare și switch, un meniu de alegeri.
 
-Ce facem azi. La final ai un joc în care calculatorul se gândește la un număr secret, iar tu îl ghicești. Programul verifică dacă ai scris un număr valid și îți spune prea mic, prea mare, foarte aproape sau corect. Orice joc verifică dacă ai câștigat, orice site verifică parola, iar un magazin alege reducerea potrivită.
+Ce facem azi. La final ai un joc în care calculatorul se gândește la un număr secret, iar tu îl ghicești. Programul verifică dacă ai scris un număr valid și îți spune prea mic, prea mare, foarte aproape sau corect. Orice joc verifică dacă ai câștigat, orice site verifică parola, iar un magazin alege reducerea potrivită. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Semnele de comparare spun mai mare, mai mic, egal sau diferit. If, else și else if aleg ce face programul. Cele două semne ȘI, cele două bare pentru SAU și semnul de exclamare pentru NU combină condiții. Switch face un meniu de alegeri. Number punct is N-a-N verifică dacă ce a scris utilizatorul nu este număr. Math punct abs dă distanța fără semn.
 

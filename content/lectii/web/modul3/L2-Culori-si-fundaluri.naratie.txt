@@ -2,7 +2,7 @@ Lecția doi. Paleta de culori: culori și fundaluri.
 
 Culorile sunt cea mai rapidă schimbare care face o pagină să arate nouă. Azi înveți felurile de a scrie o culoare, cum faci o culoare transparentă, cum faci un degrade și cum îți alegi o paletă care se potrivește. Lucrezi tot pe pagina ta, în același fișier de stil.
 
-Ce facem azi. La final pagina ta are o paletă de patru culori scrisă într-un singur loc, un degrade în antet și capitole cu fundal transparent. O pagină cu trei sau patru culori care se potrivesc arată îngrijit, iar una cu zece culori obosește ochii. Dacă îți scrii paleta o singură dată, o schimbi pe toată pagina cu un singur rând.
+Ce facem azi. La final pagina ta are o paletă de patru culori scrisă într-un singur loc, un degrade în antet și capitole cu fundal transparent. O pagină cu trei sau patru culori care se potrivesc arată îngrijit, iar una cu zece culori obosește ochii. Dacă îți scrii paleta o singură dată, o schimbi pe toată pagina cu un singur rând. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Rgb amestecă roșu, verde și albastru, cu numere de la zero la două sute cincizeci și cinci. Rgba adaugă transparența, de la zero la unu. Linear gradient face un degrade. Variabilele din root păstrează paleta, iar var le folosește.
 

@@ -11,6 +11,8 @@
 ## Ce facem azi
 La final ai o trusă de unelte: cel puțin cinci funcții mici (un salut, un zar, o medie, o verificare și un titlu cu chenar) pe care le chemi cu valori diferite. Știi să scrii o funcție cu `function`, să o chemi, să-i dai valori (parametri), să primești un rezultat înapoi cu `return`, să faci diferența dintre a afișa și a returna și să alegi nume bune. Funcțiile fac programele mai scurte, mai ușor de citit și mai ușor de reparat: dacă schimbi regula zarului într-un singur loc, se schimbă peste tot. Toate programele mari sunt făcute din funcții mici.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -433,7 +435,7 @@ Faci funcții mai grele, cu decizii și bucle.
 
 ## Temă
 1. Termină `Prenume_Nume_W4_L7` (Minim, apoi Complet).  
-2. Refă **4 exemple la alegere** din cele 8, scrise de mână (nu copiate).  
+2. Refă **4 exemple la alegere** din cele 8, scrise de tine, în VS Code (nu copiate).  
 3. **Exemple pentru acasă.** Încearcă amândouă:
 
 **Acasă 1 — O funcție în altă funcție.**

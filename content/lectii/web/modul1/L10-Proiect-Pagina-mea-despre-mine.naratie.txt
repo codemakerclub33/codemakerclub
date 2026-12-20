@@ -2,11 +2,11 @@ Lecția zece. Site-ul meu de proiecte.
 
 Ai ajuns la finalul primului modul. Azi aduni proiectele din lecțiile trecute într-un singur site cu meniu: o carte de vizită, o rețetă, o colecție de linkuri și un colț cu poze, toate în aceleași culori. Folderul se numește: Prenume, linie jos, Nume, linie jos, W unu, linie jos, L zece.
 
-Ce facem azi. La final ai un site de proiecte, scris de tine, curat, colorat și testat: o pagină de început, cartea ta de vizită, rețeta ta, colecția de linkuri și colțul cu poze, legate printr-un meniu. Azi nu învățăm taguri noi. Reiei proiectele din lecțiile unu până la nouă, cu mici modificări, și le legi între ele.
+Ce facem azi. La final ai un site de proiecte, scris de tine, curat, colorat și testat: o pagină de început, cartea ta de vizită, rețeta ta, colecția de linkuri și colțul cu poze, legate printr-un meniu. Azi nu învățăm taguri noi. Reiei proiectele din lecțiile unu până la nouă, cu mici modificări, și le legi între ele. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Nu avem taguri noi, doar reluăm ce știi. Scheletul paginii din lecțiile unu și doi. Titluri, liste și text îngroșat din lecțiile trei și patru. Linkurile din lecția cinci. Imaginile din lecția șase. Culorile din lecția șapte. Meniul și mai multe pagini din lecția opt. Iar indentarea, comentariile și DevTools din lecția nouă.
 
-Siguranța, înainte de toate. Nu scrie în site numele complet, adresa, orașul, numele școlii, numărul de telefon sau adresa reală de e-mail. Nu pune poze cu fața ta sau a altor persoane. Folosește un desen, un avatar făcut de tine sau o imagine aleasă cu profesorul. Scrie doar prenumele sau o poreclă.
+Siguranța, înainte de toate. Nu scrie în site numele complet, adresa, orașul, numele școlii, numărul de telefon sau adresa reală de e-mail. Nu pune poze cu fața ta sau a altor persoane. Folosește un desen, un avatar făcut de tine sau o imagine din pachetul de poze. Scrie doar prenumele sau o poreclă.
 
 Primul pas. Planul. Scrie într-un comentariu harta site-ului, cu cinci pagini: Acasă, Cartea mea de vizită, Rețeta mea, Colecția mea de linkuri și Colțul meu cu poze. Sub fiecare căsuță scrie ce proiect din modul reiei. Dacă ai păstrat folderele din lecțiile trecute, poți copia paginile de acolo.
 
@@ -18,11 +18,11 @@ Al patrulea pas. Cartea mea de vizită, din lecția doi, are un titlu cu numele 
 
 Al cincilea pas. Rețeta mea, din lecția patru, are o listă cu buline pentru ingrediente, o listă numerotată pentru pași și cuvinte îngroșate la cantități.
 
-Al șaselea pas. Colecția mea de linkuri, din lecția cinci, are linkuri spre site-uri alese cu profesorul, care se deschid într-o filă nouă. Scoate linkurile vechi care nu mai merg.
+Al șaselea pas. Colecția mea de linkuri, din lecția cinci, are linkuri spre site-uri potrivite pentru copii, care se deschid într-o filă nouă. Scoate linkurile vechi care nu mai merg.
 
-Al șaptelea pas. Colțul meu cu poze, din lecția șase, are imagini cu alt și legendă. Folosește desene sau imagini alese cu profesorul.
+Al șaptelea pas. Colțul meu cu poze, din lecția șase, are imagini cu alt și legendă. Folosește desene sau imagini din pachetul de poze sau făcute de tine.
 
-Al optulea pas. Verificarea. Fiecare pagină are scheletul complet și titlu diferit. Codul este indentat, cu comentarii. Tagurile sunt închise. Este un singur h unu pe pagină. Toate imaginile au alt. Toate linkurile merg. Nu există date personale. Apoi faci testul cu un coleg: fiecare parcurge paginile celuilalt, caută un link sau o imagine care nu merge și spune un lucru reușit și unul de îmbunătățit.
+Al optulea pas. Verificarea. Fiecare pagină are scheletul complet și titlu diferit. Codul este indentat, cu comentarii. Tagurile sunt închise. Este un singur h unu pe pagină. Toate imaginile au alt. Toate linkurile merg. Nu există date personale. Apoi verifici site-ul singur, pe ecran: parcurgi toate paginile prin meniu, cauți un link sau o imagine care nu merge și notezi un lucru reușit și unul de îmbunătățit.
 
 De făcut azi. Minim: trei pagini, index, carte și poze, cu același meniu, aceleași culori și cel puțin o imagine cu alt. Complet: adaugi pagina cu rețeta și pagina cu linkuri, comentarii pe secțiuni, cod indentat și lista de verificare bifată.
 
@@ -30,6 +30,6 @@ Bonus. Pagina poveștii. Adaugi povestea din lecția trei, un link Sus în fieca
 
 Greșeli frecvente. Meniul diferă de la o pagină la alta. Ai uitat să schimbi titlul după copiere. Numele imaginilor nu se potrivesc. Culori diferite pe fiecare pagină. Ai pus date personale. Ai uitat alt. Cod neindentat. Au rămas linkuri vechi către pagini care nu mai există.
 
-Tema. Alege un lucru de îmbunătățit din feedbackul colegului și repară acel lucru. Apoi faci autoevaluarea, fișa greșelilor, scrii două întrebări pentru profesor și pregătești o prezentare de un minut despre site-ul tău.
+Tema. Alege un lucru de îmbunătățit din lista de verificare și repară acel lucru. Apoi faci autoevaluarea, fișa greșelilor, scrii două întrebări într-un comentariu și completezi verificarea de un minut despre site-ul tău.
 
 Recapitulare. Ai terminat primul modul și ai adunat tot ce ai învățat într-un singur site. Felicitări! Urmează Modulul doi, cu tabele, formulare, audio și video.

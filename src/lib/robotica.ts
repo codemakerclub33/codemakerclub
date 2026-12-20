@@ -11,7 +11,7 @@ export const ROBOTICA_MODUL_IDS: Record<number, string> = {
 /** Lecții care au fișier .naratie.txt. Modulul 2 se completează lecție cu lecție. */
 export const ROBOTICA_NARATII: Record<number, readonly number[]> = {
   1: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
-  2: [1, 2, 3],
+  2: [1, 2, 3, 4, 5],
 }
 
 export function areNaratieRobotica(modul: number, ordine: number): boolean {

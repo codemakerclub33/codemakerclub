@@ -2,7 +2,7 @@ Lecția doi. Cartea mea de vizită.
 
 Data trecută, VS Code a scris scheletul paginii pentru tine. Azi afli ce înseamnă fiecare bucată din el și îl scrii singur, fără ajutor.
 
-Ce facem azi. La final ai scheletul unei pagini scris de tine, fără ajutorul semnului exclamării și al tastei Tab, și o carte de vizită în browser: un titlu mare cu numele tău, trei paragrafe despre tine, un comentariu și codul aranjat frumos. Știi la ce folosește fiecare parte a scheletului și cum se așază un tag în interiorul altuia.
+Ce facem azi. La final ai scheletul unei pagini scris de tine, fără ajutorul semnului exclamării și al tastei Tab, și o carte de vizită în browser: un titlu mare cu numele tău, trei paragrafe despre tine, un comentariu și codul aranjat frumos. Știi la ce folosește fiecare parte a scheletului și cum se așază un tag în interiorul altuia. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Doctype html este prima linie și spune că pagina este H-T-M-L modern. Html cu lang egal ro înfășoară pagina. Head conține informații despre pagină, care nu se văd. Title este numele din fila browserului. Meta charset face diacriticele să se vadă corect. Body conține tot ce se vede. Iar Shift Alt F aranjează codul.
 

@@ -28,6 +28,6 @@ Provocare trei stele, doar dacă ai terminat Complet. Oprește-l pe roșu. Scoț
 
 Recapitulare. Cureaua duce mișcarea de la motor la ac. Wait For Tilt pe scuturare pornește alarma. Numărul aleatoriu schimbă timpul, deci și culoarea. Hub-ul nu vede cărămida. Culoarea o citești tu. Verde înseamnă stai departe, galben înseamnă urmărești, roșu înseamnă că drona merge la turn.
 
-Ce urmează. În lecția patru construim o alarmă de paznic: un semnal pornește când senzorul vede că s-a apropiat cineva.
+Ce urmează. În lecția patru construim Delfinul. Prima jumătate este baza, cu ajutor. A doua jumătate este corpul, doar după pozele de pe calculator.
 
 Succes!

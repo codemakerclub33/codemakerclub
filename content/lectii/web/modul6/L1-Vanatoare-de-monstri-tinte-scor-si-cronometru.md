@@ -13,6 +13,8 @@ La finalul orei ai un joc care pornește, mută creatura, crește scorul când o
 
 Un joc ține minte câteva lucruri (scorul, timpul), repetă o acțiune la intervale și hotărăște ce se întâmplă când apeși. Dacă înțelegi jocul acesta, poți face multe altele.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Siguranță înainte de toate
@@ -20,7 +22,7 @@ Un joc ține minte câteva lucruri (scorul, timpul), repetă o acțiune la inter
 - Creatura se mută la 0,8 secunde. Fără licăriri rapide și fără sunet.  
 - După 20–30 de minute la ecran, te ridici, privești pe fereastră și te miști puțin.  
 - Recordul este **doar un număr** în browserul tău. Fără date personale.  
-- Te joci singur sau cu un coleg alături, nu cu persoane necunoscute.
+- Te joci singur, pe calculatorul tău.
 
 ---
 
@@ -317,7 +319,7 @@ Ce este starea unui joc? Ce face `setInterval` și ce face `clearInterval`? De c
 4. De ce este butonul de start dezactivat în timpul jocului?
 
 ## Temă
-Joacă pe rând cu un membru al familiei. Notează scorurile și schimbă o singură regulă (mai repede sau mai încet). Salvează în `Prenume_Nume_W6_L1`.
+Joacă trei runde singur. Notează scorurile într-un comentariu și schimbă o singură regulă (mai repede sau mai încet). Salvează în `Prenume_Nume_W6_L1`.
 
 ## Ce urmează — Lecția 2
 Facem un **clicker**: apeși ca să câștigi, cumperi ajutoare care lucrează în locul tău, iar jocul se salvează singur.

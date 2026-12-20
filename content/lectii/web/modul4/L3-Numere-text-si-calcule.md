@@ -11,6 +11,8 @@
 ## Ce facem azi
 La final ai un program care cere două numere și face cu ele cinci calcule, aruncă un zar și lucrează cu un text: îl scrie cu litere mari, îi numără literele și îi arată prima literă. Știi să folosești operatorii `+ - * / % **` și parantezele, să rotunjești, să faci un număr aleator, să folosești metodele de bază pentru text și să transformi un text în număr. Aproape orice program lucrează cu numere și cu text: scoruri, prețuri, nume, mesaje. Dacă înțelegi cum se comportă fiecare, eviți greșeli ciudate, de exemplu `2` plus `3` care pare să dea `23`.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -410,7 +412,7 @@ Faci un program care schimbă bani și alege un câștigător la zar.
 
 ## Temă
 1. Termină `Prenume_Nume_W4_L3` (Minim, apoi Complet).  
-2. Refă **4 exemple la alegere** din cele 8, scrise de mână (nu copiate).  
+2. Refă **4 exemple la alegere** din cele 8, scrise de tine, în VS Code (nu copiate).  
 3. **Exemple pentru acasă.** Încearcă amândouă:
 
 **Acasă 1 — Zecimale ciudate.**

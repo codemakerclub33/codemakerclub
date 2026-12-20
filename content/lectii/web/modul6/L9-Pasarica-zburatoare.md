@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei păsărica se mișcă, țevile vin din dreapta, scorul crește când treci un spațiu, iar recordul rămâne salvat cu cheia `recordPasare`.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Siguranță înainte de toate
@@ -316,7 +318,7 @@ De ce comparăm pătratele distanțelor? La ce folosește `trecut`? De ce aici s
 4. Ce cheie are recordul?
 
 ## Temă
-Joacă cu un membru al familiei. Dacă nimeni nu trece de prima țeavă, mărește `SPATIU` la 180 și spune de ce jocul a devenit mai cinstit.
+Joacă trei runde singur. Dacă nu treci de prima țeavă, mărește `SPATIU` la 180 și scrie într-un comentariu de ce jocul a devenit mai cinstit.
 
 ## Ce urmează — Lecția 10
 Adunăm cele șapte jocuri într-o **colecție**, cu recordurile citite din browser.

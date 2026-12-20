@@ -9,9 +9,11 @@
 ---
 
 ## Ce facem azi
-La final ai o **pagină de enciclopedie** scrisă de tine, cu antet și meniu, o secțiune de prezentare, o fișă în tabel, un sunet, un sondaj cu formular, o hartă și o notă „Știai că…”. Nu învățăm taguri noi: **reiei lecțiile 1–9** și le aduni într-o pagină, folosind tagurile cu înțeles și clasele. Un proiect adevărat te obligă să folosești lucrurile învățate **împreună**: dacă o parte nu merge, vezi imediat. Este și un bun portofoliu, o pagină pe care o poți arăta familiei.
+La final ai o **pagină de enciclopedie** scrisă de tine, cu antet și meniu, o secțiune de prezentare, o fișă în tabel, un sunet, un sondaj cu formular, o hartă și o notă „Știai că…”. Nu învățăm taguri noi: **reiei lecțiile 1–9** și le aduni într-o pagină, folosind tagurile cu înțeles și clasele. Un proiect adevărat te obligă să folosești lucrurile învățate **împreună**: dacă o parte nu merge, vezi imediat. Este și un bun portofoliu, o pagină pe care o verifici singur, pe ecran.
 
 > **Siguranță înainte de toate:** alegi un **oraș**, un **sport**, un **joc** sau **tema ta de pe Wikipedia** (dacă nu e o persoană). Nu scrii date personale (nume complet, adresă, telefon). Imaginile, sunetele și filmele sunt **din pachetul media**, făcute de tine sau alese cu un adult; nu folosim melodii și poze luate din internet, iar în poze nu apar persoane. Formularul este **de exercițiu**: nu trimite nimic și nu cere parole sau date reale. Harta este a unui **loc public** (un parc, un muzeu, o piață).
+
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
 
 ---
 
@@ -24,7 +26,7 @@ La final ai o **pagină de enciclopedie** scrisă de tine, cu antet și meniu, o
 | 25–50 | Prezentarea și fișa în tabel (**Exemplele 3–4**) |
 | 50–70 | Sunetul și sondajul (**Exemplele 5–6**) |
 | 70–85 | Harta, nota laterală și finalul (**Exemplul 7**) |
-| 85–118 | Verificare, test cu un coleg și prezentare de un minut (**Exemplul 8**) |
+| 85–118 | Verificare, verificare singur, pe ecran și verificare de un minut (**Exemplul 8**) |
 | 118–120 | Recap și temă |
 
 ---
@@ -230,7 +232,7 @@ Scrie propriul text, cu cuvintele tale. Imaginea trebuie să aibă `alt` care o 
 </section>
 ```
 
-Pune în tabel date verificate (dintr-o carte, dintr-o enciclopedie sau de la un adult). Dacă nu știi o cifră exactă, scrie „aproximativ”. Pentru un sport poți pune: numărul de jucători, durata, echipamentul, locul unde se joacă.
+Pune în tabel date verificate (dintr-o carte, dintr-o enciclopedie sau din articolul tău de pe Wikipedia). Dacă nu știi o cifră exactă, scrie „aproximativ”. Pentru un sport poți pune: numărul de jucători, durata, echipamentul, locul unde se joacă.
 
 ### Exemplul 5 — „Cum sună” (sunet sau film)
 
@@ -307,7 +309,7 @@ Harta se pune **doar împreună cu un adult**, pentru un loc public. Subsolul (`
 
 ## 4. Verificarea
 
-### Exemplul 8 — Lista de verificare, testul și prezentarea
+### Exemplul 8 — Lista de verificare și verificarea de un minut
 
 Pune o bifă doar la ce este **adevărat**:
 
@@ -323,9 +325,9 @@ Pune o bifă doar la ce este **adevărat**:
 - [ ] În Console (DevTools) nu apare niciun mesaj „404”  
 - [ ] Nu există date personale în pagină  
 
-**Test cu un coleg:** fiecare deschide pagina celuilalt cu Live Server, o parcurge cu meniul și spune **un lucru reușit** și **un lucru de îmbunătățit**. Repară cel puțin un lucru.
+**Verificare singur, pe ecran:** deschide pagina ta cu Live Server, o parcurgi cu meniul și notezi într-un comentariu **un lucru reușit** și **un lucru de îmbunătățit**. Repară cel puțin un lucru.
 
-**Prezentare de un minut:**
+**Verificare de un minut, în comentarii:**
 
 1. „Enciclopedia mea este despre …”  
 2. „Am folosit … taguri cu înțeles: …”  
@@ -333,12 +335,12 @@ Pune o bifă doar la ce este **adevărat**:
 4. „Cel mai greu lucru a fost … și am rezolvat așa: …”  
 5. „Ce vreau să învăț mai departe: …”
 
-> Dacă ceva nu merge, spune și asta. Nimeni nu are un cod perfect, iar a vorbi despre greșeli face parte din meserie.
+> Dacă ceva nu merge, scrie și asta. Nimeni nu are un cod perfect, iar a nota greșelile face parte din meserie.
 
 **Încearcă tu (25 min)**  
 - [ ] Parcurge lista de verificare și repară ce nu este bifat  
-- [ ] Fă testul cu un coleg și notează un lucru reușit și unul de îmbunătățit  
-- [ ] Pregătește prezentarea de un minut și prezintă-o  
+- [ ] Verifică site-ul singur, pe ecran, și notează un lucru reușit și unul de îmbunătățit  
+- [ ] Completează verificarea de un minut, în comentarii  
 
 ---
 
@@ -349,7 +351,7 @@ Pune o bifă doar la ce este **adevărat**:
 | | Ce trebuie |
 |--|------------|
 | **Minim** | O pagină cu `header`, `nav`, `main` cu cel puțin 3 secțiuni (despre subiect, fișă în tabel, sondaj cu formular) și `footer` |
-| **Complet** | Minim + un sunet sau un film, o hartă a unui loc public, clasa `.carte` pentru aspect, comentarii, cod indentat, lista de verificare bifată și prezentarea de un minut |
+| **Complet** | Minim + un sunet sau un film, o hartă a unui loc public, clasa `.carte` pentru aspect, comentarii, cod indentat, lista de verificare bifată și verificarea de un minut |
 
 ### Pasul 1 — Minim
 Fă folderul `Prenume_Nume_W2_L10` cu `index.html` și folderul `imagini`.
@@ -365,8 +367,8 @@ Adaugi restul și pui ordine în cod:
 - [ ] Ai un sunet sau un film cu `controls` și o descriere, într-un folder `media`  
 - [ ] Ai o hartă a unui loc public, cu `title`, și un `aside` „Știai că…”  
 - [ ] Secțiunile folosesc clasa `.carte`, iar codul este indentat și are comentarii  
-- [ ] Ai bifat lista de verificare, ai făcut testul cu un coleg și ai reparat un lucru  
-- [ ] Ai pregătit prezentarea de un minut  
+- [ ] Ai bifat lista de verificare, ai verificat pagina singur, pe ecran, și ai reparat un lucru  
+- [ ] Ai completat verificarea de un minut, în comentarii  
 
 ---
 
@@ -385,7 +387,7 @@ Adaugi restul și pui ordine în cod:
 2. **Ai pus două `<main>` sau doi `<h1>`**.  
 3. **Ai pus un `id` de două ori**.  
 4. **Ai folosit `div` unde exista un tag cu înțeles**.  
-5. **Date luate din memorie, fără verificare** — verifică într-o carte sau cu un adult.  
+5. **Date luate din memorie, fără verificare** — verifică într-o carte sau în articolul tău de pe Wikipedia.  
 6. **Ai pus sunete sau poze din internet** fără permisiune.  
 7. **Ai uitat `alt`, `caption` sau descrierea sunetului**.  
 8. **Ai pus date personale în pagină sau în formular**.  
@@ -407,7 +409,7 @@ Adaugi restul și pui ordine în cod:
 - Care este diferența dintre `id` și `class`?
 
 ## Temă
-1. Alege **un lucru de îmbunătățit** din feedbackul colegului sau din lista de verificare și corectează acel lucru. Notează într-un comentariu ce ai schimbat. Adu la ora următoare, în folderul `Prenume_Nume_W2_L10`, versiunea finală.  
+1. Alege **un lucru de îmbunătățit** din lista de verificare și corectează acel lucru. Notează într-un comentariu ce ai schimbat. Păstrează versiunea finală în folderul `Prenume_Nume_W2_L10`.  
 2. **Autoevaluare.** Într-un comentariu din cod, pune câte o notă de la 1 la 5 pentru fiecare: ordinea codului, tagurile cu înțeles, tabelul, formularul, textul scris de tine. Scrie ce vei face mai bine data viitoare.  
 3. **Fișa greșelilor.** Scrie într-un comentariu trei greșeli făcute în acest modul și cum ai găsit și cum ai reparat fiecare greșeală.  
 4. **Întrebări pentru Modulul 3.** Scrie două lucruri pe care ai vrea să le schimbi la aspectul paginii (culori, litere, așezarea pe ecran) și pe care crezi că le vei putea face cu CSS.  
@@ -422,7 +424,7 @@ Adaugi restul și pui ordine în cod:
 
 ## Răspunsuri
 - **Quiz final de modul:** (1) `colspan` unește celule pe orizontală, pe mai multe coloane; (2) valoarea `for` din `<label>` este la fel cu `id` din `<input>`; (3) `radio` permite o singură alegere dintr-un grup, `checkbox` permite oricâte; (4) `required`; (5) `<audio src="media/sunet.mp3" controls></audio>`; (6) descrie în cuvinte conținutul iframe-ului, pentru cititorul de ecran; (7) `<head>` conține informații invizibile (`title`, `meta`), iar `<header>` este antetul vizibil din `<body>`; (8) `id` este unic și apare o singură dată, `class` este pentru un grup de elemente.  
-- **Evaluare sugerată (25 puncte):** schelet și taguri cu înțeles corecte (4); secțiunea „Despre” cu imagine și `alt` (3); tabel complet și corect (4); sunet sau film cu `controls` și descriere (3); formular cu etichete și validare (4); clasă și `id` folosite corect (3); cod indentat, comentarii și fără erori în Console (2); fără date personale (1); prezentare (1).  
+- **Evaluare sugerată (25 puncte):** schelet și taguri cu înțeles corecte (4); secțiunea „Despre” cu imagine și `alt` (3); tabel complet și corect (4); sunet sau film cu `controls` și descriere (3); formular cu etichete și validare (4); clasă și `id` folosite corect (3); cod indentat, comentarii și fără erori în Console (2); fără date personale (1); verificarea de un minut (1).  
 - **Verificați:** datele din tabel (să fie corecte sau marcate „aproximativ”); locul din hartă să fie public; să nu existe date personale.  
 - **Greșeli frecvente la verificare:** un singur `h1` și `main`, `alt` la imagini, `id` unic, nume de fișiere cu litere mici, fără spații.  
 - **Tema, punctul 4:** adunați întrebările și folosiți-le la începutul Modulului 3.

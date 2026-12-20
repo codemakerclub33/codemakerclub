@@ -1,0 +1,39 @@
+Lecția cinci. Roverul. Baza cu ajutor, corpul după poze.
+
+Astăzi construiești Roverul. Prima jumătate o faci cu ajutor: baza, pas cu pas, după fișa de pe calculator. A doua jumătate o faci fără pași scriși: te uiți doar la pozele de pe calculator și potrivești modelul după ele. Apoi îl pui să meargă și să se oprească. Proiectul se numește Roverul.
+
+Ce facem azi. În bibliotecă, doi Drive este baza. Fișa bazei are șaisprezece pași. Doi b Rover este Roverul, construit pe aceeași bază. La Rover apeși VIEW: pe calculator apar pozele, din mai multe părți. Motorul învârte o roată cu șanț, cureaua duce mișcarea la a doua roată cu șanț, iar roțile merg. Prima jumătate se face cu ajutorul scris aici. Între opriri urmezi fișa de pe calculator. A doua jumătate nu are pași scriși. Te uiți la pozele din VIEW, pe calculator.
+
+Instrucțiuni noi azi. Roata cu șanț și cureaua duc mișcarea de la motor la axa roților. Motor This Way și Motor That Way învârt motorul într-o parte sau în cealaltă. Motor Power alege viteza. La Rover, puterea zece stă sub primul bloc de motor. Wait For Tilt așteaptă să miști senzorul de înclinare. Motor Off oprește motorul.
+
+Culorile blocurilor. Blocurile galbene pornesc și conduc programul. Blocurile verzi pun motorul în mișcare și schimbă lumina. Blocurile roșii se ocupă de ecran și de sunet. Blocurile albastre sunt senzorii. Senzorul de înclinare se prinde dedesubt.
+
+Primul pas. Piesele libere. Delfinul din lecția patru folosește hub-ul și motorul. Îl demontezi și pui piesele pe culori. Hub-ul și motorul rămân întregi. Pornești aplicația WeDo doi, apeși butonul verde de pe hub și alegi hub-ul tău din listă. Lumina nu mai clipește. Apeși becul din bara de sus. Aceea este Model Library. Găsești doi Drive.
+
+Al doilea pas. Prima jumătate: baza, cu ajutor. Deschizi doi Drive. Apeși BUILD. Fișa are șaisprezece pași. Urmezi poza de pe calculator și verifici cu tabelul. De la pasul unu la pasul șase faci șasiul: plăcile verzi, grinzile cu găuri și cele două axe lungi. Axele se învârt liber. De la pasul șapte la pasul zece pui placa de sus, piesele portocalii și hub-ul. Butonul verde rămâne liber. De la pasul unsprezece la pasul treisprezece pui motorul, axa scurtă și roata cu șanț. De la pasul paisprezece la pasul cincisprezece pui celelalte roți cu șanț și cureaua. Cureaua stă în șanț și nu e răsucită. La pasul șaisprezece pui cele două roți și bagi cablul motorului într-un port. Dacă învârți o roată cu mâna, se învârte și cealaltă. Pui baza pe masă, cu loc liber în față și în spate.
+
+Programul A. Deschizi PROGRAM la doi Drive. Construiești același șir ca pe calculator. Apeși Start. Te uiți dacă baza merge înainte sau înapoi. Apoi schimbi direcția și pornești din nou. Dacă programul de pe calculator are un număr de viteză, îl schimbi cu un număr mai mic și pornești din nou. Spui care mers a fost mai iute. Prima jumătate este gata când baza merge cu programul A.
+
+Al treilea pas. A doua jumătate: Roverul, doar din pozele de pe calculator. Păstrezi baza. Motorul, cureaua și cele două roți rămân. Ieși din doi Drive. În bibliotecă apeși doi b Rover. Apeși VIEW. Pe calculator ai pozele, din mai multe părți.
+
+De aici nu mai ai pași scriși. Te uiți la poza de pe calculator, alegi piese din cutie și le pui până modelul tău arată ca poza. Apoi treci la poza următoare. La final, modelul trebuie să semene cu toate pozele din VIEW.
+
+Te uiți la prima poză de pe calculator. Potrivești hub-ul, motorul și roțile pe care le vezi. Treci la poza următoare. Verifici câte roți are Roverul și unde stă cureaua. Treci la celelalte poze. Verifici piesele de deasupra și din față. Învârți modelul tău pe masă și îl compari din nou cu pozele de pe calculator.
+
+Cablul motorului rămâne în port. Hub-ul rămâne prins în corp, cu butonul verde liber. Toate roțile trebuie să se poată învârti. Senzorul de înclinare îl pui cum se vede în poza de pe calculator. Cablul lui intră în portul liber. Dacă o piesă nu stă, o scoți și te uiți din nou la poza de pe calculator. Treci la program când modelul seamănă cu pozele.
+
+Al patrulea pas. Programul B, șirul Roverului. Deschizi PROGRAM la doi b Rover. Construiești șirul de pe calculator. Start, Motor This Way cu zece dedesubt, Motor That Way, Wait For Tilt cu senzorul de înclinare dedesubt, Motor Off. Roverul merge într-o parte, apoi în cealaltă. După ce miști senzorul, se oprește. Dacă motorul merge, dar roțile stau, cureaua a sărit din șanț. O pui la loc.
+
+Al cincilea pas. Suplimentul: programul C, dus-întors. Programul de pe calculator schimbă direcția o dată, apoi așteaptă senzorul. Ca să meargă înainte și să se întoarcă, alegi tu timpul. Folosești aceleași blocuri ca la Milo. Start, Motor This Way, Wait două secunde, Motor That Way, Wait două secunde, Motor Off. Pui Roverul pe o linie de start. Apeși Start. Te uiți unde se oprește. Apoi schimbi Wait doi cu Wait unu și pornești din nou, de la aceeași linie. Spui care drum a fost mai lung.
+
+Greșeli frecvente. Baza nu se mișcă: hub-ul nu este conectat sau cablul motorului a ieșit din port. Motorul merge, dar roțile stau: cureaua a sărit din șanț. Cureaua cade: nu stă în ambele șanțuri. Verifici pașii paisprezece și cincisprezece. Roverul nu seamănă cu poza: te uiți din nou la toate pozele de pe calculator, pe rând. Programul B nu se oprește: senzorul de înclinare nu este în port, sau blocul albastru nu este prins dedesubt. Roverul merge strâmb: o roată nu este împinsă până la capăt. Motorul bâzâie: o piesă ține roata pe loc. Apeși Motor Off și eliberezi roțile.
+
+Proiectul de azi se numește Roverul. La Minim ai prima jumătate: baza la pasul șaisprezece și programul A, care mișcă baza. La Complet adaugi a doua jumătate: Roverul după pozele de pe calculator, programul B și programul C dus-întors. Dacă rămâi în urmă, lași baza gata și programul A pornit. Ai terminat Complet când poți arăta pe poza de pe calculator roțile, hub-ul și cureaua, apoi pornești drumul dus-întors.
+
+Provocare trei stele, doar dacă ai terminat Complet. Aceeași linie. La programul C schimbi un singur lucru: timpul. Cauți secundele la care Roverul, după dus-întors, se oprește din nou pe linia de start. Ți-a ieșit de trei ori la rând?
+
+Recapitulare. Doi Drive este baza. Doi b Rover este Roverul, pe aceeași bază. Cureaua duce mișcarea de la motor la roți. Prima jumătate se face cu pași scriși, după fișa de pe calculator. A doua jumătate se face după pozele de pe calculator. Programul B merge, apoi se oprește după senzorul de înclinare. Programul C merge înainte, se întoarce și se oprește.
+
+Ce urmează. În lecția șase construim un robot care folosește doi senzori.
+
+Succes!

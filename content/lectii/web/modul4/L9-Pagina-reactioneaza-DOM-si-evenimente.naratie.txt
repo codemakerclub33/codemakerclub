@@ -2,7 +2,7 @@ Lecția nouă. Pagina care reacționează: DOM și evenimente.
 
 Până acum rezultatele programelor tale apăreau doar în consolă. Azi pagina ta însăși prinde viață: apeși un buton și se schimbă un text, scrii un cuvânt și apare într-o listă, apeși alt buton și pagina trece în modul noapte. Pentru asta înveți două lucruri: cum găsește JavaScript elementele paginii, adică DOM, și cum ascultă ce face utilizatorul, adică evenimente.
 
-Ce facem azi. La final ai pagina ta cu trei lucruri noi, care funcționează în pagină, nu în consolă: un buton pentru modul noapte, un contor cu butoane și o listă la care adaugi fapte scrise într-un câmp. Aici se întâlnesc cele trei limbaje: H-T-M-L pune elementele, C-S-S le dă aspectul, iar JavaScript le face să reacționeze.
+Ce facem azi. La final ai pagina ta cu trei lucruri noi, care funcționează în pagină, nu în consolă: un buton pentru modul noapte, un contor cu butoane și o listă la care adaugi fapte scrise într-un câmp. Aici se întâlnesc cele trei limbaje: H-T-M-L pune elementele, C-S-S le dă aspectul, iar JavaScript le face să reacționeze. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Query selector găsește un element al paginii. Text content este textul din interiorul unui element. Add event listener rulează o funcție când apare un eveniment. Class list toggle adaugă sau scoate o clasă. Value dă textul scris într-un câmp. Create element și append child adaugă un element nou în pagină.
 

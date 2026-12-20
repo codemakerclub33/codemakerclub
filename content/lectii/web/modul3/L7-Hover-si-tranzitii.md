@@ -11,6 +11,8 @@
 ## Ce facem azi
 La final linkurile din meniul paginii tale își schimbă culoarea lin când treci peste ele (și când le selectezi cu tastatura), meniul are un submeniu care apare sub link, iar capitolele se ridică ușor și primesc o umbră mai mare. Efectele spun vizitatorului „aici poți apăsa”. Folosite cu măsură, fac o pagină plăcută; folosite prea mult, o obosesc.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -380,7 +382,7 @@ Faci tabelul din „Fișa pe scurt” și imaginile să reacționeze.
 
 ## Temă
 1. Termină efectele paginii `tema.html`: meniu cu `:hover`, `:focus` și `transition`, și capitole care se ridică lin. Salvează în `Prenume_Nume_W3_L7`.  
-2. Refă **4 exemple la alegere** din cele 8, scrise de mână (nu copiate).  
+2. Refă **4 exemple la alegere** din cele 8, scrise de tine, în VS Code (nu copiate).  
 3. **Exemple pentru acasă.** Încearcă amândouă:
 
 **Acasă 1 — Subliniere la `:hover` pe linkurile din text.**

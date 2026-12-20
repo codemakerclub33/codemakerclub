@@ -2,11 +2,11 @@ Lecția șase. Colțul meu cu poze.
 
 Până acum paginile tale au avut doar text. Azi le dai culoare: înveți să pui imagini în pagină, să le ții în foldere ordonate și să le scrii descrieri, ca să le înțeleagă toată lumea.
 
-Ce facem azi. La final ai colțul tău cu poze: o pagină cu trei imagini din folderul imagini, fiecare cu legendă și text alt, și una dintre ele este și link. Știi să pui o imagine, să ții pozele în foldere ordonate și să le scrii descrieri, ca să le înțeleagă toată lumea.
+Ce facem azi. La final ai colțul tău cu poze: o pagină cu trei imagini din folderul imagini, fiecare cu legendă și text alt, și una dintre ele este și link. Știi să pui o imagine, să ții pozele în foldere ordonate și să le scrii descrieri, ca să le înțeleagă toată lumea. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Img cu src și alt pune o imagine în pagină. Src este drumul până la fișier, iar alt spune ce se vede. Width alege lățimea. Figure și figcaption fac o imagine cu legendă dedesubt. Iar o imagine pusă în interiorul unui link devine link.
 
-Un sfat de siguranță. Folosește poze și desene făcute de tine sau imagini alese împreună cu profesorul. Nu pune poze cu oameni într-o pagină pe care o vede altcineva, dacă părinții nu sunt de acord.
+Un sfat de siguranță. Folosește poze și desene făcute de tine sau imagini din pachetul de poze sau făcute de tine. Nu pune poze cu oameni într-o pagină pe care o vede altcineva, dacă părinții nu sunt de acord.
 
 Primul pas. Tagul img. El are două atribute. Src spune unde se află fișierul imaginii. Alt spune ce se vede în imagine, în cuvinte. Img este un tag singur, fără închidere. Nu scrii bară img.
 

@@ -11,6 +11,8 @@
 ## Ce facem azi
 La final ai o **pagină colorată** despre ceva ce îți place, cu fundal, titluri colorate, cuvinte colorate cu `<span>`, o listă cu elemente colorate diferit și o culoare scrisă cu cod `#`. Este primul pas spre limbajul **CSS**, pe care îl vei învăța pe larg în Modulul 3. Culorile fac o pagină plăcută, dar una aleasă prost (galben pe alb) face textul imposibil de citit, așa că azi înveți atât cum le schimbi, cât și cum le alegi.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -210,7 +212,7 @@ Textul și fundalul trebuie să fie **foarte diferite** ca strălucire: una **î
 - [ ] Testează o pereche de culori care se citește prost și una care se citește bine  
 - [ ] În `wikipedia.html`, colorează cu cod `#` titlul `<h1>` și o notă de la sfârșit  
 - [ ] Verifică de la distanță dacă tot textul se citește ușor  
-- [ ] Cere unui coleg să citească pagina și să spună unde nu se vede bine  
+- [ ] Citește pagina de la distanță și notează într-un comentariu unde textul nu se vede bine  
 
 ---
 
@@ -323,7 +325,7 @@ Faci o pagină plină de culori, dar care se citește bine.
 
 ## Temă
 1. Fă o pagină `index.html` despre **jocul sau sportul tău preferat**, colorată în **trei culori care se potrivesc** (de exemplu culorile echipei tale). Folosește fundal colorat, titluri colorate și cel puțin două cuvinte colorate cu `<span>`. Pune pagina în folderul `Prenume_Nume_W1_L7`.  
-2. Refă **4 exemple la alegere** din cele 8, scrise de mână (nu copiate).  
+2. Refă **4 exemple la alegere** din cele 8, scrise de tine, în VS Code (nu copiate).  
 3. **Exemple pentru acasă.** Încearcă amândouă:
 
 **Acasă 1 — Mărimea și poziția textului.**

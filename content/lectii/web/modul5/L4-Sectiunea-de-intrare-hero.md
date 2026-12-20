@@ -13,6 +13,8 @@ La finalul orei, pagina `index.html` are sub antet o secțiune colorată, cu tit
 
 În câteva secunde, vizitatorul hotărăște dacă rămâne pe site. Titlul clar și butonul vizibil îl ajută să înțeleagă repede unde a ajuns și ce poate face.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Siguranță înainte de toate
@@ -269,7 +271,7 @@ Calea din CSS se socotește față de fișierul `stil.css`, care este în acela�
 4. Ce înseamnă CTA?
 
 ## Temă
-Arată pagina unui adult și întreabă ce crede că poate face pe site doar din prima privire. Dacă nu a înțeles, schimbă titlul sau butonul. Salvează varianta în `Prenume_Nume_W5_L4`.
+Privește pagina doar din prima privire și notează într-un comentariu ce crezi că poți face pe site. Dacă nu se înțelege, schimbă titlul sau butonul. Salvează varianta în `Prenume_Nume_W5_L4`.
 
 ## Ce urmează — Lecția 5
 Facem **carduri**: 6 căsuțe cu poză și text, așezate într-o grilă care se adaptează singură la lățimea ecranului.

@@ -31,8 +31,8 @@
 | 1 | Brațul lui Milo | Senzor de mișcare + floare |
 | 2 | Cleștele | Închide și deschide |
 | 3 | Alarma vulcanului | Acul și scuturarea |
-| 4 | Alarmă / paznic | Detectare + alertă |
-| 5 | Împingător / sortare | Automatizare |
+| 4 | Delfinul | Baza cu ajutor, corpul după pozele de pe calculator |
+| 5 | Roverul | Baza cu ajutor, corpul după pozele de pe calculator |
 | 6 | Doi senzori, un robot | Logică grea |
 | 7 | Provocare pe echipe | Misiune pe pistă |
 | 8 | Debugging + optimizare | ≥2 bug-uri |

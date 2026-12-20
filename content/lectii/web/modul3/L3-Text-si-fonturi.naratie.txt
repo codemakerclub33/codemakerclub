@@ -2,7 +2,7 @@ Lecția trei. Litere cu personalitate: text și fonturi.
 
 Pe un site se citește mult. Un text bine aranjat se citește cu plăcere, iar unul înghesuit sau prea mic îți dă dureri de cap. Azi înveți să alegi literele, mărimea, grosimea și spațiile care fac textul plăcut. Lucrezi tot pe pagina ta, în același fișier de stil.
 
-Ce facem azi. La final pagina ta are un font ales pentru text și altul pentru titluri, mărimi în rem, paragrafe cu aer între rânduri, un titlu cu litere mari și linkuri curate în meniu. Același text poate arăta ca o carte frumoasă sau ca o pagină greu de citit, doar prin felul în care îl aranjezi.
+Ce facem azi. La final pagina ta are un font ales pentru text și altul pentru titluri, mărimi în rem, paragrafe cu aer între rânduri, un titlu cu litere mari și linkuri curate în meniu. Același text poate arăta ca o carte frumoasă sau ca o pagină greu de citit, doar prin felul în care îl aranjezi. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Font family alege fontul, cu listă de rezervă. Font size dă mărimea. Font weight îngroașă, font style înclină. Text align și line height dau alinierea și aerul dintre rânduri. Letter spacing dă aer între litere, iar text transform face majuscule. Text decoration none scoate sublinierea.
 

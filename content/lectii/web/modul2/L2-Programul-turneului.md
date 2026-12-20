@@ -11,6 +11,8 @@
 ## Ce facem azi
 La final ai o pagină cu **programul unui turneu sportiv**, pe terenuri și pe ore, cu o pauză care se întinde pe toată lățimea, un meci care ține două ore și un antet colorat, plus un tabel cu **golurile marcate și totalul lor**. Știi să unești celule pe orizontală cu `colspan` și pe verticală cu `rowspan`, să împarți tabelul cu `<thead>`, `<tbody>` și `<tfoot>`, să folosești `scope` pe antet și să aliniezi cifrele. Un program are „Pauză” care se întinde pe toată lățimea și un meci de două ore care se întinde pe două rânduri; fără `colspan` și `rowspan` nu poți face asta.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -349,7 +351,7 @@ Faci un tabel de scoruri ca la televizor.
 
 ## Temă
 1. Fă **programul unei zile în oraș**: coloane pentru trei locuri (de exemplu muzeu, parc, bibliotecă), ore pe rânduri, cu o vizită de 2 ore (`rowspan`) și o pauză (`colspan`). Salvează în `Prenume_Nume_W2_L2`.  
-2. Refă **4 exemple la alegere** din cele 8, scrise de mână (nu copiate).  
+2. Refă **4 exemple la alegere** din cele 8, scrise de tine, în VS Code (nu copiate).  
 3. **Exemple pentru acasă.** Încearcă amândouă:
 
 **Acasă 1 — Celulă unită și pe coloane, și pe rânduri.**

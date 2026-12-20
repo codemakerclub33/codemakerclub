@@ -13,6 +13,8 @@ La final ai pagina unui **club sportiv imaginar**, împărțită pe camere: ante
 
 > **Siguranță:** în `<footer>` scriem doar **prenumele** și anul, nu adresa, telefonul sau numele complet.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -324,7 +326,7 @@ Fă pagina unui **club imaginar** (sport, jocuri, desen, muzică).
 - [ ] Adaugă o a treia `<section>` „Programul” cu un tabel de antrenamente, ca în Lecția 2  
 - [ ] Fă din `tema.html` o pagină cu toate tagurile cu înțeles, cu `figure` pentru imagini și `time` pentru ani  
 - [ ] Pune în `<aside>` o listă cu trei curiozități despre sportul tău  
-- [ ] Deschide DevTools și numără câte taguri cu înțeles are o pagină cunoscută (împreună cu un adult)  
+- [ ] Deschide DevTools și numără câte taguri cu înțeles are o pagină cunoscută. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**  
 
 ---
 
@@ -358,7 +360,7 @@ Fă pagina unui **club imaginar** (sport, jocuri, desen, muzică).
 
 ## Temă
 1. Transformă una dintre paginile tale din Modulul 1 (de exemplu „Pagina mea despre mine”) într-o pagină cu taguri cu înțeles: `header`, `nav`, `main`, `section` și `footer`. Salvează în `Prenume_Nume_W2_L8`.  
-2. Refă **4 exemple la alegere** din cele 8, scrise de mână (nu copiate).  
+2. Refă **4 exemple la alegere** din cele 8, scrise de tine, în VS Code (nu copiate).  
 3. **Exemple pentru acasă.** Încearcă amândouă:
 
 **Acasă 1 — Imagine cu legendă: `figure` și `figcaption`.**
@@ -384,7 +386,7 @@ Fă pagina unui **club imaginar** (sport, jocuri, desen, muzică).
 
 **B — Cum se numește?** Scrie tagul potrivit: (1) meniul principal; (2) finalul paginii; (3) conținutul principal; (4) o notă lateral; (5) partea de sus a paginii.
 
-**C — Vechi versus nou.** Un coleg a scris pagina doar cu `<p>` și `<h1>`. Scrie ce taguri cu înțeles ai recomanda colegului și unde.
+**C — Vechi versus nou.** O pagină este scrisă doar cu `<p>` și `<h1>`. Scrie ce taguri cu înțeles ai folosi și unde.
 
 **D — Găsește greșelile.** Găsește **3 greșeli** în primul cod și **2 greșeli** în al doilea. Repară greșelile:
 

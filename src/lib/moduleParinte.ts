@@ -48,7 +48,7 @@ export const descriereModulParinte: Record<string, string> = {
 
   // Robotică LEGO WeDo 2.0
   m12: 'Copilul descoperă robotica cu LEGO WeDo 2.0: construiește pas cu pas zece modele, de la un rover de știință până la un rover lunar, și le dă viață cu motoare și senzori, folosind programare cu blocuri colorate. Învață viteza, timpul, repetările și semnalele, iar la final își prezintă robotul. Are nevoie de kitul LEGO WeDo 2.0 și de un calculator cu Bluetooth.',
-  m13: 'Copilul începe cu brațul lui Milo și senzorul de mișcare, apoi construiește un clește care prinde, alarma vulcanului, o alarmă de paznic și un robot care sortează. Lucrează și în echipă la o provocare cu pistă, apoi își prezintă proiectul final.',
+  m13: 'Copilul începe cu brațul lui Milo și senzorul de mișcare, apoi construiește un clește care prinde, alarma vulcanului, Delfinul și Roverul. Lucrează și în echipă la o provocare cu pistă, apoi își prezintă proiectul final.',
 
   // micro:bit (blocuri)
   m21: '10 lecții cu un mic proiect în fiecare: inima mea, floarea care se deschide, comutatorul de emoții, contorul magic, scutul de energie, farul de pe mare, bila magică, sera inteligentă și seiful secret. La final: insigna inteligentă.',

@@ -2,7 +2,7 @@ Lecția trei. Povestea mea într-o pagină.
 
 Azi înveți să scrii titluri mari și mici și să împarți textul în paragrafe, ca într-o carte. Paginile tale încep să arate ca niște pagini adevărate.
 
-Ce facem azi. La final ai o poveste într-o pagină, cu un titlu mare, capitole cu titluri mai mici, paragrafe, o linie despărțitoare și o poezie. Știi cele șase titluri, de ce o pagină are un singur h unu și cum scrii paragrafe. Titlurile sunt ca etichetele de pe sertarele unui dulap: îți spun repede ce găsești în fiecare.
+Ce facem azi. La final ai o poveste într-o pagină, cu un titlu mare, capitole cu titluri mai mici, paragrafe, o linie despărțitoare și o poezie. Știi cele șase titluri, de ce o pagină are un singur h unu și cum scrii paragrafe. Titlurile sunt ca etichetele de pe sertarele unui dulap: îți spun repede ce găsești în fiecare. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. H unu până la h șase sunt titlurile, de la cel mai important la cel mai puțin important. P este un paragraf. Br rupe rândul și nu are tag de închidere. Iar hr trasează o linie despărțitoare.
 

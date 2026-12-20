@@ -11,6 +11,8 @@
 ## Ce facem azi
 La final ai primul tău **mini-site despre tine**, cu trei pagini legate printr-un meniu, același fundal colorat și un titlu diferit în fila fiecărei pagini. Știi să faci mai multe pagini în același folder, să le legi cu linkuri, să pui același meniu în fiecare pagină și să găsești de ce un link „nu merge”. Toate site-urile pe care le vizitezi sunt făcute din mai multe pagini legate între ele, iar acum vei ști cum se leagă.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -208,7 +210,7 @@ Dacă apeși pe link și vezi „**404**”, „Cannot GET” sau o pagină goal
 
 **Încearcă tu (8 min)**  
 - [ ] Greșește intenționat un link spre `capitol2.html` (scrie `capitol2.htm`), vezi „404” și repară-l  
-- [ ] Cere unui coleg să strice un link din site-ul tău, iar tu găsești greșeala folosind lista de verificare  
+- [ ] Strică tu un link din site-ul tău, apoi găsește greșeala folosind lista de verificare  
 - [ ] Notează într-un comentariu care a fost greșeala  
 
 **Gata când:**  
@@ -342,7 +344,7 @@ Faci site-ul mai mare și mai ordonat.
 
 ## Temă
 1. Fă un site cu **patru pagini** despre **animalul tău preferat** (sau un alt subiect ales de tine): `index.html`, `aspect.html`, `hrana.html` și `curiozitati.html`. Pune același meniu în toate paginile și o imagine într-una dintre ele. Salvează totul în `Prenume_Nume_W1_L8`.  
-2. Refă **4 exemple la alegere** din cele 8, scrise de mână (nu copiate).  
+2. Refă **4 exemple la alegere** din cele 8, scrise de tine, în VS Code (nu copiate).  
 3. **Exemple pentru acasă.** Încearcă amândouă:
 
 **Acasă 1 — Link către o secțiune dintr-o altă pagină.**

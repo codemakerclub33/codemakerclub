@@ -2,7 +2,7 @@ Lecția unu. Fișa în consolă: primul script, console punct log.
 
 Până acum ai învățat H-T-M-L, adică ce este în pagină, și C-S-S, adică cum arată pagina. Acum învățăm JavaScript, adică ce face pagina. Gândește-te la o mașinuță: H-T-M-L este caroseria, C-S-S este vopseaua, iar JavaScript este motorul.
 
-Ce facem azi. La final ai un program, script punct js, legat de pagina ta cu articolul de pe Wikipedia. El scrie în consolă o fișă cu datele din articol: text, numere și câteva calcule. Știi să legi un script de o pagină, să deschizi consola, să afișezi text și numere, să scrii comentarii și să citești un mesaj de eroare.
+Ce facem azi. La final ai un program, script punct js, legat de pagina ta cu articolul de pe Wikipedia. El scrie în consolă o fișă cu datele din articol: text, numere și câteva calcule. Știi să legi un script de o pagină, să deschizi consola, să afișezi text și numere, să scrii comentarii și să citești un mesaj de eroare. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Script cu src leagă fișierul cu programul de pagină. Console punct log scrie ceva în consolă. Textul se scrie între ghilimele. Plus, minus, steluță și bară înseamnă adunare, scădere, înmulțire și împărțire. Două bare înseamnă comentariu, pe care calculatorul îl ignoră.
 

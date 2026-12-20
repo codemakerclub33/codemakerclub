@@ -2,7 +2,7 @@ Lecția patru din Modulul șase. Cuvântul zilei, partea unu. Tabla de joc.
 
 Azi faci tabla: șase rânduri a câte cinci căsuțe și o tastatură. Scrii litere, ștergi și treci la rândul următor. Mâine colorăm literele.
 
-Ce facem azi. Poți scrie un cuvânt de cinci litere cu mouse-ul sau cu tastatura calculatorului.
+Ce facem azi. Poți scrie un cuvânt de cinci litere cu mouse-ul sau cu tastatura calculatorului. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Siguranța. Cuvintele de mâine sunt lucruri, animale sau natură. Fără nume de persoane și fără cuvinte urâte. Cuvântul rămâne în pagină.
 
@@ -20,6 +20,6 @@ Greșeli frecvente. Inversezi rândul cu coloana. Ștergi căsuța greșită. Fo
 
 Întrebări de verificare. Câte căsuțe sunt? Ce face Enter cu trei litere? De ce păstrăm tastele? De ce text content?
 
-Temă. Scrie pe hârtie opt cuvinte de cinci litere, fără diacritice și fără nume.
+Temă. Scrie într-un comentariu opt cuvinte de cinci litere, fără diacritice și fără nume.
 
 Urmează Lecția cinci: verde, galben și gri.

@@ -11,6 +11,8 @@
 ## Ce facem azi
 La final capitolele paginii tale sunt cartonașe cu chenar, colțuri rotunjite și umbră, cu spațiu între ele, într-o coloană centrată, iar imaginile nu mai ies din ele. Știi să măsori o cutie și să nu mai fii păcălit de `padding`. Dacă nu înțelegi cutia, nu poți așeza nimic în pagină: toate lecțiile următoare (meniu, grilă, telefon) se bazează pe ea.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -384,7 +386,7 @@ Faci etichete colorate în interiorul textului.
 
 ## Temă
 1. Termină cutiile paginii `tema.html`: coloană centrată, capitole ca niște cartonașe (chenar, colțuri rotunjite, umbră, `padding`, `margin`) și fișa pe scurt ca o cutie. Salvează în `Prenume_Nume_W3_L4`.  
-2. Refă **4 exemple la alegere** din cele 8, scrise de mână (nu copiate).  
+2. Refă **4 exemple la alegere** din cele 8, scrise de tine, în VS Code (nu copiate).  
 3. **Exemple pentru acasă.** Încearcă amândouă:
 
 **Acasă 1 — Chenar doar pe o latură.**

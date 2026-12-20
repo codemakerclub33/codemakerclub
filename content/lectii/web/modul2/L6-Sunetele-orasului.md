@@ -13,6 +13,8 @@ La final ai o pagină cu **sunetele unui oraș**: tramvaiul, clopotele și ploai
 
 > **Despre fișierele pe care le folosim:** sunetele și filmele pentru exerciții le primești de la un adult, într-un **pachet media**, sau le faci singur (de exemplu înregistrezi cu telefonul **sunetul ploii sau al unui instrument**). Nu punem filme sau sunete cu **voci sau persoane** fără acordul lor și al părinților. Nu folosim melodii luate din internet: au drepturi de autor. Fișierele se salvează cu **litere mici, fără spații și fără diacritice**: `tramvai.mp3`, `strada.mp4`.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -347,7 +349,7 @@ Fă o pagină despre **sunetele unui oraș ales de tine** (sau ale orașului tă
 
 ## Temă
 1. Fă o pagină „Sunetele sportului preferat” cu un tabel cu 3 sunete (de exemplu mingea, fluierul, pașii pe teren), câte un `<audio>` pentru fiecare, făcute de tine sau din pachetul media, și o descriere. Salvează în `Prenume_Nume_W2_L6`.  
-2. Refă **4 exemple la alegere** din cele 8, scrise de mână (nu copiate).  
+2. Refă **4 exemple la alegere** din cele 8, scrise de tine, în VS Code (nu copiate).  
 3. **Exemple pentru acasă.** Încearcă amândouă:
 
 **Acasă 1 — Sunet cu legendă: `figure` și `figcaption`.**

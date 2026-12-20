@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei sari peste cactuși. La atingere apare mesajul de sfârșit și, dacă e cazul, un record nou. Poți începe din nou.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Siguranță înainte de toate

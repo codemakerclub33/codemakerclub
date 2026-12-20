@@ -2,9 +2,9 @@ Lecția unu din Modulul șase. Vânătoare de monștri. Stare, timp și întâmp
 
 Începem jocurile din browser. Nouă vizuini, o creatură prietenoasă care iese dintr-una, tu apeși pe ea, iar timpul numără treizeci de secunde. Un joc are trei piese: starea, ceasul și regulile.
 
-Ce facem azi. Jocul pornește, mută creatura, crește scorul când o nimerești și se oprește la zero. Creatura, culorile și textele sunt ale tale.
+Ce facem azi. Jocul pornește, mută creatura, crește scorul când o nimerești și se oprește la zero. Creatura, culorile și textele sunt ale tale. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
-Siguranța. Creaturile sunt prietenoase. Se mută la zero virgulă opt secunde, fără licăriri și fără sunet. Recordul este doar un număr în browserul tău. Te joci singur sau cu un coleg alături.
+Siguranța. Creaturile sunt prietenoase. Se mută la zero virgulă opt secunde, fără licăriri și fără sunet. Recordul este doar un număr în browserul tău. Te joci singur, pe calculatorul tău.
 
 Instrucțiuni noi. Set interval repetă o funcție. Clear interval o oprește. Math punct floor cu Math punct random ori nouă dă un întreg de la zero la opt. Local storage ține minte recordul.
 
@@ -22,6 +22,6 @@ Greșeli frecvente. Egal în loc de trei egale. Paranteze după numele funcției
 
 Întrebări de verificare. Ce numere poate da întâmplarea pentru nouă vizuini? De ce fără paranteze? Ce face clear interval? De ce dezactivăm startul?
 
-Temă. Joacă pe rând cu familia și schimbă o singură regulă.
+Temă. Joacă trei runde singur. Notează scorurile într-un comentariu și schimbă o singură regulă, mai repede sau mai încet.
 
 Urmează Lecția doi: clickerul, cu ajutoare și salvare.

@@ -2,7 +2,7 @@ Lecția cinci. Meniul pe un rând: Flexbox și elementele pe rând.
 
 Până acum, elementele pe care le-ai pus în pagină stau una sub alta. Cu Flexbox le poți așeza pe un rând, le poți centra și le poți distanța. Azi îl folosim ca să transformi lista de linkuri din meniu într-un meniu orizontal. Lucrezi tot pe pagina ta, în același fișier de stil.
 
-Ce facem azi. La final pagina ta are un meniu orizontal, cu butoane pe un rând, centrate, cu spațiu între ele și care trec pe rândul următor când ecranul e îngust, și un subsol centrat. Aproape toate paginile de pe internet au un meniu pe un rând, iar Flexbox este cea mai simplă metodă să-l faci.
+Ce facem azi. La final pagina ta are un meniu orizontal, cu butoane pe un rând, centrate, cu spațiu între ele și care trec pe rândul următor când ecranul e îngust, și un subsol centrat. Aproape toate paginile de pe internet au un meniu pe un rând, iar Flexbox este cea mai simplă metodă să-l faci. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Display flex pune copiii pe un rând, pe părinte. Flex direction alege direcția. Justify content și align items așază elementele pe cele două axe. Gap pune spațiu între elemente, flex wrap lasă elementele să treacă pe rândul următor, iar flex unu dă unui element tot spațiul rămas.
 

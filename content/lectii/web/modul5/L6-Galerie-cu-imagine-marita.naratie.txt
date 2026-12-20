@@ -2,7 +2,7 @@ Lecția a șasea din Modulul cinci. Galeria. Imagine mărită.
 
 Azi construim pagina galerie: șase poze mici într-o grilă, iar când apeși una, ea apare mare, peste pagină, pe un fundal întunecat. Se închide cu un buton, cu clic pe fundal sau cu tasta Escape. Folosim HTML, CSS cu position fixed și object fit, și JavaScript cu evenimente, atributul hidden și focus.
 
-Obiectivul. Minim: șase imagini mici în grilă, cu text alternativ, iar la clic apare imaginea mărită, care se închide cu un buton. Complet: în plus imaginile sunt în butoane, fereastra se închide și cu Escape și cu clic pe fundal, focusul se mută pe butonul de închidere și revine pe poza apăsată, loading lazy și object fit cover.
+Obiectivul. Minim: șase imagini mici în grilă, cu text alternativ, iar la clic apare imaginea mărită, care se închide cu un buton. Complet: în plus imaginile sunt în butoane, fereastra se închide și cu Escape și cu clic pe fundal, focusul se mută pe butonul de închidere și revine pe poza apăsată, loading lazy și object fit cover. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Siguranța. Imaginile sunt din pachetul media sau făcute de tine, fără persoane. Fiecare are text alternativ care spune ce se vede. Fișierele sunt mici. Fiecare poză este într-un button, ca să poată fi apăsată și cu tastatura.
 
@@ -18,6 +18,6 @@ Greșeli frecvente: querySelector în loc de querySelectorAll, funcția apelată
 
 Întrebări de verificare. Ce face object fit cover? De ce este nevoie de regula pentru hidden? Ce face compararea ținta egal lightbox? De ce întoarcem focusul?
 
-Temă. Cere unui coleg să folosească galeria doar cu tastatura și repară ce nu a mers.
+Temă. Folosește galeria doar cu tastatura și repară ce nu a mers.
 
 Urmează Lecția șapte: pagina de contact cu verificare.

@@ -13,6 +13,8 @@ La finalul orei, site-ul are un buton care schimbă între mod luminos și întu
 
 Un mod întunecat poate ajuta pe cei care se uită mult la ecran sau care sunt sensibili la lumină. Iar un site care **respectă preferințele** oamenilor (de exemplu, mișcarea redusă) este mai prietenos pentru toți.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Siguranță înainte de toate
@@ -377,7 +379,7 @@ window.addEventListener("scroll", function () {
 4. Cum aflăm dacă omul vrea mișcare redusă?
 
 ## Temă
-Cere unui membru al familiei să încerce site-ul seara, în modul întunecat. Întreabă dacă toate textele se văd bine. Repară ce nu se vede. Salvează varianta în `Prenume_Nume_W5_L8`.
+Încearcă site-ul în modul întunecat. Verifică dacă toate textele se văd bine. Repară ce nu se vede. Salvează varianta în `Prenume_Nume_W5_L8`.
 
 ## Ce urmează — Lecția 9
 Ești testerul: **raportul de teste**. Verifici site-ul pe ecrane de mărimi diferite, doar cu tastatura, și repari ce găsești.

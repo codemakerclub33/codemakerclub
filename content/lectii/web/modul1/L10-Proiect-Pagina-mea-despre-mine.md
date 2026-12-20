@@ -9,7 +9,9 @@
 ---
 
 ## Ce facem azi
-La final ai un **site de proiecte**, scris de tine, curat, colorat și testat: o pagină de început, cartea ta de vizită, rețeta ta, colecția de linkuri și colțul cu poze, legate printr-un meniu. Nu învățăm tag-uri noi: **reiei proiectele din lecțiile 1–9 cu mici modificări** și le legi între ele. Așa vezi ce ai înțeles bine și ce mai trebuie exersat. Este și prima ta lucrare pe care o poți arăta familiei.
+La final ai un **site de proiecte**, scris de tine, curat, colorat și testat: o pagină de început, cartea ta de vizită, rețeta ta, colecția de linkuri și colțul cu poze, legate printr-un meniu. Nu învățăm tag-uri noi: **reiei proiectele din lecțiile 1–9 cu mici modificări** și le legi între ele. Așa vezi ce ai înțeles bine și ce mai trebuie exersat. Este și prima ta lucrare pe care o verifici singur, pe ecran.
+
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
 
 ---
 
@@ -24,7 +26,7 @@ La final ai un **site de proiecte**, scris de tine, curat, colorat și testat: o
 | 55–70 | Rețeta mea, din Lecția 4 (**Exemplul 5**) |
 | 70–85 | Colecția mea de linkuri, din Lecția 5 (**Exemplul 6**) |
 | 85–100 | Colțul meu cu poze, din Lecția 6 (**Exemplul 7**) |
-| 100–118 | Lista de verificare și test cu un coleg (**Exemplul 8**) |
+| 100–118 | Lista de verificare și verificare singur, pe ecran (**Exemplul 8**) |
 | 118–120 | Recap și temă |
 
 ---
@@ -48,10 +50,10 @@ Azi nu învățăm tag-uri noi. Reiei ce știi deja, din lecțiile trecute:
 ## 1. Planul
 
 ### Siguranță înainte de toate
-Este un site despre tine, dar rămâne **al tău și al profesorului**. Nu scrie în el:
+Este un site despre tine, dar rămâne **pe calculatorul tău**. Nu scrie în el:
 - numele complet, adresa, orașul, numele școlii sau numărul de telefon;
 - adresa ta reală de e-mail;
-- poze cu fața ta sau a altor persoane. Folosește un **desen**, un avatar făcut de tine sau o imagine aleasă cu profesorul.
+- poze cu fața ta sau a altor persoane. Folosește un **desen**, un avatar făcut de tine sau o imagine din pachetul de poze.
 
 Scrie doar **prenumele** (sau o poreclă) și lucruri pe care ai voie să le arăți: animale, jocuri, mâncare, hobby-uri, culori.
 
@@ -72,7 +74,7 @@ Apoi scrie sub fiecare căsuță ce proiect din modul reiei:
 | Acasă | `index.html` | „Prima mea pagină” (Lecția 1): titlu, bun venit și lista de pagini |
 | Cartea mea de vizită | `carte.html` | „Cartea mea de vizită” (Lecția 2): titlu și trei paragrafe |
 | Rețeta mea | `reteta.html` | „Rețeta mea” (Lecția 4): lista cu buline și lista numerotată |
-| Colecția mea de linkuri | `linkuri.html` | „Colecția mea de linkuri” (Lecția 5): linkuri alese cu profesorul |
+| Colecția mea de linkuri | `linkuri.html` | „Colecția mea de linkuri” (Lecția 5): linkuri din pachetul de poze sau făcute de tine |
 | Colțul meu cu poze | `poze.html` | „Colțul meu cu poze” (Lecția 6): imagini cu `alt` și legendă |
 
 Dacă ai păstrat folderele din lecțiile trecute, **copiază paginile de acolo** și schimbă ce trebuie. Dacă nu, le scrii din nou, după exemplele de mai jos.
@@ -81,7 +83,7 @@ Dacă ai păstrat folderele din lecțiile trecute, **copiază paginile de acolo*
 - [ ] Scrie într-un comentariu harta site-ului tău, cu cele cinci pagini  
 - [ ] Scrie într-un comentariu ce reiei în fiecare pagină  
 - [ ] Alege 3–4 culori care se potrivesc și scrie culorile într-un comentariu  
-- [ ] Pregătește imaginile (desene, avatar sau poze alese cu profesorul) într-un folder `imagini`  
+- [ ] Pregătește imaginile (desene, avatar sau poze din pachetul de poze sau făcute de tine) într-un folder `imagini`  
 - [ ] Scrie pe hartă și o a șasea pagină, `tema.html`, pentru articolul tău de pe Wikipedia, cu capitolele făcute în lecțiile 2–9  
 
 ---
@@ -201,7 +203,7 @@ Folosește rețeta ta (sau topul tău). Modificarea de azi: titlurile `<h2>` au 
 ```html
 <!-- Colecția mea de linkuri · Ana -->
 <h1 id="sus" style="color: tomato;">Colecția mea de linkuri</h1>
-<p>Site-uri alese împreună cu profesorul.</p>
+<p>Site-uri potrivite pentru copii.</p>
 
 <h2 style="color: navy;">Să învăț</h2>
 <ul>
@@ -233,7 +235,7 @@ Alege **tu** site-urile. Modificarea de azi: în loc de un link spre `despre.htm
 </figure>
 ```
 
-Pune 2–3 imagini, fiecare cu `alt` și legendă. Dacă o imagine nu apare, verifică numele fișierului și folderul `imagini`. Folosește desene sau imagini alese cu profesorul, nu poze cu fețe.
+Pune 2–3 imagini, fiecare cu `alt` și legendă. Dacă o imagine nu apare, verifică numele fișierului și folderul `imagini`. Folosește desene sau imagini din pachetul de poze sau făcute de tine, nu poze cu fețe.
 
 **Încearcă tu (12 min)**  
 - [ ] Copiază în folder pagina cu articolul tău de pe Wikipedia, făcută în lecțiile trecute, și redenumește-o `tema.html`  
@@ -245,7 +247,7 @@ Pune 2–3 imagini, fiecare cu `alt` și legendă. Dacă o imagine nu apare, ver
 
 ## 4. Verificare
 
-### Exemplul 8 — Lista de verificare și testul cu un coleg
+### Exemplul 8 — Lista de verificare și verificarea singur, pe ecran
 
 Înainte să spui „Am terminat”, parcurge lista. Pune o bifă doar la ce este **adevărat**:
 
@@ -260,17 +262,17 @@ Pune 2–3 imagini, fiecare cu `alt` și legendă. Dacă o imagine nu apare, ver
 - [ ] Nu există date personale (nume complet, adresă, telefon, poze cu fețe)  
 - [ ] În DevTools, fila Console, nu apar mesaje „404”  
 
-Apoi stai lângă un coleg. Fiecare deschide site-ul celuilalt cu Live Server și:
+Apoi deschide site-ul tău cu Live Server și:
 1. parcurge **toate** paginile prin meniu;  
 2. caută un link sau o imagine care nu merge;  
-3. spune **un lucru reușit** și **un lucru de îmbunătățit**.  
+3. notează într-un comentariu **un lucru reușit** și **un lucru de îmbunătățit**.  
 
-Notează sugestiile și repară ce ai de reparat.
+Repară cel puțin un lucru după verificare.
 
 **Încearcă tu (8 min)**  
 - [ ] Parcurge lista de verificare și repară ce nu este bifat  
-- [ ] Fă testul cu un coleg și notează un lucru reușit și unul de îmbunătățit  
-- [ ] Repară cel puțin un lucru după sugestia colegului  
+- [ ] Verifică site-ul singur, pe ecran, și notează un lucru reușit și unul de îmbunătățit  
+- [ ] Repară cel puțin un lucru după verificare  
 
 ---
 
@@ -296,10 +298,10 @@ Fă folderul `Prenume_Nume_W1_L10` cu paginile `index.html`, `carte.html` și `p
 Adaugi restul proiectelor și pui ordine în cod:
 
 - [ ] Ai `reteta.html` cu o listă cu buline și una numerotată  
-- [ ] Ai `linkuri.html` cu un link către un site ales cu profesorul, care se deschide într-o filă nouă  
+- [ ] Ai `linkuri.html` cu un link către un site ales de tine, potrivit pentru copii, care se deschide într-o filă nouă  
 - [ ] Meniul are cinci linkuri, iar paginile au comentarii pe secțiuni  
 - [ ] Codul este indentat, iar lista de verificare este bifată  
-- [ ] Ai testat site-ul cu un coleg și ai reparat un lucru  
+- [ ] Ai verificat site-ul singur, pe ecran, și ai reparat un lucru  
 
 ---
 
@@ -341,13 +343,13 @@ Ai învățat să creezi o pagină cu schelet, titluri și paragrafe, text îngr
 - Cum cauți o greșeală pas cu pas?
 
 ## Temă
-1. Alege **un lucru de îmbunătățit** din feedbackul colegului sau din lista de verificare și corectează acel lucru. Notează într-un comentariu ce ai schimbat. Adu la ora următoare, în folderul `Prenume_Nume_W1_L10`, versiunea finală.  
+1. Alege **un lucru de îmbunătățit** din lista de verificare și corectează acel lucru. Notează într-un comentariu ce ai schimbat. Păstrează versiunea finală în folderul `Prenume_Nume_W1_L10`.  
 2. **Autoevaluare.** Într-un comentariu din cod, pune câte o notă de la 1 la 5 pentru fiecare: ordinea codului, aspectul paginilor, linkurile, imaginile, textul scris de tine. Scrie ce vei face mai bine data viitoare.  
 3. **Fișa greșelilor.** Scrie într-un comentariu trei greșeli făcute în acest modul și cum ai găsit și cum ai reparat fiecare greșeală.  
-4. **Întrebări pentru profesor.** Scrie două întrebări despre HTML la care nu ai primit încă răspuns. Vor fi folosite în Modulul 2.  
+4. **Întrebări rămase.** Scrie într-un comentariu două întrebări despre HTML la care vrei să cauți răspunsul în **Greșeli frecvente** sau în lecțiile următoare.  
 5. **Exemplu pentru acasă.**
 
-**Acasă 1 — Un minut despre site-ul tău.** Pregătește o prezentare de **un minut**. Poți folosi acest plan:
+**Acasă 1 — Un minut despre site-ul tău.** Completează verificarea de **un minut** într-un comentariu. Poți folosi acest plan:
 
 1. „Site-ul meu se numește … și este despre …”  
 2. „Are … pagini: …”  
@@ -355,7 +357,7 @@ Ai învățat să creezi o pagină cu schelet, titluri și paragrafe, text îngr
 4. „Cel mai greu lucru a fost … și am rezolvat așa: …”  
 5. „Ce vreau să învăț mai departe: …”
 
-> Dacă ai ceva care nu merge, spune și asta: „Am o greșeală pe care nu am reușit să o repar”. Nimeni nu are un cod perfect, iar a vorbi despre greșeli este o parte din meserie.
+> Dacă ai ceva care nu merge, scrie și asta: „Am o greșeală pe care nu am reușit să o repar”. Nimeni nu are un cod perfect, iar a nota greșelile este o parte din meserie.
 
 ## Ce urmează — Modulul 2: HTML II
 Învățăm lucruri noi: **tabele**, **formulare**, **audio și video**, **taguri cu înțeles** și **clase** pentru organizarea paginii. Sunt pașii spre un site cu adevărat complet.
@@ -364,8 +366,8 @@ Ai învățat să creezi o pagină cu schelet, titluri și paragrafe, text îngr
 
 ## Răspunsuri
 - **Quiz final de modul:** (1) HTML = structura (scheletul), CSS = aspectul (culori, fonturi), JavaScript = comportamentul (ce se întâmplă la click); (2) `</html>` (ultimul tag deschis se închide primul); (3) `<a href="despre.html">Despre mine</a>`; (4) `<img src="imagini/poza.jpg" alt="descriere">`; `alt` spune în cuvinte ce se vede, apare dacă imaginea nu se încarcă și este citit pentru cei care nu văd; (5) cu `style="background-color: lightyellow;"` pe `<body>`; (6) „un folder mai sus”; (7) salvezi, citești ce vezi, cauți mai sus de locul efectului, verifici lista de suspecți (tag neînchis, ghilimele, nume de fișier, `:` și `;`), schimbi un singur lucru odată sau comentezi bucăți de cod.  
-- **Evaluare sugerată (20 puncte):** schelet corect în fiecare pagină (3); meniu identic și funcțional (3); titluri și paragrafe (2); cele două tipuri de liste (2); imagini cu `alt` care se văd (3); culori consecvente și citibile (2); cod indentat și comentarii (2); fără date personale (1); testul cu un coleg (2).  
-- **Siguranță:** verificați înainte de orice prezentare publică să nu existe date personale și poze cu fețe. Folosiți desene sau avatare. Atenție la paginile copiate din lecțiile vechi: unele exemple de acolo conțin un oraș sau alte detalii care nu trebuie să rămână.  
+- **Evaluare sugerată (20 puncte):** schelet corect în fiecare pagină (3); meniu identic și funcțional (3); titluri și paragrafe (2); cele două tipuri de liste (2); imagini cu `alt` care se văd (3); culori consecvente și citibile (2); cod indentat și comentarii (2); fără date personale (1); verificarea pe ecran (2).  
+- **Siguranță:** verifică înainte să arăți site-ul pe ecran să nu existe date personale și poze cu fețe. Folosește desene sau avatare. Atenție la paginile copiate din lecțiile vechi: unele exemple de acolo conțin un oraș sau alte detalii care nu trebuie să rămână.  
 - **Greșeli frecvente la verificare:** un singur `<h1>` pe pagină, `alt` la fiecare imagine, nume de fișiere cu litere mici, fără spații, linkuri vechi către pagini care nu mai există.  
 - **Dacă ritmul clasei este lent:** facem doar Minim (trei pagini) și lăsăm `reteta.html` și `linkuri.html` pentru acasă.  
-- **Tema, punctul 4:** adunați întrebările și folosiți-le la începutul Modulului 2.
+- **Tema, punctul 4:** păstrează întrebările într-un comentariu și caută răspunsul în **Greșeli frecvente** sau în lecțiile următoare.

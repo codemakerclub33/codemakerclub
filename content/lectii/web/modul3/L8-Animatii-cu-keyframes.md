@@ -11,6 +11,8 @@
 ## Ce facem azi
 La final capitolele paginii tale apar lin, unul după altul, un cuvânt important pulsează blând, iar în banner un delfin (sau ce alegi tu) înoată încoace și încolo, iar cine nu vrea mișcare nu vede nimic din toate acestea. O animație blândă face pagina plăcută. Una prea mare sau prea rapidă obosește ochii și poate fi chiar supărătoare pentru unii oameni, de aceea o facem **puțină și blândă**.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -406,7 +408,7 @@ Faci animația mai interesantă, tot blând.
 
 ## Temă
 1. Termină animațiile paginii `tema.html`: capitole care apar pe rând, un personaj care înoată în banner, un cuvânt care pulsează blând și `prefers-reduced-motion` la sfârșit. Salvează în `Prenume_Nume_W3_L8`.  
-2. Refă **4 exemple la alegere** din cele 8, scrise de mână (nu copiate).  
+2. Refă **4 exemple la alegere** din cele 8, scrise de tine, în VS Code (nu copiate).  
 3. **Exemple pentru acasă.** Încearcă amândouă:
 
 **Acasă 1 — Fișa vine din stânga.**

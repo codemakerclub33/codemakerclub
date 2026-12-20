@@ -2,7 +2,7 @@ Lecția trei din Modulul șase. Simon spune. O listă pe care o arăți pe rând
 
 Calculatorul aprinde patru culori pe rând. Tu le repeți în aceeași ordine. La fiecare rundă se adaugă o culoare.
 
-Ce facem azi. Patru butoane, o ordine care se lungește și recordul celei mai lungi ordini repetate. Culorile pot fi ale tale.
+Ce facem azi. Patru butoane, o ordine care se lungește și recordul celei mai lungi ordini repetate. Culorile pot fi ale tale. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Siguranța. Fiecare culoare stă aprinsă zero virgulă șase secunde. Fără licăriri. Recordul este un număr, cu cheia record Simon.
 

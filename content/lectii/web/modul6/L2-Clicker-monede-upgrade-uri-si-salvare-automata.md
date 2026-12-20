@@ -13,6 +13,8 @@ La finalul orei ai un buton mare, trei îmbunătățiri cu preț care crește ș
 
 Datele stau într-o listă de obiecte. Dacă adaugi un obiect nou, pagina îl arată singură.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Siguranță înainte de toate
@@ -308,7 +310,7 @@ De ce ținem îmbunătățirile într-o listă? Ce face `JSON.stringify`? De ce 
 4. Ce se întâmplă dacă încerci să cumperi fără destule monede?
 
 ## Temă
-Joacă cinci minute, închide pagina și deschide-o din nou. Spune familiei ce a rămas salvat și ce nu. Adaugă o îmbunătățire cu numele tău de joc, nu cu numele tău real.
+Joacă cinci minute, închide pagina și deschide-o din nou. Notează într-un comentariu ce a rămas salvat și ce nu. Adaugă o îmbunătățire cu numele tău de joc, nu cu numele tău real.
 
 ## Ce urmează — Lecția 3
 **Simon spune**: calculatorul arată o ordine de culori, iar tu o repeți. Ordinea se lungește cu câte un pas.

@@ -245,4 +245,4 @@ Scoți 🔵 numărul aleatoriu și pui la 🟢 **Motor On For** un timp **fix**,
 ---
 
 ## Ce urmează — Lecția 4
-Construim o **alarmă de paznic**: un semnal pornește când senzorul vede că s-a apropiat cineva.
+Construim **Delfinul**. Prima jumătate este baza, cu ajutor. A doua jumătate este corpul, doar după pozele de pe calculator.

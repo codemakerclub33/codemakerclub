@@ -2,7 +2,7 @@ Lecția șase din Modulul șase. Canvas. Desenăm și mișcăm o minge.
 
 Azi desenezi pe o pânză. Mingea cade, sare și pierde puțină viteză. O poți opri, împinge în sus și îi schimbi culoarea.
 
-Ce facem azi. Mingea se mișcă singură și se oprește când îi ceri. Dacă sistemul cere mișcare redusă, jocul pornește oprit.
+Ce facem azi. Mingea se mișcă singură și se oprește când îi ceri. Dacă sistemul cere mișcare redusă, jocul pornește oprit. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Siguranța. Nu clipim culorile. Butonul Pornește este la vedere când mișcarea este oprită.
 
@@ -20,6 +20,6 @@ Greșeli frecvente. Uiți dt. Apelezi cadrul imediat. Uiți să resetezi timpul 
 
 Întrebări de verificare. În ce unitate este dt? De ce înmulțești viteza cu dt? Ce păstrează săritura? Când pornește jocul oprit?
 
-Temă. Pe hârtie, trei cadre, și semnul vitezei.
+Temă. Într-un comentariu, trei cadre, și semnul vitezei.
 
 Urmează Lecția șapte: personajul care sare.

@@ -11,6 +11,8 @@
 ## Ce facem azi
 La final ai **colțul tău cu poze**: o pagină cu trei imagini din folderul `imagini`, fiecare cu legendă și text `alt`, și una dintre ele e și link. Știi să pui o imagine cu `<img>`, să ții pozele în foldere ordonate și să le scrii descrieri, ca să le înțeleagă toată lumea. Imaginile fac o pagină vie, dar o imagine care **nu se vede** din cauza unei greșeli de adresă arată urât, de aceea azi înveți cum se găsesc fișierele.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -47,16 +49,16 @@ Din lecția trecută ții minte că:
 - numele de fișiere se scriu cu litere mici, fără spații și fără diacritice.
 
 ### Ce ne trebuie azi: imaginile
-Ai nevoie de **3 imagini** ale **animalului tău preferat** (sau ale unui lucru care îți place): poze făcute de tine, desene fotografiate sau imaginile din **pachetul de poze** primit de la profesor. Pune imaginile într-un folder.
+Ai nevoie de **3 imagini** ale **animalului tău preferat** (sau ale unui lucru care îți place): poze făcute de tine, desene fotografiate sau imaginile din **pachetul de poze** de pe calculatorul clubului. Pune imaginile într-un folder.
 
-> **Despre imaginile din internet:** nu copia imaginile din orice loc. Multe sunt protejate și nu ai voie să le folosești în paginile tale. Alege imaginile **împreună cu profesorul** (există site-uri cu imagini libere) sau folosește **poze și desene făcute de tine**.  
+> **Despre imaginile din internet:** nu copia imaginile din orice loc. Multe sunt protejate și nu ai voie să le folosești în paginile tale. Folosește **poze și desene făcute de tine**, imaginile din **pachetul de poze** sau imagini cu licență liberă, după pașii din lecție.  
 > **Fără poze cu oameni** (nici cu tine, nici cu alții) într-o pagină pe care o vede altcineva, dacă nu are acordul părinților.
 
 **Încearcă tu (10 min)**  
 - [ ] Creează folderul `Prenume_Nume_W1_L6` și fișierul `index.html` cu scheletul scris de tine  
 - [ ] Pune cele 3 imagini într-un folder `imagini` din interiorul folderului proiectului, cu nume simple (`pisica1.jpg`, `pisica2.jpg`, `pisica3.jpg`)  
 - [ ] Copiază în folder pagina `wikipedia.html` din lecția trecută  
-- [ ] Alege **împreună cu profesorul** două imagini din articolul tău de pe Wikipedia, doar dintre cele cu licență liberă (profesorul verifică pagina imaginii), și salvează-le în folderul `imagini`, cu nume simple  
+- [ ] Alege două imagini din articolul tău de pe Wikipedia, doar dintre cele cu licență liberă (verifici pagina imaginii), și salvează-le în folderul `imagini`, cu nume simple. Dacă te blochezi, cauți cauza în **Greșeli frecvente**  
 - [ ] Scrie într-un fișier `tema.txt` de unde e fiecare imagine  
 
 > De aici înainte, exemplele arată doar ce scrii **în interiorul `<body>`**.
@@ -214,7 +216,7 @@ Acum, dacă apeși pe imagine, mergi la linkul din `href`. La fel cum ai pus tex
 
 **Încearcă tu (10 min)**  
 - [ ] Pune o imagine cu legendă sub ea  
-- [ ] Fă o imagine care e și link spre o altă pagină din folderul tău sau spre un site ales cu profesorul  
+- [ ] Fă o imagine care e și link spre o altă pagină din folderul tău sau spre un site ales de tine, potrivit pentru copii  
 - [ ] În `wikipedia.html`, pune fiecare imagine într-un `<figure>`, cu legendă  
 - [ ] Scrie în legendă și sursa: „Imagine: Wikipedia, articolul …”  
 - [ ] Fă din prima imagine un link spre articolul de pe Wikipedia  
@@ -289,7 +291,7 @@ Completezi colțul cu poze:
 - [ ] Ai un `<h1>` cu titlul colțului tău și un paragraf de prezentare  
 - [ ] Fiecare imagine are `width` și o legendă (`<figure>`), sub un titlu `<h2>`  
 - [ ] Una dintre imagini este și link  
-- [ ] Folosești poze și desene făcute de tine sau alese cu profesorul  
+- [ ] Folosești poze și desene făcute de tine sau din pachetul de poze sau făcute de tine  
 
 ---
 
@@ -314,7 +316,7 @@ Faci colțul cu poze mai mare și mai ordonat.
 6. **Imaginea e deformată** — ai pus `width` și `height` care nu se potrivesc; lasă doar `width`.  
 7. **Ai majuscule, spații sau diacritice în numele pozei** — redenumește fișierul: `pisica1.jpg`.  
 8. **Pozele sunt foarte mari** — pagina se încarcă încet; micșorează imaginile.  
-9. **Ai folosit o poză din internet fără voie** — folosește poze ale tale sau imagini libere, alese cu profesorul.  
+9. **Ai folosit o poză din internet fără voie** — folosește poze ale tale sau imagini libere, din pachetul de poze sau făcute de tine.  
 
 ---
 
@@ -336,13 +338,13 @@ Faci colțul cu poze mai mare și mai ordonat.
 
 ## Temă
 1. Fă o pagină `index.html` cu **o galerie de 4 imagini** despre ceva ce iubești (un joc, un loc, un sport): fiecare cu `alt`, legendă și o poveste scurtă în paragraf. Pune imaginile într-un folder `imagini` în folderul `Prenume_Nume_W1_L6`.  
-2. Refă **4 exemple la alegere** din cele 8, scrise de mână (nu copiate).  
+2. Refă **4 exemple la alegere** din cele 8, scrise de tine, în VS Code (nu copiate).  
 3. **Exemple pentru acasă.** Încearcă amândouă:
 
 **Acasă 1 — Mărimea fișierului.**
 
 O poză făcută cu telefonul poate avea **5 sau 10 MB**. Pe o pagină cu multe astfel de poze, totul se încarcă încet. Pentru pagina ta:
-- alege imagini **sub 500 KB** fiecare (profesorul te ajută să le micșorezi);  
+- alege imagini **sub 500 KB** fiecare (dacă sunt mai mari, le micșorezi în editorul de imagini de pe calculator);  
 - dă imaginilor nume **scurte, cu litere mici, fără spații și fără diacritice**: `pisica1.jpg`, nu `Poză Pisică Foarte Frumoasă.JPG`.
 
 > Numele din `src` trebuie să fie **exact** ca numele fișierului, inclusiv terminația. Dacă fișierul e `pisica1.jpg`, `src="pisica1.png"` nu merge.
@@ -357,7 +359,7 @@ O poză făcută cu telefonul poate avea **5 sau 10 MB**. Pe o pagină cu multe 
 1. Imaginea poate **dispărea** oricând, dacă cel care o ține o șterge.  
 2. Poate fi **protejată**: nu ai voie să o folosești fără acordul celui care a făcut imaginea.  
 
-De aceea, imaginile paginilor tale le **ții în folderul tău**, iar pe cele din internet le folosești doar dacă ele sunt libere și le alegi cu profesorul.
+De aceea, imaginile paginilor tale le **ții în folderul tău**, iar pe cele din internet le folosești doar dacă ele sunt libere și le alegi din pachetul de poze sau de pe Wikipedia, cu licență liberă.
 
 4. **Încă patru exerciții (B–E):**
 

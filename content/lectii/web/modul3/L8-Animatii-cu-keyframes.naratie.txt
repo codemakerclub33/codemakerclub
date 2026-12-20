@@ -2,7 +2,7 @@ Lecția opt. Apariții pe rând: animații cu keyframes.
 
 La tranziție elementul se mișcă doar când ceri tu, cu mouse-ul. O animație pornește singură și poate avea mai mulți pași. Azi faci capitolele paginii tale să apară lin, unul după altul, când se încarcă pagina, și înveți să respecți oamenii care nu vor mișcare pe ecran. Lucrezi tot pe pagina ta, în același fișier de stil.
 
-Ce facem azi. La final capitolele paginii tale apar lin, unul după altul, un cuvânt important pulsează blând, iar în banner un delfin, sau ce alegi tu, înoată încoace și încolo, iar cine nu vrea mișcare nu vede nimic din toate acestea. O animație blândă face pagina plăcută. Una prea mare sau prea rapidă obosește ochii și poate fi chiar supărătoare, de aceea o facem puțină și blândă.
+Ce facem azi. La final capitolele paginii tale apar lin, unul după altul, un cuvânt important pulsează blând, iar în banner un delfin, sau ce alegi tu, înoată încoace și încolo, iar cine nu vrea mișcare nu vede nimic din toate acestea. O animație blândă face pagina plăcută. Una prea mare sau prea rapidă obosește ochii și poate fi chiar supărătoare, de aceea o facem puțină și blândă. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Keyframes este rețeta animației: ce se schimbă. Animation o pornește pe un element. Animation delay așteaptă înainte de pornire. Infinite alternate repetă mișcarea înainte și înapoi. Opacity spune cât de vizibil este elementul, de la zero la unu. Prefers reduced motion oprește mișcarea la cerere.
 

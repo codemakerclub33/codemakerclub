@@ -2,7 +2,7 @@ Lecția opt. Mini-site despre mine.
 
 Până acum ai făcut pagini singure. Un site adevărat are mai multe pagini, legate printr-un meniu. Azi construiești primul tău mini-site, cu trei pagini.
 
-Ce facem azi. La final ai primul tău mini-site despre tine, cu trei pagini legate printr-un meniu, același fundal colorat și un titlu diferit în fila fiecărei pagini. Știi să faci mai multe pagini în același folder, să le legi cu linkuri, să pui același meniu în fiecare pagină și să găsești de ce un link nu merge.
+Ce facem azi. La final ai primul tău mini-site despre tine, cu trei pagini legate printr-un meniu, același fundal colorat și un titlu diferit în fila fiecărei pagini. Știi să faci mai multe pagini în același folder, să le legi cu linkuri, să pui același meniu în fiecare pagină și să găsești de ce un link nu merge. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Index punct html este prima pagină a site-ului. Meniul este o linie de linkuri spre toate paginile, copiată în fiecare pagină. Pentru o pagină dintr-un subfolder scrii numele folderului, bară, numele paginii. Iar două puncte și bară înseamnă un folder mai sus. Eroarea patru zero patru înseamnă că browserul nu a găsit fișierul.
 

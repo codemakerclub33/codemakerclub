@@ -3,7 +3,7 @@
 **Modulul 6 · Jocuri web · 2 ore**  
 **Code Maker Club · Web Game Maker**
 
-> Ai făcut șapte jocuri. Azi le pui într-o **colecție**: un cartonaș pentru fiecare, un buton „Joacă” și recordul citit din browser. La final prezinți colecția.  
+> Ai făcut șapte jocuri. Azi le pui într-o **colecție**: un cartonaș pentru fiecare, un buton „Joacă” și recordul citit din browser. La final verifici colecția singur, pe ecran.  
 > Proiect: **„Colecția mea de jocuri”** · folder: `Prenume_Nume_W6_L10` (ex. `Ana_Pop_W6_L10`)
 
 ---
@@ -11,13 +11,15 @@
 ## Ce facem azi
 La finalul orei ai o pagină cu cartonașe făcute dintr-o listă. Din fiecare joc te poți întoarce la colecție. Recordurile sunt numerele salvate în lecțiile trecute.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Siguranță înainte de toate
 - Colecția stă pe calculatorul tău. Nu o publicăm azi.  
 - Recordurile sunt numere. Nu adăugăm nume, vârstă sau școală.  
 - Dacă un joc nu este gata, cartonașul poate spune „în lucru”. Nu lăsăm un link stricat.  
-- Prezentarea este pentru colegi și pentru un adult.
+- Verificarea o faci singur, pe ecran.
 
 ---
 
@@ -29,7 +31,7 @@ La finalul orei ai o pagină cu cartonașe făcute dintr-o listă. Din fiecare j
 | 20–40 | Pagina (**Exemplul 2**) |
 | 40–70 | Lista și recordurile (**Exemplul 3**) |
 | 70–95 | Cartonașele și întoarcerea (**Exemplul 4**) |
-| 95–120 | Prezentarea |
+| 95–120 | Verificarea finală |
 
 ---
 
@@ -182,7 +184,7 @@ for (const joc of jocuri) {
 | | Ce trebuie |
 |--|------------|
 | **Minim** | O pagină cu cel puțin 3 jocuri care pornesc, fiecare cu buton „Joacă”. |
-| **Complet** | Șapte cartonașe din listă, recordurile citite în siguranță, link de întoarcere în fiecare joc și o prezentare de două minute. |
+| **Complet** | Șapte cartonașe din listă, recordurile citite în siguranță, link de întoarcere în fiecare joc și o verificare de două minute, în comentarii. |
 
 ### Exercițiul A — Colecția (obligatoriu)
 `Prenume_Nume_W6_L10` deschide jocurile tale.
@@ -204,7 +206,7 @@ De ce facem cartonașele dintr-o listă? De ce `Number`? De ce clickerul nu folo
 
 **Gata când:**  
 - [ ] Poți juca și te poți întoarce  
-- [ ] Ai spus colegilor ce joc îți place și de ce
+- [ ] Ai scris într-un comentariu ce joc îți place și de ce
 
 ---
 
@@ -227,7 +229,7 @@ De ce facem cartonașele dintr-o listă? De ce `Number`? De ce clickerul nu folo
 2. O listă descrie colecția.  
 3. Cartonașele se fac din listă.  
 4. Recordul se citește ca număr, iar textul stricat devine 0.  
-5. Prezinți ce ai construit tu.
+5. Verifici ce ai construit tu, pe ecran.
 
 ## Quiz scurt
 1. De ce nu punem în colecție și lecția 4, și lecția 5?  
@@ -236,7 +238,7 @@ De ce facem cartonașele dintr-o listă? De ce `Number`? De ce clickerul nu folo
 4. Ce fel de date avem voie să salvăm?
 
 ## Temă
-Arată colecția familiei. Alege un joc și spune o regulă pe care ai scris-o tu, nu una copiată. Păstrează folderul `Prenume_Nume_W6_L10`.
+Deschide colecția pe ecran. Alege un joc și scrie într-un comentariu o regulă pe care ai scris-o tu, nu una copiată. Păstrează folderul `Prenume_Nume_W6_L10`.
 
 ## Ce urmează
 Ai încheiat **Jocuri web**. Poți relua orice modul și îți poți îmbunătăți un joc, păstrând aceleași reguli de siguranță: fără date personale, fără licăriri, fără imagini luate de pe internet.

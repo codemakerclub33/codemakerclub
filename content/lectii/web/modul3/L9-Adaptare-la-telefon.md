@@ -11,6 +11,8 @@
 ## Ce facem azi
 La final pagina ta se vede bine și pe calculator, și pe telefon: pe telefon lista din stânga, capitolele și cifrele stau într-o singură coloană, meniul stă pe verticală, cu butoane mari, titlul e mai mic și nu apare derulare pe orizontală. Aproape jumătate din vizitatorii unui site vin de pe telefon, deci o pagină care nu arată bine acolo pierde cititori.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -214,7 +216,7 @@ Azi pagina primește un rând cu **trei cifre**, ca pe o fișă. Copiază-l în 
 </section>
 ```
 
-Scrie **trei cifre adevărate despre subiectul tău** (verifică-le într-o carte sau cu profesorul). Până îi dăm stil, cele trei cutii stau una sub alta.
+Scrie **trei cifre adevărate despre subiectul tău** (verifică-le într-o carte sau în articolul tău). Până îi dăm stil, cele trei cutii stau una sub alta.
 
 ### Exemplul 6 — Trei pe un rând, una sub alta pe telefon
 
@@ -430,7 +432,7 @@ Faci pagina să se adapteze și fără multe reguli `@media`.
 
 ## Temă
 1. Termină adaptarea paginii `tema.html` la telefon: `viewport`, o regulă `@media` cu o coloană, meniu pe verticală cu butoane mari, titlu mai mic, fără derulare pe orizontală. Salvează în `Prenume_Nume_W3_L9`.  
-2. Refă **4 exemple la alegere** din cele 8, scrise de mână (nu copiate).  
+2. Refă **4 exemple la alegere** din cele 8, scrise de tine, în VS Code (nu copiate).  
 3. **Exemple pentru acasă.** Încearcă amândouă:
 
 **Acasă 1 — Fișa pe scurt, mai mică pe telefon.**
@@ -485,6 +487,6 @@ Folosim tot ce am învățat în Modulul 3 ca să ducem **articolul tău** la fo
 - **Tema, exercițiul C:** (1) `@media (max-width: 500px) { h1 { font-size: 1.5rem; } }`; (2) în același `@media`: `.meniu { flex-direction: column; }`; (3) `img { max-width: 100%; height: auto; }`.  
 - **Tema, exercițiul D:** (1) lipsesc parantezele: `@media (max-width: 600px)`; (2) `600` trebuie `600px`; (3) lipsește acolada de închidere a lui `@media`.  
 - **Tema, exercițiul E:** pentru ca regulile din `@media` să poată înlocui regulile de dinainte; pentru că mulți oameni folosesc telefonul; pentru că degetul e mai gros decât cursorul și poate apăsa pe mai multe butoane.  
-- **Dacă ritmul clasei este lent:** Exemplele 2 și 5 se pot face scurt; Exemplele 1, 3, 4 și 7 sunt obligatorii. Cifrele (Exemplul 6) sunt piesa nouă a paginii și se pot termina acasă. DevTools în modul telefon poate fi făcut de profesor pe ecranul mare, apoi repetat de elevi.  
+- **Dacă ritmul clasei este lent:** Exemplele 2 și 5 se pot face scurt; Exemplele 1, 3, 4 și 7 sunt obligatorii. Cifrele (Exemplul 6) sunt piesa nouă a paginii și se pot termina acasă. DevTools în modul telefon îl deschizi tu, după pașii din lecție. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**.  
 - **Bonus (indicii):** (1) și (2): după ce ștergi regulile vechi din `@media`, trage de marginea ferestrei și verifică dacă pagina se adaptează singură; (3) `@media` mai mare (900px) se scrie **înaintea** celui mai mic (600px), ca cel mic să îl poată bate; (4) butonul de rotire este în bara de sus din modul dispozitiv.  
 - **Notă informativă:** `clamp()`, `vw`, `auto-fit` și `minmax` apar doar în Bonus. Dacă nu vezi modul telefon în DevTools, poți trage de marginea ferestrei browserului. Verifică să nu ai derulare pe orizontală.

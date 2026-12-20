@@ -11,6 +11,8 @@
 ## Ce facem azi
 La final ai un clasament de jocuri: o listă de fișe (nume și notă) pe care o afișezi numerotat, în care adaugi un joc nou, calculezi media notelor și găsești jocul cu nota cea mai mare. Știi să creezi o listă și să citești un element după poziție, să adaugi și să scoți elemente (`push`, `pop`), să cauți cu `includes`, să parcurgi lista cu `for` și cu `for…of`, să calculezi o sumă, o medie și un maxim, să creezi un obiect cu proprietăți, să faci o listă de obiecte și să dai un obiect unei funcții. Aproape orice program lucrează cu mai multe lucruri deodată: monștrii dintr-un joc, produsele dintr-un coș, scorurile jucătorilor. Lista de obiecte este cea mai folosită structură din aplicațiile adevărate.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -542,7 +544,7 @@ Faci clasamentul mai deștept, cu sortare și alegeri la întâmplare.
 
 ## Temă
 1. Termină `Prenume_Nume_W4_L8` (Minim, apoi Complet).  
-2. Refă **4 exemple la alegere** din cele 8, scrise de mână (nu copiate).  
+2. Refă **4 exemple la alegere** din cele 8, scrise de tine, în VS Code (nu copiate).  
 3. **Exemple pentru acasă.** Încearcă amândouă:
 
 **Acasă 1 — O listă în altă listă.**
@@ -601,4 +603,4 @@ console.log(pisica.Nume);
 - **Tema, exercițiul D:** (1) `culori[3]` nu există (ultimul este `culori[2]`); (2) `culori.push = "galben"` trebuie `culori.push("galben");`; (3) proprietățile din `pisica` se despart cu virgulă, nu cu `;` (iar `pisica.Nume` trebuie `pisica.nume`).  
 - **Tema, exercițiul E:** lista ține mai multe valori de același fel, numerotate; numărătoarea începe de la 0 pentru că poziția este distanța față de început; obiectul ține informații despre un singur lucru, cu etichete; o funcție primește obiectul însuși (nu o copie), de aceea îl poate schimba.  
 - **Bonus (indicii):** (1) `sort` primește o funcție care compară două fișe; `b.nota - a.nota` pune nota mare prima; (2) `splice(poz, 1)` scoate un element de la poziția `poz` și schimbă lista; (3) pui poziția aleatoare într-o variabilă și afișezi `lista[poz]`; (4) la `for (const eticheta in obiect)`, variabila `eticheta` primește pe rând fiecare etichetă, iar valoarea o citești cu `obiect[eticheta]`.  
-- **Notă informativă:** o listă este ca un șir de dulapuri numerotate începând de la 0; un obiect este ca o fișă de joc, cu rubrici. La greșeala cu `<=`, desenează lista cu pozițiile și întreabă-te ce se află în `lista[length]`. Când dai un obiect unei funcții, variabila din afară și parametrul sunt două săgeți care arată către **aceeași** cutie. Lecția este densă: dacă ți se pare grea, Exemplul 7 (obiecte și funcții) îl poți face împreună cu profesorul, iar proiectul îl termini ca temă. La proiect folosește exemple neutre (animale, jocuri, filme), nu liste cu nume de colegi.
+- **Notă informativă:** o listă este ca un șir de dulapuri numerotate începând de la 0; un obiect este ca o fișă de joc, cu rubrici. La greșeala cu `<=`, desenează lista cu pozițiile și întreabă-te ce se află în `lista[length]`. Când dai un obiect unei funcții, variabila din afară și parametrul sunt două săgeți care arată către **aceeași** cutie. Lecția este densă: dacă ți se pare grea, Exemplul 7 (obiecte și funcții) îl poți relua pas cu pas, iar dacă te blochezi cauți cauza în **Greșeli frecvente**. La proiect folosește exemple neutre (animale, jocuri, filme), nu liste cu nume de colegi.

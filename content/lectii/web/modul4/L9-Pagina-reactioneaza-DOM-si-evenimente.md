@@ -11,6 +11,8 @@
 ## Ce facem azi
 La final ai `tema.html` cu trei lucruri noi, care funcționează în pagină, nu în consolă: un buton „Mod noapte”, un contor cu butoane și o listă la care adaugi fapte scrise într-un câmp. Știi ce este DOM-ul, cum găsești un element cu `document.querySelector`, cum îi schimbi textul cu `textContent`, cum îi schimbi aspectul cu `classList`, cum asculți un click cu `addEventListener`, cum citești ce a scris utilizatorul într-un câmp și cum adaugi un element nou în pagină. Aici se întâlnesc cele trei limbaje: HTML pune elementele, CSS le dă aspectul, JavaScript le face să reacționeze. Fiecare site cu butoane, jocuri, formulare și meniuri care se deschid folosește exact aceste unelte.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -567,7 +569,7 @@ Faci pagina mai interactivă.
 
 ## Temă
 1. Termină `Prenume_Nume_W4_L9` (Minim, apoi Complet).  
-2. Refă **4 exemple la alegere** din cele 8, scrise de mână (nu copiate).  
+2. Refă **4 exemple la alegere** din cele 8, scrise de tine, în VS Code (nu copiate).  
 3. **Exemple pentru acasă.** Încearcă amândouă:
 
 **Acasă 1 — Trece mouse-ul peste buton.**

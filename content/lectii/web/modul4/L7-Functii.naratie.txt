@@ -2,7 +2,7 @@ Lecția șapte. Trusa de unelte: funcții.
 
 Ai observat că unele lucruri le scrii de mai multe ori: aruncarea unui zar, un mesaj de salut, un calcul. O funcție este o bucată de cod căreia îi dai un nume. O scrii o singură dată, apoi o chemi de câte ori vrei, ca pe o rețetă pe care o folosești iar și iar.
 
-Ce facem azi. La final ai o trusă de unelte: cel puțin cinci funcții mici, un salut, un zar, o medie, o verificare și un titlu cu chenar, pe care le chemi cu valori diferite. Funcțiile fac programele mai scurte, mai ușor de citit și mai ușor de reparat. Toate programele mari sunt făcute din funcții mici.
+Ce facem azi. La final ai o trusă de unelte: cel puțin cinci funcții mici, un salut, un zar, o medie, o verificare și un titlu cu chenar, pe care le chemi cu valori diferite. Funcțiile fac programele mai scurte, mai ușor de citit și mai ușor de reparat. Toate programele mari sunt făcute din funcții mici. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Cuvântul function scrie o funcție. Numele ei urmat de paranteze o cheamă. Parametrul primește o valoare la fiecare apel. O valoare de rezervă se folosește dacă nu dai nimic. Return trimite o valoare înapoi și încheie funcția.
 

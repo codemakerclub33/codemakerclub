@@ -11,6 +11,8 @@
 ## Ce facem azi
 La final ai prima ta pagină web, cu un titlu mare cu numele tău, trei propoziții despre tine și un comentariu, deschisă în browser cu **Live Server**. Știi ce este o pagină web și din ce e făcută, ai VS Code pregătit și un folder de proiect cu un fișier `index.html`. Aproape tot ce vezi pe internet, de la jocuri la magazine online, este o pagină web, iar orice pagină începe cu un fișier mic de text, scris de cineva ca tine.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -59,13 +61,13 @@ Fiecare pagină este făcută din **trei limbaje**, care lucrează împreună. I
 În acest modul învățăm **HTML**, scheletul. Hainele (CSS) vin în Modulul 3, iar mișcarea (JavaScript) în Modulul 5.
 
 **Încearcă tu (2 min)**  
-- [ ] Deschide o pagină web (de exemplu Wikipedia) și arată unui coleg unde e un titlu, unde e un text și unde e o poză  
+- [ ] Deschide o pagină web (de exemplu Wikipedia) și găsește pe ecran un titlu, un text și o poză  
 
 ---
 
 ## 2. Pregătim VS Code
 
-**Visual Studio Code** (pe scurt **VS Code**) este programul în care scriem codul. Îl folosesc și programatorii profesioniști, și este gratuit. Îl descarci de pe **code.visualstudio.com** (cere ajutorul unui adult sau al profesorului). Dacă este deja instalat, sari direct la „Instalăm Live Server”.
+**Visual Studio Code** (pe scurt **VS Code**) este programul în care scriem codul. Îl folosesc și programatorii profesioniști, și este gratuit. Pe calculatorul clubului, VS Code este deja instalat. Îl deschizi și începi. Dacă Live Server lipsește, îl instalezi din Extensions, după pașii de mai jos. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**.
 
 Fereastra VS Code are trei zone importante:
 
@@ -264,7 +266,7 @@ Comentariile **nu apar** în pagină. Te ajută să nu te încurci când codul c
 
 Pagina ta trebuie să arate ca un mic „cap de pagină” despre tine: un titlu mare cu numele tău și trei propoziții.
 
-> Dacă ai terminat, alege un coleg și arată colegului pagina: ce observă primul?
+> Dacă ai terminat, privește pagina ta pe ecran și notează într-un comentariu ce se observă primul.
 
 ---
 
@@ -338,7 +340,7 @@ Ești detectiv: cauți urme de HTML pe pagini reale.
 
 ## Temă
 1. Fă o pagină `index.html` despre **animalul tău preferat** (sau despre un loc unde ai fost): un `<h1>`, patru paragrafe și un comentariu. Salvează pagina în folderul `Prenume_Nume_W1_L1` și adu pagina la ora următoare.  
-2. Refă **4 exemple la alegere** din cele 8, scrise de mână (nu copiate).  
+2. Refă **4 exemple la alegere** din cele 8, scrise de tine, în VS Code (nu copiate).  
 3. **Exemple pentru acasă.** Încearcă amândouă:
 
 **Acasă 1 — „Vezi sursa” pe o pagină reală.** Orice pagină din lume își arată codul HTML.

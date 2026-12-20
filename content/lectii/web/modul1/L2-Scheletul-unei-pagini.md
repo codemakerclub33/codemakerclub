@@ -11,6 +11,8 @@
 ## Ce facem azi
 La final ai scheletul unei pagini scris de tine, fără ajutorul lui `!` + Tab, și o **carte de vizită** în browser: un titlu mare cu numele tău, trei paragrafe despre tine, un comentariu și codul aranjat frumos. Știi la ce folosește fiecare parte a scheletului (`DOCTYPE`, `html`, `head`, `title`, `meta`, `body`) și cum se așază un tag în interiorul altuia. Fiecare pagină de pe internet, de la jocuri la magazine, începe cu același schelet, așa că, dacă îl înțelegi, vei ști mereu **unde** să pui fiecare lucru nou.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -18,7 +20,7 @@ La final ai scheletul unei pagini scris de tine, fără ajutorul lui `!` + Tab, 
 | Minute | Ce facem |
 |--------|----------|
 | 0–15 | Recapitulare din lecția 1 · alegem tema de pe Wikipedia · pornim VS Code și Live Server |
-| 15–40 | Scheletul scris de mână · `DOCTYPE` și `html` (**Exemplele 1–3**) |
+| 15–40 | Scheletul scris de tine · `DOCTYPE` și `html` (**Exemplele 1–3**) |
 | 40–65 | `head`, `title`, `meta` (**Exemplele 4–5**) |
 | 65–90 | Tag-uri în tag-uri · indentare (**Exemplele 6–7**) |
 | 90–115 | Mini-proiect: cartea de vizită, cu text de pe Wikipedia (**Exemplul 8**) |
@@ -65,7 +67,7 @@ Imaginează pagina ta ca pe o **casă**:
 - `head` este **biroul din spatele casei**: acolo sunt informațiile despre casă, dar nu se văd din stradă;
 - `body` este **casa pe care o vede lumea**: camerele, mobila, oamenii.
 
-### Exemplul 1 — Scheletul scris de mână
+### Exemplul 1 — Scheletul scris de tine
 
 Șterge tot din `index.html` și scrie scheletul **linie cu linie**, fără `!` + Tab. Nu te grăbi, citește fiecare linie pe măsură ce o scrii:
 
@@ -229,7 +231,7 @@ VS Code poate aranja codul pentru tine: apasă **Shift + Alt + F** (pe Mac **Shi
 - [ ] Șterge indentarea din pagina ta, apoi aranjează codul cu **Shift + Alt + F** (sau cu mâna)  
 - [ ] Mută un paragraf mai sus și un altul mai jos, apoi aranjează din nou codul  
 - [ ] Pune câte o linie goală între paragrafe și vezi că în browser nu se schimbă nimic  
-- [ ] Spune unui coleg ce stă în ce, citind codul tău de sus în jos  
+- [ ] Citește codul tău de sus în jos și scrie într-un comentariu ce stă în ce  
 
 ---
 
@@ -328,7 +330,7 @@ Inventezi un personaj și îi faci cartea de vizită.
 
 ## Temă
 1. Fă încă o pagină `index.html` în folderul `Prenume_Nume_W1_L2`: o carte de vizită pentru **un prieten sau pentru un animal** (cu schelet scris de tine, un `<h1>`, trei paragrafe și un `<title>` potrivit). Adu pagina la ora următoare.  
-2. Refă **4 exemple la alegere** din cele 8, scrise de mână (nu copiate).  
+2. Refă **4 exemple la alegere** din cele 8, scrise de tine, în VS Code (nu copiate).  
 3. **Exemple pentru acasă.** Încearcă amândouă:
 
 **Acasă 1 — Tot ce se vede, în `body`.**

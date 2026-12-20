@@ -11,6 +11,8 @@
 ## Ce facem azi
 La final pagina ta are o coloană cu linkuri în stânga, iar capitolele stau în două coloane, cu spațiu între ele; „Fișa pe scurt”, caseta și capitolul cu poză se întind pe toată lățimea, iar meniul rămâne lipit sus când derulezi. Aproape toate paginile moderne folosesc o grilă, iar un meniu care rămâne la vedere te scutește de derulat înapoi până sus.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -404,7 +406,7 @@ Faci prima parte a paginii mai mare și adaugi un buton care te duce sus.
 
 ## Temă
 1. Termină grila paginii `tema.html`: capitolele în coloane, cu `gap`, fișa pe tot rândul și meniul lipit sus. Salvează în `Prenume_Nume_W3_L6`.  
-2. Refă **4 exemple la alegere** din cele 8, scrise de mână (nu copiate).  
+2. Refă **4 exemple la alegere** din cele 8, scrise de tine, în VS Code (nu copiate).  
 3. **Exemple pentru acasă.** Încearcă amândouă:
 
 **Acasă 1 — Trei coloane.**

@@ -2,7 +2,7 @@ Lecția șapte. Pagina mea colorată.
 
 Paginile tale sunt acum alb cu negru. Azi le dai culoare! E primul pas spre limbajul CSS, pe care îl vei învăța pe larg în Modulul trei.
 
-Ce facem azi. La final ai o pagină colorată despre ceva ce îți place, cu fundal, titluri colorate, cuvinte colorate, o listă cu elemente colorate diferit și o culoare scrisă cu cod. Este primul pas spre limbajul C-S-S. Înveți atât cum schimbi culorile, cât și cum le alegi, ca textul să se citească bine.
+Ce facem azi. La final ai o pagină colorată despre ceva ce îți place, cu fundal, titluri colorate, cuvinte colorate, o listă cu elemente colorate diferit și o culoare scrisă cu cod. Este primul pas spre limbajul C-S-S. Înveți atât cum schimbi culorile, cât și cum le alegi, ca textul să se citească bine. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Style cu color schimbă culoarea textului. Background-color schimbă culoarea fundalului. Între reguli pui punct și virgulă. Span colorează doar un cuvânt. Iar o culoare se poate scrie și cu cod, care începe cu semnul diez.
 

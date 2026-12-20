@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei mingea se mișcă singură, se oprește când îi ceri și nu pornește singură dacă ai cerut mișcare redusă în sistem.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Siguranță înainte de toate
@@ -237,7 +239,7 @@ Ce este `dt`? De ce îl limităm? Ce face `requestAnimationFrame`?
 4. Când pornește jocul oprit?
 
 ## Temă
-Desenează pe hârtie trei cadre: mingea sus, mingea la mijloc, mingea pe iarbă. Scrie lângă fiecare dacă viteza pe verticală este negativă sau pozitivă. Sus înseamnă spre vârful pânzei, deci viteză negativă.
+Într-un comentariu, în VS Code, notează trei cadre: mingea sus, mingea la mijloc, mingea pe iarbă. Scrie lângă fiecare dacă viteza pe verticală este negativă sau pozitivă. Sus înseamnă spre vârful pânzei, deci viteză negativă.
 
 ## Ce urmează — Lecția 7
 Un personaj stă pe sol și **sare**. Încă nu are obstacole.

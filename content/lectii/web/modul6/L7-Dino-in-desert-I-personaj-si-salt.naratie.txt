@@ -2,7 +2,7 @@ Lecția șapte din Modulul șase. Dino în deșert, partea unu. Personaj și sal
 
 Personajul stă pe nisip. La apăsare sare și revine jos. Solul se deplasează. Azi nu există obstacole.
 
-Ce facem azi. Un salt la fiecare apăsare, fără salt din aer. Solul se mișcă doar când jocul este pornit.
+Ce facem azi. Un salt la fiecare apăsare, fără salt din aer. Solul se mișcă doar când jocul este pornit. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Siguranța. Personajul este prietenos. Poți desena un dinozaur, un cangur sau un robot, din forme simple. Mișcarea redusă pornește jocul oprit. Spațiul și butonul fac același salt.
 

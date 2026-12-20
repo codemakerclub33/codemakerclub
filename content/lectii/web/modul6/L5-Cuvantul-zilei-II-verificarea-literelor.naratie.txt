@@ -2,9 +2,9 @@ Lecția cinci din Modulul șase. Cuvântul zilei, partea doi. Două treceri: ver
 
 Continuăm tabla de ieri. Cuvântul se alege din lista ta, după dată. Verde înseamnă locul bun, galben înseamnă că litera este în cuvânt, gri înseamnă că lipsește.
 
-Ce facem azi. Același cuvânt rămâne toată ziua. Dacă îl ghicești, jocul se oprește. După șase greșeli, pagina spune cuvântul.
+Ce facem azi. Același cuvânt rămâne toată ziua. Dacă îl ghicești, jocul se oprește. După șase greșeli, pagina spune cuvântul. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
-Siguranța. Lista este a ta, cu profesorul. Fără nume de persoane și fără cuvinte urâte. Toate cuvintele au cinci litere, fără diacritice. Nu salvăm ce scrii.
+Siguranța. Lista este a ta. Fără nume de persoane și fără cuvinte urâte. Toate cuvintele au cinci litere, fără diacritice. Nu salvăm ce scrii.
 
 Instrucțiuni noi. Index of caută o literă. Split taie cuvântul în litere. Class list add pune culoarea. Procentul ia restul împărțirii și alege cuvântul.
 
@@ -20,6 +20,6 @@ Greșeli frecvente. O singură trecere. Uiți null. Cuvinte de lungime diferită
 
 Întrebări de verificare. De ce numărul zilei? Ce dă index of când nu găsește? De ce verdele este primul? Ce mesaj apare la final?
 
-Temă. Spune unui adult, înainte să verifici, ce culori ar avea un cuvânt.
+Temă. Spune, înainte să verifici, ce culori ar avea un cuvânt, apoi verifici în joc.
 
 Urmează Lecția șase: mingea pe pânză.

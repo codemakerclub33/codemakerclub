@@ -111,7 +111,7 @@ export const module = [
   { id: 'm47', curs_id: 'c11', nume: 'Modul 1 — Alergătorul pe pistă', ordine: 1, badge: 'Unity Runner', descriere: '10 lecții în care construiești un joc de alergat în Unity: primul proiect, personajul și camera, trei benzi, săritura și alunecarea, obstacolele și coliziunile, monedele și scorul, drumul fără sfârșit, viteza și dificultatea, meniul, Game Over și recordul. La final: Alergătorul meu.' },
   // Robotică WeDo 2.0
   { id: 'm12', curs_id: 'c6', nume: 'Modul 1 — Construcție și senzori (WeDo 2.0)', ordine: 1, badge: 'Robot Starter', descriere: '10 lecții în care construiești roboți LEGO WeDo 2.0 pas cu pas și îi programezi cu blocuri colorate: motor, viteză, timp, repetări, semnale și senzori. Pornești de la roverul Milo și ajungi la un rover lunar cu misiune. La final îți prezinți robotul și primești insigna Robot Starter.' },
-  { id: 'm13', curs_id: 'c6', nume: 'Modul 2 — Proiecte avansate (WeDo 2.0)', ordine: 2, badge: 'Robot Inventor', descriere: '10 lecții în care continui cu Milo: brațul cu senzorul de mișcare și floarea, apoi cleștele care prinde, alarma vulcanului, o alarmă de paznic și un robot care sortează. La final îți prezinți proiectul și primești insigna Robot Inventor.' },
+  { id: 'm13', curs_id: 'c6', nume: 'Modul 2 — Proiecte avansate (WeDo 2.0)', ordine: 2, badge: 'Robot Inventor', descriere: '10 lecții în care continui cu Milo: brațul cu senzorul de mișcare și floarea, apoi cleștele care prinde, alarma vulcanului, Delfinul și Roverul. La final îți prezinți proiectul și primești insigna Robot Inventor.' },
   // Scratch — 6 module × 10 lecții (8–10 ani; M5 și M6 = 10+)
   {
     id: 'm16',
@@ -567,8 +567,8 @@ export const lectii = [
     'Brațul lui Milo',
     'Cleștele',
     'Alarma vulcanului',
-    'Proiect: Alarmă / paznic',
-    'Proiect: Împingător / sortare',
+    'Delfinul',
+    'Roverul',
     'Doi senzori, un robot',
     'Provocare pe echipe (pistă)',
     'Debugging + optimizare',

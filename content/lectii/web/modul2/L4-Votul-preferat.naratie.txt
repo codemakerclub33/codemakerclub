@@ -2,7 +2,7 @@ Lecția patru. Votul preferat.
 
 Nu toate răspunsurile se scriu cu litere. Uneori alegi una dintre mai multe variante, alteori bifezi mai multe, iar alteori alegi dintr-o listă. Azi înveți toate aceste feluri de alegeri, pentru un sondaj despre sporturi.
 
-Ce facem azi. La final ai o pagină de vot pentru sportul preferat, cu butoane rotunde, căsuțe bifate, o listă de alegere și câmpuri speciale pentru număr, culoare și valoare pe o scală. Alegerile sunt mai ușor de completat decât textul, și sunt mai sigure pentru cine face pagina, pentru că răspunsurile sunt cele pregătite de tine. În sondaje întrebăm despre lucruri, nu despre persoane. Nu cerem vârsta, adresa sau alte date personale.
+Ce facem azi. La final ai o pagină de vot pentru sportul preferat, cu butoane rotunde, căsuțe bifate, o listă de alegere și câmpuri speciale pentru număr, culoare și valoare pe o scală. Alegerile sunt mai ușor de completat decât textul, și sunt mai sigure pentru cine face pagina, pentru că răspunsurile sunt cele pregătite de tine. În sondaje întrebăm despre lucruri, nu despre persoane. Nu cerem vârsta, adresa sau alte date personale. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Tipul radio te lasă să alegi o singură variantă. Tipul checkbox te lasă să bifezi oricâte. Select cu option face o listă de unde alegi. Checked și selected pun o variantă aleasă de la început. Fieldset cu legend grupează întrebările într-un chenar cu titlu.
 

@@ -2,7 +2,7 @@ Lecția opt. Clasamentul jocurilor: liste și obiecte.
 
 O variabilă ține o singură valoare. Dar dacă vrei să ții mai multe: jocurile tale preferate, notele de la un test, culorile unui curcubeu? Ai nevoie de o listă: un raft cu mai multe cutii numerotate. Iar când un lucru are mai multe informații de feluri diferite, folosești un obiect: o fișă cu etichete. Azi le înveți pe amândouă și le pui împreună.
 
-Ce facem azi. La final ai un clasament de jocuri: o listă de fișe, cu nume și notă, pe care o afișezi numerotat. Adaugi un joc nou, calculezi media notelor și găsești jocul cu nota cea mai mare. Lista de obiecte este cea mai folosită structură din aplicațiile adevărate.
+Ce facem azi. La final ai un clasament de jocuri: o listă de fișe, cu nume și notă, pe care o afișezi numerotat. Adaugi un joc nou, calculezi media notelor și găsești jocul cu nota cea mai mare. Lista de obiecte este cea mai folosită structură din aplicațiile adevărate. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Lista se scrie între paranteze drepte, iar pozițiile încep de la zero. Push adaugă la sfârșit, pop scoate ultimul. Includes, index of și join caută, dau poziția și lipesc elementele. For of parcurge fiecare element. Obiectul se scrie între acolade, cu etichete și valori, iar proprietatea se citește cu punct.
 

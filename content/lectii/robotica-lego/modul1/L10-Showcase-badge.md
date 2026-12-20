@@ -260,4 +260,4 @@ Te-ai oprit lângă ambele probe?
 ---
 
 ## Ce urmează — Modulul 2
-În **Modulul 2** începem cu **brațul lui Milo**: senzorul de mișcare și floarea, apoi capul care privește de sus. După aceea vin cleștele, bariera, alarma și robotul care sortează.
+În **Modulul 2** începem cu **brațul lui Milo**: senzorul de mișcare și floarea, apoi capul care privește de sus. După aceea vin cleștele, alarma vulcanului, Delfinul și Roverul.

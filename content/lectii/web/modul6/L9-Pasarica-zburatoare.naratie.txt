@@ -2,7 +2,7 @@ Lecția nouă din Modulul șase. Păsărica zburătoare. Un cerc și două drept
 
 Păsărica cade mereu. O bătaie de aripi o urcă. Prin dreptul ei vin țevi, cu un spațiu prin care trece. Atinge țeava, cerul sau iarba și jocul se oprește. Fiecare spațiu trecut adaugă un punct.
 
-Ce facem azi. Țevile vin din dreapta, scorul crește o singură dată pe spațiu, iar recordul rămâne cu cheia record Pasăre.
+Ce facem azi. Țevile vin din dreapta, scorul crește o singură dată pe spațiu, iar recordul rămâne cu cheia record Pasăre. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Siguranța. Păsărica doar se oprește. Spațiul are o sută șaizeci de pixeli. Mișcarea redusă pornește jocul oprit. Desenul este din forme.
 

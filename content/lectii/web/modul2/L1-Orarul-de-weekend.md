@@ -11,6 +11,8 @@
 ## Ce facem azi
 La final ai o pagină cu **două tabele**: orarul unei zile de weekend (ore, activități, locuri) și un clasament cu trei jocuri, ambele cu titlu, antet și linii vizibile. Știi să faci un tabel cu `<table>`, `<tr>`, `<th>` și `<td>`, să-i pui un titlu cu `<caption>`, să pui în celule text îngroșat, linkuri sau imagini și să adaugi liniile cu o regulă de stil. Când ai date pe rânduri și pe coloane (ore, scoruri, prețuri), un tabel le face ușor de citit: aproape orice site cu informații folosește tabele.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -420,7 +422,7 @@ Faci un tabel care se citește foarte ușor.
 
 ## Temă
 1. Fă o pagină cu **tabelul cărților sau filmelor tale preferate**: coloane Titlu, Autor (sau Regizor), Nota mea (de la 1 la 10). Minimum 5 rânduri, cu antet, titlu și linii. Pune pagina în folderul `Prenume_Nume_W2_L1`.  
-2. Refă **4 exemple la alegere** din cele 8, scrise de mână (nu copiate).  
+2. Refă **4 exemple la alegere** din cele 8, scrise de tine, în VS Code (nu copiate).  
 3. **Exemple pentru acasă.** Încearcă amândouă:
 
 **Acasă 1 — Alinierea textului în celule.**

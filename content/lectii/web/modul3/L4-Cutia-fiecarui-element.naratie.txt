@@ -2,7 +2,7 @@ Lecția patru. Cutiile paginii: cutia fiecărui element.
 
 Pentru css, fiecare element din pagină este o cutie: are conținut, spațiu în interior, chenar și spațiu în afară. Când înțelegi cutiile, înțelegi de ce lucrurile stau unde stau. Azi le învățăm pe toate și le folosim ca să faci din capitolele tale niște cartonașe. Lucrezi tot pe pagina ta, în același fișier de stil.
 
-Ce facem azi. La final capitolele paginii tale sunt cartonașe cu chenar, colțuri rotunjite și umbră, cu spațiu între ele, într-o coloană centrată, iar imaginile nu mai ies din ele. Dacă nu înțelegi cutia, nu poți așeza nimic în pagină: toate lecțiile următoare se bazează pe ea.
+Ce facem azi. La final capitolele paginii tale sunt cartonașe cu chenar, colțuri rotunjite și umbră, cu spațiu între ele, într-o coloană centrată, iar imaginile nu mai ies din ele. Dacă nu înțelegi cutia, nu poți așeza nimic în pagină: toate lecțiile următoare se bazează pe ea. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Padding, border și margin dau spațiul din interior, chenarul și spațiul din afară. Max width și margin zero auto fac o coloană centrată. Box sizing border box face ca lățimea să includă padding și border. Border radius rotunjește colțurile, iar box shadow face umbră. Max width o sută la sută și height auto țin imaginile în cutie.
 

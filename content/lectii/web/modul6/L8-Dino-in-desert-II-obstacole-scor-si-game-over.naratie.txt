@@ -2,7 +2,7 @@ Lecția opt din Modulul șase. Dino în deșert, partea doi. Obstacole, scor și
 
 Continuăm alergătorul. Vin cactuși. Dacă dreptunghiul personajului atinge un cactus, jocul se oprește. Scorul este distanța. Recordul se salvează.
 
-Ce facem azi. Sari peste cactuși. La atingere apare mesajul, iar dacă scorul este mai mare, un record nou. Poți începe din nou.
+Ce facem azi. Sari peste cactuși. La atingere apare mesajul, iar dacă scorul este mai mare, un record nou. Poți începe din nou. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Siguranța. Cactușii sunt obstacole. Personajul doar se oprește. Viteza crește încet și are o limită. Cheia recordului este record Dino.
 

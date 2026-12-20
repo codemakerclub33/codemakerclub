@@ -1,14 +1,14 @@
 Lecția zece din Modulul șase. Colecția mea de jocuri.
 
-Ai făcut șapte jocuri. Azi le pui într-o colecție: un cartonaș, un buton Joacă și recordul citit din browser. La final o prezinți.
+Ai făcut șapte jocuri. Azi le pui într-o colecție: un cartonaș, un buton Joacă și recordul citit din browser. La final o verifici singur, pe ecran.
 
-Ce facem azi. Cartonașele se fac dintr-o listă. Din fiecare joc te întorci la colecție. Recordurile sunt numerele din lecțiile trecute.
+Ce facem azi. Cartonașele se fac dintr-o listă. Din fiecare joc te întorci la colecție. Recordurile sunt numerele din lecțiile trecute. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Siguranța. Colecția rămâne pe calculator. Nu publicăm azi. Fără nume, vârstă sau școală. Un joc neterminat spune în lucru, nu are un link stricat.
 
 Primul pas: copiezi jocurile gata în subfoldere: monștri, clicker, simon, cuvântul colorat, mingea, dinozaurul cu cactuși și păsărica. Lecția patru și lecția șapte au fost pașii dinainte.
 
-Al doilea pas: pagina are un singur h1 și un loc gol pentru cartonașe. Grila se adaptează, ca în modulul cinci.
+Al doilea pas: pagina are un singur h unu și un loc gol pentru cartonașe. Grila se adaptează, ca în modulul cinci.
 
 Al treilea pas: fiecare joc este un obiect, cu nume, descriere, folder și cheia recordului. Cheile sunt aceleași ca în jocuri: record Monștri, record Simon, record Dino, record Pasăre. Citirea trece textul prin Number. Dacă lipsește sau nu este număr, arăți zero. Clickerul a salvat un obiect, deci citești monedele separat și te aperi de un text stricat.
 
@@ -18,6 +18,6 @@ Greșeli frecvente. Link către nume, nu către folder. Cheie scrisă altfel. JS
 
 Întrebări de verificare. De ce nu punem și tabla simplă, și cuvântul gata? Ce face is N-a-N? Unde duce Înapoi? Ce avem voie să salvăm?
 
-Temă. Arată colecția familiei și spune o regulă scrisă de tine.
+Temă. Deschide colecția pe ecran și scrie într-un comentariu o regulă scrisă de tine.
 
 Modulul șase, Jocuri web, este gata.

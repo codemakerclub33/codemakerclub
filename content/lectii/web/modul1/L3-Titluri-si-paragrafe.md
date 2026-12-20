@@ -11,6 +11,8 @@
 ## Ce facem azi
 La final ai o **poveste într-o pagină**, cu un titlu mare, capitole cu titluri mai mici, paragrafe, o linie despărțitoare și o poezie. Știi cele șase titluri (`h1` … `h6`), de ce o pagină are un singur `h1`, cum scrii paragrafe și cum rupi un rând cu `<br>`. Titlurile sunt ca **etichetele de pe sertarele unui dulap**: îți spun repede ce găsești în fiecare, iar un text împărțit în titluri și paragrafe se citește mult mai ușor.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -296,7 +298,7 @@ Scrii o pagină care arată ca o carte.
 
 ## Temă
 1. Fă o pagină `index.html` despre **un loc unde ai fost în vacanță** (sau pe care ai vrea să îl vezi): un `<h1>`, cel puțin trei titluri `<h2>`, paragrafe sub ele și o linie `<hr>`. Pune pagina în folderul `Prenume_Nume_W1_L3`.  
-2. Refă **4 exemple la alegere** din cele 8, scrise de mână (nu copiate).  
+2. Refă **4 exemple la alegere** din cele 8, scrise de tine, în VS Code (nu copiate).  
 3. **Exemplu pentru acasă — Spațiile în plus se ignoră.** Încearcă-l:
 
 ```html

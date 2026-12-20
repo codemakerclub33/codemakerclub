@@ -13,6 +13,8 @@ La finalul orei ai ales subiectul, ai desenat harta site-ului, ai ales culorile,
 
 Cine începe să scrie cod fără plan ajunge să refacă totul. Cine are un plan știe ce are de făcut la fiecare oră și își poate verifica munca la final. Așa lucrează și echipele care fac site-uri.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Siguranță înainte de toate
@@ -67,7 +69,7 @@ Completează într-un comentariu:
 ```text
 Titlul site-ului:    Clubul animalelor
 Despre ce este:      animalele noastre preferate
-Pentru cine este:    colegii și familia mea
+Pentru cine este:    copiii de vârsta mea
 Ce vreau să vadă:    6 animale, 6 poze, un loc unde pot scrie un mesaj
 ```
 
@@ -76,7 +78,7 @@ Un titlu bun este **scurt** și spune clar despre ce este vorba. Nu scrie numele
 **Încearcă tu (10 min)**  
 - [ ] Alege subiectul și titlul  
 - [ ] Completează cele 4 rânduri de mai sus  
-- [ ] Arată planul unui coleg: înțelege despre ce este site-ul?
+- [ ] Citește planul pe ecran: se înțelege despre ce este site-ul?
 
 **Gata când:**  
 - [ ] Ai un subiect potrivit pentru copii  
@@ -161,7 +163,7 @@ Pentru galerie ai nevoie de **cel puțin 6 imagini**. Pregătește imaginile cor
 ```text
 1. Formatul este .jpg sau .png
 2. Numele este cu litere mici, fără spații, fără diacritice: g1.jpg, g2.jpg ... g6.jpg
-3. Fiecare imagine are cel mult 300 KB (dacă este mai mare, cere ajutor la micșorare)
+3. Fiecare imagine are cel mult 300 KB (dacă este mai mare, o micșorezi în editorul de imagini de pe calculator; dacă tot nu merge, cauți cauza în **Greșeli frecvente**)
 4. Pentru fiecare imagine ai scris o propoziție care o descrie
 ```
 
@@ -289,7 +291,7 @@ Formular: cere numele, adresa și telefonul
 4. Ce date nu punem pe site?
 
 ## Temă
-Termină planul într-un comentariu și arată planul unui adult din familie. Întreabă ce se înțelege și ce nu. Notează o schimbare pe care o faci. Salvează folderul `Prenume_Nume_W5` și fă o copie de siguranță numită `Prenume_Nume_W5_L1`.
+Termină planul într-un comentariu. Recitește-l pe ecran și notează o schimbare pe care o faci, dacă ceva nu se înțelege. Salvează folderul `Prenume_Nume_W5` și fă o copie de siguranță numită `Prenume_Nume_W5_L1`.
 
 ## Ce urmează — Lecția 2
 Scriem **scheletul**: cele 3 pagini HTML cu același antet și același subsol, legate prin meniu, plus fișierul `stil.css` cu paleta ta.

@@ -2,9 +2,9 @@ Lecția zece. Testul cu scor: proiect, pagina interactivă.
 
 Ai învățat variabile, decizii, bucle, funcții, liste, obiecte, DOM și evenimente. Azi le pui pe toate într-un singur proiect: un test cu întrebări și scor, făcut de tine, chiar în pagina ta, despre subiectul articolului tău de pe Wikipedia. Pagina pune o întrebare, tu alegi un răspuns, ea îți spune dacă ai nimerit, ține scorul și la final îți dă un mesaj.
 
-Ce facem azi. La final ai, în pagina ta, o secțiune cu testul: o listă de întrebări, butoane de răspuns create din JavaScript, scor, mesaje pentru răspuns corect sau greșit, un buton pentru următoarea întrebare, un ecran final cu mesaj în funcție de scor și un buton de reluare. Un proiect adevărat te obligă să folosești lucrurile învățate împreună, iar dacă o parte nu merge, vezi imediat.
+Ce facem azi. La final ai, în pagina ta, o secțiune cu testul: o listă de întrebări, butoane de răspuns create din JavaScript, scor, mesaje pentru răspuns corect sau greșit, un buton pentru următoarea întrebare, un ecran final cu mesaj în funcție de scor și un buton de reluare. Un proiect adevărat te obligă să folosești lucrurile învățate împreună, iar dacă o parte nu merge, vezi imediat. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
-Siguranță înainte de toate. Subiectul testului este sigur și potrivit pentru copii. Nu ceri și nu afișezi date personale. Întrebările trebuie să aibă un răspuns corect clar, pe care îl verifici în articol sau cu un adult. Nu copia întrebări din internet fără să le rescrii cu cuvintele tale. Tot ce se întâmplă rămâne în browserul tău.
+Siguranță înainte de toate. Subiectul testului este sigur și potrivit pentru copii. Nu ceri și nu afișezi date personale. Întrebările trebuie să aibă un răspuns corect clar, pe care îl verifici în articol. Nu copia întrebări din internet fără să le rescrii cu cuvintele tale. Tot ce se întâmplă rămâne în browserul tău.
 
 Instrucțiuni noi azi. Azi nu învățăm instrucțiuni noi, cu o singură excepție: atributul hidden, care ascunde sau arată un element.
 
@@ -24,7 +24,7 @@ Al șaselea pas. Butonul următoarea mărește poziția întrebării. Dacă mai 
 
 Al șaptelea pas. Verifici proiectul cu o listă: subiect potrivit, întrebări corecte, butoane create din JavaScript, scor corect, progres, mesaj final, reluare, text pus doar cu text content, fără erori în consolă, cod indentat și pagină bună pe telefon.
 
-Al optulea pas. Prezinți testul într-un minut: despre ce este, care este cea mai grea întrebare, de ce ești mândru, ce a fost greu, ce ai adăuga. Lași un coleg să joace testul și să îți spună un lucru reușit și un lucru care se poate îmbunătăți.
+Al optulea pas. Completezi verificarea de un minut, în comentarii: despre ce este testul, care este cea mai grea întrebare, de ce ești mândru, ce a fost greu, ce ai adăuga. Joci testul singur, pe ecran, și notezi un lucru reușit și un lucru care se poate îmbunătăți.
 
 De făcut azi. Minim: un test cu cel puțin patru întrebări, în care vezi dacă ai nimerit și la final scorul. Complet: stil cu clase, progres, blocarea răspunsului, mesaj final, buton de reluare și comentarii.
 
@@ -32,6 +32,6 @@ Bonus. Întrebări amestecate, un cronometru, un record salvat în browser și i
 
 Greșeli frecvente. Ai marcat greșit răspunsul corect. Ai uitat o virgulă sau ai pus un singur egal în comparație. Ai scris mai mic sau egal în buclă. Ai uitat variabila care blochează al doilea răspuns. Nu ai golit butoanele vechi. Nu ai resetat starea la reluare. Ai scris diferit identificatorii. Ai pus date personale.
 
-Tema. Termini proiectul și arăți testul cuiva din familie. Încerci două exemple de acasă: scorul în procente și butoane blocate după răspuns. Mai ai trei exerciții, de la B până la D, printre care o autoevaluare a întregului modul.
+Tema. Termini proiectul și joci testul de la început până la final. Încerci două exemple de acasă: scorul în procente și butoane blocate după răspuns. Mai ai trei exerciții, de la B până la D, printre care o autoevaluare a întregului modul.
 
 Recapitulare. Datele stau într-o listă de obiecte, starea într-un set de variabile, elementele noi se creează cu JavaScript, iar aspectul se schimbă prin clase din C-S-S. Ai terminat modulul de JavaScript. Felicitări!

@@ -2,7 +2,7 @@ Lecția a treia din Modulul cinci. Antetul cu meniu. Meniu pe calculator și pe 
 
 Azi antetul devine antet de site adevărat: rămâne sus când derulezi, are meniul pe orizontală, arată pe ce pagină ești și, pe telefon, meniul se strânge într-un buton care îl deschide și îl închide. Folosim Flexbox, media query și JavaScript.
 
-Obiectivul. Minim: antet cu logo în stânga și meniu pe orizontală în dreapta, cu efect la hover, pe toate cele trei pagini. Complet: în plus antet care rămâne sus, linkul paginii curente marcat, buton Meniu pentru telefon cu JavaScript, aria expanded actualizat și test cu tasta Tab.
+Obiectivul. Minim: antet cu logo în stânga și meniu pe orizontală în dreapta, cu efect la hover, pe toate cele trei pagini. Complet: în plus antet care rămâne sus, linkul paginii curente marcat, buton Meniu pentru telefon cu JavaScript, aria expanded actualizat și test cu tasta Tab. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Siguranța. Butonul de meniu este un element button, nu un div, ca să poată fi apăsat și cu tastatura. Zona de apăsat are cel puțin patruzeci și patru de pixeli înălțime. Efectele sunt blânde.
 
@@ -20,6 +20,6 @@ Greșeli frecvente: spațiu în meniu punct deschis, regula media pusă la înce
 
 Întrebări de verificare. Ce face position sticky? Ce înseamnă meniu punct deschis? Ce valoare întoarce toggle? De ce folosim button?
 
-Temă. Cere unui coleg să folosească meniul și notează un lucru greu de folosit. Repară acea problemă.
+Temă. Folosește meniul în DevTools, pe lățime de telefon, notează un lucru greu de folosit și repară acea problemă.
 
 Urmează Lecția patru: secțiunea de intrare, numită hero.

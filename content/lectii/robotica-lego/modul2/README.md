@@ -8,8 +8,8 @@
 | 1 | [L1-Recap-misiune.md](./L1-Recap-misiune.md) | Brațul lui Milo |
 | 2 | [L2-Proiect-Brat.md](./L2-Proiect-Brat.md) | Cleștele |
 | 3 | [L3-Proiect-Bariera.md](./L3-Proiect-Bariera.md) | Alarma vulcanului |
-| 4 | [L4-Proiect-Alarma.md](./L4-Proiect-Alarma.md) | Alarmă / paznic |
-| 5 | [L5-Proiect-Impingator.md](./L5-Proiect-Impingator.md) | Împingător / sortare |
+| 4 | [L4-Delfinul.md](./L4-Delfinul.md) | Delfinul |
+| 5 | [L5-Roverul.md](./L5-Roverul.md) | Roverul |
 | 6 | [L6-Doi-senzori.md](./L6-Doi-senzori.md) | Logică 2 senzori |
 | 7 | [L7-Provocare-echipe.md](./L7-Provocare-echipe.md) | Misiune pe pistă |
 | 8 | [L8-Debug-optimizare.md](./L8-Debug-optimizare.md) | Debug |

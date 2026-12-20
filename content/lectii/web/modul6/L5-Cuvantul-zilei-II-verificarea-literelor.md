@@ -11,10 +11,12 @@
 ## Ce facem azi
 La finalul orei același cuvânt rămâne toată ziua. Un cuvânt ghicit se anunță. După șase greșeli, pagina spune cuvântul.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Siguranță înainte de toate
-- Lista are cuvinte alese de tine, cu profesorul: SOARE, MIERE, LACUL. **Fără nume**, fără porecle, fără insulte.  
+- Lista are cuvinte alese de tine: SOARE, MIERE, LACUL. **Fără nume**, fără porecle, fără insulte.  
 - Toate au **5 litere**, fără diacritice, ca tastatura de ieri.  
 - Nu căutăm cuvântul pe internet în timpul jocului.  
 - Nu salvăm ce a scris copilul. Nu există cont.
@@ -244,7 +246,7 @@ De ce sunt două treceri? Ce face `null` în lista `ramase`? De ce nu lăsăm o 
 4. Ce mesaj apare după șase încercări greșite?
 
 ## Temă
-Roagă un adult să spună un cuvânt de 5 litere. Tu îi spui, fără să te uiți în cod, care litere ar fi verzi, galbene sau gri pentru secretul de azi. Apoi verifici în joc.
+Alege tu un cuvânt de 5 litere din listă. Spune, fără să te uiți în cod, care litere ar fi verzi, galbene sau gri pentru secretul de azi. Apoi verifici în joc.
 
 ## Ce urmează — Lecția 6
 Ieșim din căsuțe. Desenăm pe o **pânză** și mișcăm o minge cu gravitație.

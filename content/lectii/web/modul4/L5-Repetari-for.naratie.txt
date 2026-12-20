@@ -2,7 +2,7 @@ Lecția cinci. Tabla înmulțirii: repetări, bucla for.
 
 Cum ai scrie cu mâna numerele de la unu la o mie? Greu și plictisitor. Calculatorul nu se plictisește niciodată: îi spui o dată ce să facă și de câte ori, iar el repetă. Azi înveți bucla for.
 
-Ce facem azi. La final ai un program care cere un număr și afișează tabla înmulțirii lui, suma rezultatelor, un triunghi din steluțe și o numărătoare inversă, toate făcute cu bucle. Aproape orice program repetă ceva: un joc verifică fiecare monstru de pe ecran, un magazin adună fiecare produs din coș.
+Ce facem azi. La final ai un program care cere un număr și afișează tabla înmulțirii lui, suma rezultatelor, un triunghi din steluțe și o numărătoare inversă, toate făcute cu bucle. Aproape orice program repetă ceva: un joc verifică fiecare monstru de pe ecran, un magazin adună fiecare produs din coș. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. For are trei părți: început, condiție și pas. Cu plus plus mărești, cu minus minus micșorezi, iar plus egal doi sare din doi în doi. Un total se adună în buclă. Un text poate crește cu fiecare rundă. Litera de pe o poziție se ia cu paranteze pătrate.
 

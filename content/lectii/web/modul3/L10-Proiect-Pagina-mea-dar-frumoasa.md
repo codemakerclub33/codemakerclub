@@ -11,12 +11,14 @@
 ## Ce facem azi
 La final ai **două pagini** pe subiectul tău, `tema.html` și `galerie.html`, legate între ele prin meniu și stilizate de **același** `stil.css`. Pagina a doua are șase carduri într-o grilă, un efect la `:hover`, o animație blândă, adaptare la telefon și o **dispoziție proprie**, cu altă culoare de accent. Un singur fișier de stil poate îmbrăcia mai multe pagini: schimbi o culoare și se schimbă pe amândouă. Este și o dovadă că ai înțeles Modulul 3: nu copiezi, ci construiești.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Siguranță înainte de toate
 - Pagina a doua este despre **același subiect** ca `tema.html` (un animal, un loc sau un hobby, nu o persoană).  
 - Nu scrii date personale (nume complet, adresă, școală, telefon).  
-- Pozele sunt făcute de tine sau alese cu profesorul; poți folosi și emoticoane, care nu cer fișiere. Nu luăm poze din internet.  
+- Pozele sunt făcute de tine sau din pachetul de poze sau făcute de tine; poți folosi și emoticoane, care nu cer fișiere. Nu luăm poze din internet.  
 - Animațiile sunt **blânde**, fără licăriri rapide, iar pagina respectă `prefers-reduced-motion`.  
 - Fonturile sunt cele din sistem, fără fișiere sau linkuri externe.
 
@@ -33,7 +35,7 @@ La final ai **două pagini** pe subiectul tău, `tema.html` și `galerie.html`, 
 | 70–85 | Dispoziția paginii a doua, cu variabile (**Exemplul 5**) |
 | 85–97 | Efect, animație și telefon (**Exemplul 6**) |
 | 97–107 | Verificare cu lista (**Exemplul 7**) |
-| 107–117 | Test cu un coleg · prezentare de un minut (**Exemplul 8**) |
+| 107–117 | Verificare singur, pe ecran · verificare de un minut (**Exemplul 8**) |
 | 117–120 | Recap și temă |
 
 ---
@@ -271,7 +273,7 @@ Bifează fiecare punct, pe **ambele** pagini:
 □ Nu am date personale în pagini
 ```
 
-Dacă un punct nu este bifat, repară înainte să prezinți.
+Dacă un punct nu este bifat, repară înainte de verificarea de un minut.
 
 **Încearcă tu (8 min)**  
 - [ ] Parcurge lista punct cu punct, pe ambele pagini  
@@ -280,11 +282,11 @@ Dacă un punct nu este bifat, repară înainte să prezinți.
 
 ---
 
-## 8. Prezentarea
+## 8. Verificarea de un minut
 
-### Exemplul 8 — Prezentarea de un minut
+### Exemplul 8 — Verificarea de un minut
 
-Spune colegilor, în ordine:
+Completează, într-un comentariu, în ordine:
 1. „Paginile mele sunt despre …”  
 2. „Am ales culorile … pentru că …”  
 3. „Pagina a doua are altă dispoziție pentru că …”  
@@ -292,17 +294,17 @@ Spune colegilor, în ordine:
 5. „Cel mai greu mi s-a părut …, iar soluția a fost: …”  
 6. „Pe telefon paginile arată așa: …” (arată ecranul în DevTools)
 
-Colegul care ascultă îți spune **un lucru reușit** și **un lucru care se poate îmbunătăți** (cu politețe).
+Apoi verifici paginile singur, pe ecran, și notezi **un lucru reușit** și **un lucru care se poate îmbunătăți**.
 
 **Încearcă tu (8 min)**  
-- [ ] Scrie într-un comentariu cele șase propoziții pentru prezentare  
-- [ ] Exersează prezentarea o dată, singur, cu ceasul  
-- [ ] Prezintă colegului și ascultă ce lucru reușit și ce îmbunătățire îți spune  
+- [ ] Scrie într-un comentariu cele șase propoziții ale verificării  
+- [ ] Parcurge verificarea o dată, singur, cu ceasul  
+- [ ] Verifică paginile singur, pe ecran, și notează un lucru reușit și unul de îmbunătățit  
 
 **Gata când:**  
 - [ ] Ai bifat toate punctele din listă  
-- [ ] Ai testat paginile cu un coleg  
-- [ ] Ai făcut prezentarea de un minut  
+- [ ] Ai verificat paginile singur, pe ecran  
+- [ ] Ai completat verificarea de un minut, în comentarii  
 
 ---
 
@@ -313,7 +315,7 @@ Colegul care ascultă îți spune **un lucru reușit** și **un lucru care se po
 | | Ce trebuie |
 |--|------------|
 | **Minim** | `galerie.html` legată la `stil.css`, cu șase carduri într-o grilă, și un meniu care duce de pe o pagină pe cealaltă |
-| **Complet** | Minim + trei coloane pe calculator și una pe telefon, efect la `:hover` și animație blândă, dispoziție proprie cu variabile în `body.galerie`, `prefers-reduced-motion`, comentarii și cod indentat, verificare pe telefon în DevTools și o prezentare de un minut |
+| **Complet** | Minim + trei coloane pe calculator și una pe telefon, efect la `:hover` și animație blândă, dispoziție proprie cu variabile în `body.galerie`, `prefers-reduced-motion`, comentarii și cod indentat, verificare pe telefon în DevTools și o verificare de un minut, în comentarii |
 
 ### Pasul 1 — Minim
 Pornești de la `tema.html` și `stil.css` (copiate în folderul nou) și adaugi pagina a doua.
@@ -331,7 +333,7 @@ Pornești de la `tema.html` și `stil.css` (copiate în folderul nou) și adaugi
 - [ ] Ai o dispoziție proprie pentru pagina a doua, cu variabile în `body.galerie`  
 - [ ] Ai regula `prefers-reduced-motion` la sfârșit, cu cardurile incluse  
 - [ ] Ai comentarii și cod indentat  
-- [ ] Ai verificat paginile pe telefon în DevTools și ai făcut prezentarea de un minut  
+- [ ] Ai verificat paginile pe telefon în DevTools și ai făcut verificarea de un minut  
 
 ---
 
@@ -375,8 +377,8 @@ Faci site-ul mai mare, tot cu același `stil.css`.
 - Ce faci pentru cine nu vrea mișcare pe ecran?
 
 ## Temă
-1. Arată paginile unui membru al familiei, pe calculator și pe telefon, și întreabă ce a plăcut persoanei cel mai mult. Notează răspunsul într-un comentariu și, dacă vrei, fă o îmbunătățire.  
-2. Refă **4 exemple la alegere** din cele 8, scrise de mână (nu copiate).  
+1. Deschide paginile pe calculator și pe telefon, în DevTools, și notează într-un comentariu ce ți-a plăcut cel mai mult. Dacă vrei, fă o îmbunătățire.  
+2. Refă **4 exemple la alegere** din cele 8, scrise de tine, în VS Code (nu copiate).  
 3. **Exemple pentru acasă.** Încearcă amândouă:
 
 **Acasă 1 — Un antet cu degrade.**
@@ -438,6 +440,6 @@ Linkurile par curate și arată sublinierea doar când le atingi.
 - **Tema, exercițiul C:** (1) `1 fr` trebuie `1fr`; (2) `var(culoare)` trebuie `var(--culoare)`; (3) `transition: transform 0.3;` trebuie `0.3s`.  
 - **Tema, exercițiul D:** un singur loc pentru stil, ușor de schimbat pentru mai multe pagini; variabilele schimbate într-o clasă de pe `<body>` recolorează pagina fără să rescrii reguli; `:focus` vizibil, butoane mari, `prefers-reduced-motion`.  
 - **Tema, exercițiul E:** nu are răspuns corect; este o pregătire pentru JavaScript. Notați ideile elevilor și reveniți la ele în Modulul 4.  
-- **Dacă ritmul clasei este lent:** Exemplul 8 (prezentarea) se poate face în lecția următoare; lista de verificare din Exemplul 7 rămâne obligatorie. Exemplul 5 (dispoziția) se poate face acasă; paginile rămân corecte și cu aceeași paletă.  
+- **Dacă ritmul clasei este lent:** Exemplul 8 (verificarea de un minut) se poate face în lecția următoare; lista de verificare din Exemplul 7 rămâne obligatorie. Exemplul 5 (dispoziția) se poate face acasă; paginile rămân corecte și cu aceeași paletă.  
 - **Bonus (indicii):** (1) pornește de la `index.html` copiat și schimbă conținutul, apoi pune link către `despre.html` în meniul tuturor paginilor; (2) `position: fixed; right: 20px; bottom: 20px;` și un `<a href="#">` către începutul paginii; (3) pune `class="intunecat"` pe `<body>` din `despre.html`, iar regulile paginii trebuie să folosească `var(--fundal)` și `var(--text)`; (4) regula se aplică pe `.carduri`, nu pe `main`, iar `@media` cu 900px se scrie înaintea celui cu 600px.  
-- **Notă informativă:** această lecție este un **proiect**, nu o lecție cu exemple de copiat: cardurile și CSS-ul lor le scrii singur. Dacă nu ai `tema.html` completă din Modulul 2, poți porni de la orice pagină cu antet, meniu și 3–4 capitole (un hobby, un sport, un joc); nu pune persoane sau date personale. La prezentare nu compari paginile între ele: fiecare spune ce a făcut bine. Dacă nu ai imagini, cardurile pot fi doar cu text, culori și emoticoane.
+- **Notă informativă:** această lecție este un **proiect**, nu o lecție cu exemple de copiat: cardurile și CSS-ul lor le scrii singur. Dacă nu ai `tema.html` completă din Modulul 2, poți porni de la orice pagină cu antet, meniu și 3–4 capitole (un hobby, un sport, un joc); nu pune persoane sau date personale. La verificarea de un minut nu compari paginile cu ale altora: notezi ce ai făcut bine. Dacă nu ai imagini, cardurile pot fi doar cu text, culori și emoticoane.

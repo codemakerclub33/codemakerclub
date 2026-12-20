@@ -11,6 +11,8 @@
 ## Ce facem azi
 La final ai o **rețetă** (sau un **top**) cu titlu, ingrediente într-o listă cu buline, pașii într-o listă numerotată, cuvinte importante îngroșate și o listă în altă listă. Știi să faci textul îngroșat, înclinat sau evidențiat și să scrii liste cu buline și cu numere. Un text în care totul arată la fel e greu de citit: cu **îngroșat** spui „asta e important”, iar listele pun ideile în ordine, ca la ingrediente, pași, reguli sau topuri.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -313,7 +315,7 @@ Faci un top mai bogat, cu liste în liste.
 
 ## Temă
 1. Fă o pagină `index.html` cu **regulile clasei tale** (o listă numerotată cu 5 reguli, cu un cuvânt important îngroșat la fiecare) și cu **lucrurile pe care le ai în ghiozdan** (o listă cu buline). Pune pagina în folderul `Prenume_Nume_W1_L4`.  
-2. Refă **4 exemple la alegere** din cele 8, scrise de mână (nu copiate).  
+2. Refă **4 exemple la alegere** din cele 8, scrise de tine, în VS Code (nu copiate).  
 3. **Exemple pentru acasă.** Încearcă amândouă:
 
 **Acasă 1 — Exponenți și indici: `<sup>`, `<sub>`.**

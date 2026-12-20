@@ -3,7 +3,7 @@
 **Modulul 5 · Site complet · 2 ore**  
 **Code Maker Club · Web Designer**
 
-> Site-ul tău este gata, dar **nu este terminat până nu este testat**. Azi ești **testerul**: verifici site-ul pe ecrane de mărimi diferite, doar cu tastatura, cu unelte din browser și cu un coleg. Notezi ce găsești, repari și verifici din nou. Așa lucrează programatorii adevărați.  
+> Site-ul tău este gata, dar **nu este terminat până nu este testat**. Azi ești **testerul**: verifici site-ul pe ecrane de mărimi diferite, doar cu tastatura și cu unelte din browser. Notezi ce găsești, repari și verifici din nou. Așa lucrează programatorii adevărați.  
 > Proiect: **„Raportul meu de teste”** · folder: `Prenume_Nume_W5` (continuăm în același folder)
 
 ---
@@ -11,15 +11,17 @@
 ## Ce facem azi
 La finalul orei ai testat site-ul pe 4 lățimi de ecran, doar cu tastatura, cu verificatorul de HTML și cu raportul de accesibilitate din browser, ai notat problemele într-un raport și ai reparat cel puțin 5.
 
-Nicio persoană care face un site nu găsește singură toate greșelile: cine a scris codul „vede” ce a vrut să scrie, nu ce a scris. De aceea testăm sistematic și cerem ajutor de la altcineva.
+Nicio persoană care face un site nu găsește din prima toate greșelile: cine a scris codul „vede” ce a vrut să scrie, nu ce a scris. De aceea testăm sistematic, notăm ce găsim și verificăm din nou.
+
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
 
 ---
 
 ## Siguranță înainte de toate
 - Testăm **doar paginile noastre**, pe calculatorul nostru.  
 - Verificatorul de HTML se folosește cu fișiere **fără date personale** (site-ul tău nu are).  
-- Dacă testezi pe un telefon real, ai nevoie de acordul părintelui sau al profesorului și nu te conectezi la rețele necunoscute.  
-- Un coleg care testează nu trebuie să scrie în formular date personale reale: folosește nume inventate.
+- Dacă testezi pe un telefon real, ai nevoie de acordul părintelui și nu te conectezi la rețele necunoscute.  
+- Când testezi formularul, nu scrie date personale reale: folosește nume inventate.
 
 ---
 
@@ -33,7 +35,7 @@ Nicio persoană care face un site nu găsește singură toate greșelile: cine a
 | 50–70 | Verificatorul HTML și consola (**Exemplul 3**) |
 | 70–85 | Raportul de accesibilitate (**Exemplul 4**) |
 | 85–105 | Raportul și reparațiile (**Exemplul 5**) |
-| 105–115 | Test cu un coleg (**Exemplul 6**) |
+| 105–115 | Verificare singur, pe ecran (**Exemplul 6**) |
 | 115–120 | Recap și temă |
 
 ---
@@ -202,11 +204,11 @@ Repară mai întâi problemele care **opresc** pe cineva din a folosi site-ul (m
 
 ---
 
-## 6. Testul cu un coleg
+## 6. Testul singur, pe ecran
 
 ### Exemplul 6 — Ochi noi
 
-Schimbă calculatorul cu un coleg. Fiecare face, **fără ajutor**, aceste sarcini pe site-ul celuilalt:
+Fă, **fără să te uiți în cod**, aceste sarcini pe site-ul tău:
 
 ```text
 1. Găsește pagina cu poze și deschide a treia poză.
@@ -216,12 +218,12 @@ Schimbă calculatorul cu un coleg. Fiecare face, **fără ajutor**, aceste sarci
 5. Mergi pe telefon (DevTools, 375 px) și deschide meniul.
 ```
 
-Cel care testează **nu cere ajutor** și spune cu voce tare ce gândește („nu înțeleg ce înseamnă butonul acesta…”). Cel care a făcut site-ul **doar privește și notează**, fără să explice. Apoi schimbați rolurile. Fiecare spune: **un lucru reușit** și **un lucru de îmbunătățit**, politicos.
+Dacă te oprești sau eziți, notează locul. Apoi notează **un lucru reușit** și **un lucru de îmbunătățit**. Repară ce ai găsit.
 
 **Gata când:**  
 - [ ] Ai testat pe 4 lățimi, cu tastatura, cu verificatorul HTML și cu Lighthouse  
 - [ ] Ai raportul cu cel puțin 5 probleme reparate  
-- [ ] Ai făcut testul cu un coleg și ai notat ce ai aflat  
+- [ ] Ai făcut testul singur, pe ecran, și ai notat ce ai aflat  
 - [ ] Ai făcut o copie de siguranță a folderului
 
 ---
@@ -233,7 +235,7 @@ Cel care testează **nu cere ajutor** și spune cu voce tare ce gândește („n
 | | Ce trebuie |
 |--|------------|
 | **Minim** | testul pe telefon (în DevTools) pe toate cele 3 pagini și un raport cu cel puțin 3 probleme reparate. |
-| **Complet** | Minim + test pe 4 lățimi, test doar cu tastatura, verificare HTML, raport de accesibilitate (Lighthouse), test cu un coleg, raport scris cu „problemă / unde / cum am reparat”, și o a doua rundă de teste după reparații. |
+| **Complet** | Minim + test pe 4 lățimi, test doar cu tastatura, verificare HTML, raport de accesibilitate (Lighthouse), verificare singur, pe ecran, raport scris cu „problemă / unde / cum am reparat”, și o a doua rundă de teste după reparații. |
 
 ### Exercițiul A — „Raportul meu de teste” (obligatoriu)
 Raportul din Exemplul 5, cu cel puțin 5 probleme reparate, și site-ul testat din nou după reparații.
@@ -251,7 +253,7 @@ Raportul de mai jos are **3 probleme**. Care sunt?
 ```
 
 ### Exercițiul D — Explică cu cuvintele tale
-Într-un comentariu din cod: de ce testăm și cu tastatura? De ce este bine ca altcineva să testeze site-ul? De ce nu ajunge nota din Lighthouse?
+Într-un comentariu din cod: de ce testăm și cu tastatura? De ce testăm din nou, după reparații? De ce nu ajunge nota din Lighthouse?
 
 **Gata când:**  
 - [ ] Raportul este complet  
@@ -280,7 +282,7 @@ Raportul de mai jos are **3 probleme**. Care sunt?
 2. Testăm doar cu tastatura.  
 3. Consola și verificatorul HTML găsesc greșeli ascunse.  
 4. Lighthouse dă o notă și o listă de probleme de accesibilitate.  
-5. Notăm problemele, reparăm și testăm din nou; cerem ajutor de la un coleg.
+5. Notăm problemele, reparăm și testăm din nou.
 
 ## Quiz scurt
 1. Cum activezi modul dispozitiv în DevTools?  
@@ -289,10 +291,10 @@ Raportul de mai jos are **3 probleme**. Care sunt?
 4. De ce testăm din nou după reparație?
 
 ## Temă
-Cere unui adult din familie să facă sarcinile din Exemplul 6 pe site-ul tău. Notează unde s-a oprit sau a ezitat și repară. Salvează varianta în `Prenume_Nume_W5_L9`.
+Fă tu sarcinile din Exemplul 6 pe site-ul tău, fără să te uiți în cod. Notează unde te-ai oprit sau ai ezitat și repară. Salvează varianta în `Prenume_Nume_W5_L9`.
 
 ## Ce urmează — Lecția 10
-**Publicare și prezentare**: pregătim site-ul pentru a fi arătat, învățăm ce înseamnă să îl pui pe internet (și cum se face în siguranță) și îl prezentăm colegilor.
+**Publicare și prezentare**: pregătim site-ul pentru a fi arătat, învățăm ce înseamnă să îl pui pe internet (și cum se face în siguranță) și îl verificăm singur, pe ecran.
 
 ---
 
@@ -302,6 +304,6 @@ Cere unui adult din familie să facă sarcinile din Exemplul 6 pe site-ul tău. 
 - **Exercițiul A:** pentru evaluare: raport cu cel puțin 5 probleme, fiecare cu pagină, descriere, reparație și retestare; site-ul funcționează pe 375 px și cu tastatura.  
 - **Exercițiul B:** nu are răspuns corect; este pentru elev.  
 - **Exercițiul C:** (1) problema este prea vagă („Nu merge”) și nu spune pe ce pagină; (2) reparația (ștergerea regulii `@media`) strică în loc să repare, iar retestarea arată că problema a rămas, deci nu poate fi marcată ca rezolvată; (3) fișierul a fost redenumit în `G3.JPG` fără să se schimbe `src` și, pe un server, majusculele contează; trebuie păstrat numele din HTML (`g3.jpg`) sau schimbate ambele.  
-- **Exercițiul D:** nu toți oamenii folosesc mouse-ul; ochii noi văd ce autorul nu mai observă; nota este o aproximare, iar un site poate avea notă mare și să fie greu de folosit.  
+- **Exercițiul D:** nu toți oamenii folosesc mouse-ul; după reparații o problemă poate rămâne sau poate apărea alta; nota este o aproximare, iar un site poate avea notă mare și să fie greu de folosit.  
 - **Bonus (indicii):** (1) deschide site-ul în alt browser și notează ce arată diferit; (2) mărirea textului se face cu `Ctrl` și `+` (pe Mac `Cmd` și `+`); (3) gândește-te la telefon, tastatură, imagini, contrast și consola fără erori; (4) `<noscript>` se pune în `<body>`, cu un text scurt înăuntru.  
 - **Notă informativă:** pentru Lighthouse folosește o fereastră de browser **fără extensii** (modul incognito), altfel rezultatele pot fi diferite. Verificatorul HTML este un serviciu extern: nu urca niciodată fișiere cu date personale. Dacă spui „pe telefonul meu merge”, arată pe ce lățime și în ce browser: diferențele sunt reale și te ajută să înveți.

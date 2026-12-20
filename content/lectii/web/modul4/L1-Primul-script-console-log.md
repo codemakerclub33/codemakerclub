@@ -11,6 +11,8 @@
 ## Ce facem azi
 La final ai un program, `script.js`, legat de pagina `tema.html`, care scrie în consolă o **fișă** cu datele din articolul tău de pe Wikipedia: text, numere și câteva calcule. Știi să legi un script de o pagină, să deschizi consola, să afișezi text și numere cu `console.log`, să scrii comentarii și să citești un mesaj de eroare. JavaScript este limbajul care pune pagina în mișcare: aproape orice joc sau aplicație de pe un site funcționează cu el, iar primul pas este să dai comenzi calculatorului și să vezi ce răspunde.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -361,7 +363,7 @@ Faci programul mai jucăuș, cu trei lucruri noi.
 
 ## Temă
 1. Termină `Prenume_Nume_W4_L1` (Minim, apoi Complet).  
-2. Refă **4 exemple la alegere** din cele 8, scrise de mână (nu copiate).  
+2. Refă **4 exemple la alegere** din cele 8, scrise de tine, în VS Code (nu copiate).  
 3. **Exemple pentru acasă.** Încearcă amândouă:
 
 **Acasă 1 — Ghilimele în text.**

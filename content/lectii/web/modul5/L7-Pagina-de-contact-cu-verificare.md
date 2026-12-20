@@ -13,6 +13,8 @@ La finalul orei, formularul verifică cele 3 câmpuri, arată erori în dreptul 
 
 Un formular care spune clar ce este greșit nu enervează oamenii. Iar un formular pentru copii **nu trebuie să adune date personale**: cu cât știm mai puține lucruri despre cei care scriu, cu atât sunt mai în siguranță.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Siguranță înainte de toate
@@ -383,7 +385,7 @@ formular.addEventListener("click", function (eveniment) {
 4. De ce are prima opțiune din listă valoarea goală?
 
 ## Temă
-Cere unui adult să încerce să strice formularul (câmpuri goale, spații, un email). Notează ce a încercat și dacă formularul a rezistat. Salvează varianta în `Prenume_Nume_W5_L7`.
+Încearcă tu să strici formularul (câmpuri goale, spații, un email). Notează ce ai încercat și dacă formularul a rezistat. Salvează varianta în `Prenume_Nume_W5_L7`.
 
 ## Ce urmează — Lecția 8
 Adăugăm detalii care fac diferența: **modul întunecat** care se ține minte și un buton „înapoi sus”.

@@ -2,7 +2,7 @@ Lecția a opta din Modulul cinci. Modul întunecat. Temă, buton sus și an.
 
 Site-urile bune au mici detalii care le fac plăcute: un mod întunecat, care se ține minte data viitoare, un buton înapoi sus care apare doar când derulezi, anul din subsol care se schimbă singur și o derulare lină care se oprește pentru cine nu vrea mișcare.
 
-Obiectivul. Minim: un buton pentru modul întunecat, care schimbă culorile paginii. Complet: în plus variabile pentru tema întunecată, aria pressed pe buton, salvarea alegerii cu localStorage într-un try catch, butonul sus, derulare lină cu respectarea mișcării reduse și anul automat.
+Obiectivul. Minim: un buton pentru modul întunecat, care schimbă culorile paginii. Complet: în plus variabile pentru tema întunecată, aria pressed pe buton, salvarea alegerii cu localStorage într-un try catch, butonul sus, derulare lină cu respectarea mișcării reduse și anul automat. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Siguranța. LocalStorage păstrează date doar în browserul de pe acel calculator. Salvăm doar tema, luminos sau întunecat, nimic personal. Unele browsere pot bloca salvarea, de aceea folosim try catch. Derularea lină nu se aplică celui care a cerut mișcare redusă. Butoanele sunt elemente button și se pot folosi cu tastatura.
 
@@ -20,6 +20,6 @@ Greșeli frecvente: punct în toggle, set item fără valoare, scroll Y comparat
 
 Întrebări de verificare. Ce face body punct intunecat? Ce face try catch? Ce arată window scroll Y? Cum aflăm dacă omul vrea mișcare redusă?
 
-Temă. Cere unui membru al familiei să încerce site-ul seara, în modul întunecat, și repară ce nu se vede bine.
+Temă. Încearcă site-ul în modul întunecat și repară ce nu se vede bine.
 
 Urmează Lecția nouă: raportul de teste.

@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei poți scrie un cuvânt de 5 litere, să îl ștergi și să treci la rândul următor, cu mouse-ul sau cu tastatura calculatorului.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Siguranță înainte de toate
@@ -251,7 +253,7 @@ Ce înseamnă `casute[rand][coloana]`? De ce `textContent` și nu `innerHTML`? C
 4. De ce folosim `textContent`?
 
 ## Temă
-Scrie pe hârtie 8 cuvinte românești de **5 litere**, fără diacritice și fără nume de persoane. Le folosim mâine. Exemple: SOARE, MIERE, LACUL.
+Scrie într-un comentariu, în VS Code, 8 cuvinte românești de **5 litere**, fără diacritice și fără nume de persoane. Le folosim mâine. Exemple: SOARE, MIERE, LACUL.
 
 ## Ce urmează — Lecția 5
 Colorăm literele: verde la locul bun, galben dacă este în cuvânt, gri dacă lipsește. Cuvântul se alege din lista ta, după dată.

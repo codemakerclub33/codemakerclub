@@ -11,6 +11,8 @@
 ## Ce facem azi
 La final ai un program care cere un număr și afișează tabla înmulțirii lui, suma rezultatelor, un triunghi din steluțe și o numărătoare inversă, toate făcute cu bucle. Știi să scrii o buclă `for`, să înțelegi cele trei părți dintre paranteze (început, condiție, pas), să numeri în sus și în jos, să aduni valori într-un total, să construiești un text cu o buclă, să parcurgi literele unui cuvânt și să recunoști o buclă fără sfârșit. Aproape orice program repetă ceva: un joc verifică fiecare monstru de pe ecran, un magazin adună fiecare produs din coș. Bucla este unealta care face asta și o vei folosi în aproape fiecare program.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -452,7 +454,7 @@ Faci modele mai mari, cu mai multe bucle.
 
 ## Temă
 1. Termină `Prenume_Nume_W4_L5` (Minim, apoi Complet).  
-2. Refă **4 exemple la alegere** din cele 8, scrise de mână (nu copiate).  
+2. Refă **4 exemple la alegere** din cele 8, scrise de tine, în VS Code (nu copiate).  
 3. **Exemple pentru acasă.** Încearcă amândouă:
 
 **Acasă 1 — Un text din numere.**
@@ -518,4 +520,4 @@ console.log(suma);
 - **Tema, exercițiul D:** (1) `i--` trebuie `i++` (bucla nu se oprește niciodată); (2) în `for` părțile se despart prin `;`, nu prin `,`; (3) `let suma;` trebuie `let suma = 0;` (altfel `NaN`).  
 - **Tema, exercițiul E:** început, condiție, pas; bucla se oprește când condiția devine falsă; la o buclă fără sfârșit condiția rămâne mereu adevărată, iar pagina îngheață: închizi fila și repari codul.  
 - **Bonus (indicii):** (1) pui o buclă `for` în interiorul alteia: cea de afară ia numărul, cea dinăuntru ia `i` de la 1 la 10, iar `console.log` stă în cea dinăuntru; (2) pornești de la `let produs = 1;` și înmulțești cu `*=`; (3) în buclă, la fiecare rând, afișezi `"*".repeat(5)`, de 5 ori; (4) în buclă pui `if (i % 3 === 0)` pentru „Bum!” și `else` pentru numărul obișnuit.  
-- **Notă informativă:** ca să înțelegi bucla, joacă un „joc de rol” cu un coleg: unul este calculatorul, ține minte `i`, îl mărește la fiecare pas și spune pașii cu voce tare (verifică, rulează, mărește). Dacă ai făcut o buclă fără sfârșit, salvează-ți lucrul înainte să rulezi ceva îndoielnic: poți închide fila și nu pierzi nimic dacă ai salvat. Nu folosi limite uriașe în încercări.
+- **Notă informativă:** ca să înțelegi bucla, joacă un „joc de rol” singur: tu ești calculatorul, ții minte `i`, îl mărești la fiecare pas și spui pașii cu voce tare (verifică, rulează, mărește). Dacă ai făcut o buclă fără sfârșit, salvează-ți lucrul înainte să rulezi ceva îndoielnic: poți închide fila și nu pierzi nimic dacă ai salvat. Nu folosi limite uriașe în încercări.

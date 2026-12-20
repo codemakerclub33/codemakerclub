@@ -13,6 +13,8 @@ La finalul orei, pe calculator meniul este pe un rând, iar pe telefon apare un 
 
 Meniul este lucrul pe care vizitatorul îl folosește cel mai des. Dacă nu merge pe telefon, mulți oameni nu mai găsesc restul site-ului.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Siguranță înainte de toate
@@ -345,7 +347,7 @@ butonMeniu.addEventListener("click", function () {
 4. De ce folosim `<button>`?
 
 ## Temă
-Cere unui coleg să folosească meniul pe telefonul lui sau în DevTools și notează un lucru greu de folosit. Repară acea problemă. Salvează varianta în `Prenume_Nume_W5_L3`.
+Folosește meniul în DevTools, pe lățime de telefon, și notează un lucru greu de folosit. Repară acea problemă. Salvează varianta în `Prenume_Nume_W5_L3`.
 
 ## Ce urmează — Lecția 4
 Facem **secțiunea de intrare** (hero): titlul mare, o frază și un buton, cu text care se mărește și se micșorează odată cu ecranul.

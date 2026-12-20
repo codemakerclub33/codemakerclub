@@ -9,14 +9,16 @@
 ---
 
 ## Ce facem azi
-La final ai, în `tema.html`, o secțiune „Testul cu scor”: o listă de întrebări (obiecte într-o listă), butoane de răspuns create din JavaScript, scor, mesaje pentru răspuns corect sau greșit, buton „Următoarea”, ecran final cu mesaj în funcție de scor și buton de reluare. Nu mai primești o pagină gata făcută: ai un plan, bucăți de cod pe care le înțelegi și o listă de verificare. Un proiect adevărat te obligă să folosești lucrurile învățate **împreună**: dacă o parte nu merge, vezi imediat. Este și un portofoliu bun: o pagină care **face ceva**, pe care o poți arăta familiei.
+La final ai, în `tema.html`, o secțiune „Testul cu scor”: o listă de întrebări (obiecte într-o listă), butoane de răspuns create din JavaScript, scor, mesaje pentru răspuns corect sau greșit, buton „Următoarea”, ecran final cu mesaj în funcție de scor și buton de reluare. Nu mai primești o pagină gata făcută: ai un plan, bucăți de cod pe care le înțelegi și o listă de verificare. Un proiect adevărat te obligă să folosești lucrurile învățate **împreună**: dacă o parte nu merge, vezi imediat. Este și un portofoliu bun: o pagină care **face ceva**, pe care o verifici singur, pe ecran.
+
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
 
 ---
 
 ## Siguranță înainte de toate
 - Testul este despre **subiectul articolului tău** (un animal, un loc sau un hobby, nu o persoană). Dacă ai alt subiect sigur și potrivit pentru copii, poți folosi altul: sport, jocuri, spațiu, geografie, matematică.  
 - Nu cere și nu afișa **date personale** (nume complet, adresă, școală, telefon).  
-- Întrebările trebuie să aibă un **răspuns corect clar**; verifică-le în articol sau cere unui adult să le verifice.  
+- Întrebările trebuie să aibă un **răspuns corect clar**; verifică-le în articol.  
 - Nu copia întrebări sau imagini din surse de pe internet fără să le rescrii cu cuvintele tale.  
 - Tot ce se întâmplă rămâne în browserul tău: pagina **nu trimite** nimic nicăieri.
 
@@ -34,7 +36,7 @@ La final ai, în `tema.html`, o secțiune „Testul cu scor”: o listă de înt
 | 62–77 | Alegem răspunsul și scorul (**Exemplul 5**) |
 | 77–90 | „Următoarea”, ecranul final și reluarea (**Exemplul 6**) |
 | 90–103 | Verificare cu lista (**Exemplul 7**) |
-| 103–115 | Test cu un coleg · prezentare de un minut (**Exemplul 8**) |
+| 103–115 | Verificare singur, pe ecran · verificare de un minut (**Exemplul 8**) |
 | 115–120 | Recap și temă |
 
 ---
@@ -413,7 +415,7 @@ Ordinea codului testului în `script.js`: **datele** (lista de întrebări), **e
 
 ---
 
-## 6. Mini-proiect: verificăm și prezentăm
+## 6. Mini-proiect: verificăm și notăm
 
 ### Exemplul 7 — Lista de verificare
 
@@ -436,7 +438,7 @@ Bifează fiecare punct, în pagina ta:
 □ Partea de la lecția 9 (modul noapte, contor, listă) merge în continuare
 ```
 
-Dacă un punct nu este bifat, repară înainte să prezinți.
+Dacă un punct nu este bifat, repară înainte de verificarea de un minut.
 
 **Încearcă tu (12 min)**  
 - [ ] Parcurge lista și bifează fiecare punct, în ordine  
@@ -444,27 +446,27 @@ Dacă un punct nu este bifat, repară înainte să prezinți.
 - [ ] Testează cu tastatura: apasă Tab până la un răspuns și Enter  
 - [ ] Verifică din nou fiecare întrebare din articol, cu răspunsul ei  
 
-### Exemplul 8 — Prezentarea de un minut
+### Exemplul 8 — Verificarea de un minut
 
-Spune colegilor, în ordine:
+Completează, într-un comentariu, în ordine:
 1. „Testul meu este despre …”  
 2. „Am făcut … întrebări; cea mai grea este …”  
 3. „Cel mai mândru sunt de …” (o parte a paginii)  
 4. „Cel mai greu mi s-a părut …, iar soluția a fost: …”  
 5. „Dacă aș mai avea timp, aș adăuga …”  
 
-Lasă un coleg să joace testul. Colegul îți spune **un lucru reușit** și **un lucru care se poate îmbunătăți** (cu politețe).
+Joacă testul de la început până la final. Notează **un lucru reușit** și **un lucru care se poate îmbunătăți**.
 
 **Încearcă tu (10 min)**  
-- [ ] Scrie cele cinci propoziții ale prezentării  
-- [ ] Exersează-le o dată cu voce tare  
-- [ ] Lasă un coleg să joace testul și notează ce îți spune  
+- [ ] Scrie cele cinci propoziții ale verificării, în comentarii  
+- [ ] Parcurge-le o dată, singur, pe ecran  
+- [ ] Joacă testul de la început până la final și notează ce merge și ce îmbunătățești  
 - [ ] Alege o îmbunătățire pe care o faci acasă  
 
 **Gata când:**  
 - [ ] Ai bifat toate punctele din listă  
-- [ ] Un coleg a jucat testul  
-- [ ] Ai făcut prezentarea de un minut  
+- [ ] Ai jucat testul de la început până la final  
+- [ ] Ai completat verificarea de un minut, în comentarii  
 
 ---
 
@@ -475,7 +477,7 @@ Lasă un coleg să joace testul. Colegul îți spune **un lucru reușit** și **
 | | Ce trebuie |
 |--|------------|
 | **Minim** | În `tema.html`, un test cu cel puțin 4 întrebări, în care apeși un răspuns, vezi „Corect!” sau „Greșit.” și la final vezi scorul |
-| **Complet** | Minim + stil făcut cu CSS (clasele `corect` și `gresit`), progres („Întrebarea 2 din 5”), blocarea răspunsului după prima alegere, mesaj final cu `else if`, buton „Joacă din nou”, comentarii și prezentarea de un minut |
+| **Complet** | Minim + stil făcut cu CSS (clasele `corect` și `gresit`), progres („Întrebarea 2 din 5”), blocarea răspunsului după prima alegere, mesaj final cu `else if`, buton „Joacă din nou”, comentarii și verificarea de un minut, pe ecran |
 
 ### Pasul 1 — Minim
 În folderul `Prenume_Nume_W4_L10`:
@@ -499,8 +501,8 @@ Lasă un coleg să joace testul. Colegul îți spune **un lucru reușit** și **
 
 Faci testul mai interesant, cu ordine nouă, timp și record.
 
-- [ ] Amestecă ordinea întrebărilor la fiecare joc (caută „shuffle” cu `sort` și `Math.random`, cu ajutorul profesorului)  
-- [ ] Adaugă un cronometru de 15 secunde pentru fiecare întrebare, cu `setInterval` (profesorul îți arată cum)  
+- [ ] Amestecă ordinea întrebărilor la fiecare joc (caută „shuffle” cu `sort` și `Math.random`, singur, după indiciul din lecție)  
+- [ ] Adaugă un cronometru de 15 secunde pentru fiecare întrebare, cu `setInterval` (urmează indiciul din lecție; dacă te blochezi, cauți cauza în **Greșeli frecvente**)  
 - [ ] Salvează cel mai bun scor în browser cu `localStorage.setItem("record", scor)` și afișează recordul la final (rămâne doar în browserul tău)  
 - [ ] Adaugă o imagine desenată de tine (sau din pachetul media) pentru fiecare întrebare, prin proprietatea `imagine` din obiecte  
 
@@ -524,7 +526,7 @@ Faci testul mai interesant, cu ordine nouă, timp și record.
 3. Elementele noi se creează cu `createElement` și se adaugă cu `appendChild`.  
 4. Aspectul se schimbă prin clase scrise în CSS (`classList.add`).  
 5. Deciziile (`if`, `else if`) aleg mesajele; funcțiile țin codul ordonat.  
-6. Verifici proiectul cu o listă, îl testezi cu un coleg și îl prezinți.
+6. Verifici proiectul cu o listă, îl joci singur, pe ecran, și completezi verificarea de un minut.
 
 ## Quiz scurt
 - Cum arată o întrebare în lista ta?  
@@ -535,7 +537,7 @@ Faci testul mai interesant, cu ordine nouă, timp și record.
 
 ## Temă
 1. Termină `Prenume_Nume_W4_L10`.  
-2. Arată testul unui membru al familiei și lasă persoana să joace. Notează care întrebare a fost cea mai grea și, dacă vrei, adaugă o întrebare nouă.  
+2. Joacă testul de la început până la final. Notează într-un comentariu care întrebare a fost cea mai grea și, dacă vrei, adaugă o întrebare nouă.  
 3. **Exemple pentru acasă.** Încearcă amândouă:
 
 **Acasă 1 — Scorul în procente.**

@@ -13,11 +13,13 @@ La finalul orei, pe `index.html` ai o secțiune cu 6 carduri, fiecare cu pictogr
 
 Cardurile apar pe aproape orice site: produse, știri, profiluri. Dacă știi să le faci, poți construi rapid multe tipuri de pagini.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Siguranță înainte de toate
-- Textele din carduri sunt **scrise de tine** sau adaptate cu profesorul. Nu copiezi texte din internet.  
-- Informațiile despre animale (sau despre subiectul tău) trebuie să fie **adevărate**. Verifică într-o carte sau cu profesorul.  
+- Textele din carduri sunt **scrise de tine** sau adaptate din articol, cu cuvintele tale. Nu copiezi texte din internet.  
+- Informațiile despre animale (sau despre subiectul tău) trebuie să fie **adevărate**. Verifică într-o carte sau în articolul tău de pe Wikipedia.  
 - Fără date personale. Fără imagini cu oameni.  
 - Efectul `:hover` este mic (o mișcare de 5 px), nu licărește.
 
@@ -260,7 +262,7 @@ Găsește **3 greșeli** în codul de mai jos și repară greșelile:
 4. Ce face `aria-hidden="true"`?
 
 ## Temă
-Cere unui prieten să citească cardurile tale și să spună un lucru nou aflat din ele. Dacă nu a aflat nimic, adaugă o informație interesantă. Salvează varianta în `Prenume_Nume_W5_L5`.
+Citește cardurile tale și notează într-un comentariu un lucru nou aflat din ele. Dacă nu afli nimic nou, adaugă o informație interesantă. Salvează varianta în `Prenume_Nume_W5_L5`.
 
 ## Ce urmează — Lecția 6
 Facem **galeria**: pozele mici într-o grilă, iar la clic apare imaginea mare, cu buton de închidere și tasta `Escape`.

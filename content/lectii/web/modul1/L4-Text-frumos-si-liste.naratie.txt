@@ -2,7 +2,7 @@ Lecția patru. Rețeta mea.
 
 Azi înveți să faci textul îngroșat, înclinat sau evidențiat și să scrii liste cu buline și cu numere, ca într-o rețetă sau într-un top cinci.
 
-Ce facem azi. La final ai o rețetă sau un top, cu titlu, ingrediente într-o listă cu buline, pașii într-o listă numerotată, cuvinte importante îngroșate și o listă în altă listă. Știi să faci textul îngroșat, înclinat sau evidențiat și să scrii liste cu buline și cu numere.
+Ce facem azi. La final ai o rețetă sau un top, cu titlu, ingrediente într-o listă cu buline, pașii într-o listă numerotată, cuvinte importante îngroșate și o listă în altă listă. Știi să faci textul îngroșat, înclinat sau evidențiat și să scrii liste cu buline și cu numere. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Strong face textul îngroșat. Em face textul înclinat. Mark îl evidențiază cu galben, iar small îl face mai mic. Ul face o listă cu buline, ol face o listă cu numere, iar li este un rând din listă. O listă mică se poate pune în interiorul unui li.
 

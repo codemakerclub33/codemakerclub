@@ -13,6 +13,8 @@ La final ai un formular de **rezervare de bilete la un muzeu imaginar**, care nu
 
 > **Siguranță:** folosim adrese de probă cu `example.com` și o poreclă în loc de nume. Nu scriem email, telefon sau adresă reale.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -323,7 +325,7 @@ Fă formularul unui **muzeu imaginar ales de tine** (de exemplu muzeul jocurilor
 
 - [ ] Adaugă `disabled` la o casetă și vezi ce face (caută „HTML disabled input”)  
 - [ ] Compară `disabled` cu `readonly` din Lecția 3: care valoare se trimite?  
-- [ ] Împreună cu un adult, deschide DevTools și șterge `required`: ce se întâmplă?  
+- [ ] Deschide DevTools și șterge `required`: ce se întâmplă? Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**  
 - [ ] Fă din `sondaj.html` un formular care nu se trimite dacă lipsește ceva: toate întrebările cu reguli, sursa într-un `<small>`  
 
 ---
@@ -357,7 +359,7 @@ Fă formularul unui **muzeu imaginar ales de tine** (de exemplu muzeul jocurilor
 
 ## Temă
 1. Fă un formular „Înscriere la un concurs imaginar”: poreclă (obligatorie), număr de locuri (1–5), alegerea zilei (`radio`) și o bifă „Am citit regulile”. Folosește `required` unde este nevoie și testează formularul. Salvează în `Prenume_Nume_W2_L5`.  
-2. Refă **4 exemple la alegere** din cele 8, scrise de mână (nu copiate).  
+2. Refă **4 exemple la alegere** din cele 8, scrise de tine, în VS Code (nu copiate).  
 3. **Exemple pentru acasă.** Încearcă amândouă:
 
 **Acasă 1 — Cursorul pornește în casetă: `autofocus`.**

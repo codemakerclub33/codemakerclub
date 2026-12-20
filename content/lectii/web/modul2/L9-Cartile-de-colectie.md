@@ -11,6 +11,8 @@
 ## Ce facem azi
 La final ai o pagină cu **cărți de colecție** despre jocurile preferate: fiecare carte este o cutie cu chenar, titlu și o valoare, iar una este „rară”, cu fundal auriu. Știi să folosești `<div>` ca să grupezi lucruri și `<span>` ca să marchezi o parte dintr-un text, să dai nume cu `id` (unic) și `class` (refolosibil) și să folosești aceste nume într-o regulă de stil din `<head>`. Cu `class` poți face aceeași schimbare de aspect la **zece elemente deodată**, scriind regula o singură dată. Este secretul paginilor frumoase din Modulul 3 (CSS).
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -381,7 +383,7 @@ Fă cărți de colecție despre **jocurile tale preferate** (sau despre sporturi
 
 ## Temă
 1. Fă o pagină „Cărți de colecție cu sporturi” cu 5 carduri: fiecare cu `class="sport"`, un titlu și un `<span class="numar">`. Una dintre cărți are și clasa `campion`. Salvează în `Prenume_Nume_W2_L9`.  
-2. Refă **4 exemple la alegere** din cele 8, scrise de mână (nu copiate).  
+2. Refă **4 exemple la alegere** din cele 8, scrise de tine, în VS Code (nu copiate).  
 3. **Exemple pentru acasă.** Încearcă amândouă:
 
 **Acasă 1 — `id` și `class` pe același element.**

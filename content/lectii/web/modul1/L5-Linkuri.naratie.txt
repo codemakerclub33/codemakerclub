@@ -2,11 +2,11 @@ Lecția cinci. Colecția mea de linkuri.
 
 Linkurile sunt podurile internetului: un cuvânt pe care apeși și ajungi pe altă pagină. Azi înveți să le faci singur, spre alte site-uri, spre paginile tale și spre un loc anume din aceeași pagină.
 
-Ce facem azi. La final ai un mic site cu două pagini: prima pagină are o colecție de linkuri spre site-uri alese cu profesorul, un link spre a doua pagină și un link Înapoi sus. Știi să scrii un link, să deschizi un link în filă nouă și să legi două pagini din folderul tău.
+Ce facem azi. La final ai un mic site cu două pagini: prima pagină are o colecție de linkuri spre site-uri potrivite pentru copii, un link spre a doua pagină și un link Înapoi sus. Știi să scrii un link, să deschizi un link în filă nouă și să legi două pagini din folderul tău. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Tagul a cu atributul href este un link. Target egal blank cu rel egal noopener noreferrer deschide linkul în filă nouă. Pentru altă pagină din același folder scrii doar numele fișierului. Iar un id pe un titlu și un href cu diez în față fac un link în aceeași pagină.
 
-Un sfat de siguranță. Facem linkuri doar spre site-uri alese împreună cu profesorul sau cu un părinte. Nu scrie niciodată într-o pagină adresa casei, numărul de telefon sau adresa ta reală de e-mail.
+Un sfat de siguranță. Facem linkuri doar spre site-uri potrivite pentru copii, de exemplu Wikipedia sau NASA. Nu scrie niciodată într-o pagină adresa casei, numărul de telefon sau adresa ta reală de e-mail.
 
 Primul pas. Un link se scrie cu tagul a. Are atributul href, care spune unde duce linkul, și textul dintre taguri, pe care îl vede și îl apasă cititorul. Pentru un site din internet, adresa începe cu h-t-t-p-s, două puncte și două bare. Fără ea, browserul crede că vrei un fișier din folderul tău și linkul nu merge.
 

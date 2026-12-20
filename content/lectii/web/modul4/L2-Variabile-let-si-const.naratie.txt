@@ -2,7 +2,7 @@ Lecția doi. Fișa personajului: variabile, let și const.
 
 Un program trebuie să țină minte lucruri: scorul unui joc, numele jucătorului, câte vieți mai are. Pentru asta folosim variabile: cutii cu nume, în care păstrăm o valoare.
 
-Ce facem azi. La final ai un program care ține minte datele unui personaj: ce nu se schimbă, cum ar fi numele, și ce se schimbă pe parcurs, cum ar fi scorul și viețile rămase. Știi să faci o variabilă cu let și cu const, să-i schimbi valoarea, să alegi nume bune și să construiești mesaje cu variabile.
+Ce facem azi. La final ai un program care ține minte datele unui personaj: ce nu se schimbă, cum ar fi numele, și ce se schimbă pe parcurs, cum ar fi scorul și viețile rămase. Știi să faci o variabilă cu let și cu const, să-i schimbi valoarea, să alegi nume bune și să construiești mesaje cu variabile. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Let creează o variabilă care se poate schimba. Const creează o variabilă care nu se schimbă. Plus egal, minus egal, plus plus și minus minus schimbă valoarea mai repede. Semnul backtick, cu dolar și acolade, pune variabile în mijlocul unui text. Typeof spune ce fel de valoare este.
 

@@ -13,6 +13,8 @@ La final ai o pagină de **excursie într-un oraș**: o hartă a unui loc public
 
 > **Siguranță cu iframe:** un iframe nu e doar o imagine, ci **o pagină întreagă** din alt loc. De aceea punem doar site-uri **alese împreună cu un adult** (hărți sau filme verificate). Nu punem hărți cu **adresa casei noastre**, ci locuri publice (un parc, un muzeu, o piață). Nu copiem coduri de „încorporare” de pe site-uri necunoscute.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -304,7 +306,7 @@ Fă pagina pentru **un oraș ales de tine**, cu un loc public.
 
 ## Temă
 1. Fă o pagină despre **un loc public preferat** dintr-un oraș (un parc, un muzeu, un stadion) cu o hartă încorporată, o listă cu ce se poate face acolo și o descriere. Salvează în `Prenume_Nume_W2_L7`.  
-2. Refă **4 exemple la alegere** din cele 8, scrise de mână (nu copiate).  
+2. Refă **4 exemple la alegere** din cele 8, scrise de tine, în VS Code (nu copiate).  
 3. **Exemple pentru acasă.** Încearcă amândouă:
 
 **Acasă 1 — Geam care se potrivește pe orice ecran.**

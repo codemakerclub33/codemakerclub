@@ -2,7 +2,7 @@ Lecția șapte. Pagina prinde viață: hover și tranziții.
 
 O pagină care reacționează când treci cu mouse-ul peste ea pare vie. Azi înveți să schimbi culoarea unui link sau să ridici un capitol când îl atingi cu cursorul, și să faci schimbarea lină, nu bruscă. Lucrezi tot pe pagina ta, în același fișier de stil.
 
-Ce facem azi. La final linkurile din meniul paginii tale își schimbă culoarea lin când treci peste ele, și când le selectezi cu tastatura, meniul are un submeniu care apare sub link, iar capitolele se ridică ușor și primesc o umbră mai mare. Efectele spun vizitatorului că aici poate apăsa. Folosite cu măsură, fac o pagină plăcută; folosite prea mult, o obosesc.
+Ce facem azi. La final linkurile din meniul paginii tale își schimbă culoarea lin când treci peste ele, și când le selectezi cu tastatura, meniul are un submeniu care apare sub link, iar capitolele se ridică ușor și primesc o umbră mai mare. Efectele spun vizitatorului că aici poate apăsa. Folosite cu măsură, fac o pagină plăcută; folosite prea mult, o obosesc. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Hover, focus și active dau stilul după stare: mouse deasupra, selectat cu tastatura, apăsat. Transition face schimbarea lină. Transform translate Y mută un element în sus sau în jos. Position relative și absolute așază submeniul sub link, iar display none îl ascunde.
 

@@ -2,7 +2,7 @@ Lecția unu. Primul stil: fișierul stil punct css și selectorii.
 
 Până acum ai pus stilul în atributul style sau într-un bloc style. Azi mutăm tot într-un fișier separat, pe care îl poate folosi orice pagină. Așa schimbi aspectul unui întreg site dintr-un singur loc. În tot modulul lucrezi la o singură pagină: articolul tău de pe Wikipedia, tema punct html.
 
-Ce facem azi. La final pagina ta este legată la un fișier de stil, cu reguli pentru tag, pentru clasă și pentru id, cu selectori grupați și comentarii. Știi și cine câștigă atunci când două reguli se bat. Un site poate avea douăzeci de pagini. Dacă stilul stă în fiecare pagină, schimbi douăzeci de fișiere. Dacă stă într-un singur fișier, schimbi un rând și toate paginile se schimbă deodată.
+Ce facem azi. La final pagina ta este legată la un fișier de stil, cu reguli pentru tag, pentru clasă și pentru id, cu selectori grupați și comentarii. Știi și cine câștigă atunci când două reguli se bat. Un site poate avea douăzeci de pagini. Dacă stilul stă în fiecare pagină, schimbi douăzeci de fișiere. Dacă stă într-un singur fișier, schimbi un rând și toate paginile se schimbă deodată. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Link cu rel egal stylesheet leagă pagina de fișierul de stil. O regulă are un selector, acolade și rânduri cu proprietate și valoare. Clasa se scrie cu punct, id-ul cu diez. Mai mulți selectori se separă cu virgulă. Comentariile se scriu între slash steluță și steluță slash.
 

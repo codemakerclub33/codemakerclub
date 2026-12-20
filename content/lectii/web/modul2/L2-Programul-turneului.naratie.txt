@@ -2,7 +2,7 @@ Lecția doi. Programul turneului.
 
 În lecția trecută toate rândurile aveau același număr de celule. Azi înveți să unești celule și să împarți tabelul în partea de sus, mijloc și final, ca să faci programe și tabele de scoruri ca ale profesioniștilor.
 
-Ce facem azi. La final ai o pagină cu programul unui turneu sportiv, pe terenuri și pe ore, cu o pauză care se întinde pe toată lățimea, un meci care ține două ore și un antet colorat, plus un tabel cu golurile marcate și totalul lor. Știi să unești celule pe orizontală cu colspan și pe verticală cu rowspan, să împarți tabelul cu thead, tbody și tfoot, să folosești scope pe antet și să aliniezi cifrele.
+Ce facem azi. La final ai o pagină cu programul unui turneu sportiv, pe terenuri și pe ore, cu o pauză care se întinde pe toată lățimea, un meci care ține două ore și un antet colorat, plus un tabel cu golurile marcate și totalul lor. Știi să unești celule pe orizontală cu colspan și pe verticală cu rowspan, să împarți tabelul cu thead, tbody și tfoot, să folosești scope pe antet și să aliniezi cifrele. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Colspan întinde o celulă pe mai multe coloane. Rowspan o întinde pe mai multe rânduri. Thead, tbody și tfoot sunt partea de sus, mijlocul și finalul tabelului. Scope arată ce acoperă un antet. O regulă pentru th colorează antetele, iar text-align right aliniază cifrele la dreapta.
 

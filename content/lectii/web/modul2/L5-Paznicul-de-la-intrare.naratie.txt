@@ -2,7 +2,7 @@ Lecția cinci. Paznicul de la intrare.
 
 Ce se întâmplă dacă vizitatorul lasă o casetă goală sau scrie într-o casetă pentru număr un cuvânt? Azi înveți să ceri răspunsuri corecte: câmpuri obligatorii, lungimi, limite și forma potrivită. Se numește validare, iar formularul tău devine un paznic politicos la intrarea unui muzeu.
 
-Ce facem azi. La final ai un formular de rezervare de bilete la un muzeu imaginar, care nu pleacă până nu este completat corect. Știi să faci un câmp obligatoriu cu required, să limitezi lungimea cu minlength și maxlength, să limitezi numerele cu min, max și step, să folosești tipurile email și url și să ceri o formă anume cu pattern. Cu validare, browserul te oprește și îți spune ce să repari, înainte de trimitere. Folosim adrese de probă cu example punct com și o poreclă în loc de nume. Nu scriem email, telefon sau adresă reale.
+Ce facem azi. La final ai un formular de rezervare de bilete la un muzeu imaginar, care nu pleacă până nu este completat corect. Știi să faci un câmp obligatoriu cu required, să limitezi lungimea cu minlength și maxlength, să limitezi numerele cu min, max și step, să folosești tipurile email și url și să ceri o formă anume cu pattern. Cu validare, browserul te oprește și îți spune ce să repari, înainte de trimitere. Folosim adrese de probă cu example punct com și o poreclă în loc de nume. Nu scriem email, telefon sau adresă reale. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Required înseamnă că nu poți lăsa câmpul gol. Minlength și maxlength dau lungimea minimă și maximă. Min, max și step dau limitele și pasul unui număr. Tipurile email și url verifică forma unei adrese. Pattern cere o formă anume, iar title o explică.
 
@@ -18,7 +18,7 @@ Al cincilea pas. Mini-proiect. Validarea din browser este ca un portar politicos
 
 De făcut azi. Minim: un câmp obligatoriu, un câmp text cu lungime limitată și un câmp numeric cu limite. Complet: adaugi email, pattern cu title, o alegere obligatorie, o bifă obligatorie, un select obligatoriu și notezi cinci greșeli de completare.
 
-Bonus. Biletul cu surprize. Încerci un câmp dezactivat, îl compari cu unul doar pentru citire, cauți required în DevTools împreună cu un adult și faci sondajul tău să nu se trimită dacă lipsește ceva.
+Bonus. Biletul cu surprize. Încerci un câmp dezactivat, îl compari cu unul doar pentru citire, cauți required în DevTools, singur, pe ecran și faci sondajul tău să nu se trimită dacă lipsește ceva.
 
 Greșeli frecvente. Ai uitat required. Minlength mai mare decât maxlength. Min mai mare decât max. Ai uitat title la pattern. La select, prima opțiune nu are value gol. Required la toate casetele radio. Ai crezut că email verifică dacă adresa există.
 

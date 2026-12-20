@@ -2,7 +2,7 @@ Lecția a doua din Modulul cinci. Scheletul site-ului. Trei pagini legate.
 
 Azi construim scheletul: cele trei pagini HTML, cu același antet, același subsol și un meniu care duce de la o pagină la alta. Adăugăm și fișierul stil punct css, cu paleta ta în variabile. Pagina încă nu arată frumos, dar are oasele la locul lor.
 
-Obiectivul. Minim: două pagini legate prin meniu, fiecare cu header, main și footer. Complet: în plus a treia pagină, stil punct css cu variabile, un titlu diferit în fiecare pagină, atributul aria current la linkul paginii curente și o verificare a tuturor linkurilor.
+Obiectivul. Minim: două pagini legate prin meniu, fiecare cu header, main și footer. Complet: în plus a treia pagină, stil punct css cu variabile, un titlu diferit în fiecare pagină, atributul aria current la linkul paginii curente și o verificare a tuturor linkurilor. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Siguranța. Folosești textele tale, fără date personale. Linkurile merg doar către paginile tale. Salvezi des și, la final, faci o copie a folderului.
 

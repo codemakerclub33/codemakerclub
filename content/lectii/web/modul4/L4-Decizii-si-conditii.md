@@ -11,6 +11,8 @@
 ## Ce facem azi
 La final ai un joc în care calculatorul se gândește la un număr secret, iar tu îl ghicești: programul verifică dacă ai scris un număr valid și îți spune „prea mic”, „prea mare”, „foarte aproape” sau „corect”. Știi să compari valori cu `>`, `<`, `>=`, `<=`, `===` și `!==`, să scrii decizii cu `if`, `else` și `else if`, să combini condiții cu `&&`, `||` și `!`, să verifici un interval și să faci un meniu cu `switch`. Deciziile fac programul inteligent: orice joc verifică dacă ai câștigat, orice site verifică parola, iar un magazin alege reducerea potrivită. Fără ele, un program nu poate reacționa la ce face utilizatorul.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -512,7 +514,7 @@ Faci mici jocuri de decizii, fiecare cu alt tip de condiție.
 
 ## Temă
 1. Termină `Prenume_Nume_W4_L4` (Minim, apoi Complet).  
-2. Refă **4 exemple la alegere** din cele 8, scrise de mână (nu copiate).  
+2. Refă **4 exemple la alegere** din cele 8, scrise de tine, în VS Code (nu copiate).  
 3. **Exemple pentru acasă.** Încearcă amândouă:
 
 **Acasă 1 — `===` și `==`.**

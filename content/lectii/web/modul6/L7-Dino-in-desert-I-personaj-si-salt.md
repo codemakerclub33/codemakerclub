@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei personajul sare o dată la fiecare apăsare, nu poate sări din aer și solul se mișcă doar cât timp jocul este pornit.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Siguranță înainte de toate

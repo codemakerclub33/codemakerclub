@@ -11,6 +11,8 @@
 ## Ce facem azi
 La final pagina ta are un meniu orizontal, cu butoane pe un rând, centrate, cu spațiu între ele și care trec pe rândul următor când ecranul e îngust, și un subsol centrat. Aproape toate paginile de pe internet au un meniu pe un rând, iar Flexbox este cea mai simplă metodă să-l faci.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -417,7 +419,7 @@ Faci o galerie de imagini cu Flexbox.
 
 ## Temă
 1. Termină meniul paginii `tema.html`: pe un rând, linkuri ca butoane, centrate, cu `gap` și `flex-wrap`, plus subsolul centrat. Salvează în `Prenume_Nume_W3_L5`.  
-2. Refă **4 exemple la alegere** din cele 8, scrise de mână (nu copiate).  
+2. Refă **4 exemple la alegere** din cele 8, scrise de tine, în VS Code (nu copiate).  
 3. **Exemple pentru acasă.** Încearcă amândouă:
 
 **Acasă 1 — Antet pe coloană, centrat.**

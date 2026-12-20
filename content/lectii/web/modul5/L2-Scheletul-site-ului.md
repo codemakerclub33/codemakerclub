@@ -13,6 +13,8 @@ La finalul orei ai 3 pagini care se deschid una din alta prin meniu, au aceeași
 
 Dacă toate paginile au aceeași structură, vizitatorul se simte acasă oriunde ajunge. Pentru cine folosește un cititor de ecran, etichetele `header`, `nav`, `main` și `footer` spun unde este fiecare parte a paginii.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Siguranță înainte de toate

@@ -1,6 +1,6 @@
 Lecția zece. Pagina a doua: două pagini și un singur stil.
 
-Azi faci singur o provocare. Ai deja o pagină, iar acum construiești o a doua pagină, o galerie cu șase carduri, care folosește același fișier de stil. Nu primești cod de stil gata scris. Primești doar scheletul paginii și o fișă cu cerințe.
+Azi faci singur o provocare. Ai deja o pagină, iar acum construiești o a doua pagină, o galerie cu șase carduri, care folosește același fișier de stil. Nu primești cod de stil gata scris. Primești doar scheletul paginii și o fișă cu cerințe. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Mai întâi citești fișa și alegi șase lucruri despre subiectul tău, câte unul pentru fiecare card. Apoi pui în ordine fișierul de stil, cu comentarii și cu regulile pentru telefon la sfârșit.
 
@@ -10,4 +10,4 @@ Apoi scrii cele șase carduri și le pui în grilă, cu trei coloane, chenar, co
 
 Adaugi un efect când treci cu mouse-ul, o animație blândă și o singură coloană pe telefon. Ai grijă ca regula pentru telefon să fie scrisă pe aceeași clasă ca regula de grilă, altfel nu are efect. Nu uita regula pentru cei care nu vor mișcare.
 
-La final verifici totul cu lista, testezi cu un coleg și prezinți paginile într-un minut. Dacă ai timp, bonusul îți cere o a treia pagină și un buton pentru a urca sus. Spor la lucru!
+La final verifici totul cu lista, verifici paginile singur, pe ecran, și completezi verificarea de un minut, în comentarii. Dacă ai timp, bonusul îți cere o a treia pagină și un buton pentru a urca sus. Spor la lucru!

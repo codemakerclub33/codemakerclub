@@ -13,6 +13,8 @@ La final ai o pagină de **vot** pentru sportul preferat, cu butoane rotunde, c�
 
 > **Siguranță:** în sondaje întrebăm despre **lucruri**, nu despre persoane: sporturi, echipe, jocuri. Nu cerem vârsta, adresa sau alte date personale.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -55,7 +57,7 @@ La final ai o pagină de **vot** pentru sportul preferat, cu butoane rotunde, c�
 - [ ] Creează în `<body>` un `<h1>` și un formular gol (`<form></form>`)  
 - [ ] Copiază în folder pagina `intreaba.html` din lecția trecută și redenumește-o `sondaj.html`  
 - [ ] Schimbă `<h1>` în „Sondaj despre” și numele articolului tău de pe Wikipedia  
-- [ ] Scrie pe o listă 3 întrebări pe care le-ai pune unui coleg despre tema ta  
+- [ ] Scrie într-un comentariu 3 întrebări despre tema ta  
 
 > De aici înainte, exemplele arată doar ce scrii **în interiorul `<body>`**, dacă nu spunem altfel.
 
@@ -370,7 +372,7 @@ Fă un vot despre **un subiect ales de tine** (sporturi, jocuri, mâncare, oraș
 
 ## Temă
 1. Fă un formular „Alege aventura ta”: o întrebare `radio` (munte, mare sau pădure), una `checkbox` (ce iei în rucsac) și un `select` (cu cine mergi: familia, prietenii sau un grup de explorare). Salvează în `Prenume_Nume_W2_L4`.  
-2. Refă **4 exemple la alegere** din cele 8, scrise de mână (nu copiate).  
+2. Refă **4 exemple la alegere** din cele 8, scrise de tine, în VS Code (nu copiate).  
 3. **Exemple pentru acasă.** Încearcă amândouă:
 
 **Acasă 1 — Listă cu grupuri: `optgroup`.**

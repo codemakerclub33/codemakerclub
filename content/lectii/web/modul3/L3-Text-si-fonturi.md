@@ -11,6 +11,8 @@
 ## Ce facem azi
 La final pagina ta are un font ales pentru text și altul pentru titluri, mărimi în `rem`, paragrafe cu aer între rânduri, un titlu cu litere mari și linkuri curate în meniu. Același text poate arăta ca o carte frumoasă sau ca o pagină greu de citit, doar prin felul în care îl aranjezi. Oamenii citesc pe telefoane, pe tablete și pe calculatoare, deci textul trebuie să fie **clar** peste tot.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -359,7 +361,7 @@ Faci `tema.html` să arate ca o pagină de carte.
 
 ## Temă
 1. Termină stilul textului pe `tema.html`: un font pentru titluri și unul pentru text, `line-height` plăcut, titlu cu majuscule și linkuri colorate. Salvează în `Prenume_Nume_W3_L3`.  
-2. Refă **4 exemple la alegere** din cele 8, scrise de mână (nu copiate).  
+2. Refă **4 exemple la alegere** din cele 8, scrise de tine, în VS Code (nu copiate).  
 3. **Exemple pentru acasă.** Încearcă amândouă:
 
 **Acasă 1 — Un font pentru fișă.**
@@ -414,4 +416,4 @@ p {
 - **Tema, exercițiul E:** pentru că nu toate calculatoarele au același font, deci browserul încearcă pe rând; un `line-height` mai mare dă aer și se citește mai ușor; fără subliniere și fără altă culoare, nu se mai vede că linkul poate fi apăsat.  
 - **Dacă ritmul clasei este lent:** Exemplul 7 se poate face scurt (el repetă proprietăți din Exemplele 4–5); Exemplul 6 rămâne, pentru că meniul se stilizează în lecția 5.  
 - **Bonus (indicii):** (1) `::first-letter` se scrie cu două semne `:` lipite de selector; (2) `text-indent` mută doar primul rând al paragrafului; compară comentând regula cu `/* … */`; (3) schimbă `font-family` separat pentru titluri și pentru text; (4) în panoul **Styles** dai clic pe o valoare și o schimbi cu săgețile sus/jos; schimbarea nu se salvează, dispare la reîncărcare.  
-- **Notă informativă:** în această lecție folosești doar fonturi deja instalate pe calculator. Fonturile de pe internet trimit date către servere din afară, așa că le folosim doar când profesorul spune cum și de unde. `text-shadow`, grosimile numerice, `capitalize`, `line-through` și coloana îngustă cu `max-width` nu fac parte din lecția asta (coloana o înveți în lecția 4).
+- **Notă informativă:** în această lecție folosești doar fonturi deja instalate pe calculator. Fonturile de pe internet trimit date către servere din afară, așa că în această lecție nu le folosim. `text-shadow`, grosimile numerice, `capitalize`, `line-through` și coloana îngustă cu `max-width` nu fac parte din lecția asta (coloana o înveți în lecția 4).

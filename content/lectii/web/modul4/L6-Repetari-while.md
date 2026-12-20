@@ -11,6 +11,8 @@
 ## Ce facem azi
 La final ai jocul „Ghicește numărul” din lecția 4, dar cu mai multe încercări: jucătorul are cel mult 5 încercări, primește indicii după fiecare, o încercare nevalidă nu se numără, iar Cancel oprește jocul. Știi să scrii o buclă `while`, să ai grijă ca bucla să se oprească, să folosești `do…while`, să ieși dintr-o buclă cu `break`, să sari peste o rundă cu `continue` și să alegi între `for` și `while`. Multe lucruri din programe se repetă „până se întâmplă ceva”: un joc rulează până pierzi toate viețile, un meniu se afișează până alegi „Ieșire”. `while` este unealta potrivită.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -365,7 +367,7 @@ Adaptează jocul: alt interval, alt număr de încercări, alte mesaje, alt subi
 - [ ] Scrie jocul în `script.js`, cu valorile tale, nu copiat  
 - [ ] Schimbă intervalul la 1–50 și numărul de încercări la 7 (atenție la toate numerele din cod)  
 - [ ] Schimbă jocul să ghicești anul din articolul tău, în jurul lui (de exemplu într-un interval de 20 de ani)  
-- [ ] Joacă jocul cu un coleg și încearcă să-l strici: litere, numere negative, Cancel  
+- [ ] Joacă jocul singur și încearcă să-l strici: litere, numere negative, Cancel  
 
 **Gata când:**  
 - [ ] Jocul are cel mult 5 încercări și le numără corect  
@@ -444,7 +446,7 @@ Faci jocul mai bogat, cu scor și meniu.
 
 ## Temă
 1. Termină `Prenume_Nume_W4_L6` (Minim, apoi Complet).  
-2. Refă **4 exemple la alegere** din cele 8, scrise de mână (nu copiate).  
+2. Refă **4 exemple la alegere** din cele 8, scrise de tine, în VS Code (nu copiate).  
 3. **Exemple pentru acasă.** Încearcă amândouă:
 
 **Acasă 1 — Înmulțim până trecem de 100.**
@@ -513,4 +515,4 @@ if (x > 3) {
 - **Tema, exercițiul D:** (1) lipsește `n++;` în corp (bucla nu se oprește); (2) `i = 5` trebuie o comparație, `i > 5` (cu `=` condiția este mereu adevărată); (3) `break` în afara unei bucle.  
 - **Tema, exercițiul E:** `for` când știi de câte ori, `while` când repeți până se întâmplă ceva; `do…while` rulează corpul cel puțin o dată; `break` iese din buclă, `continue` sare peste restul rundei.  
 - **Bonus (indicii):** (1) un `punctaj` care pornește de la 6 și scade cu numărul încercării (`6 - incercari`), afișat la câștig; (2) `while (true)` cu `prompt` și un `switch` pe răspuns; la `"0"` faci `break`; (3) o variabilă `pasi` care crește la fiecare împărțire, într-un `while (numar > 1)`; (4) pui tot jocul într-o buclă mai mare, care se oprește dacă răspunsul nu este `"da"`.  
-- **Notă informativă:** la (3) din Exercițiul C, verificarea `cuvant === null` înainte de `cuvant.length` poate fi grea; poți face și o variantă fără tratarea lui Cancel, dacă știi să explici riscul. Joacă jocul cu un coleg: cel mai bun test este să încerci să-l strici (litere, numere negative, Cancel). Ține minte regula: fiecare `while` are un pas care îl poate opri.
+- **Notă informativă:** la (3) din Exercițiul C, verificarea `cuvant === null` înainte de `cuvant.length` poate fi grea; poți face și o variantă fără tratarea lui Cancel, dacă știi să explici riscul. Joacă jocul singur: cel mai bun test este să încerci să-l strici (litere, numere negative, Cancel). Ține minte regula: fiecare `while` are un pas care îl poate opri.

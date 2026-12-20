@@ -2,7 +2,7 @@ Lecția doi din Modulul șase. Clicker. Liste de obiecte și salvare.
 
 Apeși pe un obiect și câștigi puncte. Apoi cumperi ajutoare. Unele măresc câștigul la clic, altele lucrează singure, în fiecare secundă. Jocul se salvează în browser.
 
-Ce facem azi. Un buton mare, trei îmbunătățiri cu preț care crește și o salvare care rămâne după ce închizi pagina. Obiectul și numele sunt ale tale.
+Ce facem azi. Un buton mare, trei îmbunătățiri cu preț care crește și o salvare care rămâne după ce închizi pagina. Obiectul și numele sunt ale tale. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Siguranța. Nu sunt bani adevărați. Nu cerem nume sau parolă. Salvarea este un număr și o listă scurtă, doar în browserul tău.
 

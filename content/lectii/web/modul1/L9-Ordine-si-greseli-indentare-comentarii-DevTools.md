@@ -11,6 +11,8 @@
 ## Ce facem azi
 La final ai reparat o **pagină stricată**, cu șase greșeli ascunse, și ai pus ordine în cod: indentare corectă, comentarii care marchează secțiunile și formatare automată. Știi să cauți o greșeală pas cu pas și să folosești DevTools ca să vezi structura paginii și mesajele de eroare. Programatorii buni nu sunt cei care nu greșesc niciodată, ci cei care scriu codul **ordonat** și găsesc repede greșelile.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -185,7 +187,7 @@ Când pagina nu arată cum vrei, **nu te panica** și nu schimba la întâmplare
    - o literă mare în loc de literă mică.  
 5. **Schimbă un singur lucru** o dată și testează din nou.  
 6. Dacă nu găsești, **comentează** bucăți de cod până dispare problema. Apoi știi unde este.  
-7. Abia după aceea cere ajutor, cu ce ai încercat deja.
+7. Dacă tot nu găsești greșeala, cauți cauza în **Greșeli frecvente**, la finalul lecției.
 
 ### Exemplul 5 — Efectul apare dincolo de greșeală
 
@@ -198,8 +200,8 @@ Textul de după titlu apare mare, deși este în `<p>`. Greșeala nu este în pa
 
 **Încearcă tu (10 min)**  
 - [ ] Fă o copie a unei pagini, `test.html`, și **strică în ea trei lucruri** (un tag neînchis, o literă în numele unei imagini, un `;` lipsă)  
-- [ ] Dă `test.html` unui coleg, iar tu primești pagina lui  
-- [ ] Găsește greșelile colegului, folosind pașii din listă, și notează-le într-un comentariu  
+- [ ] Deschide `test.html` și caută singur cele trei greșeli  
+- [ ] Găsește greșelile, folosind pașii din listă, și notează-le într-un comentariu  
 - [ ] Spune care pas din listă te-a ajutat cel mai mult  
 
 **Gata când:**  
@@ -297,11 +299,11 @@ Repari pagina stricată din Exemplul 8:
 ## Bonus ★★★ — Provocare: Duelul detectivilor
 *Doar dacă ai terminat Complet.*
 
-Căutați greșeli împreună, ca doi detectivi.
+Cauți greșeli singur, ca un detectiv.
 
-- [ ] Creează cu un coleg câte o pagină cu 5 greșeli ascunse și schimbați paginile: fiecare găsește greșelile celuilalt  
+- [ ] Creează o pagină cu 5 greșeli ascunse, apoi găsește-le singur, folosind pașii din listă  
 - [ ] În Elements, apasă clic dreapta pe un tag și caută opțiunea de a șterge temporar acel tag; apoi reîncarcă pagina  
-- [ ] Cu profesorul, încearcă un validator HTML (un site care verifică codul) și citește mesajele lui  
+- [ ] Încearcă un validator HTML (un site care verifică codul) și citește mesajele lui; dacă te blochezi, cauți cauza în **Greșeli frecvente**  
 - [ ] Verifică întreg site-ul de pe Wikipedia: indentat, cu comentarii, fără erori în Console și cu toate linkurile funcționale  
 
 ---
@@ -335,7 +337,7 @@ Căutați greșeli împreună, ca doi detectivi.
 
 ## Temă
 1. Alege cea mai lungă pagină făcută de tine în acest modul. Formatează pagina cu **Shift + Alt + F**, adaugă comentarii care marchează secțiunile și verifică în DevTools, fila Console, că nu există erori. Notează într-un comentariu ce ai reparat.  
-2. Refă **4 exemple la alegere** din cele 8, scrise de mână (nu copiate).  
+2. Refă **4 exemple la alegere** din cele 8, scrise de tine, în VS Code (nu copiate).  
 3. **Exemple pentru acasă.** Încearcă amândouă:
 
 **Acasă 1 — Metoda „jumătate-jumătate”.**

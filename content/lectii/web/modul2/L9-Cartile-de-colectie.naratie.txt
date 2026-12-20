@@ -2,7 +2,7 @@ Lecția nouă. Cărțile de colecție.
 
 Uneori ai nevoie de o cutie în care să pui câteva lucruri, sau de o etichetă care să marcheze un cuvânt, iar niciun tag cu înțeles nu se potrivește. Pentru asta există div și span. Iar ca să le dai nume, folosești id și class. Cu ele faci cărți de colecție cu jocurile tale preferate.
 
-Ce facem azi. La final ai o pagină cu cărți de colecție despre jocurile preferate: fiecare carte este o cutie cu chenar, titlu și o valoare, iar una este rară, cu fundal auriu. Știi să folosești div ca să grupezi lucruri și span ca să marchezi o parte dintr-un text, să dai nume cu id, care este unic, și cu class, care este refolosibil, și să folosești aceste nume într-o regulă de stil din head. Cu class poți face aceeași schimbare de aspect la zece elemente deodată, scriind regula o singură dată.
+Ce facem azi. La final ai o pagină cu cărți de colecție despre jocurile preferate: fiecare carte este o cutie cu chenar, titlu și o valoare, iar una este rară, cu fundal auriu. Știi să folosești div ca să grupezi lucruri și span ca să marchezi o parte dintr-un text, să dai nume cu id, care este unic, și cu class, care este refolosibil, și să folosești aceste nume într-o regulă de stil din head. Cu class poți face aceeași schimbare de aspect la zece elemente deodată, scriind regula o singură dată. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Div este o cutie fără înțeles, care grupează lucruri. Span este o etichetă pentru o parte dintr-un text. Id este un nume unic pentru un singur element. Class este un nume pentru un grup de elemente. În stil, o clasă se scrie cu punct în față, iar un id cu semnul diez.
 

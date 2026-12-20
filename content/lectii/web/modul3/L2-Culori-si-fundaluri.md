@@ -11,6 +11,8 @@
 ## Ce facem azi
 La final pagina ta are o **paletă de 4 culori** scrisă într-un singur loc, un degrade în antet și capitole cu fundal transparent. Știi să scrii o culoare cu nume, cu cod `#`, cu `rgb()` și cu `rgba()`. O pagină cu 3–4 culori care se potrivesc arată îngrijit, iar una cu zece culori amestecate obosește ochii. Dacă îți scrii paleta **o singură dată**, o schimbi apoi pe toată pagina cu un singur rând.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -398,7 +400,7 @@ Faci o pagină care își schimbă toate culorile dintr-un singur loc.
 
 ## Temă
 1. Fă pentru `tema.html` **a doua variantă de culori**, schimbând doar valorile din `:root` (nu atinge restul regulilor). Salvează în `Prenume_Nume_W3_L2`.  
-2. Refă **4 exemple la alegere** din cele 8, scrise de mână (nu copiate).  
+2. Refă **4 exemple la alegere** din cele 8, scrise de tine, în VS Code (nu copiate).  
 3. **Exemple pentru acasă.** Încearcă amândouă:
 
 **Acasă 1 — Degrade în jos.**

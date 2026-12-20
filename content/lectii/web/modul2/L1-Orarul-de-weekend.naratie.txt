@@ -2,7 +2,7 @@ Lecția unu. Orarul de weekend.
 
 Orarul unei zile, clasamentul unui joc, lista de prețuri: toate sunt tabele. Azi înveți să le faci în H-T-M-L, rând cu rând și coloană cu coloană.
 
-Ce facem azi. La final ai o pagină cu două tabele: orarul unei zile de weekend, cu ore, activități și locuri, și un clasament cu trei jocuri, ambele cu titlu, antet și linii vizibile. Știi să faci un tabel cu table, tr, th și td, să-i pui un titlu cu caption, să pui în celule text îngroșat, linkuri sau imagini și să adaugi liniile cu o regulă de stil.
+Ce facem azi. La final ai o pagină cu două tabele: orarul unei zile de weekend, cu ore, activități și locuri, și un clasament cu trei jocuri, ambele cu titlu, antet și linii vizibile. Știi să faci un tabel cu table, tr, th și td, să-i pui un titlu cu caption, să pui în celule text îngroșat, linkuri sau imagini și să adaugi liniile cu o regulă de stil. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Table învelește tot tabelul. Tr este un rând, de la table row. Td este o celulă de date, de la table data. Th este o celulă de antet, îngroșată și centrată. Caption este titlul tabelului, scris imediat după deschiderea lui. Liniile se adaugă cu o regulă de stil din head.
 

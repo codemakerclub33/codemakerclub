@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai patru butoane colorate, o ordine care se lungește și un record: cea mai lungă ordine pe care ai repetat-o. Culorile pot fi ale tale.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Siguranță înainte de toate
@@ -265,7 +267,7 @@ Ce ține minte lista `secventa`? De ce `await` are nevoie de `async`? De ce bloc
 4. Ce număr salvăm ca record?
 
 ## Temă
-Joacă trei runde cu un coleg. Spune care culoare se vede cel mai greu și mărește contrastul acelei culori.
+Joacă trei runde singur. Notează care culoare se vede cel mai greu și mărește contrastul acelei culori.
 
 ## Ce urmează — Lecția 4
 Începem **Cuvântul zilei**: tabla de 6 rânduri și tastatura. Mâine colorăm literele.

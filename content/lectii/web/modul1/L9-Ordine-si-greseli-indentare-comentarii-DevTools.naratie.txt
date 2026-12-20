@@ -2,7 +2,7 @@ Lecția nouă. Repară pagina stricată.
 
 Programatorii buni nu sunt cei care nu greșesc niciodată. Sunt cei care scriu codul ordonat și știu să găsească repede greșelile. Azi înveți exact asta.
 
-Ce facem azi. La final ai reparat o pagină stricată, cu șase greșeli ascunse, și ai pus ordine în cod: indentare corectă, comentarii care marchează secțiunile și formatare automată. Știi să cauți o greșeală pas cu pas și să folosești DevTools ca să vezi structura paginii și mesajele de eroare.
+Ce facem azi. La final ai reparat o pagină stricată, cu șase greșeli ascunse, și ai pus ordine în cod: indentare corectă, comentarii care marchează secțiunile și formatare automată. Știi să cauți o greșeală pas cu pas și să folosești DevTools ca să vezi structura paginii și mesajele de eroare. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Tab și Shift Tab mută liniile spre dreapta sau spre stânga. Shift Alt F aranjează tot codul. Un comentariu este o notiță pentru oameni. Control și bară dreaptă pune sau scoate comentariul din liniile selectate. Iar F douăsprezece deschide DevTools, cu fila Elements și fila Console.
 
@@ -18,7 +18,7 @@ Proiectul. Primești o pagină cu șase greșeli. O repari, o formatezi și adau
 
 De făcut azi. Minim: o pagină cu cod indentat corect, trei comentarii și o greșeală găsită cu DevTools. Complet: repari pagina stricată cu toate cele șase greșeli și ordonezi codul cu formatarea automată.
 
-Bonus. Duelul detectivilor. Faci cu un coleg câte o pagină cu cinci greșeli ascunse și schimbați paginile, apoi încerci un validator H-T-M-L cu profesorul.
+Bonus. Duelul detectivilor. Faci o pagină cu cinci greșeli ascunse, le găsești singur, apoi încerci un validator H-T-M-L.
 
 Greșeli frecvente. Spații diferite la indentare. Ai uitat să închizi comentariul. Ai schimbat mai multe lucruri deodată. Ai reparat în DevTools, dar nu în VS Code. Ai uitat să salvezi.
 

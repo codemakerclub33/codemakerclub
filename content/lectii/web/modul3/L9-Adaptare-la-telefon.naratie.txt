@@ -2,7 +2,7 @@ Lecția nouă. Ecranul de telefon: adaptare la telefon.
 
 Mulți oameni deschid paginile pe telefon, unde ecranul e mic și se atinge cu degetul. O pagină făcută doar pentru calculator iese din ecran sau are litere minuscule. Azi înveți să adaptezi pagina ta la orice ecran, cu regula media. Lucrezi tot pe pagina ta, în același fișier de stil.
 
-Ce facem azi. La final pagina ta se vede bine și pe calculator, și pe telefon: pe telefon lista din stânga, capitolele și cifrele stau într o singură coloană, meniul stă pe verticală, cu butoane mari, titlul e mai mic și nu apare derulare pe orizontală. Aproape jumătate din vizitatorii unui site vin de pe telefon, deci o pagină care nu arată bine acolo pierde cititori.
+Ce facem azi. La final pagina ta se vede bine și pe calculator, și pe telefon: pe telefon lista din stânga, capitolele și cifrele stau într o singură coloană, meniul stă pe verticală, cu butoane mari, titlul e mai mic și nu apare derulare pe orizontală. Aproape jumătate din vizitatorii unui site vin de pe telefon, deci o pagină care nu arată bine acolo pierde cititori. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Meta viewport spune telefonului să nu micșoreze pagina. Media cu max width aplică reguli doar pe ecrane înguste. Grid template columns o fr dă o singură coloană, iar flex direction column pune meniul pe verticală.
 

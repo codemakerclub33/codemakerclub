@@ -13,6 +13,8 @@ La finalul orei, în `galerie.html` ai 6 imagini în grilă și o fereastră de 
 
 Galeriile se află pe aproape orice site. Dacă ai grijă ca ele să funcționeze și cu tastatura, le pot folosi toți oamenii, inclusiv cei care nu pot folosi mouse-ul.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Siguranță înainte de toate
@@ -351,7 +353,7 @@ for (const mini of miniaturi) {
 4. De ce întoarcem focusul la închidere?
 
 ## Temă
-Cere unui coleg să folosească galeria **doar cu tastatura** și să spună dacă s-a pierdut undeva. Repară ce nu a mers. Salvează varianta în `Prenume_Nume_W5_L6`.
+Folosește galeria **doar cu tastatura** și notează dacă te-ai pierdut undeva. Repară ce nu a mers. Salvează varianta în `Prenume_Nume_W5_L6`.
 
 ## Ce urmează — Lecția 7
 Facem **pagina de contact**: un formular cu verificarea textului, mesaje de eroare clare și o regulă de siguranță care oprește datele personale.

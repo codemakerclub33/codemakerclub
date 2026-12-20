@@ -11,6 +11,8 @@
 ## Ce facem azi
 La final ai un program care ține minte datele unui personaj (un animal, un robot sau un erou de poveste): ce nu se schimbă (numele, viețile maxime) și ce se schimbă pe parcurs (scorul, nivelul, viețile rămase). Știi să faci o variabilă cu `let` și cu `const`, să-i schimbi valoarea, să alegi nume bune, să construiești mesaje cu variabile și să recunoști tipurile text, număr și adevărat/fals. Fără variabile, un program ar putea doar să afișeze lucruri scrise de la început; cu ele poate ține scorul, poate număra și își poate schimba comportamentul. Toate jocurile și aplicațiile se bazează pe ele.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -267,7 +269,7 @@ Bună, Ana! Ai 10 ani.
 ```
 
 - **Cu `+`**: lipești bucăți de text și variabile. Nu uita spațiile din interiorul ghilimelelor.  
-- **Cu semnul `` ` `` (backtick)**: scrii tot mesajul între semnele `` ` ``, iar variabilele le pui în `${…}`. Este mai ușor de citit. Semnul `` ` `` nu este ghilimea: este alt caracter, de pe tastatură (cere ajutor unui adult dacă nu găsești semnul).
+- **Cu semnul `` ` `` (backtick)**: scrii tot mesajul între semnele `` ` ``, iar variabilele le pui în `${…}`. Este mai ușor de citit. Semnul `` ` `` nu este ghilimea: este alt caracter, de pe tastatură (dacă nu găsești semnul, cauți cauza în **Greșeli frecvente**).
 
 **Încearcă tu (6 min)**  
 - [ ] Scrie un mesaj despre subiectul tău, făcut cu `+`  
@@ -432,7 +434,7 @@ Faci un mic program de cumpărături, cu variabile.
 
 ## Temă
 1. Termină `Prenume_Nume_W4_L2` (Minim, apoi Complet).  
-2. Refă **4 exemple la alegere** din cele 8, scrise de mână (nu copiate).  
+2. Refă **4 exemple la alegere** din cele 8, scrise de tine, în VS Code (nu copiate).  
 3. **Exemple pentru acasă.** Încearcă amândouă:
 
 **Acasă 1 — Text plus număr.**
@@ -486,4 +488,4 @@ console.log("nume");
 - **Tema, exercițiul D:** (1) `2jucatori` începe cu o cifră (de exemplu `jucatori2`); (2) `pi` este `const` și nu poate fi schimbat (se șterge linia `pi = 3.15;`); (3) `console.log("nume")` afișează cuvântul `nume`; trebuie `console.log(nume)`.  
 - **Tema, exercițiul E:** variabila este o cutie cu nume care ține o valoare; `let` pentru valori care se schimbă, `const` pentru valori care nu se schimbă; cu ghilimele este text, fără ghilimele este variabila.  
 - **Bonus (indicii):** (1) `let pret = 25; let cantitate = 3;` apoi `console.log(pret * cantitate);`; (2) ai nevoie de o a treia variabilă în care salvezi prima valoare **înainte** să o pierzi; (3) aria este `lungime * latime`, iar perimetrul `2 * (lungime + latime)`; (4) o variabilă fără valoare are tipul `undefined`.  
-- **Notă informativă:** dacă nu găsești semnul `` ` `` pe tastatură, cere ajutor sau folosește deocamdată metoda cu `+`. Ține minte: `=` înseamnă „pune în”, nu „este egal cu”. Gândește-te la variabile ca la cutii cu etichete. Nu folosi numere mari sau date personale în „fișa personajului”. Dacă nu ai `tema.html` din Modulul 3, alege date dintr-un animal, un loc sau un hobby. La Acasă 1, `"5" - 2` dă `3`: JavaScript transformă textul în număr doar la scădere, nu și la adunare.
+- **Notă informativă:** dacă nu găsești semnul `` ` `` pe tastatură, cauți cauza în **Greșeli frecvente** sau folosești deocamdată metoda cu `+`. Ține minte: `=` înseamnă „pune în”, nu „este egal cu”. Gândește-te la variabile ca la cutii cu etichete. Nu folosi numere mari sau date personale în „fișa personajului”. Dacă nu ai `tema.html` din Modulul 3, alege date dintr-un animal, un loc sau un hobby. La Acasă 1, `"5" - 2` dă `3`: JavaScript transformă textul în număr doar la scădere, nu și la adunare.

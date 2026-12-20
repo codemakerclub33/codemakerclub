@@ -1,0 +1,39 @@
+Lecția patru. Delfinul. Baza cu ajutor, corpul după poze.
+
+Astăzi construiești Delfinul. Prima jumătate o faci cu ajutor: baza, pas cu pas, după fișa de pe calculator. A doua jumătate o faci fără pași scriși: te uiți doar la pozele de pe calculator și potrivești modelul după ele. Apoi îi dai sunet și miști coada. Proiectul se numește Delfinul.
+
+Ce facem azi. În bibliotecă, unu Wobble este baza. Fișa bazei are treisprezece pași. Unu b Dolphin este Delfinul, construit pe aceeași bază. La Delfin apeși VIEW: pe calculator apar trei poze, din trei părți. Motorul învârte roțile dințate, iar roțile din spate se leagănă. După ce pui corpul, aceeași mișcare arată ca o coadă care înoată. Prima jumătate se face cu ajutorul scris aici. Între opriri urmezi fișa de pe calculator. A doua jumătate nu are pași scriși. Te uiți la cele trei poze din VIEW, pe calculator.
+
+Instrucțiuni noi azi. Motor This Way și Motor That Way învârt motorul într-o parte sau în cealaltă. Motor Power alege viteza. La programul A, puterea opt stă sub primul bloc de motor. Wait lasă motorul să meargă un timp. Motor Off oprește motorul. Play Sound cântă un sunet din listă. Azi sunetul patru.
+
+Culorile blocurilor. Blocurile galbene pornesc și conduc programul. Blocurile verzi pun motorul în mișcare și schimbă lumina. Blocurile roșii se ocupă de ecran și de sunet. Blocurile albastre sunt senzorii. Azi nu folosești senzor. Lucrezi cu motor, așteptare și sunet.
+
+Primul pas. Piesele libere. Alarma vulcanului din lecția trei folosește hub-ul și motorul. O demontezi și pui piesele pe culori. Hub-ul și motorul rămân întregi. Pornești aplicația WeDo doi, apeși butonul verde de pe hub și alegi hub-ul tău din listă. Lumina nu mai clipește. Apeși becul din bara de sus. Aceea este Model Library. Găsești unu Wobble.
+
+Al doilea pas. Prima jumătate: baza, cu ajutor. Deschizi unu Wobble. Apeși BUILD. Fișa are treisprezece pași. Urmezi poza de pe calculator și verifici cu tabelul. De la pasul unu la pasul cinci pui motorul, axa și roata dințată mică, gri. Cablul iese în spate. De la pasul șase la pasul nouă pui roata dințată mare, bej, bucșele și cei doi conectori albaștri. Roata bej trebuie să atingă roata gri. De la pasul zece la pasul treisprezece pui cele două roți și hub-ul. Cablul motorului intră într-un port. Dacă învârți o roată cu mâna, se învârte și cealaltă. Pui baza pe masă, cu loc liber în jur.
+
+Programul A. Deschizi PROGRAM la unu Wobble. Construiești același șir ca pe calculator. Start, Motor This Way cu opt dedesubt, Motor That Way, Wait două secunde, Motor Off. Roțile se mișcă într-o parte, apoi în cealaltă, și se opresc. Apoi schimbi opt cu patru și pornești din nou. Spui care mers a fost mai iute. Prima jumătate este gata când baza merge cu programul A, fără ajutor.
+
+Al treilea pas. A doua jumătate: Delfinul, doar din pozele de pe calculator. Păstrezi baza. Motorul, roțile dințate și cele două roți rămân. Ieși din unu Wobble. În bibliotecă apeși unu b Dolphin. Apeși VIEW. Pe calculator ai trei poze, din trei părți.
+
+De aici nu mai ai pași scriși. Te uiți la poza de pe calculator, alegi piese din cutie și le pui până modelul tău arată ca poza. Apoi treci la poza următoare. La final, modelul trebuie să semene cu toate trei.
+
+Te uiți la prima poză de pe calculator. Potrivești botul, hub-ul și aripioarele pe care le vezi. Te uiți la a doua poză. Verifici spatele, planta verde și piesa portocalie de deasupra. Te uiți la a treia poză. Verifici burta, ochiul și că roata din spate încă se vede. Învârți modelul tău pe masă și îl compari din nou cu cele trei poze de pe calculator.
+
+Cablul motorului rămâne în port. Hub-ul rămâne prins în corp, cu butonul verde liber. Roțile din spate trebuie să se poată mișca: ele sunt coada. Dacă o piesă nu stă, o scoți și te uiți din nou la poza de pe calculator. Treci la program când modelul seamănă cu pozele.
+
+Al patrulea pas. Programul B, sunetul Delfinului. Deschizi PROGRAM la unu b Dolphin. Construiești șirul de pe calculator. Start, Play Sound patru, Motor That Way, Wait două secunde. Întâi se aude sunetul, apoi coada se mișcă două secunde. Dacă motorul merge, dar coada stă, o roată dințată nu atinge cealaltă roată. Te uiți la baza de sub corp.
+
+Al cincilea pas. Suplimentul: programul C, Delfinul înoată. Programul de pe calculator mișcă motorul o singură dată, într-o parte. Ca să înoate, coada trebuie să meargă într-o parte și în cealaltă, de mai multe ori. Folosești aceleași blocuri ca la broscuța din Modulul unu. Start, Play Sound patru, apoi Loop. În Loop: Motor This Way, Wait o secundă, Motor That Way, Wait o secundă. Apeși Start. Numeri șase bătăi. O bătaie este o mișcare într-o parte și una în cealaltă. Apoi apeși pătratul roșu, ca să oprești. Schimbi Wait unu cu Wait zero virgulă cinci. Numeri din nou șase bătăi. Spui care înot a fost mai iute.
+
+Greșeli frecvente. Baza nu se mișcă: hub-ul nu este conectat sau cablul motorului a ieșit din port. O roată se învârte, cealaltă stă: roata bej nu atinge roata gri. Verifici pașii șase și șapte. Roțile lovesc hub-ul: hub-ul este prea aproape. La programul A îl lași lângă bază, nu peste roți. Delfinul nu seamănă cu poza: te uiți din nou la toate trei pozele de pe calculator, pe rând. Se aude sunetul, dar coada stă: corpul a blocat roțile sau o axă a ieșit. Programul C merge o dată și se oprește: blocurile de motor nu sunt în Loop. Motorul bâzâie: o piesă ține roata pe loc. Apeși Motor Off și eliberezi coada.
+
+Proiectul de azi se numește Delfinul. La Minim ai prima jumătate: baza la pasul treisprezece și programul A, care mișcă roțile și le oprește. La Complet adaugi a doua jumătate: Delfinul după cele trei poze de pe calculator, programul B și programul C cu șase bătăi. Dacă rămâi în urmă, lași baza gata și programul A pornit. Ai terminat Complet când poți arăta pe poza de pe calculator botul, spatele și coada, apoi pornești înotul.
+
+Provocare trei stele, doar dacă ai terminat Complet. Șase bătăi, alt ritm. La programul C schimbi un singur lucru: puterea motorului. Pui Motor Power înainte de Loop, întâi trei, apoi nouă. La fiecare putere numeri tot șase bătăi. Care putere a mișcat coada mai clar, fără să bâzâie motorul?
+
+Recapitulare. Unu Wobble este baza. Unu b Dolphin este Delfinul, pe aceeași bază. Prima jumătate se face cu pași scriși, după fișa de pe calculator. A doua jumătate se face după pozele de pe calculator. Programul A leagănă baza și o oprește. Programul B cântă sunetul patru, apoi mișcă motorul o dată. Programul C repetă dus-întors: Delfinul înoată.
+
+Ce urmează. În lecția cinci construim Roverul. Prima jumătate este baza, cu ajutor. A doua jumătate este corpul, doar după pozele de pe calculator.
+
+Succes!

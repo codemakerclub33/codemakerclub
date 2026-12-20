@@ -9,7 +9,9 @@
 ---
 
 ## Ce facem azi
-La final ai un mic site cu **două pagini**: prima pagină are o colecție de linkuri spre site-uri alese cu profesorul, un link spre a doua pagină și un link „↑ Înapoi sus”. Știi să scrii un link cu `<a href="...">`, să deschizi un link în filă nouă și să legi două pagini din folderul tău. Fără linkuri, internetul ar fi o grămadă de pagini fără legătură între ele: linkurile fac din pagini un **site**.
+La final ai un mic site cu **două pagini**: prima pagină are o colecție de linkuri spre site-uri potrivite pentru copii, un link spre a doua pagină și un link „↑ Înapoi sus”. Știi să scrii un link cu `<a href="...">`, să deschizi un link în filă nouă și să legi două pagini din folderul tău. Fără linkuri, internetul ar fi o grămadă de pagini fără legătură între ele: linkurile fac din pagini un **site**.
+
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
 
 ---
 
@@ -53,7 +55,7 @@ Din lecția trecută ții minte că:
 
 > De aici înainte, exemplele arată doar ce scrii **în interiorul `<body>`**.
 
-> **Siguranță pe internet:** în lecțiile de azi facem linkuri doar spre site-uri **pe care le-ai ales împreună cu profesorul sau cu un părinte**. Nu scrie niciodată într-o pagină adresa casei, numărul de telefon sau adresa ta reală de e-mail.
+> **Siguranță pe internet:** în lecțiile de azi facem linkuri doar spre site-uri **potrivite pentru copii**, de exemplu Wikipedia sau NASA. Nu scrie niciodată într-o pagină adresa casei, numărul de telefon sau adresa ta reală de e-mail.
 
 ---
 
@@ -100,7 +102,7 @@ Folosește fila nouă pentru **linkuri spre alte site-uri**. Pentru paginile tal
 - [ ] Mai pune în pagină un link spre o a doua pagină de pe Wikipedia, legată de tema ta  
 
 **Gata când:**  
-- [ ] Ai scris un link spre un site ales cu profesorul  
+- [ ] Ai scris un link spre un site ales de tine, potrivit pentru copii  
 - [ ] Ai un link care se deschide în filă nouă, cu `target` și `rel`  
 
 ---
@@ -119,7 +121,7 @@ Compară:
 Al doilea este mai bun. Cine citește doar cuvintele linkurilor (de exemplu un program care citește pagina cu voce tare) trebuie să înțeleagă **unde duce linkul**. „Aici” nu spune nimic, „site-ul NASA” spune tot.
 
 **Încearcă tu (10 min)**  
-- [ ] Scrie trei linkuri spre site-uri alese cu profesorul, fiecare cu text care spune unde duce  
+- [ ] Scrie trei linkuri spre site-uri potrivite pentru copii, fiecare cu text care spune unde duce  
 - [ ] Verifică în browser că fiecare link merge și arată la ce adresă te duce  
 - [ ] În `wikipedia.html`, transformă **trei cuvinte din paragrafe** în linkuri spre articolele lor de pe Wikipedia  
 - [ ] Verifică dacă textul fiecărui link spune unde duce, nu doar „aici”  
@@ -212,7 +214,7 @@ Pui `id="sus"` pe primul titlu și un link `#sus` la finalul paginii. E util câ
 </head>
 <body>
   <h1 id="sus">Colecția mea de linkuri</h1>
-  <p>Aici sunt site-urile mele preferate, alese împreună cu profesorul.</p>
+  <p>Aici sunt site-urile mele preferate, potrivite pentru copii.</p>
 
   <h2>Să învăț</h2>
   <ul>
@@ -267,7 +269,7 @@ Alege **tu** site-urile și scrie ce îți place la fiecare.
 | **Complet** | Minim + un link care se deschide în filă nouă, un link „↑ Înapoi sus” și o listă cu buline pentru linkuri |
 
 ### Pasul 1 — Minim
-Fă `index.html` cu un `<h1>` și trei linkuri: două spre site-uri alese cu profesorul și unul spre `despre.html`, o pagină făcută de tine.
+Fă `index.html` cu un `<h1>` și trei linkuri: două spre site-uri potrivite pentru copii și unul spre `despre.html`, o pagină făcută de tine.
 
 - [ ] `despre.html` are scheletul complet, un paragraf și un link înapoi spre `index.html`  
 - [ ] Cele două pagini sunt legate în ambele sensuri  
@@ -276,7 +278,7 @@ Fă `index.html` cu un `<h1>` și trei linkuri: două spre site-uri alese cu pro
 ### Pasul 2 — Complet
 Îmbunătățești colecția:
 
-- [ ] Ai cel puțin trei linkuri spre site-uri alese cu profesorul, în filă nouă (`target` și `rel`), cu text care spune unde duc  
+- [ ] Ai cel puțin trei linkuri spre site-uri potrivite pentru copii, în filă nouă (`target` și `rel`), cu text care spune unde duc  
 - [ ] Linkurile sunt într-o listă cu buline  
 - [ ] Ai un link „↑ Înapoi sus”, cu `id="sus"` pe primul titlu  
 - [ ] Folderul `Prenume_Nume_W1_L5` are `index.html` și `despre.html`  
@@ -325,7 +327,7 @@ Faci o pagină ușor de parcurs, cu linkuri peste tot.
 
 ## Temă
 1. Fă un mic site cu **două pagini** despre **un subiect pe care îl iubești** (un animal, un sport, un joc): `index.html` cu trei linkuri spre site-uri alese cu un adult și `despre.html`, legate între ele. Pune paginile în folderul `Prenume_Nume_W1_L5`.  
-2. Refă **4 exemple la alegere** din cele 8, scrise de mână (nu copiate).  
+2. Refă **4 exemple la alegere** din cele 8, scrise de tine, în VS Code (nu copiate).  
 3. **Exemple pentru acasă.** Încearcă amândouă:
 
 **Acasă 1 — Foldere.**

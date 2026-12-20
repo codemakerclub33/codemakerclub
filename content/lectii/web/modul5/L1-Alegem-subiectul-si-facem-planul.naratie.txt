@@ -2,7 +2,7 @@ Lecția întâi din Modulul cinci. Planul site-ului. Harta și folderul.
 
 Până acum ai făcut pagini mici și jocuri mici. În acest modul construiești un site adevărat, din mai multe pagini, cu meniu, galerie de poze și un formular care verifică ce scrie omul. Îl construim în zece lecții, o bucată pe lecție. Azi nu scriem mult cod. Facem planul, ca un arhitect înainte să construiască o casă.
 
-Obiectivul. Minim: un subiect ales, o hartă cu trei pagini, Acasă, Galerie și Contact, și folderul proiectului. Complet: în plus schița fiecărei pagini, o paletă de patru culori, cel puțin șase imagini pregătite corect, textele scrise și un fișier de test care se deschide în browser.
+Obiectivul. Minim: un subiect ales, o hartă cu trei pagini, Acasă, Galerie și Contact, și folderul proiectului. Complet: în plus schița fiecărei pagini, o paletă de patru culori, cel puțin șase imagini pregătite corect, textele scrise și un fișier de test care se deschide în browser. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Siguranța. Alege un subiect potrivit pentru copii: animale, sport, jocuri, spațiu, dinozauri sau un hobby. Nu faci un site despre tine sau despre o persoană. Pe site nu pui date personale: nume complet, adresă, școală, telefon, email sau poze cu oameni. Imaginile sunt din pachetul media, desenate de tine sau făcute de tine. Formularul nu trimite nimic nicăieri.
 
@@ -22,6 +22,6 @@ Greșeli frecvente: subiect prea mare, nume de fișiere cu spații, imagini prea
 
 Întrebări de verificare. Ce este o schiță a paginii? De ce numim fișierele g unu punct jpg? Ce este textul alternativ? Ce date nu punem pe site?
 
-Temă. Termină planul într-un comentariu și arată planul unui adult din familie. Fă o copie de siguranță a folderului.
+Temă. Termină planul într-un comentariu, recitește-l pe ecran și fă o copie de siguranță a folderului.
 
 Urmează Lecția doi: scriem scheletul site-ului.
