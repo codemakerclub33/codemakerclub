@@ -55,6 +55,24 @@ export function totalSiPeMetode(plati: PlataLike[]) {
   return { total, peMetode }
 }
 
+/** Aceleași plăți ca pe Abonamente: luna calendaristică din România și totalul. */
+export function incasariCopiiLunaSiTotal(
+  plati: PlataLike[],
+  aziISO: string,
+): { luna: number; total: number; nrLuna: number; nrTotal: number; an: number; lunaIndex: number } {
+  const [an, lunaUna] = aziISO.split('-').map(Number)
+  const lunaIndex = lunaUna - 1
+  const aleLunii = filtreazaPlatiPerioada(plati, lunaIndex, an)
+  return {
+    luna: totalSiPeMetode(aleLunii).total,
+    total: totalSiPeMetode(plati).total,
+    nrLuna: aleLunii.length,
+    nrTotal: plati.length,
+    an,
+    lunaIndex,
+  }
+}
+
 export function aniDisponibili(plati: PlataLike[]): number[] {
   const set = new Set<number>()
   const current = new Date().getFullYear()
