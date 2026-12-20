@@ -10,10 +10,6 @@ function lei(suma: number) {
   return leiPlan(suma)
 }
 
-function platiText(n: number) {
-  return n === 1 ? '1 încasare' : `${n} încasări`
-}
-
 function faraGrupaText(n: number) {
   return n === 1 ? '1 fără grupă' : `${n} fără grupă`
 }
@@ -99,7 +95,7 @@ export default function DashboardScoalaCarduri({
       key: 'incasat',
       value: lei(incasari.luna),
       label: 'Încasat de la copii',
-      sub: `${lunaNume} ${incasari.an} · ${lei(incasari.total)} în total · ${platiText(incasari.nrTotal)}`,
+      sub: `${lunaNume} ${incasari.an}`,
       icon: Banknote,
       color: 'text-emerald-600',
       bg: 'bg-emerald-50',
