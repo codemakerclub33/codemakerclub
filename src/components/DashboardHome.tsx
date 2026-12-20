@@ -12,7 +12,19 @@ import { getAuthSessionAction } from '@/app/actions/auth'
 import { listStaffAction } from '@/app/actions/profesori'
 import { sedinteEfectuateLunaCurentaAction } from '@/app/actions/activitate'
 import { isSupabaseConfiguredClient } from '@/lib/supabase/publicFlag'
-import { copiiDemoScoala, getDemoScoala } from '@/lib/demoScoala'
+import {
+  copiiDemoScoala,
+  getDemoPlanScoala,
+  getDemoScoala,
+  idsPlatiAutodidactDemo,
+} from '@/lib/demoScoala'
+import { listAbonamenteAction, type AbonamenteDate } from '@/app/actions/abonamente'
+import { detaliuScoalaAction } from '@/app/actions/scoli'
+import { planScoalaMeaAction, type PlanScoalaEcran } from '@/app/actions/planScoala'
+import DashboardScoalaCarduri from '@/components/DashboardScoalaCarduri'
+import { scoalaPoateVedeaPlata } from '@/lib/accesScoala'
+import { numaraSoldScazut } from '@/lib/soldSedinte'
+import type { PlataLike } from '@/lib/incasari'
 
 export default function DashboardHome() {
   const [ready, setReady] = useState(false)
@@ -25,6 +37,12 @@ export default function DashboardHome() {
   const [totalProfesori, setTotalProfesori] = useState(0)
   const [sedinteLuna, setSedinteLuna] = useState(0)
   const [supabaseLoading, setSupabaseLoading] = useState(isSupabaseConfiguredClient())
+  const [planScoala, setPlanScoala] = useState<PlanScoalaEcran | null>(null)
+  const [platiCopii, setPlatiCopii] = useState<PlataLike[]>([])
+  const [copiiScoala, setCopiiScoala] = useState(0)
+  const [faraGrupa, setFaraGrupa] = useState(0)
+  const [grupeScoala, setGrupeScoala] = useState(0)
+  const [soldScazut, setSoldScazut] = useState(0)
 
   useEffect(() => {
     setReady(true)
@@ -32,6 +50,37 @@ export default function DashboardHome() {
     setIsScoala(getStaffSession()?.rol === 'scoala')
 
     if (!isSupabaseConfiguredClient()) {
+      if (getStaffSession()?.rol === 'scoala') {
+        setPlanScoala(getDemoPlanScoala())
+        const demo = getDemoScoala().detaliu
+        const copii = copiiDemoScoala()
+        const idsAuto = idsPlatiAutodidactDemo()
+        setCopiiScoala(demo.grupe.reduce((n, g) => n + g.copii.length, 0) + demo.faraGrupa.length)
+        setFaraGrupa(demo.faraGrupa.length)
+        setGrupeScoala(demo.grupe.length)
+        setPlatiCopii(
+          demo.plati.filter(p => scoalaPoateVedeaPlata(p, idsAuto)).map(p => ({
+            id: p.id,
+            cursant_id: p.cursant_id,
+            suma: p.suma,
+            data_plata: p.data_plata,
+            metoda: p.metoda,
+            nota: p.nota,
+          })),
+        )
+        setSoldScazut(
+          numaraSoldScazut(
+            copii,
+            copii.map(c => ({
+              id: `a-${c.id}`,
+              cursant_id: c.id,
+              sedinte_incluse: 4,
+              activ: true,
+            })),
+            [],
+          ),
+        )
+      }
       setSupabaseLoading(false)
       return
     }
@@ -55,10 +104,17 @@ export default function DashboardHome() {
           /* ignore */
         }
       }
-      const [r, staff, sedinte] = await Promise.all([
+      const scoala = auth?.rol === 'scoala'
+      const scoalaId = auth?.rol === 'scoala' ? auth.scoala_id : null
+      const [r, staff, sedinte, plan, abonamente, detaliu] = await Promise.all([
         listCursantiAction(),
         listStaffAction(),
         sedinteEfectuateLunaCurentaAction(),
+        scoala ? planScoalaMeaAction() : Promise.resolve({ ok: true as const, data: null }),
+        scoala ? listAbonamenteAction() : Promise.resolve({ ok: true as const, data: null }),
+        scoala && scoalaId
+          ? detaliuScoalaAction(scoalaId)
+          : Promise.resolve({ ok: true as const, data: null }),
       ])
       if (r.ok) {
         setRemoteCursanti(
@@ -81,6 +137,21 @@ export default function DashboardHome() {
         setTotalProfesori(staff.data.filter(p => p.rol === 'profesor').length)
       }
       if (sedinte.ok) setSedinteLuna(sedinte.count)
+      if (scoala) {
+        setPlanScoala(plan.ok ? plan.data : null)
+        const dateAbo: AbonamenteDate | null = abonamente.ok && abonamente.data ? abonamente.data : null
+        setPlatiCopii(dateAbo?.plati ?? [])
+        setSoldScazut(
+          dateAbo ? numaraSoldScazut(dateAbo.cursanti, dateAbo.abonamente, dateAbo.sedinte) : 0,
+        )
+        if (detaliu.ok && detaliu.data) {
+          setCopiiScoala(
+            detaliu.data.grupe.reduce((n, g) => n + g.copii.length, 0) + detaliu.data.faraGrupa.length,
+          )
+          setFaraGrupa(detaliu.data.faraGrupa.length)
+          setGrupeScoala(detaliu.data.grupe.length)
+        }
+      }
       setSupabaseLoading(false)
     })()
   }, [])
@@ -168,21 +239,40 @@ export default function DashboardHome() {
         </p>
       </div>
 
-      <div
-        className={`grid grid-cols-2 gap-4 mb-6 ${
-          isProfesor ? 'xl:grid-cols-4' : 'lg:grid-cols-3 xl:grid-cols-5'
-        }`}
-      >
-        {cards.map(({ label, value, icon: Icon, color, bg }) => (
-          <div key={label} className="bg-white rounded-xl p-4 shadow-sm border border-slate-100">
-            <div className={`w-10 h-10 ${bg} rounded-lg flex items-center justify-center mb-2.5`}>
-              <Icon size={18} className={color} />
+      {isScoala ? (
+        <DashboardScoalaCarduri
+          plan={planScoala}
+          plati={platiCopii}
+          profesori={!isSupabaseConfiguredClient() ? getDemoScoala().detaliu.profesori.length : totalProfesori}
+          cursantiActivi={
+            (isSupabaseConfiguredClient() ? (remoteCursanti ?? []) : copiiDemoScoala()).filter(c => c.activ)
+              .length
+          }
+          cursuriDisponibile={cursuri.length}
+          inscrieri={insc.length}
+          sedinteLuna={sedinteLuna}
+          copiiScoala={copiiScoala}
+          faraGrupa={faraGrupa}
+          grupe={grupeScoala}
+          soldScazut={soldScazut}
+        />
+      ) : (
+        <div
+          className={`grid grid-cols-2 gap-4 mb-6 ${
+            isProfesor ? 'xl:grid-cols-4' : 'lg:grid-cols-3 xl:grid-cols-5'
+          }`}
+        >
+          {cards.map(({ label, value, icon: Icon, color, bg }) => (
+            <div key={label} className="bg-white rounded-xl p-4 shadow-sm border border-slate-100">
+              <div className={`w-10 h-10 ${bg} rounded-lg flex items-center justify-center mb-2.5`}>
+                <Icon size={18} className={color} />
+              </div>
+              <p className="text-2xl font-bold text-slate-900">{value}</p>
+              <p className="text-slate-700 text-sm font-medium mt-0.5">{label}</p>
             </div>
-            <p className="text-2xl font-bold text-slate-900">{value}</p>
-            <p className="text-slate-700 text-sm font-medium mt-0.5">{label}</p>
-          </div>
-        ))}
-      </div>
+          ))}
+        </div>
+      )}
 
       <div className="bg-white rounded-2xl shadow-sm border border-slate-100 p-6">
         <div className="flex items-center justify-between mb-6">

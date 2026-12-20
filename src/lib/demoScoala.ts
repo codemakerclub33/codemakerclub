@@ -1,9 +1,18 @@
 /** Date demo locale pentru școli, când Supabase nu e configurat. Nu se folosesc în producție. */
 
 import type { DetaliuScoala } from '@/app/actions/scoli'
+import type { PlanScoalaEcran } from '@/app/actions/planScoala'
+import type { LunaPlan, ModFacturare } from '@/lib/planScoala'
 
 export const DEMO_SCOALA_ID = '11111111-1111-4111-8111-111111111111'
 const KEY = 'ckp-demo-scoala-v1'
+const PLAN_KEY = 'ckp-demo-plan-scoala-v1'
+
+type DemoPlanStore = {
+  mod_facturare: ModFacturare
+  prima_luna_asteapta_inghet: boolean
+  luni: LunaPlan[]
+}
 
 export type DemoScoalaStore = {
   detaliu: DetaliuScoala
@@ -191,6 +200,29 @@ export function reseteazaParolaDemoScoala(parola: string) {
     }
   } catch {
     /* ignore */
+  }
+}
+
+/** Plan demo: implicit atelier, deci Dashboard-ul nu arată suma de plan. */
+export function getDemoPlanScoala(): PlanScoalaEcran | null {
+  if (typeof window === 'undefined') return null
+  try {
+    const raw = localStorage.getItem(PLAN_KEY)
+    if (!raw) return null
+    const plan = JSON.parse(raw) as DemoPlanStore
+    if (plan.mod_facturare !== 'plan') return null
+    const luni = Array.isArray(plan.luni) ? plan.luni : []
+    return {
+      scoalaId: DEMO_SCOALA_ID,
+      nume: getDemoScoala().detaliu.nume,
+      mod_facturare: 'plan',
+      pauza_cursuri: false,
+      luna_curenta: luni[0] ?? null,
+      luni,
+      prima_luna_asteapta_inghet: Boolean(plan.prima_luna_asteapta_inghet) || luni.length === 0,
+    }
+  } catch {
+    return null
   }
 }
 

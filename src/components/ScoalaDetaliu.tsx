@@ -29,6 +29,7 @@ import { isSupabaseConfiguredClient } from '@/lib/supabase/publicFlag'
 import {
   creeazaContDemoScoala,
   DEMO_SCOALA_ID,
+  getDemoPlanScoala,
   getDemoScoala,
   idsPlatiAutodidactDemo,
   mutaCopilDemo,
@@ -128,7 +129,7 @@ export default function ScoalaDetaliu({ scoalaId }: { scoalaId: string }) {
         ),
       }
       setData(detaliu)
-      setPlan(null)
+      setPlan(getDemoPlanScoala())
       setDeschise(prev => (Object.keys(prev).length ? prev : Object.fromEntries(detaliu.grupe.map(g => [g.id, true]))))
       setError(null)
       setLoading(false)

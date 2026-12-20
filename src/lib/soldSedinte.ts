@@ -71,3 +71,15 @@ export function culoareSold(sold: number): string {
   if (sold <= 1) return 'text-amber-600'
   return 'text-emerald-600'
 }
+
+/** Aceeași regulă ca pe Abonamente: cursanți activi cu ședințe plătite și sold ≤ 1. */
+export function numaraSoldScazut(
+  cursanti: Array<{ id: string; activ: boolean }>,
+  abonamente: AbonamentPentruSold[],
+  sedinte: SedintaPentruSold[],
+): number {
+  return cursanti.filter(c => c.activ).filter(c => {
+    const { sold, sedintePlate } = calculeazaSoldCursant(c.id, abonamente, sedinte)
+    return sedintePlate > 0 && sold <= 1
+  }).length
+}

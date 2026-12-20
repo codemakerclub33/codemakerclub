@@ -181,3 +181,28 @@ export function leiPlan(suma: number): string {
     : rotunjit.toLocaleString('ro-RO', { minimumFractionDigits: 2, maximumFractionDigits: 2 })
   return `${text} lei`
 }
+
+export type CardDatoriePlanDashboard =
+  | { fel: 'ascuns' }
+  | { fel: 'asteapta' }
+  | { fel: 'scadenta'; total: number }
+  | { fel: 'platita'; total: number }
+
+/** Cardul de pe Dashboard-ul școlii: cât datorează către Code Maker Club. */
+export function cardDatoriePlanDashboard(
+  plan: {
+    mod_facturare?: string | null
+    prima_luna_asteapta_inghet?: boolean
+    luna_curenta?: { stare: string; total: number } | null
+    luni: Array<{ stare: string; total: number }>
+  } | null,
+): CardDatoriePlanDashboard {
+  if (!plan || plan.mod_facturare !== MOD_PLAN) return { fel: 'ascuns' }
+  if (plan.prima_luna_asteapta_inghet || plan.luni.length === 0) return { fel: 'asteapta' }
+  const restante = plan.luni.filter(l => l.stare === 'scadenta')
+  if (restante.length > 0) {
+    return { fel: 'scadenta', total: restante.reduce((s, l) => s + l.total, 0) }
+  }
+  const totalPlatit = plan.luna_curenta?.total ?? plan.luni[0]?.total ?? 0
+  return { fel: 'platita', total: totalPlatit }
+}

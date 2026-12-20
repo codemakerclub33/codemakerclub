@@ -2,6 +2,7 @@ import assert from 'node:assert/strict'
 import { describe, it } from 'node:test'
 import {
   calculeazaPlanScoala,
+  cardDatoriePlanDashboard,
   copilPoateDeschideLectii,
   lunaArePlataRestanta,
   numaraCopiiScolii,
@@ -151,5 +152,59 @@ describe('plată și pauză', () => {
 
   it('părintele vede progresul deja făcut și în pauză', () => {
     assert.equal(parintePoateVedeaProgres(), true)
+  })
+})
+
+describe('card datorie pe dashboard-ul școlii', () => {
+  it('atelierul, inclusiv Focșani, nu vede suma de plan', () => {
+    assert.deepEqual(
+      cardDatoriePlanDashboard({
+        mod_facturare: 'atelier',
+        prima_luna_asteapta_inghet: false,
+        luna_curenta: null,
+        luni: [],
+      }),
+      { fel: 'ascuns' },
+    )
+    assert.deepEqual(cardDatoriePlanDashboard(null), { fel: 'ascuns' })
+  })
+
+  it('până la prima sumă, cardul așteaptă 1 ale lunii următoare', () => {
+    assert.deepEqual(
+      cardDatoriePlanDashboard({
+        mod_facturare: 'plan',
+        prima_luna_asteapta_inghet: true,
+        luna_curenta: null,
+        luni: [],
+      }),
+      { fel: 'asteapta' },
+    )
+  })
+
+  it('luna neplătită e scadentă, cu totalul datorat', () => {
+    assert.deepEqual(
+      cardDatoriePlanDashboard({
+        mod_facturare: 'plan',
+        prima_luna_asteapta_inghet: false,
+        luna_curenta: { stare: 'scadenta', total: 363 },
+        luni: [
+          { stare: 'scadenta', total: 363 },
+          { stare: 'platita', total: 363 },
+        ],
+      }),
+      { fel: 'scadenta', total: 363 },
+    )
+  })
+
+  it('după plata înregistrată de admin, cardul e plătit', () => {
+    assert.deepEqual(
+      cardDatoriePlanDashboard({
+        mod_facturare: 'plan',
+        prima_luna_asteapta_inghet: false,
+        luna_curenta: { stare: 'platita', total: 363 },
+        luni: [{ stare: 'platita', total: 363 }],
+      }),
+      { fel: 'platita', total: 363 },
+    )
   })
 })
