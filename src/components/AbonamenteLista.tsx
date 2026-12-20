@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useState } from 'react'
 import Link from 'next/link'
+import { useRouter } from 'next/navigation'
 import { CreditCard, TrendingUp, AlertCircle, Search, X, Download, Banknote } from 'lucide-react'
 import AdaugaPlataButton from '@/components/AdaugaPlataButton'
 import CursantAvatar from '@/components/CursantAvatar'
@@ -22,7 +23,12 @@ import {
 
 const DATE_GOALE: AbonamenteDate = { cursanti: [], abonamente: [], sedinte: [], plati: [] }
 
-export default function AbonamenteLista() {
+export default function AbonamenteLista({
+  soldInitial = 'toti',
+}: {
+  soldInitial?: 'toti' | 'scazut'
+}) {
+  const router = useRouter()
   const useSupabase = isSupabaseConfiguredClient()
   const [date, setDate] = useState<AbonamenteDate>(DATE_GOALE)
   const [loading, setLoading] = useState(useSupabase)
@@ -94,7 +100,11 @@ export default function AbonamenteLista() {
   const [q, setQ] = useState('')
   const [tip, setTip] = useState<'toti' | 'lunar' | 'pachet' | 'fara'>('toti')
   const [status, setStatus] = useState<'toti' | 'activ' | 'inactiv'>('toti')
-  const [soldFiltru, setSoldFiltru] = useState<'toti' | 'scazut' | 'ok'>('toti')
+  const [soldFiltru, setSoldFiltru] = useState<'toti' | 'scazut' | 'ok'>(soldInitial)
+
+  useEffect(() => {
+    setSoldFiltru(soldInitial)
+  }, [soldInitial])
 
   useEffect(() => {
     const p = defaultPerioadaDinPlati(plati)
@@ -340,6 +350,7 @@ export default function AbonamenteLista() {
                 setTip('toti')
                 setStatus('toti')
                 setSoldFiltru('toti')
+                if (soldInitial === 'scazut') router.replace('/abonamente')
               }}
               className="inline-flex items-center gap-1.5 text-sm text-slate-500 hover:text-slate-800 px-3 py-2.5"
             >
