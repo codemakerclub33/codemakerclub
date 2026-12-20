@@ -39,6 +39,17 @@ export default function InvataLectiePage() {
   }, [modul, lectie])
 
   if (!cursantId || loading) return <p className="text-slate-400">Se încarcă…</p>
+  if (data?.pauza_scoala) {
+    return (
+      <div className="text-center py-16">
+        <h1 className="text-xl font-bold text-slate-800 mb-2">Lecțiile sunt în pauză</h1>
+        <p className="text-slate-500 text-sm mb-6">Contul rămâne deschis. Lecțiile se redeschid după plată.</p>
+        <Link href="/invata" className="text-sky-600 text-sm font-medium">
+          ← Înapoi
+        </Link>
+      </div>
+    )
+  }
   if (!curs || !lectie || !modul || modul.curs_id !== cursId) {
     return <p className="text-slate-500">Lecția nu a fost găsită.</p>
   }

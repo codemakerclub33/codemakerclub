@@ -4,6 +4,10 @@
     {
       "path": "/api/cron/autodidact-expira",
       "schedule": "0 7 * * *"
+    },
+    {
+      "path": "/api/cron/plan-scoala-inghet",
+      "schedule": "0 6 * * *"
     }
   ]
 }

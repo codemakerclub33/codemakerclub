@@ -25,6 +25,15 @@ export default function InvataHomePage() {
     return <p className="text-slate-400">Se încarcă…</p>
   }
 
+  if (data?.pauza_scoala) {
+    return (
+      <div className="text-center py-16">
+        <h1 className="text-xl font-bold text-slate-800 mb-2">Lecțiile sunt în pauză</h1>
+        <p className="text-slate-500 text-sm">Contul rămâne deschis. Lecțiile se redeschid după plată.</p>
+      </div>
+    )
+  }
+
   const unlocked = new Set((data?.progres ?? []).filter(p => p.bifat).map(p => p.lectie_id))
   const cursuriInscrise = cursuri.filter(c =>
     (data?.inscrieri ?? []).some(i => i.curs_id === c.id && i.activ),

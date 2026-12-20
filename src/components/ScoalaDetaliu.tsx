@@ -18,6 +18,8 @@ import {
   stergeScoalaAction,
   type DetaliuScoala,
 } from '@/app/actions/scoli'
+import { planScoalaAction, type PlanScoalaEcran } from '@/app/actions/planScoala'
+import PlanScoalaBloc from '@/components/PlanScoalaBloc'
 import ConfirmButton from '@/components/ConfirmButton'
 import { culoareSold } from '@/lib/soldSedinte'
 import { scoalaPoateVedeaPlata } from '@/lib/accesScoala'
@@ -83,6 +85,7 @@ function SedinteRamase({ n }: { n: number | null }) {
 export default function ScoalaDetaliu({ scoalaId }: { scoalaId: string }) {
   const router = useRouter()
   const [data, setData] = useState<DetaliuScoala | null>(null)
+  const [plan, setPlan] = useState<PlanScoalaEcran | null>(null)
   const [error, setError] = useState<string | null>(null)
   const [loading, setLoading] = useState(true)
   const [deschise, setDeschise] = useState<Record<string, boolean>>({})
@@ -125,6 +128,7 @@ export default function ScoalaDetaliu({ scoalaId }: { scoalaId: string }) {
         ),
       }
       setData(detaliu)
+      setPlan(null)
       setDeschise(prev => (Object.keys(prev).length ? prev : Object.fromEntries(detaliu.grupe.map(g => [g.id, true]))))
       setError(null)
       setLoading(false)
@@ -135,6 +139,9 @@ export default function ScoalaDetaliu({ scoalaId }: { scoalaId: string }) {
       setData(r.data)
       setDeschise(prev => (Object.keys(prev).length ? prev : Object.fromEntries(r.data.grupe.map(g => [g.id, true]))))
       setError(null)
+      const p = await planScoalaAction(scoalaId)
+      if (p.ok) setPlan(p.data)
+      else setPlan(null)
     } else {
       setError(r.error)
     }
@@ -216,6 +223,15 @@ export default function ScoalaDetaliu({ scoalaId }: { scoalaId: string }) {
       </div>
 
       {error ? <p className="text-sm text-red-600 mb-4">{error}</p> : null}
+
+      {plan ? (
+        <PlanScoalaBloc
+          key={`${plan.scoalaId}-${plan.mod_facturare}-${plan.pauza_cursuri}-${plan.luni.length}`}
+          plan={plan}
+          admin={esteAdmin}
+          onDone={refresh}
+        />
+      ) : null}
 
       <div className="flex flex-wrap items-end justify-end gap-2 mb-4">
         <label className="min-w-[140px]">
@@ -581,7 +597,13 @@ export default function ScoalaDetaliu({ scoalaId }: { scoalaId: string }) {
                                 onChange={e => {
                                   const v = e.target.value
                                   if (v === '__scoate') {
-                                    void actiune(scoateCopilDinScoalaAction(c.id))
+                                    if (
+                                      window.confirm(
+                                        `Scoți pe ${c.nume} din școală? Un copil plecat trebuie scos din școală, pentru că inactivul tot se numără. Se întoarce la atelier.`,
+                                      )
+                                    ) {
+                                      void actiune(scoateCopilDinScoalaAction(c.id))
+                                    }
                                   } else {
                                     void mutaCopil(c.id, v)
                                   }
@@ -717,7 +739,7 @@ export default function ScoalaDetaliu({ scoalaId }: { scoalaId: string }) {
                   {esteAdmin ? (
                     <ConfirmButton
                       label="Scoate din școală"
-                      intrebare={`Scoți pe ${c.nume}? Se întoarce la atelier.`}
+                      intrebare={`Scoți pe ${c.nume} din școală? Un copil plecat trebuie scos din școală, pentru că inactivul tot se numără. Se întoarce la atelier.`}
                       confirmLabel="Da, scoate"
                       onConfirm={() => void actiune(scoateCopilDinScoalaAction(c.id))}
                     />
