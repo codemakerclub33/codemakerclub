@@ -1,5 +1,6 @@
 'use client'
 
+import Link from 'next/link'
 import { AlertCircle, Banknote, School, UserRound, Users, UsersRound } from 'lucide-react'
 import { cardDatoriePlanDashboard, leiPlan } from '@/lib/planScoala'
 import { LUNI_RO, type PlataLike, incasariCopiiLunaSiTotal } from '@/lib/incasari'
@@ -27,6 +28,7 @@ type CardScoala = {
   color: string
   bg: string
   card: string
+  href?: string
 }
 
 export default function DashboardScoalaCarduri({
@@ -115,6 +117,7 @@ export default function DashboardScoalaCarduri({
       color: soldScazut > 0 ? 'text-amber-500' : 'text-slate-400',
       bg: soldScazut > 0 ? 'bg-amber-100' : 'bg-slate-50',
       card: soldScazut > 0 ? 'bg-amber-50 border-amber-200' : 'bg-white border-slate-100',
+      href: '/abonamente?sold=scazut',
     },
     {
       key: 'profesori-grupe',
@@ -130,16 +133,35 @@ export default function DashboardScoalaCarduri({
 
   return (
     <div className="grid grid-cols-2 gap-4 mb-6 lg:grid-cols-3 xl:grid-cols-5">
-      {cards.map(({ key, value, label, sub, icon: Icon, color, bg, card }) => (
-        <div key={key} className={`rounded-xl p-4 shadow-sm border ${card}`}>
-          <div className={`w-10 h-10 ${bg} rounded-lg flex items-center justify-center mb-2.5`}>
-            <Icon size={18} className={color} />
+      {cards.map(({ key, value, label, sub, icon: Icon, color, bg, card, href }) => {
+        const continut = (
+          <>
+            <div className={`w-10 h-10 ${bg} rounded-lg flex items-center justify-center mb-2.5`}>
+              <Icon size={18} className={color} />
+            </div>
+            <p className="text-2xl font-bold text-slate-900">{value}</p>
+            <p className="text-slate-700 text-sm font-medium mt-0.5">{label}</p>
+            {sub ? <p className="text-slate-400 text-xs mt-0.5">{sub}</p> : null}
+          </>
+        )
+        const clase = `rounded-xl p-4 shadow-sm border ${card}`
+        if (href) {
+          return (
+            <Link
+              key={key}
+              href={href}
+              className={`${clase} block hover:shadow-md transition-shadow`}
+            >
+              {continut}
+            </Link>
+          )
+        }
+        return (
+          <div key={key} className={clase}>
+            {continut}
           </div>
-          <p className="text-2xl font-bold text-slate-900">{value}</p>
-          <p className="text-slate-700 text-sm font-medium mt-0.5">{label}</p>
-          {sub ? <p className="text-slate-400 text-xs mt-0.5">{sub}</p> : null}
-        </div>
-      ))}
+        )
+      })}
     </div>
   )
 }
