@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai un LED RGB care poate afișa **culori diferite**, comandate din cod. Ecranul telefonului, televizorul și luminile de petrecere folosesc **același truc**: trei lumini mici (roșu, verde, albastru) care, amestecate, dau **orice culoare**. Azi îl faci tu.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -21,7 +23,7 @@ La finalul orei ai un LED RGB care poate afișa **culori diferite**, comandate d
 | 10–30 | Circuitul cu LED RGB |
 | 30–60 | Funcția `culoare` + 6 culori |
 | 60–100 | Mixer cu 3 potențiometre |
-| 100–120 | Recap, quiz, galerie |
+| 100–120 | Recap, quiz, verifici circuitul singur |
 
 **Componente azi:** Arduino Uno · Breadboard · **RGB LED** · 3 × Resistor 220 Ω · (Complet) 3 × Potentiometer · fire
 
@@ -211,7 +213,7 @@ Verifică dacă LED-ul tău RGB e cu **catod comun** sau **anod comun**; la anod
 - Ce valori are `culoare` pentru alb?
 
 ## Temă
-Scrie în caiet 5 culori noi, cu valorile `(r, g, b)` pe care le-ai încercat și numele lor.
+Încearcă în simulator 5 culori noi. Valorile `(r, g, b)` și numele lor le scrii în comentarii, deasupra codului.
 
 ---
 

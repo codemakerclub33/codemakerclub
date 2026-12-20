@@ -2,7 +2,7 @@ Lecția cinci. Pălăria de vrăjitor. Lattice.
 
 Astăzi un con rămâne drept până pui o cușcă pe el. Lattice îi îndoaie vârful, fără să muți fiecare vârf al conului. Pălăria are bor, bandă și un vârf aplecat. Proiectul se numește Pălăria de vrăjitor. Fișierul se numește: Prenume, linie jos, Nume, linie jos, B patru, linie jos, L zero cinci, punct blend.
 
-Ce facem azi. La final ai o pălărie violet, cu bor lat, bandă de aur și vârful îndoit într-o parte. Îndoirea stă în cușcă. Muți un punct din cușcă și vârful se mută.
+Ce facem azi. La final ai o pălărie violet, cu bor lat, bandă de aur și vârful îndoit într-o parte. Îndoirea stă în cușcă. Muți un punct din cușcă și vârful se mută. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Shift plus A, Lattice face o cușcă de puncte. Modifierul Lattice leagă conul de cușcă. Resolution U, V și W pe trei îți dă destule puncte ca să îndoi doar vârful. Din lecția trecută reții Control plus P: steaua urmează pălăria.
 
@@ -14,7 +14,7 @@ Al treilea pas. Banda și steaua. Un torus cu raza mare zero virgulă cincizeci 
 
 Al patrulea pas. Culorile. Pălăria și borul sunt violet, Roughness zero virgulă patruzeci și cinci. Banda e aurie, Metallic unu. Steaua e galbenă.
 
-Pasul de creație. Muți punctele de sus ale cuștii și pe Y, nu doar pe X. Steaua e legată de pălărie, nu de vârful îndoit. Dacă rămâne în urmă, o lipești din nou cu G. Un coleg spune în ce parte cade vârful.
+Pasul de creație. Muți punctele de sus ale cuștii și pe Y, nu doar pe X. Steaua e legată de pălărie, nu de vârful îndoit. Dacă rămâne în urmă, o lipești din nou cu G. Verifici pe ecran în ce parte cade vârful.
 
 Greșeli frecvente. Conul nu se îndoaie: la modifier, Object trebuie să fie Cusca. Se îndoaie și borul: cușca acoperă doar treimea de sus. Steaua rămâne în aer când muți pălăria: îi lipsește parentul. Banda plutește: o scalezi până atinge conul.
 

@@ -2,7 +2,7 @@ Lecția șase. Bărcuța. Curbe.
 
 Astăzi înveți curba: o linie pe care o îndoi din mânere. Corpul bărcii nu este un cub. O curbă dă lungimea, alta dă forma de U, iar Blender le ține împreună. Proiectul se numește Bărcuța. Fișierul se numește: Prenume, linie jos, Nume, linie jos, B trei, linie jos, L zero șase, punct blend.
 
-Ce facem azi. La final ai o bărcuță cu carenă ascuțită la capete, catarg și o pânză. Dacă muți un punct de pe curbă, carena se schimbă. Nu apeși Apply și nu o transformi în mesh.
+Ce facem azi. La final ai o bărcuță cu carenă ascuțită la capete, catarg și o pânză. Dacă muți un punct de pe curbă, carena se schimbă. Nu apeși Apply și nu o transformi în mesh. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Shift plus A, Curve, Bezier face o linie cu două puncte și mânere. E, în Edit Mode, adaugă un punct la capăt. Click dreapta, Subdivide, pune un punct la mijloc. V, Aligned, ține mânerele în linie și curba rămâne netedă. Radius spune cât de lată este curba în punctul acela. Zero închide prova. Bevel, Object, îmbracă o curbă cu forma alteia. Shape, doi D, umple o curbă închisă. Așa se face pânza.
 
@@ -12,7 +12,7 @@ Al doilea pas. Carena. O curbă nouă, numită Carena. Din față, cu unu, cele 
 
 Al treilea pas. Catarg, pânză, apă. Un cilindru cu doisprezece laturi, raza zero virgulă zero patru și înălțimea unu virgulă patru, urcat cu G, Z, zero virgulă șapte. Numele este Catarg. O curbă nouă, Panza. În Edit Mode apeși E ca să ai trei puncte, apoi Alt plus C, sau Curve, Toggle Cyclic, ca să se închidă. Le aranjezi într-un triunghi lângă catarg. Shape devine doi D. Extrude zero virgulă zero doi. Pânza se umple. Un plan, scalat cu S, cinci, coborât la Z minus zero virgulă treizeci și cinci, se numește Apa. Carena este maro, cu Roughness zero virgulă șase. Catargul este maro închis. Pânza este aproape albă. Apa este albastră, cu Roughness zero virgulă cincisprezece.
 
-Pasul de creație. Ridici sau cobori mijlocul carenei. Un coleg spune dacă barca s-a făcut mai adâncă sau mai plată.
+Pasul de creație. Ridici sau cobori mijlocul carenei. Verifici pe ecran dacă barca s-a făcut mai adâncă sau mai plată.
 
 Greșeli frecvente. Nu apare carena: nu ai ales Profil la Bevel Object. Carena este un tub: Profil este închis, îl deschizi. U-ul stă culcat: punctele au Z diferit de zero. Capetele rămân late: Radius nu este zero. Carena se răsucește: Twist Method trebuie să fie Z Up. Pânza este goală: curba nu este doi D sau nu este închisă. Ai transformat curba în mesh: anulezi cu Control plus Z.
 
@@ -22,4 +22,4 @@ Provocare, trei stele. Bărcuța cu două pânze. Doar dacă ai terminat variant
 
 Recapitulare. O curbă se îndoaie din puncte și din mânere. Bevel Object îmbracă o curbă cu forma alteia. Radius zero închide capătul. Radius unu îl lasă lat. O curbă doi D, închisă, se umple. Extrude îi dă grosime. Depth îngroașă o curbă deschisă într-un șnur. Curba nu se transformă în mesh.
 
-Tema. Alegi o bărcuță de jucărie sau o barcă dintr-o poză și o refaci în Blender, cu curbe. Desenezi pe foaie carena din lateral și pânza. Construiești carena din două curbe, un drum și un profil. Pânza este o curbă închisă. Dai fiecărei piese un nume, cu F doi, și salvezi fișierul cu numele din lecție, plus Tema. Succes!
+Tema. Alegi o bărcuță de jucărie sau o barcă dintr-o poză și o refaci în Blender, cu curbe. În Blender faci mai întâi o machetă simplă: carena din lateral și pânza. Construiești carena din două curbe, un drum și un profil. Pânza este o curbă închisă. Dai fiecărei piese un nume, cu F doi, și salvezi fișierul cu numele din lecție, plus Tema. Succes!

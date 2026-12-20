@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai **două proiecte**: **Nivela digitală** (doi senzori de înclinare, trei LED-uri și un bip când obiectul e drept) și un **Pedometru** care numără pașii și are buton de resetare. Telefoanele și brățările de fitness numără pașii în același fel: detectează o **schimbare**.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai **două proiecte**: **Nivela digitală** (doi senzori de înc
 | 25–50 | Minim · un senzor, un LED |
 | 50–75 | **Proiectul 1** · nivela cu doi senzori și bip |
 | 75–110 | **Proiectul 2** · pedometru cu buton de resetare |
-| 110–120 | Recap, quiz, galerie · **Bonus ★★★** pentru cine termină devreme |
+| 110–120 | Recap, quiz, verifici circuitul singur · **Bonus ★★★** pentru cine termină devreme |
 
 **Componente azi:** Arduino Uno · Breadboard · 2 × **Tilt Sensor** · 3 × LED · 3 × Resistor 220 Ω · Piezo · **Pushbutton** · LED roșu + Resistor 220 Ω (doar la Bonus) · fire
 

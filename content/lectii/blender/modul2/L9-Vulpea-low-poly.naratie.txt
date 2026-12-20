@@ -2,7 +2,7 @@ Lecția nouă. Vulpea low-poly. Mirror, Extrude și Loop Cut.
 
 Astăzi modelezi un animal din tot ce ai învățat în Modulul doi: Mirror pentru simetrie, Extrude pentru gât, bot și coadă, Inset pentru urechi și picioare, Loop Cut pentru a împărți corpul. Totul pornește de la un singur cub. Proiectul se numește Vulpea low-poly. Fișierul se numește: Prenume, linie jos, Nume, linie jos, B doi, linie jos, L nouă, punct blend.
 
-Ce facem azi. La final ai o vulpe low-poly, cu corp, patru picioare, cap cu bot, urechi, ochi și coadă stufoasă, modelată o singură dată pe jumătate și colorată. Animalele se fac din forme simple, trase în afară pas cu pas.
+Ce facem azi. La final ai o vulpe low-poly, cu corp, patru picioare, cap cu bot, urechi, ochi și coadă stufoasă, modelată o singură dată pe jumătate și colorată. Animalele se fac din forme simple, trase în afară pas cu pas. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Mirror cu Clipping te lasă să modelezi doar jumătate de animal. E, Y, cu un număr, extrudează pe lungimea animalului: gât, cap, bot și coadă. Inset pe o față de la margine face un chenar care nu atinge mijlocul, deci apar piese separate: câte una în dreapta și în stânga, ca urechile și picioarele. Reții și Control plus R, S, Z și Assign. Ideea de bază: modelezi doar jumătatea din dreapta. Fețele care ating mijlocul devin piese din mijloc: corp, coadă, bot.
 
@@ -20,7 +20,7 @@ Al șaselea pas. Coada. Selectezi fața din spate a corpului, jumătatea din dre
 
 Al șaptelea pas, varianta completă. Culori și randare. Tab. Corpul primește un material portocaliu. Modul Face, Alt plus Z, vedere laterală. Cu B selectezi vârful cozii, ultima bucată, apoi un slot nou, material alb, Assign. Selectezi fața din fața botului, slot nou, material negru, Assign. La fel pentru cei doi ochi. Adaugi un Plane mare ca pământ, un Sun și o cameră, apeși F doisprezece și salvezi un PNG.
 
-Pasul de creație. Faci vulpea ta: botul mai lung, urechile mai mari sau coada mai mică. Un coleg trebuie să ghicească ce ai schimbat.
+Pasul de creație. Faci vulpea ta: botul mai lung, urechile mai mari sau coada mai mică. Verifici pe ecran ce ai schimbat.
 
 Greșeli frecvente. Picioarele s-au lipit într-unul gros: ai uitat Inset înainte de Extrude. Gol între jumătăți la bot sau coadă: marginea nu este pe zero, verifică Clipping. Un singur ochi sau o singură ureche: Mirror nu este pornit. Corpul apare dublu: cubul nu a fost mutat în dreapta. Nu mai poți selecta fața: dai click pe jumătatea din dreapta.
 
@@ -30,4 +30,4 @@ Provocare, trei stele. Alt animal, aceeași tehnică. Doar dacă ai terminat var
 
 Recapitulare. Mirror și Clipping: modelezi jumătate și vezi întregul. E, Y trage gâtul, capul, botul și coada. I pe o față de la margine face piese separate. S, Z schimbă înălțimea fără să miște lateral. Assign pune culori pe fețe alese.
 
-Tema. Alegi un animal de jucărie sau din poze, o pisică, un câine sau un iepure, și îl refaci în Blender cu Mirror. Desenezi pe foaie animalul din patru sau cinci cuburi și notezi unealta pentru fiecare piesă. Îl construiești pe jumătate, cu Mirror, E și I, apoi pui cel puțin două culori cu Assign. Dai nume pieselor și salvezi fișierul cu numele din lecție, plus Tema. Succes!
+Tema. Alegi un animal de jucărie sau din poze, o pisică, un câine sau un iepure, și îl refaci în Blender cu Mirror. În Blender faci mai întâi animalul din patru sau cinci cuburi. Unealta pentru fiecare piesă o verifici pe ecran. Îl construiești pe jumătate, cu Mirror, E și I, apoi pui cel puțin două culori cu Assign. Dai nume pieselor și salvezi fișierul cu numele din lecție, plus Tema. Succes!

@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai **două proiecte**: **Casa inteligentă, partea I** (lampa se aprinde singură la întuneric, ventilatorul pornește la căldură, iar LCD-ul arată starea casei, pe pagini) și o **alertă de căldură** care scrie „PREA CALD!” și bipăie la fiecare 2 secunde. Un proiect mare se construiește **în etape**: azi faci baza, iar în lecția următoare adaugi securitatea, **în același circuit**. De aceea alegem pinii cu grijă.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai **două proiecte**: **Casa inteligentă, partea I** (lampa se
 | 40–65 | **Proiectul 1** · lampa și ventilatorul |
 | 65–90 | **Proiectul 1** · LCD, pagini și mod manual |
 | 90–110 | **Proiectul 2** · alerta de căldură |
-| 110–120 | Recap, quiz, galerie · **Bonus ★★★** pentru cine termină devreme |
+| 110–120 | Recap, quiz, verifici circuitul singur · **Bonus ★★★** pentru cine termină devreme |
 
 **Componente azi:** Arduino Uno · Breadboard · Photoresistor · Resistor 10 kΩ · TMP36 · LED · Resistor 220 Ω · DC Motor · NPN transistor · Diodă · Resistor 1 kΩ · LCD 16 x 2 · Pushbutton · Piezo · LED galben + Resistor 220 Ω (doar la Bonus) · fire
 

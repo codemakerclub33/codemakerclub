@@ -2,7 +2,7 @@ Lecția trei. Sabia. Mirror.
 
 Astăzi modelezi o singură jumătate. Mirror o oglindește și lipește mijlocul. Jumătatea este o sabie: lamă, gardă și mâner. Proiectul se numește Sabia. Fișierul se numește: Prenume, linie jos, Nume, linie jos, B patru, linie jos, L zero trei, punct blend.
 
-Ce facem azi. La final ai o sabie dreaptă, simetrică. Lama pornește dintr-un cub tăiat pe jumătate. Garda și mânerul stau pe aceeași axă. Muchiile lamei sunt teșite.
+Ce facem azi. La final ai o sabie dreaptă, simetrică. Lama pornește dintr-un cub tăiat pe jumătate. Garda și mânerul stau pe aceeași axă. Muchiile lamei sunt teșite. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Mirror pe axa X oglindește peste mijloc. Clipping nu lasă vârfurile să treacă de mijloc. Merge lipește vârfurile de pe axă, ca lama să nu aibă gaură. Din lecția trecută reții Bevel cu Angle, pentru tăiș.
 
@@ -12,7 +12,7 @@ Al doilea pas. Lama, garda, mânerul. Pe Lama, Tab, S, Z, unu virgulă patru, ap
 
 Al treilea pas. Culorile. Lama și garda: gri deschis, Metallic unu, Roughness zero virgulă doi. Mânerul: maro, Roughness zero virgulă șapte. Pomul: auriu, Metallic unu, Roughness zero virgulă douăzeci și cinci.
 
-Pasul de creație. Lungești vârful cu încă un extrude sau schimbi lățimea gărzii. Mirror rămâne pornit. Un coleg spune ce e diferit.
+Pasul de creație. Lungești vârful cu încă un extrude sau schimbi lățimea gărzii. Mirror rămâne pornit. Verifici pe ecran ce e diferit.
 
 Greșeli frecvente. Gol la mijloc: tăietura nu e pe X zero, sau ai scalat pe X. Reiei Control plus R pe mijloc și nu apeși S, X. Oglinda nu apare: ești în Edit Mode. Vârfurile sar peste mijloc: bifezi Clipping. Lama e un cub: ai uitat S, Z, unu virgulă patru și S, Y, zero virgulă doi. Garda plutește: o lipești cu G, Z.
 

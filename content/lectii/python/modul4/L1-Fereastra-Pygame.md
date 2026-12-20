@@ -16,6 +16,8 @@ Orice joc, de la cele mai simple la cele mai mari, are aceeași structură: o **
 
 La final ai **„Ecranul meu de start”** — primul ecran al unui joc.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -66,7 +68,7 @@ La final ai **„Ecranul meu de start”** — primul ecran al unui joc.
 3. dă click pe `pygame`, apoi pe **Install**;
 4. așteaptă câteva secunde până se termină.
 
-(Dacă nu merge, cere ajutorul profesorului sau al unui adult.)
+(Dacă nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.)
 
 ### Exemplul 1 — Funcționează?
 
@@ -484,7 +486,7 @@ Pornește de la Exemplul 8 și fă ecranul **al tău**:
 2. Fă un **ecran de start** pentru jocul pe care îți dorești să-l faci în acest modul.  
 3. Fă fereastra să afișeze în titlu **cât a trecut de la pornire** (în secunde). Indiciu: `pygame.display.set_caption(...)` în buclă și `pygame.time.get_ticks() // 1000`.  
 4. **Culori făcute de tine.** Alege 6 culori noi, scrie-le ca `(R, G, B)` și numește-le. Cum faci **un gri deschis**? Dar **un roz**? Indiciu: gri înseamnă că cele trei numere sunt egale.  
-5. **Explică pe foaie:** ce face bucla jocului și de ce se repetă? De ce se desenează totul din nou la fiecare cadru? Ce reprezintă numerele `(255, 140, 0)`?  
+5. **Explică în comentarii, în Thonny:** ce face bucla jocului și de ce se repetă? De ce se desenează totul din nou la fiecare cadru? Ce reprezintă numerele `(255, 140, 0)`?  
 6. **Bonus:** fă o fereastră care devine **gri** la tasta `G`, **roșie** la `R` și **albastră** la `B`.  
 7. Salvează totul ca `Tema_P4_L1_Prenume_Nume.py`.
 

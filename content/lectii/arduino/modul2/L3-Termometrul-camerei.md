@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai **două proiecte**: **Termometrul camerei** (temperatura în Serial Monitor, în °C și °F) și **Termostatul de seră** (3 LED-uri care arată dacă e prea frig, bine sau prea cald). Temperatura e cea mai folosită măsurătoare: termostate, frigidere, sere, vreme. Azi vezi cum o **tensiune** devine **grade**, pas cu pas.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai **două proiecte**: **Termometrul camerei** (temperatura în 
 | 25–50 | Formula tensiune → °C |
 | 50–75 | **Proiectul 1** · media citirilor + Fahrenheit |
 | 75–110 | **Proiectul 2** · termostat de seră |
-| 110–120 | Recap, quiz, galerie · **Bonus ★★★** pentru cine termină devreme |
+| 110–120 | Recap, quiz, verifici circuitul singur · **Bonus ★★★** pentru cine termină devreme |
 
 **Componente azi:** Arduino Uno · Breadboard · **Temperature Sensor [TMP36]** · 3 × LED (albastru, verde, roșu) · 3 × Resistor 220 Ω · Piezo (doar la Bonus) · fire
 
@@ -145,7 +147,7 @@ void loop() {
 - [ ] Simularea face tot ce scrie în „Complet”  
 
 ### 6) Cum verifici că merge
-Într-un caiet, compară cu valori cunoscute:
+Pe ecran, în Serial Monitor, compară cu valori cunoscute:
 
 | Situație | Temperatura așteptată |
 |----------|----------------------|
@@ -310,7 +312,7 @@ TMP36 fizic: partea plată spre tine, de la stânga: 5V, semnal, GND. Atenție l
 - De ce `tMin` începe de la 100 și `tMax` de la −100?
 
 ## Temă
-Măsoară temperatura din 3 locuri diferite din casă (simulat sau real) și notează-le într-un tabel.
+Măsoară în simulator temperatura din 3 locuri diferite. Valorile din Serial Monitor le scrii în comentarii, ca tabel.
 
 ---
 

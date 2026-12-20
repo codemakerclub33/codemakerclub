@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai **două proiecte**: **Bariera automată** (se ridică singură când se apropie o mașină și se închide după 3 secunde, fără `delay`) și o **parcare cu locuri limitate**, care numără mașinile și nu mai lasă pe nimeni să intre când e plină. Barierele, ușile automate și porțile de garaj au aceeași logică: **detectez → deschid → aștept → închid**. Se numește **mașină de stări**.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai **două proiecte**: **Bariera automată** (se ridică singur�
 | 25–45 | **Proiectul 1** · varianta simplă |
 | 45–70 | **Proiectul 1** · stări + timp cu `millis()` |
 | 70–110 | **Proiectul 2** · parcare cu locuri limitate |
-| 110–120 | Recap, quiz, galerie · **Bonus ★★★** pentru cine termină devreme |
+| 110–120 | Recap, quiz, verifici circuitul singur · **Bonus ★★★** pentru cine termină devreme |
 
 **Componente azi:** Arduino Uno · Breadboard · Micro Servo · HC-SR04 · LED verde · LED roșu · 2 × Resistor 220 Ω · Pushbutton (ieșire) · al doilea Pushbutton, de urgență (doar la Bonus) · fire
 
@@ -400,7 +402,7 @@ Barierele reale folosesc motoare puternice, senzori de siguranță (buclă de in
 - De ce numărăm mașina la trecerea în `DESCHISA`, nu cât timp stă bariera deschisă?  
 
 ## Temă
-Desenează diagrama stărilor pentru o **ușă automată de magazin** (stări și tranziții).
+În comentarii scrii diagrama stărilor pentru o **ușă automată de magazin** (stări și tranziții). Apoi o verifici în simulator, pe bariera ta.
 
 ---
 

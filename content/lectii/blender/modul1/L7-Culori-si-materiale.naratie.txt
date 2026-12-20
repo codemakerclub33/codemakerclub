@@ -2,7 +2,7 @@ Lecția șapte. Casa colorată.
 
 Astăzi dai culoare modelelor tale. Înveți ce este un material, cum alegi o culoare și cum faci ca un obiect să arate lucios, mat sau metalic. Proiectul se numește Casa colorată. Fișierul se numește: Prenume, linie jos, Nume, linie jos, B unu, linie jos, L șapte, punct blend.
 
-Ce facem azi. La final casa ta este colorată și ai încercat trei aspecte diferite: mat, lucios și metalic. O scenă fără culoare arată ca un model de plastilină gri. Materialele spun cum arată suprafața: culoarea, lucirea, transparența.
+Ce facem azi. La final casa ta este colorată și ai încercat trei aspecte diferite: mat, lucios și metalic. O scenă fără culoare arată ca un model de plastilină gri. Materialele spun cum arată suprafața: culoarea, lucirea, transparența. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Material Preview arată culorile în viewport. Butonul New din fila Material creează un material nou. Base Color, Roughness și Metallic reglează culoarea, cât de lucios și cât de metalic este obiectul. Control plus L, apoi Link Materials, copiază materialul pe alte obiecte.
 
@@ -20,7 +20,7 @@ Al cincilea pas. Copiem materiale. Dacă ai trei ferestre și vrei același mate
 
 Al șaselea pas, pentru varianta completă. Omulețul colorat. Deschizi fișierul cu omulețul din lecția cinci și îi dai culori. Sferele, alb, cu Roughness zero virgulă șase. Nasul, portocaliu. Ochii și nasturii, negru. Pălăria, negru sau albastru închis.
 
-Pasul de creație. Scena cu temă. Alegi o temă, de exemplu vară, noapte, cetate sau ocean, și colorezi casa și omulețul, sau o scenă nouă, după ea. Folosești cel puțin patru culori care se potrivesc. O piesă poate fi lucioasă sau metalică, dacă are sens. Păstrezi o copie a variantei vechi, salvată cu v unu în nume. La final scrii o propoziție despre de ce ai ales acele culori.
+Pasul de creație. Scena cu temă. Alegi o temă, de exemplu vară, noapte, cetate sau ocean, și colorezi casa și omulețul, sau o scenă nouă, după ea. Folosești cel puțin patru culori care se potrivesc. O piesă poate fi lucioasă sau metalică, dacă are sens. Păstrezi o copie a variantei vechi, salvată cu v unu în nume. La final verifici pe ecran, în Material Preview, de ce se potrivesc culorile.
 
 Greșeli frecvente. Nu vezi culoarea: ești în modul Solid, treci pe Material Preview. Toate obiectele au aceeași culoare: folosesc același material. Culoarea se schimbă pe alt obiect: din același motiv, apasă butonul cu cifra de lângă numele materialului, ca materialul să fie unic. Metalul arată negru: metalul reflectă mediul, iar într-o scenă goală pare închis, ceea ce este normal, iar în lecția opt adaugi lumini și metalul prinde viață. Materialul nu apare: ai selectat altă piesă.
 

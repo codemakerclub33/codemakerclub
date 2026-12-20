@@ -2,7 +2,7 @@ Lecția zece din Modulul doi. Casa protejată.
 
 Astăzi, la proiectul modulului, combini lumină, mișcare și temperatură într-o casă care se apără singură. Proiectul se numește Casa protejată. Numele circuitului este: Prenume, linie jos, Nume, linie jos, A doi, linie jos, L zece.
 
-Ce facem azi. La final ai două proiecte în aceeași casă: Casa protejată, cu lampă automată, alarmă armabilă, alertă de căldură și raport, și o casă cu timp de plecare: alarma are întârziere de ieșire de cinci secunde, iar un LED verde spune că totul este în regulă.
+Ce facem azi. La final ai două proiecte în aceeași casă: Casa protejată, cu lampă automată, alarmă armabilă, alertă de căldură și raport, și o casă cu timp de plecare: alarma are întârziere de ieșire de cinci secunde, iar un LED verde spune că totul este în regulă. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Unsigned long armat la ține momentul armării alarmei. Bool activ înseamnă alarmă armată și trecută de întârziere. Două linii verticale înseamnă sau: este adevărat dacă măcar una dintre condiții este adevărată. Două semne și comercial înseamnă și: este adevărat doar dacă ambele sunt adevărate.
 

@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai **trei obiecte făcute dintr-un cub**: o piramidă, o rampă și un trunchi de piramidă, plus încă un obiect la alegere. Orice model 3D este o **plasă** (în engleză, *mesh*) făcută din puncte, linii și suprafețe. Dacă înțelegi cele trei piese, poți modela orice formă.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai **trei obiecte făcute dintr-un cub**: o piramidă, o rampă 
 | 30–55 | Cele 3 moduri de selectare, selectare și mutare |
 | 55–95 | Piramida, rampa, trunchiul |
 | 95–110 | Creezi tu: cele 3 forme, puse la rând |
-| 110–120 | Recap, quiz, galerie |
+| 110–120 | Recap, quiz, verifici lucrarea singur |
 
 **Ce ai nevoie:** Blender 4.2 · scena de start
 
@@ -65,7 +67,7 @@ Selectează cubul și apasă **Tab** (mouse peste viewport): apare rețeaua port
 **Încearcă tu — Tab (3 min)**  
 - [ ] Intri în Edit Mode și vezi rețeaua portocalie  
 - [ ] Ieși din nou, cu **Tab**  
-- [ ] Spui cu voce tare în ce mod ești, uitându-te sus-stânga  
+- [ ] Verifici pe ecran, sus-stânga, în ce mod ești  
 
 ### 3) Cele 3 piese ale unei plase
 
@@ -175,7 +177,7 @@ Pune cele trei forme una lângă alta:
 - [ ] Știu să intru și să ies din Edit Mode  
 - [ ] Am selectat și am mutat un vârf, o muchie și o față  
 
-**→ Minim când:** un coleg recunoaște ce ai făcut, fără explicații.
+**→ Minim când:** recunoști pe ecran ce ai făcut, fără explicații.
 
 ### Pasul 2 — Complet
 - [ ] Piramidă cu **M → At Center** (5 · 8 · 5)  

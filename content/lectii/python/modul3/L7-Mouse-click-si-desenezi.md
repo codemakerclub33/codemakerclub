@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei legi un click de o funcție cu `onscreenclick`, folosești coordonatele `x` și `y` ale click-ului, desenezi puncte colorate, tragi țestoasa cu mouse-ul (`ondrag`), verifici dacă ai dat click într-o zonă și construiești o paletă de culori. Click-ul este „mâna” utilizatorului în aproape orice aplicație: butoane, meniuri, jocuri. Ca să știi dacă jucătorul a lovit un inamic sau un buton, trebuie să știi **unde** a dat click. Azi exersăm exact asta.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -422,7 +424,7 @@ Pornește de la Exemplul 8 și fă Paint-ul **al tău**. Trebuie să ai:
 - [ ] Paint-ul are 9 culori și o gumă  
 - [ ] Click pe un pătrat schimbă culoarea, click în rest pune un punct  
 - [ ] Mărimea punctului și ștergerea merg din tastatură  
-- [ ] Ai explicat pe foaie ce sunt `x` și `y` și cum verifici o zonă  
+- [ ] Ai explicat în comentarii ce sunt `x` și `y` și cum verifici o zonă  
 - [ ] Fișierul se numește `Prenume_Nume_P3_L7.py`  
 
 ---
@@ -477,7 +479,7 @@ Pornește de la Exemplul 8 și fă Paint-ul **al tău**. Trebuie să ai:
 3. Fă un **buton** pătrat verde; când dai click pe el, fundalul se schimbă.  
 4. Fă o **țestoasă mare** (`t.shapesize(4)`) care își schimbă culoarea la întâmplare când dai click **pe ea**, cu `t.onclick(...)`.  
 5. **Bonus — dreptunghi cu două click-uri.** Primul click marchează un colț, al doilea colțul opus; după al doilea click, programul desenează dreptunghiul dintre cele două puncte. Indiciu: ține într-o listă primul punct.  
-6. Pe foaie, răspunde: ce reprezintă `x` și `y` în funcția legată de click? Cum verifici dacă un click este într-un cerc? De ce folosim două țestoase în Paint?  
+6. În comentarii, în Thonny, răspunde: ce reprezintă `x` și `y` în funcția legată de click? Cum verifici dacă un click este într-un cerc? De ce folosim două țestoase în Paint?  
 7. Salvează totul ca `Tema_P3_L7_Prenume_Nume.py`.
 
 ### Exemple pentru acasă

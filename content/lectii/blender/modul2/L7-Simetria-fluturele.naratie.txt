@@ -2,7 +2,7 @@ Lecția șapte. Fluturele. Simetria cu Mirror.
 
 Multe lucruri sunt simetrice: fața, avionul, fluturele. Cu modificatorul Mirror modelezi doar jumătate, iar Blender face cealaltă jumătate singur. Proiectul se numește Fluturele. Fișierul se numește: Prenume, linie jos, Nume, linie jos, B doi, linie jos, L șapte, punct blend.
 
-Ce facem azi. La final ai un fluture simetric, cu aripa modelată o singură dată, cu pete, corp, cap și antene. Modelezi de două ori mai repede, iar cele două jumătăți ies identice.
+Ce facem azi. La final ai un fluture simetric, cu aripa modelată o singură dată, cu pete, corp, cap și antene. Modelezi de două ori mai repede, iar cele două jumătăți ies identice. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Modificatorul Mirror face automat oglinda unui obiect. Clipping lipește jumătățile la mijloc. Click dreapta, Subdivide, taie fețele în fețe mai mici. Din panoul N, Item, Dimensions, setezi mărimea exactă a obiectului. Butonul Assign pune un material pe fețele selectate.
 
@@ -22,7 +22,7 @@ Al șaptelea pas. Antenele. Adaugi un Cylinder cu opt laturi, raza zero virgulă
 
 Al optulea pas, varianta completă. Pete și culori. În Edit Mode pe aripă, modul Face, selectezi trei sau patru fețe la întâmplare. I, zero virgulă zero șase, Enter: apar pete. Încă o dată I, zero virgulă zero patru, pe alte fețe. Pentru materiale: aripa primește un material portocaliu. Pentru pete apeși plus, ca să faci un slot nou, New, culoare neagră, apoi, în Edit Mode, cu fețele petelor selectate, apeși Assign. Corpul și capul sunt maro închis, iar antenele negre. Dai nume obiectelor.
 
-Pasul de creație. Faci fluturele tău: alte culori, altă formă de aripă sau alt număr de pete. Un coleg trebuie să ghicească ce ai schimbat.
+Pasul de creație. Faci fluturele tău: alte culori, altă formă de aripă sau alt număr de pete. Verifici pe ecran ce ai schimbat.
 
 Greșeli frecvente. Nu apare oglinda: modificatorul nu e pe aripă sau Axis e greșit. Rămâne o linie la mijloc: nu ai bifat Clipping. Aripa e într-o parte și oglinda în alta: marginea din stânga nu e pe zero. Aripile arată ca un pătrat: mută mai multe vârfuri, cu O pornit. Modificatorul dispare: este doar ascuns, apasă pe ochi.
 
@@ -32,4 +32,4 @@ Provocare, trei stele. Libelula. Doar dacă ai terminat varianta completă. Faci
 
 Recapitulare. Modificatorul este o regulă care se poate opri. Mirror face simetria. Clipping lipește jumătățile. Assign pune un material pe fețe alese. Modelezi o parte și vezi ambele.
 
-Tema. Alegi un obiect simetric din casă, o jucărie, o pereche de ochelari sau un avion de hârtie, și îl refaci în Blender cu Mirror. Desenezi pe foaie jumătatea pe care o modelezi. Construiești jumătatea, adaugi Mirror cu Clipping și verifici din față că nu rămâne nicio linie la mijloc. Dai nume pieselor și salvezi fișierul cu numele din lecție, plus Tema. Succes!
+Tema. Alegi un obiect simetric din casă, o jucărie, o pereche de ochelari sau un avion de hârtie, și îl refaci în Blender cu Mirror. Construiești jumătatea, adaugi Mirror cu Clipping și verifici din față că nu rămâne nicio linie la mijloc. Dai nume pieselor și salvezi fișierul cu numele din lecție, plus Tema. Succes!

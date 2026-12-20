@@ -2,7 +2,7 @@ Lecția trei. Pușculița.
 
 Astăzi înveți o buclă care se repetă cât timp o condiție este adevărată. Proiectul se numește Pușculița. Fișierul se numește: Prenume, linie jos, Nume, linie jos, P doi, linie jos, L trei, punct P Y.
 
-Ce facem azi. La final folosești while cu o condiție, ai grijă ca bucla să se oprească, citești date până când utilizatorul scrie ce trebuie și alegi între for și while. Un joc rulează cât timp jucătorul mai are vieți. O aplicație cere parola cât timp nu este corectă. Nu știi dinainte câte încercări vor fi, de aceea ai nevoie de while.
+Ce facem azi. La final folosești while cu o condiție, ai grijă ca bucla să se oprească, citești date până când utilizatorul scrie ce trebuie și alegi între for și while. Un joc rulează cât timp jucătorul mai are vieți. O aplicație cere parola cât timp nu este corectă. Nu știi dinainte câte încercări vor fi, de aceea ai nevoie de while. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. While repetă un bloc cât timp o condiție este adevărată. În buclă trebuie să schimbi ceva, ca ea să se oprească. While True este o buclă care merge mereu, până o oprești cu break. O buclă infinită se oprește cu butonul Stop din Thonny sau cu Control și C. For se folosește când știi de câte ori repeți, while când repeți până se schimbă ceva.
 

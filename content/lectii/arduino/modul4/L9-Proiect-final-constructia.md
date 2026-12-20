@@ -3,13 +3,15 @@
 **Modulul 4 · Proiecte complete**  
 **Code Maker Club · Arduino Creator**
 
-> Azi îți construiești **proiectul final**, cel pe care l-ai planificat în Lecția 1. Nu mai e o lecție cu pași: ești **inventator**, iar eu sunt doar ghidul.  
+> Azi îți construiești **proiectul final**, cel pe care l-ai planificat în Lecția 1. Nu mai e o lecție cu pași: ești **inventator**, iar lecția îți arată ordinea.  
 > Proiect: **„Proiectul final”** · `Prenume_Nume_A4_L09`
 
 ---
 
 ## Ce facem azi
 Azi îți construiești **proiectul final**, cel planificat în lecția 1. La finalul orei proiectul **funcționează** (cel puțin varianta de bază), are un program organizat pe secțiuni și un plan de teste. Proiectul final arată ce știi să faci **singur**: nu trebuie să fie uriaș, ci **funcțional**, **organizat** și **explicat**.
+
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
 
 ---
 
@@ -21,7 +23,7 @@ Azi îți construiești **proiectul final**, cel planificat în lecția 1. La fi
 | 10–45 | Construim circuitul pe etape |
 | 45–90 | Programul, pe funcții |
 | 90–110 | Teste |
-| 110–120 | Recap, galerie · **Bonus ★★★** pentru cine termină devreme · pregătim prezentarea |
+| 110–120 | Recap, verifici circuitul singur · **Bonus ★★★** pentru cine termină devreme · pregătim verificarea |
 
 **Componente azi:** cele din planul tău
 
@@ -170,7 +172,7 @@ Mergi pe această listă:
 3. Verifică **firele**, unul câte unul, cu schema.  
 4. Afișează valorile în **Serial Monitor**.  
 5. Caută eroarea **din prima linie** a mesajului de compilare.  
-6. Explică problema cuiva (sau unui obiect): de multe ori găsești singur răspunsul.
+6. Cauți aceeași problemă în **Greșeli frecvente**. De multe ori găsești singur răspunsul.
 
 ---
 
@@ -210,7 +212,7 @@ Proiectul tău primește o surpriză. **Piesă nouă:** alege **o singură** pie
 
 - [ ] Conectezi piesa nouă și o testezi singură, într-un program mic  
 - [ ] O adaugi în proiect printr-o funcție nouă (de exemplu un efect, un sunet sau o glumă pe LCD)  
-- [ ] Scrii un **README** de 5 rânduri: ce face proiectul, cum se folosește  
+- [ ] Scrii în comentarii 5 rânduri: ce face proiectul, cum se folosește  
 
 ## Recapitulare pe scurt
 1. Planifică, apoi construiește  
@@ -228,9 +230,9 @@ Pentru un proiect fizic: pune circuitul într-o cutie, etichetează fiecare fir 
 - Ce piesă a fost cea mai greu de pus la punct și de ce?  
 
 ## Temă
-Pregătește o prezentare de **2 minute** pentru lecția următoare (vezi pașii din lecția 10).
+Pregătește verificarea de **2 minute** pentru lecția următoare: pornești proiectul și urmărești pașii din lecția 10.
 
 ---
 
 ## Ce urmează — Lecția 10
-În **lecția 10** prezinți proiectul, vezi proiectele colegilor și faci verificarea finală a cursului.
+În **lecția 10** verifici proiectul singur și faci verificarea finală a cursului.

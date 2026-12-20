@@ -2,7 +2,7 @@ Lecția opt din Modulul patru. Robotul care ocolește.
 
 Astăzi construiești creierul unui robot cu două motoare și un senzor de distanță, care merge singur și ocolește obstacolele. Proiectul se numește Robotul care ocolește. Numele circuitului este: Prenume, linie jos, Nume, linie jos, A patru, linie jos, L zero opt.
 
-Ce facem azi. La final ai două proiecte: un robot care ocolește obstacolele, cu două motoare, un senzor de distanță și un servo care se uită în stânga și în dreapta și alege partea cu mai mult loc, și un robot cu viteză adaptată, care încetinește când se apropie de un obstacol și își numără ocolirile. Robotul autonom pune cap la cap tot ce știi: simte, decide, acționează.
+Ce facem azi. La final ai două proiecte: un robot care ocolește obstacolele, cu două motoare, un senzor de distanță și un servo care se uită în stânga și în dreapta și alege partea cu mai mult loc, și un robot cu viteză adaptată, care încetinește când se apropie de un obstacol și își numără ocolirile. Robotul autonom pune cap la cap tot ce știi: simte, decide, acționează. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Cu analog Write dai motorului o viteză între zero și două sute cincizeci și cinci. Cu pulse In măsori cât durează ecoul, cu o limită de timp. Servo-ul se mută la un unghi. O funcție întoarce servo-ul și măsoară distanța. Cu map transformi distanța într-o viteză. Cu plus plus crești contorul de ocoliri.
 

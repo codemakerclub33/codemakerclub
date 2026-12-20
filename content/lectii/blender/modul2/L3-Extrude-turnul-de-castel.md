@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai un turn de castel cu **trunchi, balcon, gol în vârf și creneluri**. Fără Extrude ai nevoie de zeci de obiecte. Cu Extrude, dintr-o singură formă faci turnuri, copaci, mâini și tuburi. Înveți și **Inset** (tasta **I**), care îți desenează un chenar pe o față.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai un turn de castel cu **trunchi, balcon, gol în vârf și cre
 | 35–60 | Turnul și balconul |
 | 60–85 | Inset, golul și crenelurile |
 | 85–105 | Creezi tu: turnul tău |
-| 105–120 | Recap, quiz, galerie |
+| 105–120 | Recap, quiz, verifici lucrarea singur |
 
 **Ce ai nevoie:** Blender 4.2 · scena de start
 
@@ -132,7 +134,7 @@ Ieși din Edit Mode cu **Tab** și dă-i un nume cu **F2**: `Turn`.
 Schimbă ceva la turn, ca să fie al tău:
 1. Alege altă înălțime sau alt număr de niveluri.  
 2. Alege alt număr de creneluri (3 sau 4 fețe care nu se ating) sau alt număr de laturi la cilindrul de pornire (de exemplu 6).  
-3. Un coleg trebuie să ghicească ce ai schimbat.
+3. Verifici pe ecran ce ai schimbat.
 
 ---
 
@@ -162,7 +164,7 @@ Schimbă ceva la turn, ca să fie al tău:
 - [ ] Cilindru cu 8 laturi  
 - [ ] Extrude de 3 ori  
 
-**→ Minim când:** un coleg recunoaște ce ai făcut, fără explicații.
+**→ Minim când:** recunoști pe ecran ce ai făcut, fără explicații.
 
 ### Pasul 2 — Complet
 - [ ] Balcon mai lat (**S**)  
@@ -203,6 +205,6 @@ Caută poze cu un castel real. Cum sunt turnurile? Ce forme au în vârf?
 
 ## Temă
 Alege o clădire din cartierul tău (un bloc, un turn de apă, o biserică) și **refă-o în Blender**, cu **Extrude**.
-- Notează pe foaie câte niveluri are și ce formă are fiecare.
+- Numeri pe ecran câte niveluri are și ce formă are fiecare, după ce le modelezi.
 - Construiește-o din cilindri sau cuburi, cu `E` și numere exacte, și adaugă un detaliu cu `I` + `E` (ferestre sau ușă).
 - Dă fiecărei piese un nume (`F2`) și salvează fișierul `Prenume_Nume_B2_L03_Tema.blend`.

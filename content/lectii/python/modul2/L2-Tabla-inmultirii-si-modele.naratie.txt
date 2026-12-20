@@ -2,7 +2,7 @@ Lecția doi. Atelierul de modele.
 
 Astăzi pui o buclă în interiorul altei bucle și desenezi modele din caractere. Proiectul se numește Atelierul de modele. Fișierul se numește: Prenume, linie jos, Nume, linie jos, P doi, linie jos, L doi, punct P Y.
 
-Ce facem azi. La final folosești bucle for una în alta, numite bucle imbricate, formatezi numerele în coloane și construiești modele din steluțe și cifre. Ecranul unui joc este făcut din rânduri și coloane de puncte, numite pixeli. Ca să le parcurgi pe toate, ai nevoie de două bucle: una pentru rânduri, una pentru coloane. Aceeași idee stă în spatele tabelelor, hărților și imaginilor.
+Ce facem azi. La final folosești bucle for una în alta, numite bucle imbricate, formatezi numerele în coloane și construiești modele din steluțe și cifre. Ecranul unui joc este făcut din rânduri și coloane de puncte, numite pixeli. Ca să le parcurgi pe toate, ai nevoie de două bucle: una pentru rânduri, una pentru coloane. Aceeași idee stă în spatele tabelelor, hărților și imaginilor. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. O buclă for în interiorul altei bucle for se numește buclă imbricată. Bucla din interior rulează complet la fiecare pas al celei de afară. După bucla interioară pui print gol, ca să treci pe rândul următor. Cu două puncte și un număr, într-un f-string, pui numerele în coloane. O steluță înmulțită cu un număr repetă textul de atâtea ori.
 

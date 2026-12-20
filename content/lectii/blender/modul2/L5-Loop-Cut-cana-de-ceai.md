@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai o cană cu **formă rotunjită, interior gol, buza netedă și toartă**. Un cilindru simplu are doar fețe sus și jos. Cu **Loop Cut** adaugi inele la mijloc și poți face cana mai lată la mijloc, o vază mai îngustă la gât sau o sticlă.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai o cană cu **formă rotunjită, interior gol, buza netedă ș
 | 35–70 | Cana: forma și golul |
 | 70–95 | Buza și toarta |
 | 95–110 | Finisare și creezi tu |
-| 110–120 | Recap, quiz, galerie |
+| 110–120 | Recap, quiz, verifici lucrarea singur |
 
 **Ce ai nevoie:** Blender 4.2 · scena de start
 
@@ -122,7 +124,7 @@ Ar trebui să vezi un interior gol, ca la o cană adevărată.
 - [ ] Cana stă pe masă, iar obiectele au nume  
 
 ### 8) Creează tu — cana ta
-Schimbă forma: alt număr de inele, altă lățime la mijloc, altă toartă (mai mare sau mai mică). Un coleg trebuie să ghicească ce ai schimbat.
+Schimbă forma: alt număr de inele, altă lățime la mijloc, altă toartă (mai mare sau mai mică). Verifici pe ecran ce ai schimbat.
 
 ---
 
@@ -152,7 +154,7 @@ Schimbă forma: alt număr de inele, altă lățime la mijloc, altă toartă (ma
 - [ ] Cilindru cu 32 laturi  
 - [ ] Interior gol  
 
-**→ Minim când:** un coleg recunoaște ce ai făcut, fără explicații.
+**→ Minim când:** recunoști pe ecran ce ai făcut, fără explicații.
 
 ### Pasul 2 — Complet
 - [ ] Loop Cut și inele mărite  
@@ -192,6 +194,6 @@ Alege 3 obiecte rotunde din bucătărie și spune câte inele (Loop Cut) ar treb
 
 ## Temă
 Alege un obiect rotund din casă (o vază, o sticlă, un pahar, o oală) și **refă-l în Blender**, cu **Loop Cut**.
-- Desenează pe foaie profilul lui și marchează unde ai pune inelele.
+- În Blender faci mai întâi profilul și pui inelele cu Loop Cut, apoi verifici din lateral.
 - Construiește-l: inele mărite sau micșorate, gol în interior, buza rotunjită.
 - Dă fiecărei piese un nume (`F2`) și salvează fișierul `Prenume_Nume_B2_L05_Tema.blend`.

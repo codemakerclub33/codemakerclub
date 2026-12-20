@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai un joc complet, organizat în funcții: număr secret, încercări limitate, indicii „prea mic / prea mare”, validarea răspunsurilor, mai multe runde și statistici. Aproape orice joc are aceleași piese: o **regulă secretă**, **răspunsul jucătorului**, **feedback** și **scor**. Dacă înțelegi jocul „Ghicește numărul”, poți construi multe alte jocuri.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -396,7 +398,7 @@ Programul are **trei funcții**: `citeste_numar` (citire sigură), `joaca_runda`
 
 ## 6. Verificarea modulului 2
 
-Rezolvă pe foaie, fără să te uiți în lecții. Răspunsurile sunt la final.
+Răspunde pe ecran, în lecție, fără să te uiți în lecțiile trecute. Răspunsurile sunt la final.
 
 | # | Întrebare |
 |---|-----------|
@@ -503,7 +505,7 @@ Scrie jocul complet, cu cuvintele și ideile tale. Trebuie să aibă:
 ## Temă
 1. Termină jocul și testează-l cu cel puțin 5 runde.  
 2. Fă cel puțin **una** dintre provocările bonus.  
-3. Arată jocul unui prieten sau unui adult din familie și notează ce ți-a spus.  
+3. Joci cel puțin 5 runde și notezi în comentarii ce ai îmbunătăți.  
 4. **Meniu de dificultate.** Adaugă la început un meniu: *ușor / mediu / greu* (folosește `alege_dificultate` din Exemplul 6) și joacă runda cu valorile alese.
 5. Salvează totul ca `Tema_P2_L10_Prenume_Nume.py`.
 

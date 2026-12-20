@@ -2,7 +2,7 @@ Lecția șapte din Modulul patru. Arena monedelor.
 
 Astăzi înveți să faci obiecte după o rețetă. Proiectul se numește Arena monedelor. Fișierul se numește: Prenume, linie jos, Nume, linie jos, P patru, linie jos, L șapte, punct P Y.
 
-Ce facem azi. La final scrii clase cu init, atribute și metode, creezi mai multe obiecte din aceeași clasă, ții obiecte în liste, folosești o clasă copil, adică moștenire, și construiești un joc cu clase. Până acum, fiecare lucru din joc era o grămadă de variabile. Clasa este o rețetă după care faci oricâte obiecte vrei: un jucător, o sută de inamici, o mie de monede. Aproape toate jocurile reale sunt scrise așa.
+Ce facem azi. La final scrii clase cu init, atribute și metode, creezi mai multe obiecte din aceeași clasă, ții obiecte în liste, folosești o clasă copil, adică moștenire, și construiești un joc cu clase. Până acum, fiecare lucru din joc era o grămadă de variabile. Clasa este o rețetă după care faci oricâte obiecte vrei: un jucător, o sută de inamici, o mie de monede. Aproape toate jocurile reale sunt scrise așa. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Class începe o clasă, adică rețeta. Funcția init rulează la crearea obiectului, iar self înseamnă obiectul acesta. Un atribut este o dată care aparține obiectului, de exemplu self punct vieți. O metodă este o funcție a obiectului, pe care o apelezi cu punct. Creezi un obiect scriind numele clasei, cu valorile între paranteze. O clasă copil moștenește tot de la clasa părinte, iar super apelează init al părintelui.
 

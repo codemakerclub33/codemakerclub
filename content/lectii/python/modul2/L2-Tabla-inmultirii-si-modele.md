@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei folosești bucle `for` una în alta (bucle **imbricate**), formatezi numerele în coloane cu `:3` și construiești modele din `*` și cifre. Ecranul unui joc este făcut din rânduri și coloane de puncte (pixeli). Ca să le parcurgi pe toate, ai nevoie de două bucle: una pentru rânduri, una pentru coloane. Aceeași idee stă și în spatele tabelelor, hărților și imaginilor.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

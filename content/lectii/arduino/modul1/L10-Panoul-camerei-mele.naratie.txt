@@ -2,7 +2,7 @@ Lecția zece. Panoul de lumini.
 
 Astăzi aduni într-un panou de control proiectele din lecțiile cinci, șase și șapte: lampa, lampa colorată și soneria. Treci de la unul la altul cu un buton. Proiectul se numește Panoul de lumini. Numele circuitului este: Prenume, linie jos, Nume, linie jos, A unu, linie jos, L zece.
 
-Ce facem azi. Pui la un loc proiectele tale din modul, ca o expoziție: Lampa cu reglaj din lecția cinci, Lampa colorată din lecția șase și Soneria de la ușă din lecția șapte. Fiecare devine un mod al panoului, iar un buton te mută de la unul la altul. La final îl prezinți.
+Ce facem azi. Pui la un loc proiectele tale din modul, ca o expoziție: Lampa cu reglaj din lecția cinci, Lampa colorată din lecția șase și Soneria de la ușă din lecția șapte. Fiecare devine un mod al panoului, iar un buton te mută de la unul la altul. La final îl verifici singur, în simulator. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Switch alege un bloc de cod în funcție de valoare, iar fiecare caz se termină cu break. Procentul dă restul împărțirii și păstrează un număr într-un interval. Random de două sute cincizeci și șase dă o valoare de la zero la două sute cincizeci și cinci. Funcțiile culoare, dingDong și bip fac codul ușor de citit.
 
@@ -14,11 +14,11 @@ Al treilea pas. Minim. Ții minte modul într-o variabilă. La fiecare apăsare 
 
 Al patrulea pas, pentru Complet. Petrecerea: culori aleatorii, cu random, și un bip scurt, într-o funcție, la fiecare schimbare. În modul petrecere, delay poate dura până la șase sute de milisecunde, deci ține apăsat butonul de mod până se schimbă modul. Funcțiile culoare și bip fac codul ușor de citit.
 
-Al cincilea pas. Prezentarea. Spune colegilor ce face panoul tău, din ce lecții vine fiecare mod și ce a fost cel mai greu. Două minute sunt de ajuns.
+Al cincilea pas. Verificarea. Pornești panoul și verifici ce face, din ce lecții vine fiecare mod și ce a fost cel mai greu. Două minute sunt de ajuns.
 
 Greșeli frecvente. Modul sare prea repede: lipsește delay după apăsarea butonului. Eroare în switch: un caz cu variabile noi are nevoie de acolade. Lampa este mereu aceeași: ai uitat break între cazuri. Soneria nu sună: ești în alt mod, soneria merge doar în modul doi. Culoarea la petrecere nu se schimbă: lipsește random Seed sau delay-ul este prea mic. Pinul unsprezece cu tone: am evitat trei și unsprezece tocmai din acest motiv, deci nu muta albastrul pe unsprezece.
 
-Proiectul de azi. Panoul de lumini. Minim înseamnă trei moduri: lampa, lampa colorată și soneria. Complet înseamnă minim, plus petrecere, bip și prezentare.
+Proiectul de azi. Panoul de lumini. Minim înseamnă trei moduri: lampa, lampa colorată și soneria. Complet înseamnă minim, plus petrecere, bip și verificare singur.
 
 Provocare, trei stele. Moduri noi. Adaugi un al cincilea mod, respirație, în care albul crește și scade. Apoi un al șaselea mod, semafor, cu roșu, galben și verde, pe rând.
 
@@ -26,8 +26,8 @@ Verificare finală, Modulul unu. Răspunde la cele cinci întrebări: ce face pi
 
 Recapitulare. Un proiect înseamnă mai multe piese care lucrează împreună. Poți aduna proiecte mai vechi ca moduri într-un singur program. Switch alege între moduri. Procentul păstrează un număr într-un interval. Funcțiile fac codul ușor de citit.
 
-Quiz final al modulului. Alege un mod din panoul tău, adică una dintre lecțiile cinci, șase sau șapte, și explică-l unui coleg într-un minut.
+Quiz final al modulului. Alege un mod din panoul tău, adică una dintre lecțiile cinci, șase sau șapte. Pornește-l în simulator și verifică, într-un minut, că face exact ce scrie în lecția aceea.
 
 Ce urmează. În Modulul doi, Senzori, citești lumina, temperatura și distanța.
 
-Felicitări, ai terminat Modulul unu. Succes la prezentare.
+Felicitări, ai terminat Modulul unu. Succes la verificare.

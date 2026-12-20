@@ -2,7 +2,7 @@ Lecția trei din Modulul patru. Casa inteligentă: securitate și acces.
 
 Astăzi adaugi casei securitate: o alarmă cu senzor de mișcare și o ușă cu servo. Continui circuitul din lecția anterioară. Proiectul se numește Casa inteligentă: securitate și acces. Numele circuitului este: Prenume, linie jos, Nume, linie jos, A patru, linie jos, L zero trei.
 
-Ce facem azi. La final ai două proiecte: Casa inteligentă, partea a doua, cu alarmă armabilă cu buton, sirenă, ușă cu servo și mesaje pe ecran, în același circuit cu luminile și clima, și o alarmă cu întârziere de ieșire și jurnal de intruziuni, care îți dă cinci secunde să pleci și numără alarmele. Aici înveți să extinzi un proiect existent fără să-l strici: copiezi circuitul, adaugi funcții noi și le chemi din loop.
+Ce facem azi. La final ai două proiecte: Casa inteligentă, partea a doua, cu alarmă armabilă cu buton, sirenă, ușă cu servo și mesaje pe ecran, în același circuit cu luminile și clima, și o alarmă cu întârziere de ieșire și jurnal de intruziuni, care îți dă cinci secunde să pleci și numără alarmele. Aici înveți să extinzi un proiect existent fără să-l strici: copiezi circuitul, adaugi funcții noi și le chemi din loop. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. O variabilă bool ține minte că alarma s-a declanșat, chiar dacă omul pleacă. Un ton care urcă și coboară, calculat din millis, face sirena. Starea ușii și millis închid ușa după trei secunde, fără delay. O funcție activ răspunde dacă alarma este armată și a trecut întârzierea. Plus plus pe contor crește jurnalul cu unu.
 

@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai **două LED-uri** care clipesc pe rând (stânga / dreapta) și un program scris cu **nume clare**. Până acum ai comandat **un** pin. Acum comanzi **mai mulți** și înveți să dai **nume** lucrurilor (`const int`) și să **repeți** fără să copiezi (`for`).
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -21,7 +23,7 @@ La finalul orei ai **două LED-uri** care clipesc pe rând (stânga / dreapta) �
 | 10–30 | Circuitul cu 2 LED-uri |
 | 30–60 | Alternare, apoi `const int` |
 | 60–95 | `for` + semnal de virare + avarii |
-| 95–120 | Recap, quiz, galerie |
+| 95–120 | Recap, quiz, verifici circuitul singur |
 
 **Componente azi:** Arduino Uno · Breadboard Small · 2 × LED (ex. galben + galben) · 2 × Resistor 220 Ω · fire
 
@@ -215,7 +217,7 @@ Același cod. Pune LED-urile pe breadboard cu rezistoare de 220 Ω; atenție la 
 - De ce folosim o funcție `clipeste` în loc să copiem codul?
 
 ## Temă
-Desenează pe foaie bicicleta cu cele 2 LED-uri și scrie ce fac în fiecare semnal. Salvează circuitul final ca `A1_L02`.
+În **Tinkercad 3D Design**, pe același cont, faci o machetă a bicicletei cu cele 2 LED-uri. În comentarii, deasupra codului, scrii ce face fiecare LED în fiecare semnal. Salvează circuitul final ca `A1_L02`.
 
 ---
 

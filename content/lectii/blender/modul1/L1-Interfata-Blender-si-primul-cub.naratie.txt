@@ -2,13 +2,13 @@ Lecția unu. Primul fișier trei D.
 
 Astăzi deschizi Blender, programul gratuit cu care se fac filme de animație, jocuri și modele trei D. Înveți unde se află fiecare lucru pe ecran și îți faci primul obiect trei D. Proiectul se numește Primul fișier trei D. Fișierul se numește: Prenume, linie jos, Nume, linie jos, B unu, linie jos, L unu, punct blend.
 
-Ce facem azi. La final recunoști părțile ecranului Blender și ai salvat primul tău fișier. Blender are multe butoane, dar tu folosești doar câteva. Dacă știi unde te afli pe ecran, nu te mai pierzi. Aceeași aplicație este folosită de studiouri adevărate, iar tu o ai gratis.
+Ce facem azi. La final recunoști părțile ecranului Blender și ai salvat primul tău fișier. Blender are multe butoane, dar tu folosești doar câteva. Dacă știi unde te afli pe ecran, nu te mai pierzi. Aceeași aplicație este folosită de studiouri adevărate, iar tu o ai gratis. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Shift plus A adaugă un obiect nou. G mută obiectul selectat. R îl rotește. S îl mărește sau îl micșorează. F doi îl redenumește. Control plus Z anulează ultima acțiune. Control plus S salvează fișierul.
 
 Ce ai nevoie. Un calculator cu Blender patru punct doi, versiunea LTS, de pe blender punct org, la secțiunea Download. De preferat, un mouse cu rotiță.
 
-Primul pas. Pornim Blender. Cu ajutorul unui adult, instalezi Blender de pe site-ul oficial. La pornire apare o fereastră de bun venit: alegi General. Vezi o scenă cu un cub, o lumină și o cameră. Aceasta este scena de start.
+Primul pas. Pornim Blender. Deschizi Blender. Dacă nu este instalat, îl descarci de pe site-ul oficial. La pornire apare o fereastră de bun venit: alegi General. Vezi o scenă cu un cub, o lumină și o cameră. Aceasta este scena de start.
 
 Al doilea pas. Pregătirea mouse-ului, doar dacă nu ai rotiță. Blender folosește des butonul din mijloc al mouse-ului. Pe un laptop fără mouse, mergi la Edit, apoi Preferences, apoi Input. Bifezi Emulate Three Button Mouse, adică de acum Alt plus click stânga înseamnă butonul din mijloc. Bifezi și Emulate Numpad, ca tastele cu cifre de sus să facă ce fac cele de pe tastatura numerică.
 
@@ -28,6 +28,6 @@ Greșeli frecvente. Scurtătura nu merge: mouse-ul nu este deasupra viewport-ulu
 
 Recapitulare. Scena de start are cub, lumină și cameră. Zonele sunt Viewport, Outliner, Properties și Timeline. G mută, R rotește, S scalează, Escape anulează, Control plus Z dă înapoi. Shift plus A adaugă obiecte, iar F doi redenumește.
 
-Provocare, trei stele. Omulețul din cuburi. Faci un omuleț complet, ca în jocurile cu blocuri, doar din cuburi. Ai nevoie de șase piese: cap, corp, două brațe și două picioare, fiecare un cub scalat cu S. Corpul este mai înalt, iar brațele și picioarele sunt lungi și subțiri. Piesele se ating, fără goluri între ele, iar tu verifici cu Home. Ridici un braț cu R, ca omulețul să salute. Fiecare piesă are un nume în Outliner, de exemplu Cap, Corp sau Braț stâng. Un coleg recunoaște imediat că este un omuleț. Ajutor: scalezi un braț, îl duplici cu Shift plus D și îl muți cu G în partea cealaltă. La fel faci cu piciorul.
+Provocare, trei stele. Omulețul din cuburi. Faci un omuleț complet, ca în jocurile cu blocuri, doar din cuburi. Ai nevoie de șase piese: cap, corp, două brațe și două picioare, fiecare un cub scalat cu S. Corpul este mai înalt, iar brațele și picioarele sunt lungi și subțiri. Piesele se ating, fără goluri între ele, iar tu verifici cu Home. Ridici un braț cu R, ca omulețul să salute. Fiecare piesă are un nume în Outliner, de exemplu Cap, Corp sau Braț stâng. Pe ecran se recunoaște imediat că este un omuleț. Ajutor: scalezi un braț, îl duplici cu Shift plus D și îl muți cu G în partea cealaltă. La fel faci cu piciorul.
 
 Succes la primul fișier trei D.

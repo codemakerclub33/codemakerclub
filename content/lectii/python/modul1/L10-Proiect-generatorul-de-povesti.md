@@ -11,6 +11,8 @@
 ## Ce facem azi
 La final ai un program cu un **meniu**: alegi un număr și rulează unul dintre proiectele tale din modul: **Fișa de jucător**, **Calculatorul**, **Oracolul**, **Interviul**, **Laboratorul de cuvinte** sau **Chestionarul**. Nu scrii totul de la zero: reiei codul din lecțiile trecute și îl modifici puțin. Așa lucrează și programatorii adevărați: refolosesc ce au făcut deja. Apoi îți verifici cunoștințele din tot modulul.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -272,7 +274,7 @@ else:
 
 ## 5. Verificarea modulului 1
 
-Rezolvă pe foaie, fără să te uiți în lecții. Răspunsurile sunt la final.
+Răspunde pe ecran, în lecție, fără să te uiți în lecțiile trecute. Răspunsurile sunt la final.
 
 | # | Întrebare |
 |---|-----------|
@@ -377,8 +379,8 @@ Bifează ce poți face **singur**:
 
 ## Temă
 1. Refă **4 exemple la alegere** din cele 8, scrise de mână (nu copiate).  
-2. Arată programul unui prieten și întreabă-l ce mod ar mai adăuga.  
-3. Scrie pe o foaie **cinci lucruri** pe care le poți face acum cu Python și nu le puteai face acum 10 lecții.  
+2. Rulezi meniul de la început până la final și alegi un mod pe care l-ai mai îmbunătăți.  
+3. Scrii în comentarii, în Thonny, **cinci lucruri** pe care le poți face acum cu Python și nu le puteai face acum 10 lecții.  
 4. Salvează totul ca `Tema_P1_L10_Prenume_Nume.py`.
 
 ### Exemple pentru acasă
@@ -421,7 +423,7 @@ Dacă alegerea nu e `"1"`, `"2"` sau `"3"`, programul spune că alegerea e greș
 
 ### Încă două exerciții
 
-**Ce afișează?** Gândește-te și scrie pe foaie ce afișează programul, apoi rulează-l ca să verifici:
+**Ce afișează?** Gândește-te, apoi verifică în Thonny:
 
 ```python
 alegere = "2"

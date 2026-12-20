@@ -13,6 +13,8 @@ La finalul orei ai un circuit cu **LED + rezistor** conectat la Arduino și un p
 
 **Notă:** lucrăm în **simulator** — nu strici nimic dacă greșești. Cine are placă reală găsește la final secțiunea **„Pe placa reală”**.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -23,7 +25,7 @@ La finalul orei ai un circuit cu **LED + rezistor** conectat la Arduino și un p
 | 10–25 | Cont Tinkercad · **Create new Circuit** · punem Arduino Uno |
 | 25–50 | Pasul 3: Blink cu LED-ul de pe placă |
 | 50–95 | Pașii 4–6: LED extern, cod cu nume, SOS |
-| 95–120 | Recap, quiz, verifici numele, arăți circuitul |
+| 95–120 | Recap, quiz, verifici numele și circuitul |
 
 **Componente azi:** Arduino Uno R3 · Breadboard Small · LED · Resistor (220 Ω) · 2 fire
 
@@ -44,7 +46,7 @@ La finalul orei ai un circuit cu **LED + rezistor** conectat la Arduino și un p
 ## Pas cu pas
 
 ### 1) Cont + circuit nou
-1. Deschizi [tinkercad.com](https://www.tinkercad.com) și te conectezi (cont de școală / profesor)  
+1. Deschizi [tinkercad.com](https://www.tinkercad.com) și te conectezi cu contul tău  
 2. Din meniul din stânga alegi **Circuits** → **Create new Circuit**  
 3. Redenumești proiectul (click pe numele de sus): `Prenume_Nume_A1_L01`  
 4. Tinkercad **salvează automat**

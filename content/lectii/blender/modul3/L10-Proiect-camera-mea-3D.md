@@ -13,6 +13,8 @@ La finalul orei ai o cameră cu pat, noptieră și cinci lucruri făcute în mod
 
 > Îți lipsește un fișier? Refaci repede varianta **Minim** din lecția respectivă.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -24,7 +26,7 @@ La finalul orei ai o cameră cu pat, noptieră și cinci lucruri făcute în mod
 | 30–60 | Append: cinci obiecte |
 | 60–85 | Mărime, așezare, lumina lanternei |
 | 85–105 | Cameră și randare |
-| 105–120 | Recapitularea modulului, galerie |
+| 105–120 | Recapitularea modulului, verifici lucrarea singur |
 
 **Ce ai nevoie:** Blender 4.2 · fișierele tale din L2, L3, L4, L7 și L9
 
@@ -90,7 +92,7 @@ Verifici în **N → Dimensions**. Dacă un obiect vine uriaș, **S** până se 
 - [ ] Fișierul este `Prenume_Nume_B3_L10`  
 
 ### 4) Creează tu — colțul tău
-Mută ghiveciul sau cufărul într-un colț care se vede în cameră. Un coleg spune ce ai schimbat. Lumina rămâne pe noptieră.
+Mută ghiveciul sau cufărul într-un colț care se vede în cameră. Verifici pe ecran ce ai schimbat. Lumina rămâne pe noptieră.
 
 ---
 
@@ -121,7 +123,7 @@ Mută ghiveciul sau cufărul într-un colț care se vede în cameră. Un coleg s
 - [ ] Trei proiecte din modul sunt în scenă  
 - [ ] Stau pe o suprafață  
 
-**→ Minim când:** un coleg spune „dormitor”, fără explicații.
+**→ Minim când:** pe ecran se citește „dormitor”, fără explicații.
 
 ### Pasul 2 — Complet
 - [ ] Sunt cinci proiecte: lanternă, ochelari, ceas, ghiveci, cufăr  
@@ -169,6 +171,6 @@ Alege un obiect din dormitorul tău. Cu ce unealtă din modul l-ai face?
 
 ## Temă
 Alege noptiera din camera ta și **refă-o în Blender**, cu o lampă și un obiect mic de pe ea.
-- Desenează pe foaie noptiera, lampa și obiectul. Marchează unde cade lumina.  
+- În Blender faci mai întâi o machetă simplă: noptiera, lampa și obiectul. Marchezi unde cade lumina, în Rendered.  
 - Lampa are un **Point** sau un **Spot**. World rămâne întunecat. În **Rendered**, obiectul mic este luminat.  
 - Dă fiecărei piese un nume (`F2`). Salvează `Prenume_Nume_B3_L10_Tema.blend` și poza `Prenume_Nume_B3_L10_Tema.png`.

@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai **două proiecte**: **Ghiveciul inteligent** (umiditatea în procente, trei LED-uri și buzzer) și o **plantă care vorbește**: îți amintește la 10 secunde că i-e sete și îți spune „Multumesc!” după ce o uzi. Sistemele de irigații inteligente funcționează după aceeași idee: măsoară, decid și te anunță.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai **două proiecte**: **Ghiveciul inteligent** (umiditatea în 
 | 25–50 | Minim · „mi-e sete” |
 | 50–75 | **Proiectul 1** · procente și 3 LED-uri |
 | 75–110 | **Proiectul 2** · reamintiri și „Multumesc!” |
-| 110–120 | Recap, quiz, galerie · **Bonus ★★★** pentru cine termină devreme |
+| 110–120 | Recap, quiz, verifici circuitul singur · **Bonus ★★★** pentru cine termină devreme |
 
 **Componente azi:** Arduino Uno · Breadboard · **Soil Moisture Sensor** · 3 × LED (roșu, verde, albastru) · 3 × Resistor 220 Ω · Piezo · LED albastru pentru pompă + Resistor 220 Ω (doar la Bonus) · fire
 
@@ -79,12 +81,12 @@ void loop() {
 }
 ```
 
-Completează:
+Valorile din Serial Monitor le scrii în comentarii:
 
 | Situație | Valoare |
 |----------|---------|
-| Sol complet uscat (glisor la minim) | ____ |
-| Sol ud (glisor la maxim) | ____ |
+| Sol complet uscat (glisor la minim) | în comentarii |
+| Sol ud (glisor la maxim) | în comentarii |
 
 În simulator, valoarea **crește** cu umiditatea. Dacă la senzorul real e invers, schimbi ordinea în `map`.
 

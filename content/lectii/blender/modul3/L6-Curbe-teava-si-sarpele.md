@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai o bărcuță cu carenă ascuțită la capete, catarg și o pânză. Dacă muți un punct de pe curbă, carena se schimbă. Nu apeși **Apply** și nu o transformi în mesh.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai o bărcuță cu carenă ascuțită la capete, catarg și o p�
 | 35–70 | Carena de-a lungul curbei |
 | 70–95 | Catarg, pânză, apă |
 | 95–110 | Creezi tu |
-| 110–120 | Recap, quiz, galerie |
+| 110–120 | Recap, quiz, verifici lucrarea singur |
 
 **Ce ai nevoie:** Blender 4.2 · fișier nou, General
 
@@ -90,7 +92,7 @@ Capetele se subțiază până se închid. Mijlocul rămâne un U deschis.
 - [ ] Numele fișierului este `Prenume_Nume_B3_L06`  
 
 ### 4) Creează tu — forma ta
-Ridică sau coboară mijlocul carenei. Un coleg spune dacă barca s-a făcut mai adâncă sau mai plată.
+Ridică sau coboară mijlocul carenei. Verifici pe ecran dacă barca s-a făcut mai adâncă sau mai plată.
 
 ---
 
@@ -122,7 +124,7 @@ Ridică sau coboară mijlocul carenei. Un coleg spune dacă barca s-a făcut mai
 - [ ] Prova și pupa au **Radius = 0**  
 - [ ] Bevel Object al carenei este `Profil`  
 
-**→ Minim când:** un coleg spune „barcă”, fără explicații.
+**→ Minim când:** pe ecran se citește „barcă”, fără explicații.
 
 ### Pasul 2 — Complet
 - [ ] `Panza` este 2D, închisă și are grosime  
@@ -165,6 +167,6 @@ Privește o barcă, într-o poză sau la mal, și spune unde este mai lată și 
 
 ## Temă
 Alege o bărcuță de jucărie sau o barcă dintr-o poză și **refă-o în Blender**, cu **curbe**.
-- Desenează pe foaie carena din lateral și pânza.  
+- În Blender faci mai întâi o machetă simplă: carena din lateral și pânza.  
 - Construiește carena din două curbe: un drum și un profil. Pânza este o curbă închisă.  
 - Dă fiecărei piese un nume (`F2`) și salvează fișierul `Prenume_Nume_B3_L06_Tema.blend`.

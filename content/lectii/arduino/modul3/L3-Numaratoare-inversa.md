@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai **două proiecte**: **Lansarea rachetei** (o numărătoare inversă de la 9 la 0, pornită cu un buton, cu bip la fiecare cifră și LED la decolare) și un **zar electronic**, care se rotește tot mai încet și se oprește la un număr de la 1 la 6. Cifrele de pe cuptoare, ceasuri și aparate digitale sunt făcute din **segmente**: 7 LED-uri puse în forma lui 8.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai **două proiecte**: **Lansarea rachetei** (o numărătoare in
 | 35–55 | **Proiectul 1** · tabelul cifrelor și numărătoarea |
 | 55–75 | **Proiectul 1** · buton, bip și LED la decolare |
 | 75–110 | **Proiectul 2** · zarul electronic |
-| 110–120 | Recap, quiz, galerie · **Bonus ★★★** pentru cine termină devreme |
+| 110–120 | Recap, quiz, verifici circuitul singur · **Bonus ★★★** pentru cine termină devreme |
 
 **Componente azi:** Arduino Uno · Breadboard · **7 Segment Display** (catod comun) · 7 × Resistor 220 Ω · Pushbutton · Piezo · LED · Resistor 220 Ω · Potentiometer (doar la Bonus) · fire
 
@@ -277,16 +279,16 @@ void loop() {
 - [ ] La apăsare, cifrele se schimbă tot mai încet și zarul se oprește pe un număr de la 1 la 6  
 
 ### 8) Testul zarului
-Aruncă zarul de **12 ori** și notează ce a ieșit:
+Aruncă zarul de **12 ori**. Ce a ieșit scrii în comentarii, deasupra codului:
 
 | Cifra | Cât de des a ieșit |
 |-------|--------------------|
-| 1 | ____ |
-| 2 | ____ |
-| 3 | ____ |
-| 4 | ____ |
-| 5 | ____ |
-| 6 | ____ |
+| 1 | în comentarii |
+| 2 | în comentarii |
+| 3 | în comentarii |
+| 4 | în comentarii |
+| 5 | în comentarii |
+| 6 | în comentarii |
 
 Nu trebuie să iasă fiecare cifră de două ori: așa e hazardul. Dar **nu** are voie să apară 0, 7, 8 sau 9.
 
@@ -361,7 +363,7 @@ Afișajele reale pot avea **anod comun** (logică inversată) și 2–4 cifre. C
 - De ce citim un pin neconectat în `randomSeed`?  
 
 ## Temă
-Completează un tabel pentru literele **A, b, C, d, E, F** (cum le-ai afișa pe 7 segmente?).
+În comentarii completezi un tabel pentru literele **A, b, C, d, E, F**. Apoi le afișezi pe 7 segmente, în simulator, și verifici.
 
 ---
 

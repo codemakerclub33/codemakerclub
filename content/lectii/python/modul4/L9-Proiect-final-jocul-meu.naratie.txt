@@ -2,7 +2,7 @@ Lecția nouă din Modulul patru. Jocul meu.
 
 Astăzi construiești un joc mare din piese mici, apoi începi propriul tău joc. Proiectul se numește Jocul meu, iar modelul este Apărătorii galaxiei. Fișierul se numește: Prenume, linie jos, Nume, linie jos, P patru, linie jos, L nouă, punct P Y.
 
-Ce facem azi. La final ai construit un joc complet din piese mici, Apărătorii galaxiei, cu gloanțe, meteoriți, explozii, meniu, niveluri, scut și record, și ai început propriul tău joc. Un joc mare nu se scrie dintr-o suflare. Se construiește din piese mici, clase, funcții și un dicționar de stare, adăugate pe rând și testate la fiecare pas.
+Ce facem azi. La final ai construit un joc complet din piese mici, Apărătorii galaxiei, cu gloanțe, meteoriți, explozii, meniu, niveluri, scut și record, și ai început propriul tău joc. Un joc mare nu se scrie dintr-o suflare. Se construiește din piese mici, clase, funcții și un dicționar de stare, adăugate pe rând și testate la fiecare pas. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Un dicționar cu funcții alege ecranul potrivit stării jocului și îl apelează. For g in gloante, cu paranteze pătrate și două puncte, parcurge o copie, ca să poți scoate elemente din listă. Clasa Particula și random punct uniform fac exploziile, cu bucățele mici care zboară în toate părțile. Clasa Buton și collidepoint fac un buton pe care se poate da click. O listă cu for și if, între paranteze pătrate, păstrează doar elementele care trec de condiție, iar cu două puncte între paranteze schimbi lista existentă. O funcție dificultate întoarce setările fiecărui nivel. Scut pana este momentul de acum plus durata scutului, deci scutul ține doar un timp limitat.
 
@@ -22,6 +22,6 @@ Provocare, trei stele. Apărătorii galaxiei, versiunea completă. Doar dacă ai
 
 Recapitulare. Un joc mare se construiește din piese mici: clase, funcții și un dicționar de stare. Stările organizează ecranele. Scoatem elemente din liste parcurgând o copie. Ritmul de tragere și scutul folosesc get ticks. Dificultatea crește dintr-o singură funcție, iar recordul se salvează într-un fișier.
 
-Ce urmează. În ultima lecție prezentăm jocurile, jucăm jocurile colegilor și facem testul final al modulului și al cursului.
+Ce urmează. În ultima lecție verifici jocul tău pe ecran și faci testul final al modulului și al cursului.
 
 Succes cu jocul tău.

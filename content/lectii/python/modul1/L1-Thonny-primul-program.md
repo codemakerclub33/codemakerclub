@@ -11,6 +11,8 @@
 ## Ce facem azi
 La final ai primul tău program: o **carte de vizită** afișată pe ecran, cu text, numere, un desen din caractere și comentarii. Știi ce este Python, cum pornești Thonny, cum scrii și rulezi un program și cum citești o eroare. Python este unul dintre cele mai folosite limbaje din lume: îl folosesc programatorii de jocuri, savanții care studiază spațiul, firmele care fac aplicații și roboți. E ușor de citit, aproape ca engleza, de aceea se potrivește pentru primii pași.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -47,7 +49,7 @@ Un **program** este o listă de instrucțiuni pe care calculatorul le face **una
 **Python** este limbajul în care scriem instrucțiunile. Programul pe care îl scrii se numește **cod**.
 
 ### Cum pornim Thonny
-**Thonny** este un program pentru începători, în care scrii și rulezi Python. Dacă nu e instalat pe calculatorul tău, îl descarci gratuit de pe **thonny.org** (cere ajutorul unui adult sau al profesorului).
+**Thonny** este un program pentru începători, în care scrii și rulezi Python. Pe calculatorul clubului, Thonny este deja instalat. Îl deschizi și începi.
 
 Fereastra Thonny are două zone importante:
 
@@ -192,7 +194,7 @@ Linia 3
 ```
 
 - Poți folosi ghilimele **duble** `" "` sau **simple** `' '`, dar trebuie să închizi cu același fel cu care ai deschis. Dacă în text ai nevoie de ghilimele, folosește pentru încadrare celălalt fel.
-- `\n` înseamnă „treci pe un rând nou”. Se scrie cu semnul **backslash** `\`, urmat de litera `n`. Dacă nu găsești backslash pe tastatură, cere ajutor profesorului: poziția lui diferă de la tastatură la tastatură.
+- `\n` înseamnă „treci pe un rând nou”. Se scrie cu semnul **backslash** `\`, urmat de litera `n`. Dacă nu găsești backslash pe tastatură, cauți tasta lângă Enter sau lângă Shift: poziția lui diferă de la tastatură la tastatură. Dacă tot nu merge, cauți cauza în **Greșeli frecvente**.
 
 ### Exemplul 6 — Comentarii
 
@@ -368,7 +370,7 @@ Scrie un program care afișează, cu `print`, o carte de vizită cu numele tău,
 1. Refă **4 exemple la alegere** din cele 8, scrise de mână (nu copiate).  
 2. Scrie un program care afișează **orarul tău de azi**, minimum 6 rânduri, într-un chenar.  
 3. Desenează din caractere **numele tău** sau **un animal**.  
-4. **Găsește greșelile:** programul de mai jos are 4 greșeli. Rescrie-l corect și explică pe foaie fiecare corecție.
+4. **Găsește greșelile:** programul de mai jos are 4 greșeli. Rescrie-l corect în Thonny și explică fiecare corecție în comentarii.
 
 ```text
 Print("Salut!")
@@ -419,7 +421,7 @@ Unu / Doi / Trei
 
 ### Încă două exerciții
 
-**Ce afișează?** Gândește-te și scrie pe foaie ce afișează programul, apoi rulează-l ca să verifici:
+**Ce afișează?** Gândește-te, apoi verifică în Thonny:
 
 ```python
 print("A", "B", sep="-")

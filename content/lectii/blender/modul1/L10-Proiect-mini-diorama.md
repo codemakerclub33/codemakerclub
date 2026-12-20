@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai o scenă completă, colorată, luminată și randată. Un proiect complet leagă toți pașii: modelare, culoare, lumină, cameră, randare. Dioramele sunt folosite în jocuri, filme și arhitectură pentru a arăta o idee.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -21,7 +23,7 @@ La finalul orei ai o scenă completă, colorată, luminată și randată. Un pro
 | 10–35 | Planul și baza scenei |
 | 35–80 | Modelăm obiectele |
 | 80–105 | Materiale, lumini, cameră |
-| 105–120 | Randare și galerie |
+| 105–120 | Randare și verificare singur |
 
 **Ce ai nevoie:** Blender 4.2 · piesele tale din L4–L9 (rachetă, omuleț, casă, tabără, tort)
 
@@ -52,11 +54,11 @@ Azi nu înveți nimic nou. Folosești tot ce știi din Modulul 1:
 | **Ferma** | hambar, gard, copac, vacă simplificată |
 | **Tabăra de noapte** | cort, foc, bușteni, brazi, lună |
 
-Desenează un plan scurt: **ce obiecte**, **unde stau**.
+În Blender așezi un plan scurt: **ce obiecte**, **unde stau**.
 
 **Încearcă tu — tema (2 min)**  
 - [ ] Ai ales o temă și ai un plan: ce obiecte și unde stau  
-- [ ] Planul e desenat pe foaie  
+- [ ] Planul e așezat în Blender  
 
 ### 2) Baza
 O diorama arată bine pe o **bază** care „ține” scena:
@@ -156,7 +158,7 @@ Bifează ce poți face **singur**:
 - [ ] Baza și 3 obiecte  
 - [ ] Randare salvată  
 
-**→ Minim când:** un coleg recunoaște ce ai făcut, fără explicații.  
+**→ Minim când:** recunoști pe ecran ce ai făcut, fără explicații.  
 
 ### Pasul 2 — Complet
 - [ ] 6 obiecte, 5 materiale, 2 lumini  
@@ -174,7 +176,7 @@ Dă viață dioramei cu o poveste.
 - [ ] Un personaj mic și un detaliu de poveste (foc, steag, felinar)
 - [ ] 2 randări din unghiuri diferite (ex. din față și de sus)
 - [ ] Scrii 3 propoziții: cine e în diorama ta și ce se întâmplă
-- [ ] O prezentare de 1 minut în fața grupei
+- [ ] O verificare de 1 minut, singur, pe ecran
 
 ## Recapitulare pe scurt — tot Modulul 1
 1. Interfață, navigare, **G R S**  
@@ -183,7 +185,7 @@ Dă viață dioramei cu o poveste.
 4. Randare și proiect complet
 
 ## Mai departe *(opțional)*
-Arată dioramele colegilor și spune pentru fiecare un lucru care îți place. În Modulul 2 intri în **Edit Mode** și poți modela forme mult mai libere.
+Deschizi randarea ta și spui un lucru care îți place. În Modulul 2 intri în **Edit Mode** și poți modela forme mult mai libere.
 
 ## Quiz scurt
 - Care sunt cele trei tipuri de transformări?  
@@ -191,4 +193,4 @@ Arată dioramele colegilor și spune pentru fiecare un lucru care îți place. �
 - Cum faci un obiect să se miște împreună cu alte piese?
 
 ## Temă
-Fă o a doua diorama mică, pe altă temă din tabel, la altă oră a zilei (zi sau noapte), și randeaz-o ca `Prenume_Nume_B1_L10_Tema.png`. Notează pe foaie ce lumină ai schimbat.
+Fă o a doua diorama mică, pe altă temă din tabel, la altă oră a zilei (zi sau noapte), și randeaz-o ca `Prenume_Nume_B1_L10_Tema.png`. Lumina schimbată o verifici în Properties.

@@ -2,7 +2,7 @@ Lecția patru din Modulul patru. Arena reflexelor.
 
 Astăzi construiești un joc: un LED se aprinde la un moment imprevizibil, iar tu trebuie să apeși cât mai repede. Arduino îți măsoară reflexele în milisecunde. Proiectul se numește Arena reflexelor. Numele circuitului este: Prenume, linie jos, Nume, linie jos, A patru, linie jos, L zero patru.
 
-Ce facem azi. La final ai două proiecte: Arena reflexelor, cu un LED care se aprinde la un moment imprevizibil, cinci runde, medie, record și start greșit, și o arenă cu vieți, în care ai trei vieți, limita de timp scade la fiecare rundă reușită și pierzi o viață dacă ești prea lent. Jocurile electronice sunt făcute din aceleași ingrediente: timp, aleatoriu, reguli și scor.
+Ce facem azi. La final ai două proiecte: Arena reflexelor, cu un LED care se aprinde la un moment imprevizibil, cinci runde, medie, record și start greșit, și o arenă cu vieți, în care ai trei vieți, limita de timp scade la fiecare rundă reușită și pierzi o viață dacă ești prea lent. Jocurile electronice sunt făcute din aceleași ingrediente: timp, aleatoriu, reguli și scor. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Random dă un număr aleatoriu între două limite, iar cea de sus nu intră. O funcție poate returna timpul sau un semnal special, minus unu, la start greșit. Continue sare la următoarea repetare, fără să numere runda. Poți lipi un text cu un număr. Un while ține jocul cât timp mai ai vieți. Max alege cea mai mare dintre două valori, ca limita să nu scadă prea jos.
 

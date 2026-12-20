@@ -2,7 +2,7 @@ Lecția șase. Dealuri și nori. Editare proporțională.
 
 Când muți un vârf, vecinii lui rămân pe loc și apare un vârf ascuțit. Cu editarea proporțională, zona din jur se mișcă după el, ca atunci când tragi de o față de masă. Astăzi faci dealuri rotunde și nori pufoși. Proiectul se numește Dealuri și nori. Fișierul se numește: Prenume, linie jos, Nume, linie jos, B doi, linie jos, L șase, punct blend.
 
-Ce facem azi. La final ai un peisaj cu dealuri rotunde, o vale și trei nori, cu lumină și o imagine randată. Natura nu are colțuri, iar editarea proporțională este unealta principală pentru formele moi.
+Ce facem azi. La final ai un peisaj cu dealuri rotunde, o vale și trei nori, cu lumină și o imagine randată. Natura nu are colțuri, iar editarea proporțională este unealta principală pentru formele moi. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Litera O pornește și oprește editarea proporțională. Rotița mouse-ului, în timp ce muți cu G, mărește sau micșorează cercul de influență. Shift plus O schimbă tipul de atenuare. Reții și G, Z, cu un număr, pentru mutarea pe înălțime.
 
@@ -18,7 +18,7 @@ Al cincilea pas. Norii. Adaugi o UV Sphere cu treizeci și două de segmente și
 
 Al șaselea pas, varianta completă. Scena. Material verde pentru dealuri. Un deal în față și două în fundal. O lumină Sun caldă și o cameră de unde se văd dealurile, ca în Modulul unu, lecția opt. Randezi o imagine PNG, ca în lecția nouă din Modulul unu. Dai nume clare obiectelor.
 
-Pasul de creație. Faci peisajul tău: un deal foarte înalt, o vale adâncă, un nor uriaș. Un coleg trebuie să ghicească ce ai schimbat.
+Pasul de creație. Faci peisajul tău: un deal foarte înalt, o vale adâncă, un nor uriaș. Verifici pe ecran ce ai schimbat.
 
 Greșeli frecvente. Dealul e ascuțit: O nu este pornit. Dealul e ciudat de mic: raza e mică, o mărești cu rotița în timp ce muți. Rotița schimbă zoom-ul: nu ai început încă mutarea. Dealul iese zimțat: grila are prea puține vârfuri. Un vârf izolat iese ascuțit: pornește sau oprește O după nevoie.
 
@@ -28,4 +28,4 @@ Provocare, trei stele. Dimineață, zi și apus. Doar dacă ai terminat varianta
 
 Recapitulare. O pornește editarea proporțională. Rotița schimbă raza. Smooth dă forme naturale. Formele moi cer multe vârfuri. Mai multe vârfuri selectate dau un platou.
 
-Tema. Alegi un obiect moale din casă, o pernă, o pâine sau un pepene, și îl modelezi în Blender cu editare proporțională. Pornești de la o grilă sau o sferă cu multe vârfuri. Folosești cel puțin trei atenuări diferite și le notezi pe foaie. Dai nume pieselor și salvezi fișierul cu numele din lecție, plus Tema. Succes!
+Tema. Alegi un obiect moale din casă, o pernă, o pâine sau un pepene, și îl modelezi în Blender cu editare proporțională. Pornești de la o grilă sau o sferă cu multe vârfuri. Folosești cel puțin trei atenuări diferite și le verifici pe ecran. Dai nume pieselor și salvezi fișierul cu numele din lecție, plus Tema. Succes!

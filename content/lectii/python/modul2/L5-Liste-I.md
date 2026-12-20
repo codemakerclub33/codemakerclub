@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei creezi liste, citești și schimbi elemente cu indexul, adaugi cu `append` și `insert`, ștergi cu `remove` și `pop`, verifici cu `in`, parcurgi o listă cu `for` și calculezi suma, minimul și maximul. Aproape orice aplicație lucrează cu **colecții**: lista prietenilor, scorurile unui joc, melodiile dintr-un playlist. Listele sunt unul dintre cele mai importante lucruri din Python.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

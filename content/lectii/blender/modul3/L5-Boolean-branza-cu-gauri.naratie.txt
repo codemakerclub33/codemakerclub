@@ -2,7 +2,7 @@ Lecția cinci. Cheia veche. Boolean.
 
 Astăzi înveți Boolean: taie un obiect cu alt obiect. Faci o cheie veche. Tija și capul sunt o singură piesă, iar dinții și gaura sunt tăieturi. Proiectul se numește Cheia veche. Fișierul se numește: Prenume, linie jos, Nume, linie jos, B trei, linie jos, L zero cinci, punct blend.
 
-Ce facem azi. La final ai o cheie de alamă, cu trei dinți și o gaură în cap. Tăietorii rămân în scenă, ascunși cu H. Modificatorul rămâne în listă. Nu apeși Apply. Dacă muți un dinte, tăietura se mută după el.
+Ce facem azi. La final ai o cheie de alamă, cu trei dinți și o gaură în cap. Tăietorii rămân în scenă, ascunși cu H. Modificatorul rămâne în listă. Nu apeși Apply. Dacă muți un dinte, tăietura se mută după el. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Add Modifier, Generate, Boolean taie sau unește două obiecte. Difference scoate forma tăietorului. Solver Exact face tăietura curată. H ascunde tăietorul. Alt plus H îl aduce înapoi. Din lecțiile trecute reții Control plus A, Scale.
 
@@ -12,7 +12,7 @@ Al doilea pas. Dinții. Adaugi un cub, cu X zero virgulă șaisprezece, Y zero v
 
 Al treilea pas. Gaura și alama. Adaugi un cilindru cu douăzeci și patru de laturi, raza zero virgulă optsprezece și grosimea zero virgulă douăzeci și cinci, mutat cu G, Y, minus zero virgulă cincizeci și cinci. Numele este Gaura. Pe Cheie mai pui un Boolean, Difference, Exact, cu obiectul Gaura. Ascunzi Gaura cu H. Materialul cheii este galben închis, spre maro, cu Metallic unu și Roughness zero virgulă patruzeci și cinci.
 
-Pasul de creație. Cu Alt plus H muți dinții mai sus sau mai jos. Un coleg spune ce s-a schimbat. Apoi ascunzi tăietorii cu H.
+Pasul de creație. Cu Alt plus H muți dinții mai sus sau mai jos. Verifici pe ecran ce s-a schimbat. Apoi ascunzi tăietorii cu H.
 
 Greșeli frecvente. Nu apare tăietura: cubul stă lângă tijă, nu în ea. Crestătura nu trece prin cheie: tăietorul este prea scurt. Gaura este plină: cilindrul Gaura este încă vizibil. Tăietura este zdrențuită: Solver trebuie să fie Exact. Formele ies strâmb: aplici scala înainte de Boolean. Nu mai poți muta dinții: ai apăsat Apply, deci anulezi cu Control plus Z.
 
@@ -22,4 +22,4 @@ Provocare, trei stele. Cheia și lacătul. Doar dacă ai terminat varianta compl
 
 Recapitulare. Boolean Difference scoate un obiect din altul. Tăietorul trebuie să intre în piesă și să treacă prin ea. Solver Exact ține tăietura curată. H ascunde tăietorul, iar tăietura rămâne. Apply nu se apasă, pentru că dinții se mai pot muta.
 
-Tema. Alegi o cheie din casă și o refaci în Blender, cu Boolean. Desenezi pe foaie capul, tija și dinții și marchezi ce este tăiat. Construiești cheia dintr-o tijă și un cap. Tai dinții și gaura cu Difference și Solver Exact. Dai fiecărei piese un nume, cu F doi, și salvezi fișierul cu numele din lecție, plus Tema. Succes!
+Tema. Alegi o cheie din casă și o refaci în Blender, cu Boolean. În Blender faci mai întâi o machetă simplă: capul, tija și dinții. Marchezi ce este tăiat. Construiești cheia dintr-o tijă și un cap. Tai dinții și gaura cu Difference și Solver Exact. Dai fiecărei piese un nume, cu F doi, și salvezi fișierul cu numele din lecție, plus Tema. Succes!

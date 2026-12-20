@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai **două proiecte**: **Robotul care salută** (un servo care merge la unghiuri fixe, se mișcă lin, ascultă de un potențiometru și face cu mâna la apăsarea unui buton) și un **braț cu gesturi** („da”, „nu” și „salut”), cu viteza reglată din potențiometru. Brațele de roboți, flapsurile avioanelor și direcția mașinilor RC folosesc servomotoare: un servo știe **unde e** și se oprește exact la unghiul cerut.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai **două proiecte**: **Robotul care salută** (un servo care m
 | 30–55 | **Proiectul 1** · unghiuri fixe și mișcare lină |
 | 55–80 | **Proiectul 1** · potențiometru și salut |
 | 80–110 | **Proiectul 2** · brațul cu gesturi |
-| 110–120 | Recap, quiz, galerie · **Bonus ★★★** pentru cine termină devreme |
+| 110–120 | Recap, quiz, verifici circuitul singur · **Bonus ★★★** pentru cine termină devreme |
 
 **Componente azi:** Arduino Uno · Breadboard · **Micro Servo** · Potentiometer · Pushbutton · LED · Resistor 220 Ω (doar la Bonus) · fire
 
@@ -347,7 +349,7 @@ Un micro servo mic merge de la portul USB, dar mai multe servo-uri au nevoie de 
 - Cum ai adăuga un al patrulea gest?  
 
 ## Temă
-Gândește-te la 3 gesturi pentru un robot (salut, „da”, „nu”) și notează unghiurile pentru fiecare.
+Gândește-te la 3 gesturi pentru un robot (salut, „da”, „nu”). Unghiurile le scrii în comentarii și le încerci pe servo, în simulator.
 
 ---
 

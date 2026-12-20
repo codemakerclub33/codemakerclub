@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai **două proiecte**: **Santinela** (o alarmă care se armează cu un buton și sună la mișcare) și o **Santinelă cu întârziere de ieșire**, care îți dă 5 secunde să pleci și numără alarmele. Alarmele din case și din magazine funcționează exact așa.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai **două proiecte**: **Santinela** (o alarmă care se armează
 | 25–50 | Minim · mișcare = LED |
 | 50–75 | **Proiectul 1** · alarmă armabilă cu sirenă |
 | 75–110 | **Proiectul 2** · întârziere de ieșire și contor de alarme |
-| 110–120 | Recap, quiz, galerie · **Bonus ★★★** pentru cine termină devreme |
+| 110–120 | Recap, quiz, verifici circuitul singur · **Bonus ★★★** pentru cine termină devreme |
 
 **Componente azi:** Arduino Uno · Breadboard · **PIR Sensor** · Pushbutton · 2 × LED (verde, roșu) · 2 × Resistor 220 Ω · Piezo · LED galben + Resistor 220 Ω (doar la Bonus) · fire
 
@@ -306,7 +308,7 @@ PIR-ul fizic (HC-SR501) are 2 potențiometre mici: sensibilitate și durată. Al
 - De ce numărăm doar schimbarea „fără mișcare → mișcare”, nu tot timpul cât e mișcare?
 
 ## Temă
-Desenează schema unei alarme pentru camera ta. Unde ai pune senzorul PIR și de ce?
+În **Tinkercad Circuits** construiești macheta alarmei pentru camera ta. În comentarii scrii unde ai pune senzorul PIR și de ce.
 
 ---
 

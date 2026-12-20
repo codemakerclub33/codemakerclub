@@ -2,7 +2,7 @@ Lecția șase. Insula plutitoare. Displace.
 
 Astăzi un plan rămâne plat până îl umflă un nor. Displace mută vârfurile după o textură: ies dealuri și o vale. Insula se termină într-o oră: pământ, iarbă, un copac și apă dedesubt. Proiectul se numește Insula plutitoare. Fișierul se numește: Prenume, linie jos, Nume, linie jos, B patru, linie jos, L zero șase, punct blend.
 
-Ce facem azi. La final ai o insulă care plutește. Relieful vine dintr-un modificator, nu din sculptură. Sub ea stă un vârf de stâncă. Copacul e pe cel mai înalt loc. Apa e un plan albastru, mai jos.
+Ce facem azi. La final ai o insulă care plutește. Relieful vine dintr-un modificator, nu din sculptură. Sub ea stă un vârf de stâncă. Copacul e pe cel mai înalt loc. Apa e un plan albastru, mai jos. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Subdivide, cu Number of Cuts treizeci, pune destule vârfuri. Displace mută vârfurile după o textură. Texture, Clouds, este norul care dă forma. Strength spune cât de înalte sunt dealurile. Midlevel zero virgulă cinci ține solul în jurul grilei.
 

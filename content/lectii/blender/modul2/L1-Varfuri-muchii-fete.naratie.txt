@@ -2,13 +2,13 @@ Lecția unu. Cubul care se transformă. Vârfuri, muchii, fețe.
 
 Până acum ai mutat obiecte întregi. Astăzi intri înăuntrul lor și miști chiar oasele unui model: vârfurile, muchiile și fețele. Dintr-un singur cub faci piramidă, rampă și trunchi. Proiectul se numește Cubul care se transformă. Fișierul se numește: Prenume, linie jos, Nume, linie jos, B doi, linie jos, L unu, punct blend.
 
-Ce facem azi. La final ai trei obiecte făcute dintr-un cub: o piramidă, o rampă și un trunchi de piramidă, plus încă un obiect la alegere. Orice model trei D este o plasă, în engleză mesh, făcută din puncte, linii și suprafețe. Dacă înțelegi cele trei piese, poți modela orice formă.
+Ce facem azi. La final ai trei obiecte făcute dintr-un cub: o piramidă, o rampă și un trunchi de piramidă, plus încă un obiect la alegere. Orice model trei D este o plasă, în engleză mesh, făcută din puncte, linii și suprafețe. Dacă înțelegi cele trei piese, poți modela orice formă. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Tab trece între Object Mode și Edit Mode. Butoanele Vertex, Edge și Face aleg ce piesă selectezi. Alt plus Z pornește X-ray, ca să vezi și piesele din spate. Tasta M deschide meniul Merge, care unește vârfuri. Le știi deja: G mută, S scalează, R rotește, dar acum le folosești și pe piese, nu doar pe obiecte.
 
 Primul pas. Pornim curat. File, New, General. Ca să vezi câte piese are un obiect, deschizi meniul Overlays din bara de sus a viewport-ului, iconița cu două cercuri suprapuse și săgeata de lângă ea, și bifezi Statistics. În colț apar numerele pentru Vertices, Edges și Faces. Încearcă tu: bifează Statistics și găsește cele trei cuvinte.
 
-Al doilea pas. Două moduri de lucru. În Object Mode muți obiectul întreg. În Edit Mode muți doar ce ai selectat. Selectezi cubul și apeși Tab, cu mouse-ul peste viewport. Apare rețeaua portocalie, iar sus în stânga scrie Edit Mode. Apeși Tab din nou ca să ieși. Încearcă tu: intră, ieși și spune cu voce tare în ce mod ești.
+Al doilea pas. Două moduri de lucru. În Object Mode muți obiectul întreg. În Edit Mode muți doar ce ai selectat. Selectezi cubul și apeși Tab, cu mouse-ul peste viewport. Apare rețeaua portocalie, iar sus în stânga scrie Edit Mode. Apeși Tab din nou ca să ieși. Încearcă tu: intră, ieși și verifici pe ecran, sus în stânga, în ce mod ești.
 
 Al treilea pas. Cele trei piese ale unei plase. Vertex este un vârf, adică un punct. Edge este o muchie, o linie între două vârfuri. Face este o față, suprafața dintre mai multe muchii. Cubul are opt vârfuri, douăsprezece muchii și șase fețe. În Edit Mode, sus în stânga, lângă numele modului, sunt trei butoane mici: Vertex, Edge și Face. Cu ele alegi ce piesă selectezi. O altă variantă este Control plus Tab, care deschide un meniu rotund cu cele trei moduri. Atenție, dacă ai activat Emulate Numpad pe laptop, cifrele de sus schimbă vederea, nu modul de selectare, așa că folosești butoanele sau Control plus Tab. Încearcă tu: alege fiecare mod, dă click pe o piesă și uită-te în contor la numărul selectat.
 

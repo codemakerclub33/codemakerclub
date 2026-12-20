@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei scrii condiții cu `==`, `!=`, `<`, `>`, `<=`, `>=`, folosești `if`, `else` și `elif`, înțelegi rolul **indentării** și compari texte. Fiecare joc ia decizii: „dacă jucătorul atinge monstrul, pierde o viață”. Fiecare aplicație la fel: „dacă parola e corectă, intri”. Fără `if`, un program nu poate alege.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

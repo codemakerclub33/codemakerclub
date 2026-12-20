@@ -2,7 +2,7 @@ Lecția trei. Fișa mea de tipuri.
 
 Astăzi înveți tipurile de date: cum lipești texte, cum le măsori și cum transformi un tip în altul. Proiectul se numește Fișa mea de tipuri. Fișierul se numește: Prenume, linie jos, Nume, linie jos, P unu, linie jos, L trei, punct P Y.
 
-Ce facem azi. La final cunoști tipurile int, float, str și bool, folosești type și len, lipești texte cu plus și transformi valorile cu int, float și str. Un calculator nu se încurcă între cinci mere și cinci plus cinci. Dar un program trebuie să știe dacă un lucru este număr sau text: cu numere calculezi, cu texte scrii mesaje. Cele mai multe greșeli ale începătorilor vin din amestecarea lor.
+Ce facem azi. La final cunoști tipurile int, float, str și bool, folosești type și len, lipești texte cu plus și transformi valorile cu int, float și str. Un calculator nu se încurcă între cinci mere și cinci plus cinci. Dar un program trebuie să știe dacă un lucru este număr sau text: cu numere calculezi, cu texte scrii mesaje. Cele mai multe greșeli ale începătorilor vin din amestecarea lor. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Type arată tipul unei valori. Int, float și str transformă o valoare într-un alt tip. Plusul între două texte le lipește. Len numără caracterele dintr-un text. True și false sunt valorile de tip bool. Trei ghilimele la început și la sfârșit permit un text pe mai multe rânduri.
 

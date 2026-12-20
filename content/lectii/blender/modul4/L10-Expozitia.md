@@ -13,6 +13,8 @@ La finalul orei ai o sală cu trei postamente și cinci lucrări din modul. Le a
 
 > Îți lipsește un fișier? Refaci repede varianta **Minim** din lecția respectivă.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -24,7 +26,7 @@ La finalul orei ai o sală cu trei postamente și cinci lucrări din modul. Le a
 | 30–65 | Append: cinci lucrări |
 | 65–90 | Mărime, așezare, lumini |
 | 90–110 | Cameră și randare |
-| 110–120 | Recapitularea modulului, galerie |
+| 110–120 | Recapitularea modulului, verifici lucrarea singur |
 
 **Ce ai nevoie:** Blender 4.2 · fișierele tale din L1, L2, L4, L8 și L9
 
@@ -91,7 +93,7 @@ Dacă aduci și Empty-ul coroanei, îl lași în fișier: fără el, pietrele î
 - [ ] Fișierul este `Prenume_Nume_B4_L10`  
 
 ### 4) Creează tu — sala ta
-Mai aduci o lucrare, pălăria sau sabia, pe un postament care se vede în cameră. Un coleg spune ce ai adăugat. Luminile rămân două.
+Mai aduci o lucrare, pălăria sau sabia, pe un postament care se vede în cameră. Verifici pe ecran ce ai adăugat. Luminile rămân două.
 
 ---
 
@@ -122,7 +124,7 @@ Mai aduci o lucrare, pălăria sau sabia, pe un postament care se vede în camer
 - [ ] Trei proiecte din modul sunt în scenă  
 - [ ] Stau pe postament sau pe podea  
 
-**→ Minim când:** un coleg spune „expoziție”, fără explicații.
+**→ Minim când:** pe ecran se citește „expoziție”, fără explicații.
 
 ### Pasul 2 — Complet
 - [ ] Sunt cinci proiecte: cavaler, coroană, scut, dragon, castel  

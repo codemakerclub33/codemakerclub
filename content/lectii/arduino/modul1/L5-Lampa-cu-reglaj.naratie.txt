@@ -2,7 +2,7 @@ Lecția cinci. Lampa cu reglaj.
 
 Astăzi citești un potențiometru, un buton rotativ, și reglezi luminozitatea unui LED cu P W M. Proiectul se numește Lampa cu reglaj. Numele circuitului este: Prenume, linie jos, Nume, linie jos, A unu, linie jos, L zero cinci.
 
-Ce facem azi. La final ai o lampă a cărei lumină crește sau scade când rotești potențiometrul. Până acum totul era aprins sau stins. Lumea reală e plină de valori între: volum, lumină, viteză. Azi înveți cum citește Arduino o valoare între zero și o mie douăzeci și trei și cum o trimite înapoi.
+Ce facem azi. La final ai o lampă a cărei lumină crește sau scade când rotești potențiometrul. Până acum totul era aprins sau stins. Lumea reală e plină de valori între: volum, lumină, viteză. Azi înveți cum citește Arduino o valoare între zero și o mie douăzeci și trei și cum o trimite înapoi. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Analog Read citește potențiometrul și dă valori de la zero la o mie douăzeci și trei. Map convertește un interval în altul. Analog Write reglează luminozitatea, cu valori de la zero la două sute cincizeci și cinci, doar pe pinii cu tilde. Serial print afișează valorile.
 

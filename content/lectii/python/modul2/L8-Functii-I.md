@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei definești funcții cu `def`, le apelezi, le dai **parametri**, folosești `return` pentru a primi un rezultat, înțelegi diferența dintre `print` și `return` și lucrezi cu valori implicite. Imaginează-ți că ai scris o dată cum se desenează un chenar frumos. Fără funcții, ai copia codul de fiecare dată. Cu o funcție, îi spui doar numele. Programele mari se fac din sute de funcții mici.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

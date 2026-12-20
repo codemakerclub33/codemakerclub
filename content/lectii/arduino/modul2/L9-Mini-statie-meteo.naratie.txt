@@ -2,7 +2,7 @@ Lecția nouă din Modulul doi. Mini stație meteo.
 
 Astăzi combini doi senzori, temperatură și lumină, într-o mică stație meteo, cu raport în Serial Monitor. Proiectul se numește Mini stație meteo. Numele circuitului este: Prenume, linie jos, Nume, linie jos, A doi, linie jos, L zero nouă.
 
-Ce facem azi. La final ai două proiecte: Stația meteo, cu temperatură, lumină, minime și maxime și mesaje, și o stație cu buton de resetare și medie, care netezește citirile. Stațiile meteo adevărate fac același lucru: măsoară, rețin extremele și calculează medii.
+Ce facem azi. La final ai două proiecte: Stația meteo, cu temperatură, lumină, minime și maxime și mesaje, și o stație cu buton de resetare și medie, care netezește citirile. Stațiile meteo adevărate fac același lucru: măsoară, rețin extremele și calculează medii. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Un vector ține cinci numere într-o singură variabilă. Cu un index scrii în poziția dorită. Index plus unu, rest la cinci, ține indexul între zero și patru și îl întoarce la început. For adună toate valorile din vector.
 

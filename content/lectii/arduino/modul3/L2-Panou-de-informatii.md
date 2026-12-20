@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai **două proiecte**: **Panoul de informații** (trei pagini pe LCD: temperatura, lumina și un mesaj, schimbate cu un buton) și un **termometru cu minim și maxim**, care ține minte cea mai rece și cea mai caldă valoare. Aproape orice aparat cu ecran are **pagini** și valori care se actualizează singure, fără clipiri.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai **două proiecte**: **Panoul de informații** (trei pagini pe
 | 25–40 | **Proiectul 1** · temperatura pe LCD |
 | 40–70 | **Proiectul 1** · 3 pagini cu buton, fără clipiri |
 | 70–110 | **Proiectul 2** · minim și maxim |
-| 110–120 | Recap, quiz, galerie · **Bonus ★★★** pentru cine termină devreme |
+| 110–120 | Recap, quiz, verifici circuitul singur · **Bonus ★★★** pentru cine termină devreme |
 
 **Componente azi:** Arduino Uno · Breadboard · LCD 16 x 2 · TMP36 · Photoresistor · Resistor 10 kΩ · Pushbutton · 2 × Resistor 220 Ω · LED roșu (doar la Bonus) · fire
 
@@ -365,7 +367,7 @@ Un meniu pe LCD se face la fel, dar de obicei cu 2–3 butoane (sus, jos, OK).
 - De ce pornim `minim` de la 100, nu de la 0?  
 
 ## Temă
-Desenează pe hârtie 3 pagini ale panoului tău (ce text, ce valoare) pentru un produs real (ex. frigider).
+În **Tinkercad Circuits** construiești 3 pagini ale panoului tău pe LCD (ce text, ce valoare) pentru un produs real (ex. frigider). Treci de la o pagină la alta cu butonul și verifici textul pe ecran.
 
 ---
 

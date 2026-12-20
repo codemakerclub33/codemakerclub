@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei știi să recunoști părțile ecranului Blender și ai salvat primul tău fișier. Blender are multe butoane, dar le folosești doar pe câteva. Dacă știi **unde ești** pe ecran, nu te mai pierzi. Aceeași aplicație e folosită de studiouri adevărate, iar tu o ai **gratis**.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei știi să recunoști părțile ecranului Blender și ai salvat p
 | 40–70 | Primele acțiuni: selectăm, mutăm, rotim, scalăm, anulăm |
 | 70–85 | Maimuța Suzanne și numele ei |
 | 85–105 | Creezi tu: o scenă pentru maimuță |
-| 105–120 | Salvare, recap, quiz, galerie |
+| 105–120 | Salvare, recap, quiz, verifici lucrarea singur |
 
 **Ce ai nevoie:** un calculator cu **Blender 4.2 LTS** (blender.org → Download, gratuit) · de preferat un **mouse cu rotiță** · puțin spațiu pe disc
 
@@ -45,7 +47,7 @@ La finalul orei știi să recunoști părțile ecranului Blender și ai salvat p
 ## Pas cu pas
 
 ### 1) Pornim Blender
-1. Instalează Blender de pe blender.org (cu ajutorul unui adult).  
+1. Deschizi Blender. Dacă nu e instalat, îl descarci de pe blender.org.  
 2. La pornire apare o fereastră de bun venit: alege **General**.  
 3. Vezi o scenă cu **un cub**, **o lumină** și **o cameră**. Asta e „scena de start”.
 
@@ -126,7 +128,7 @@ De aici nu mai urmezi pași scriși: alegi tu ce construiești.
 - [ ] Scena are maimuța și cel puțin 3 obiecte  
 - [ ] Un obiect e scalat cu **S** și unul e rotit cu **R**  
 - [ ] Fiecare obiect are nume în **Outliner**  
-- [ ] Un coleg ghicește ce scenă ai făcut  
+- [ ] Pe ecran se citește ce scenă ai făcut  
 
 ### 7) Salvarea
 - **File → Save As** (sau **Ctrl + Shift + S**).  
@@ -163,7 +165,7 @@ De aici nu mai urmezi pași scriși: alegi tu ce construiești.
 - [ ] Am mutat cubul cu **G** și l-am rotit cu **R**  
 - [ ] Fișierul e salvat  
 
-**→ Minim când:** un coleg recunoaște ce ai făcut, fără explicații.  
+**→ Minim când:** recunoști pe ecran ce ai făcut, fără explicații.  
 
 ### Pasul 2 — Complet
 - [ ] Am șters cubul cu **X**  
@@ -184,7 +186,7 @@ Fă un omuleț complet, ca în jocurile cu blocuri, doar din cuburi.
 - [ ] Piesele se ating, fără goluri între ele (verifici cu **Home**)
 - [ ] Un braț ridicat cu **R**: omulețul salută
 - [ ] Fiecare piesă are nume în Outliner (`Cap`, `Corp`, `Brat_stang`…)
-- [ ] Un coleg recunoaște imediat că e un omuleț
+- [ ] Pe ecran se recunoaște imediat că e un omuleț
 
 *Ajutor:* scalezi un braț și îl duplici cu **Shift + D**, apoi îl muți cu **G** în partea cealaltă. La fel faci cu piciorul.
 

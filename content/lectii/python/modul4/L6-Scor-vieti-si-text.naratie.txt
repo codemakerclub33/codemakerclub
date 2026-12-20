@@ -2,7 +2,7 @@ Lecția șase din Modulul patru. Ploaia de stele.
 
 Astăzi jocul tău primește scor, vieți, niveluri și ecrane. Proiectul se numește Ploaia de stele. Fișierul se numește: Prenume, linie jos, Nume, linie jos, P patru, linie jos, L șase, punct P Y.
 
-Ce facem azi. La final scrii text pe ecran cu o funcție proprie, afișezi scor, nivel și vieți, cu inimioare, folosești stări de joc, adică meniu, joc, pauză și final, calculezi nivelurile, desenezi o bară de progres și ții minte cel mai bun scor. Un joc bun îți spune mereu cum stai: câte puncte ai, câte vieți îți mai rămân și când ai pierdut. Aceste detalii fac diferența dintre un desen care se mișcă și un joc adevărat.
+Ce facem azi. La final scrii text pe ecran cu o funcție proprie, afișezi scor, nivel și vieți, cu inimioare, folosești stări de joc, adică meniu, joc, pauză și final, calculezi nivelurile, desenezi o bară de progres și ții minte cel mai bun scor. Un joc bun îți spune mereu cum stai: câte puncte ai, câte vieți îți mai rămân și când ai pierdut. Aceste detalii fac diferența dintre un desen care se mișcă și un joc adevărat. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. O funcție cu valori implicite scrie textul pe ecran. Un dicționar, numit stare, ține minte tot: scorul, viețile, nivelul, recordul și în ce ecran suntem. Starea jocului decide ce se actualizează și ce se desenează. Nivelul se calculează din scor, cu împărțire întreagă la cinci, plus unu. O funcție desenează o inimă din forme. Cu randint, un eveniment se întâmplă din când în când.
 

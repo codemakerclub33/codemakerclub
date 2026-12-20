@@ -2,7 +2,7 @@ Lecția unu. Numărătoarea rachetei.
 
 Astăzi înveți să repeți lucruri fără să le scrii de mai multe ori. Proiectul se numește Numărătoarea rachetei. Fișierul se numește: Prenume, linie jos, Nume, linie jos, P doi, linie jos, L unu, punct P Y.
 
-Ce facem azi. La final folosești for cu range, cu unul, două sau trei numere, parcurgi un text, calculezi sume cu o buclă și afișezi pe același rând cu end. Un joc verifică în fiecare secundă dacă ai atins un inamic. O aplicație trimite același mesaj către toți prietenii tăi. Fără bucle, ai scrie aceleași linii de sute de ori. Cu for, o scrii o singură dată.
+Ce facem azi. La final folosești for cu range, cu unul, două sau trei numere, parcurgi un text, calculezi sume cu o buclă și afișezi pe același rând cu end. Un joc verifică în fiecare secundă dacă ai atins un inamic. O aplicație trimite același mesaj către toți prietenii tăi. Fără bucle, ai scrie aceleași linii de sute de ori. Cu for, o scrii o singură dată. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. For repetă un bloc de un număr cunoscut de ori. Range dă numerele: cu un număr, cu două sau cu trei, adică de la, până la, din pas în pas. Cu for poți parcurge și un text, literă cu literă. Cu end afișezi pe același rând.
 

@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei folosești f-string pentru mesaje cu variabile, formatezi numere cu zecimale, folosești metodele `upper()`, `lower()`, `title()`, `replace()`, `strip()`, `count()`, `find()`, alegi litere cu `[ ]` și tai bucăți de text cu `[ : ]`. Jocurile afișează mesaje („Ai 3 vieți”), aplicațiile curăță textul scris de utilizatori, iar parolele se verifică litera cu litera. Cu f-string și metodele de text faci toate astea simplu.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

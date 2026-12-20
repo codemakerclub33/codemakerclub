@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai **două proiecte**: **Ventilatorul inteligent** (pornit cu un buton, viteză reglată cu potențiometrul și un mod automat care ține cont de temperatură) și un ventilator cu **pornire moale**, care accelerează și încetinește treptat, ca un aparat adevărat. Un pin Arduino dă doar ~**20 mA**, iar un motor cere mult mai mult, de aceea folosim un **tranzistor**: un întrerupător electronic comandat de un curent mic.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai **două proiecte**: **Ventilatorul inteligent** (pornit cu un
 | 40–55 | **Proiectul 1** · pornit / oprit |
 | 55–75 | **Proiectul 1** · PWM și mod automat |
 | 75–110 | **Proiectul 2** · pornire moale |
-| 110–120 | Recap, quiz, galerie · **Bonus ★★★** pentru cine termină devreme |
+| 110–120 | Recap, quiz, verifici circuitul singur · **Bonus ★★★** pentru cine termină devreme |
 
 **Componente azi:** Arduino Uno · Breadboard · **DC Motor** · **Transistor NPN (ex. PN2222)** · **Diodă (1N4007)** · Resistor 1 kΩ · Potentiometer · Pushbutton · al doilea Pushbutton, pentru viteze (doar la Bonus) · TMP36 · LED · Resistor 220 Ω · fire
 
@@ -315,7 +317,7 @@ Motorul real are nevoie de **alimentare separată** (baterii) dacă e mai mare d
 - De ce separăm `tinta` de `viteza`?  
 
 ## Temă
-Gândește-te la 3 dispozitive cu motor DC din casă (ventilator, jucărie, aspirator) și notează cum se controlează viteza fiecăruia.
+Gândește-te la 3 dispozitive cu motor DC din casă (ventilator, jucărie, aspirator). În comentarii scrii cum se controlează viteza fiecăruia.
 
 ---
 

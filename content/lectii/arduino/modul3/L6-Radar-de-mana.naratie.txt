@@ -2,7 +2,7 @@ Lecția șase din Modulul trei. Radar cu servo.
 
 Astăzi construiești un radar care se rotește și raportează obiectele din jur. Proiectul se numește Radar cu servo. Numele circuitului este: Prenume, linie jos, Nume, linie jos, A trei, linie jos, L zero șase.
 
-Ce facem azi. La final ai două proiecte: Radarul, cu un senzor de distanță pe un servo, care scanează de la zero la o sută optzeci de grade, dă alerta când găsește ceva aproape și reține unghiul obiectului celui mai apropiat, și un radar care arată spre țintă: după scanare se oprește exact în direcția obiectului. Radarele, sonarele și LIDAR-ul mașinilor autonome fac același lucru: rotesc un senzor și construiesc o hartă a ce este în jur.
+Ce facem azi. La final ai două proiecte: Radarul, cu un senzor de distanță pe un servo, care scanează de la zero la o sută optzeci de grade, dă alerta când găsește ceva aproape și reține unghiul obiectului celui mai apropiat, și un radar care arată spre țintă: după scanare se oprește exact în direcția obiectului. Radarele, sonarele și LIDAR-ul mașinilor autonome fac același lucru: rotesc un senzor și construiesc o hartă a ce este în jur. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Plus egal zece face pași de zece grade. O funcție cu parametri scanează de la un unghi la altul, cu un pas, iar un pas negativ inversează sensul. Cel mai apropiat pornește de la nouă sute nouăzeci și nouă, ca orice măsurătoare să-l bată. Afișezi unghiul și distanța despărțite de virgulă, ca în aplicațiile reale de radar. Write duce radarul spre un unghi reținut. Condiția distanță mai mare decât zero și mai mică decât pragul ignoră lipsa ecoului.
 

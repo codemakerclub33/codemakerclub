@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei adaugi și reglezi forme de bază și construiești o **rachetă** din ele. Modelatorii profesioniști încep adesea cu forme simple, pe care le combină și le modifică. Un copac e un cilindru și o sferă; o casă e un cub și un con.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei adaugi și reglezi forme de bază și construiești o **rachetă
 | 40–65 | Panoul de reglaj după adăugare |
 | 65–95 | Construim racheta |
 | 95–115 | Creezi tu: alt vehicul |
-| 115–120 | Recap, quiz, galerie |
+| 115–120 | Recap, quiz, verifici lucrarea singur |
 
 **Ce ai nevoie:** Blender 4.2 · scena de start
 
@@ -127,13 +129,13 @@ Racheta a fost construită după tabel. Acum alegi tu ce construiești.
 2. Folosește **cel puțin 5 piese**, din **cel puțin 3 forme diferite** (cub, sferă, cilindru, con, torus).  
 3. La **cel puțin o piesă** schimbă ceva în panoul **Adjust Last Operation** (laturi, rază sau adâncime).  
 4. Dă fiecărei piese un nume clar cu **F2** (`Roata1`, `Cabina` etc.).  
-5. Pe o foaie fă un tabel: **Piesa · Forma · Ce am reglat**.
+5. În Outliner verifici tabelul: fiecare piesă are nume, formă și reglaj.
 
 **Gata când:**  
 - [ ] Vehiculul are cel puțin 5 piese din 3 forme  
 - [ ] O piesă are reglaje din panoul Adjust Last Operation  
 - [ ] Toate piesele au nume  
-- [ ] Un coleg ghicește ce vehicul ai făcut  
+- [ ] Pe ecran se citește ce vehicul ai făcut  
 
 ---
 
@@ -153,19 +155,19 @@ Racheta a fost construită după tabel. Acum alegi tu ce construiești.
 | | Ce trebuie |
 |--|------------|
 | **Minim** | 4 forme diferite, cu dimensiuni schimbate |
-| **Complet** | Minim + rachetă completă, cu piese denumite + „Vehiculul meu” (5 piese, tabel pe foaie) |
+| **Complet** | Minim + rachetă completă, cu piese denumite + „Vehiculul meu” (5 piese, nume în Outliner) |
 
 ### Pasul 1 — Minim
 - [ ] Am adăugat cub, sferă, cilindru, con  
 - [ ] Am scalat piesele  
 
-**→ Minim când:** un coleg recunoaște ce ai făcut, fără explicații.  
+**→ Minim când:** recunoști pe ecran ce ai făcut, fără explicații.  
 
 ### Pasul 2 — Complet
 - [ ] Corp, vârf, 3 aripi, geam, flacără  
 - [ ] Vertices 32 la corp  
 - [ ] Obiecte denumite  
-- [ ] Am construit „Vehiculul meu”, cu 5 piese și tabel pe foaie  
+- [ ] Am construit „Vehiculul meu”, cu 5 piese și nume în Outliner  
 - [ ] Numele `B1_L04` e corect
 
 ---
@@ -196,7 +198,7 @@ Alege o jucărie și încearcă să o descompui în forme de bază: câte cuburi
 
 ## Temă
 Alege o jucărie (sau un obiect simplu din casă) și **refă-o în Blender**, din forme de bază.
-- Descompune jucăria: câte cuburi, sfere, cilindri sau conuri ai nevoie? Notează pe foaie.
+- Descompune jucăria: câte cuburi, sfere, cilindri sau conuri ai nevoie? Le așezi în Blender și le dai nume.
 - Construiește-o în Blender și schimbă ceva în panoul `Adjust Last Operation` la cel puțin o piesă.
-- Fă un tabel pe foaie: **Piesa · Forma · Ce am reglat**.
+- În Outliner verifici: **Piesa · Forma · Ce am reglat**.
 - Dă fiecărei piese un nume (`F2`) și salvează fișierul `Prenume_Nume_B1_L04_Tema.blend`.

@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai un peisaj cu **dealuri rotunde, o vale și trei nori**, cu lumină și o imagine randată. Natura nu are colțuri: dealurile, norii și fețele sunt moi. Editarea proporțională este unealta principală pentru formele organice.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai un peisaj cu **dealuri rotunde, o vale și trei nori**, cu lu
 | 35–65 | Dealuri și vale |
 | 65–90 | Norii |
 | 90–110 | Lumină, cameră, randare |
-| 110–120 | Recap, quiz, galerie |
+| 110–120 | Recap, quiz, verifici lucrarea singur |
 
 **Ce ai nevoie:** Blender 4.2 · scena de start (fără cub)
 
@@ -112,7 +114,7 @@ La finalul orei ai un peisaj cu **dealuri rotunde, o vale și trei nori**, cu lu
 - [ ] Obiectele au nume clare (`Dealuri`, `Nor1`…)  
 
 ### 7) Creează tu — peisajul tău
-Schimbă forma peisajului: un deal foarte înalt, o vale adâncă, un nor uriaș. Un coleg trebuie să ghicească ce ai schimbat.
+Schimbă forma peisajului: un deal foarte înalt, o vale adâncă, un nor uriaș. Verifici pe ecran ce ai schimbat.
 
 ---
 
@@ -142,7 +144,7 @@ Schimbă forma peisajului: un deal foarte înalt, o vale adâncă, un nor uriaș
 - [ ] Proportional Editing pornit  
 - [ ] 3 dealuri  
 
-**→ Minim când:** un coleg recunoaște ce ai făcut, fără explicații.
+**→ Minim când:** recunoști pe ecran ce ai făcut, fără explicații.
 
 ### Pasul 2 — Complet
 - [ ] Valea și dealul ascuțit  
@@ -183,5 +185,5 @@ Privește norii pe cer: nu sunt niciodată la fel. Alege unul și încearcă să
 ## Temă
 Alege un obiect moale sau rotunjit din casă (o pernă, o pâine, un pepene) și **modelează-l în Blender**, cu **editare proporțională**.
 - Începe de la o grilă sau o sferă cu multe vârfuri.
-- Folosește cel puțin 3 atenuări diferite (`Shift + O`) și notează-le pe foaie.
+- Folosește cel puțin 3 atenuări diferite (`Shift + O`) și verifică-le pe ecran.
 - Dă fiecărei piese un nume (`F2`) și salvează fișierul `Prenume_Nume_B2_L06_Tema.blend`.

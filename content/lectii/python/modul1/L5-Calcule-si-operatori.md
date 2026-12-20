@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei folosești `+ - * /`, ridicarea la putere `**`, câtul `//` și restul `%`, respecți ordinea operațiilor, folosești parantezele și prescurtările `+=`, `-=`, `*=`. Jocurile calculează tot timpul: viteze, distanțe, scoruri, câte vieți au mai rămas. Restul împărțirii (`%`) se folosește peste tot: ca să afli dacă un număr e par, ca să rotești un personaj sau ca să faci un ceas.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -334,7 +336,7 @@ Scrie un program care:
 **Gata când:**  
 - [ ] Programul citește două numere  
 - [ ] Afișează toate cele 7 operații  
-- [ ] Rezultatele sunt corecte (verifică pe hârtie două dintre ele)  
+- [ ] Rezultatele sunt corecte (verifică două dintre ele în Calculator)  
 - [ ] Fișierul se numește `Prenume_Nume_P1_L5.py`  
 
 ---

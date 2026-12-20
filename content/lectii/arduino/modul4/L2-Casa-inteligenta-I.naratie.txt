@@ -2,7 +2,7 @@ Lecția doi din Modulul patru. Casa inteligentă: lumini și climat.
 
 Astăzi construiești prima parte a unei case inteligente: lumina se aprinde singură, ventilatorul pornește la căldură, iar ecranul arată starea casei. Proiectul se numește Casa inteligentă: lumini și climat. Numele circuitului este: Prenume, linie jos, Nume, linie jos, A patru, linie jos, L zero doi.
 
-Ce facem azi. La final ai două proiecte: Casa inteligentă, partea întâi, cu lampa care se aprinde singură la întuneric, ventilatorul care pornește la căldură și ecranul care arată starea casei, pe pagini, și o alertă de căldură, care scrie prea cald pe ecran și bipăie la fiecare două secunde. Un proiect mare se construiește în etape: azi faci baza, iar în lecția următoare adaugi securitatea, în același circuit. De aceea alegem pinii cu grijă.
+Ce facem azi. La final ai două proiecte: Casa inteligentă, partea întâi, cu lampa care se aprinde singură la întuneric, ventilatorul care pornește la căldură și ecranul care arată starea casei, pe pagini, și o alertă de căldură, care scrie prea cald pe ecran și bipăie la fiecare două secunde. Un proiect mare se construiește în etape: azi faci baza, iar în lecția următoare adaugi securitatea, în același circuit. De aceea alegem pinii cu grijă. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Return oprește o funcție pe loc. Un semn de întrebare între două texte alege unul dintre ele. Două praguri diferite dau histerezis: lampa se aprinde sub un prag și se stinge abia peste altul. Cu millis deosebești apăsarea lungă de cea scurtă. O funcție nouă se adaugă fără să strici restul.
 

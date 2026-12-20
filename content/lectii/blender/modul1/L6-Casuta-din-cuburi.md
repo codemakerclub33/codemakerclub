@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai o căsuță cu proporții bune, cu piesele așezate exact. Clădirile din jocuri și filme se fac exact așa: **forme simple**, așezate precis. Snap-ul te ajută să nu pierzi timp cu mutări „din ochi”.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -21,7 +23,7 @@ La finalul orei ai o căsuță cu proporții bune, cu piesele așezate exact. Cl
 | 10–35 | Corpul și acoperișul |
 | 35–70 | Ușa și ferestrele |
 | 70–95 | Snap și duplicare |
-| 95–120 | Coș de fum, pământ, recap, galerie |
+| 95–120 | Coș de fum, pământ, recap, verifici lucrarea singur |
 
 **Ce ai nevoie:** Blender 4.2 · scena de start
 
@@ -132,7 +134,7 @@ Snap = „magnet” care te ajută să muți exact pe grilă sau pe alte obiecte
 - [ ] Casa stă pe podea  
 - [ ] Acoperișul e centrat  
 
-**→ Minim când:** un coleg recunoaște ce ai făcut, fără explicații.  
+**→ Minim când:** recunoști pe ecran ce ai făcut, fără explicații.  
 
 ### Pasul 2 — Complet
 - [ ] 2–4 ferestre simetrice  

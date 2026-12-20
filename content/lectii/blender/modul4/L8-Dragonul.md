@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai un dragon mic, dintr-o singură jumătate oglindită. Corpul e neted. Muchia aripii rămâne tăioasă, pentru că are crease 1. Stă pe grilă, cu coada în spate.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai un dragon mic, dintr-o singură jumătate oglindită. Corpul 
 | 40–70 | Aripa și crease |
 | 70–95 | Subdivision și capul |
 | 95–110 | Culori, nume |
-| 110–120 | Recap, quiz, galerie |
+| 110–120 | Recap, quiz, verifici lucrarea singur |
 
 **Ce ai nevoie:** Blender 4.2 · fișier nou, General
 
@@ -82,7 +84,7 @@ Dacă Assign nu schimbă nimic, fața nu era selectată. O selectezi și apeși 
 - [ ] Numele din fișier este `Prenume_Nume_B4_L08`  
 
 ### 4) Creează tu — dragonul tău
-Mai extrudezi coada o dată sau schimbi crease între **0.6** și **1**. Un coleg spune dacă aripa e mai ascuțită sau mai moale.
+Mai extrudezi coada o dată sau schimbi crease între **0.6** și **1**. Verifici pe ecran dacă aripa e mai ascuțită sau mai moale.
 
 ---
 
@@ -112,7 +114,7 @@ Mai extrudezi coada o dată sau schimbi crease între **0.6** și **1**. Un cole
 - [ ] Corpul e neted, muchia aripii e ascuțită  
 - [ ] E simetric  
 
-**→ Minim când:** un coleg spune „dragon”, fără explicații.
+**→ Minim când:** pe ecran se citește „dragon”, fără explicații.
 
 ### Pasul 2 — Complet
 - [ ] Coada și creasta sunt extrudate  

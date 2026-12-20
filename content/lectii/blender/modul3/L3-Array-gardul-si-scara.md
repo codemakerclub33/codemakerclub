@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai un ceas rotund, cu 12 semne și două limbi. Semnele vin din **un singur** cub și un **Empty** rotit cu 30°. Modificatorul rămâne în listă: nu apeși **Apply**.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai un ceas rotund, cu 12 semne și două limbi. Semnele vin din 
 | 35–70 | Array: cele 12 semne |
 | 70–95 | Limbile |
 | 95–110 | Ora ta |
-| 110–120 | Recap, quiz, galerie |
+| 110–120 | Recap, quiz, verifici lucrarea singur |
 
 **Ce ai nevoie:** Blender 4.2 · fișier nou, General
 
@@ -100,7 +102,7 @@ Limbile pornesc din centru, pentru că originea a rămas acolo. `Minut` este mai
 - [ ] Numele fișierului este `Prenume_Nume_B3_L03`  
 
 ### 5) Creează tu — ora ta
-Schimbă rotirea celor două limbi, astfel încât ceasul să arate ora ta preferată. Un coleg trebuie să o citească.
+Schimbă rotirea celor două limbi, astfel încât ceasul să arate ora ta preferată. Citești ora pe ecran, din față.
 
 ---
 
@@ -131,7 +133,7 @@ Schimbă rotirea celor două limbi, astfel încât ceasul să arate ora ta prefe
 - [ ] **Relative Offset** este oprit, **Object Offset** este `Centru`  
 - [ ] `Centru` este rotit cu **30°** pe Y  
 
-**→ Minim când:** un coleg spune „ceas”, fără explicații.
+**→ Minim când:** pe ecran se citește „ceas”, fără explicații.
 
 ### Pasul 2 — Complet
 - [ ] `Ora` este mai scurtă decât `Minut`  
@@ -152,12 +154,12 @@ Schimbă rotirea celor două limbi, astfel încât ceasul să arate ora ta prefe
 7. Încă un Empty, `CentruOra`, tot cu **Size = 2**, fără **S**. La Array: **Count = 4**, **Object Offset** = `CentruOra`. **R Y 90 Enter**. Semnele lungi cad la 12, la 3, la 6 și la 9.  
 8. **Shift + A → Mesh → Torus**. **Major Radius = 1.08**, **Minor Radius = 0.05**. **R X 90 Enter**. **F2**: `Rama`. Shade Smooth. Culoare închisă.  
 9. Încă un Torus: **Major Radius = 0.16**, **Minor Radius = 0.025**. **R X 90 Enter**. **Tab**, vedere din față (**1**), **Alt + Z**, **B** pe jumătatea de jos, **X → Vertices**. **Tab**. **G Z 1.2 Enter**. **F2**: `Carlig`.  
-10. Din față, un coleg citește ora. Dacă nu poate, rotești `Ora` și `Minut` cu **R Y**.
+10. Din față, citești ora pe ecran. Dacă nu se citește, rotești `Ora` și `Minut` cu **R Y**.
 
 - [ ] Semnele de minut sunt scurte și dese, iar la 12, 3, 6 și 9 iese câte un semn mai lung  
 - [ ] Rama înconjoară discul, iar cârligul stă sus  
 - [ ] Cele 12 semne, limbile și capacul au rămas  
-- [ ] Un coleg citește ora din față  
+- [ ] Din față, ora se citește pe ecran  
 
 ---
 
@@ -179,6 +181,6 @@ Privește un ceas de perete și spune câte lungimi de semne are: mici, de oră 
 
 ## Temă
 Alege un ceas rotund din casă (de perete, deșteptător sau de mână) și **refă-l în Blender**, cu **Array**.
-- Desenează pe foaie cadranul și locul pieselor care se repetă.  
+- În Blender faci mai întâi o machetă simplă: cadranul și locul pieselor care se repetă.  
 - Construiește-l: un disc și un Array în jurul centrului, cu un Empty.  
 - Dă fiecărei piese un nume (`F2`) și salvează fișierul `Prenume_Nume_B3_L03_Tema.blend`.

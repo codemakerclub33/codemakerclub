@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai un joc cu 2 butoane și 3 LED-uri care decide câștigătorul. Jocurile au **reguli**, iar regulile se scriu cu `if`, `else if` și **bucle**. Aici folosești și **numere aleatorii** (`random`), ca jocul să nu fie la fel de fiecare dată.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -21,7 +23,7 @@ La finalul orei ai un joc cu 2 butoane și 3 LED-uri care decide câștigătorul
 | 10–35 | Circuitul: 2 butoane + 3 LED-uri |
 | 35–65 | `random` + așteptarea semnalului |
 | 65–100 | Câștigător + start greșit |
-| 100–120 | Recap, quiz, turneu în clasă |
+| 100–120 | Recap, quiz, verifici circuitul singur |
 
 **Componente azi:** Arduino Uno · Breadboard · 3 × LED (2 pentru jucători, 1 verde pentru start) · 3 × Resistor 220 Ω · 2 × Pushbutton · fire
 
@@ -255,7 +257,7 @@ Fizic, cei doi jucători apasă butoanele în același timp; folosește cât mai
 - Ce se întâmplă dacă nu pui `randomSeed`?
 
 ## Temă
-Scrie regulile unui joc cu 3 jucători (ce LED-uri și butoane ai nevoie) și desenează schema pe foaie.
+În comentarii scrii regulile unui joc cu 3 jucători (ce LED-uri și butoane ai nevoie). Apoi construiești macheta circuitului în **Tinkercad Circuits**.
 
 ---
 

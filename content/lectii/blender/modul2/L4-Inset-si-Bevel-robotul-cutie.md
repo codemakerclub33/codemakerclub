@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai un robot cu **corp, cap, ochi, gură, antenă, brațe și butoane**, cu colțurile rotunjite. Detaliile mici fac diferența între „cutie” și „personaj”. Rețeta **Inset + Extrude** (din lecția trecută) pune ochi, butoane și ferestre. **Bevel** rotunjește muchiile.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai un robot cu **corp, cap, ochi, gură, antenă, brațe și but
 | 30–50 | Bevel |
 | 50–95 | Robotul, pe rând |
 | 95–110 | Finisaje și creezi tu |
-| 110–120 | Recap, quiz, galerie |
+| 110–120 | Recap, quiz, verifici lucrarea singur |
 
 **Ce ai nevoie:** Blender 4.2 · scena de start
 
@@ -139,7 +141,7 @@ Cu corpul în Edit Mode: **Shift + A → Mesh → Cube** adaugă un cub în acel
 - [ ] Piesele au culori diferite și nume clare  
 
 ### 8) Creează tu — robotul tău
-Fă-l al tău: schimbă proporțiile (cap mai mare, corp mai lat), forma ochilor sau culorile. Un coleg trebuie să ghicească ce ai schimbat.
+Fă-l al tău: schimbă proporțiile (cap mai mare, corp mai lat), forma ochilor sau culorile. Verifici pe ecran ce ai schimbat.
 
 ---
 
@@ -170,7 +172,7 @@ Fă-l al tău: schimbă proporțiile (cap mai mare, corp mai lat), forma ochilor
 - [ ] Ochi cu **I + E**  
 - [ ] **Ctrl + B** pe muchii  
 
-**→ Minim când:** un coleg recunoaște ce ai făcut, fără explicații.
+**→ Minim când:** recunoști pe ecran ce ai făcut, fără explicații.
 
 ### Pasul 2 — Complet
 - [ ] Antenă și brațe  
@@ -210,6 +212,6 @@ Uită-te la jucăriile tale: au muchii rotunjite? Observă cum arată colțurile
 
 ## Temă
 Alege un obiect cu colțuri rotunjite din casă (o telecomandă, o cutie, un aparat mic) și **refă-l în Blender**, cu **Inset**, **Extrude** și **Bevel**.
-- Notează pe foaie câte butoane, goluri sau ieșituri are.
-- Construiește-l și rotunjește colțurile cu `Ctrl + B`; notează valoarea și numărul de segmente folosite.
+- Numeri pe ecran câte butoane, goluri sau ieșituri are, după ce le modelezi.
+- Construiește-l și rotunjește colțurile cu `Ctrl + B`; verifici în Properties valoarea și numărul de segmente folosite.
 - Dă fiecărei piese un nume (`F2`) și salvează fișierul `Prenume_Nume_B2_L04_Tema.blend`.

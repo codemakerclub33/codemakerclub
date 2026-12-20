@@ -2,7 +2,7 @@ Lecția zece. Ghicește numărul.
 
 Aceasta este lecția de final a modulului. Construiești un joc complet. Fișierul se numește: Prenume, linie jos, Nume, linie jos, P doi, linie jos, L zece, punct P Y.
 
-Ce facem azi. La final ai un joc organizat în funcții: număr secret, încercări limitate, indicii prea mic sau prea mare, validarea răspunsurilor, mai multe runde și statistici. Aproape orice joc are aceleași piese: o regulă secretă, răspunsul jucătorului, feedback și scor. Dacă înțelegi jocul Ghicește numărul, poți construi multe alte jocuri.
+Ce facem azi. La final ai un joc organizat în funcții: număr secret, încercări limitate, indicii prea mic sau prea mare, validarea răspunsurilor, mai multe runde și statistici. Aproape orice joc are aceleași piese: o regulă secretă, răspunsul jucătorului, feedback și scor. Dacă înțelegi jocul Ghicește numărul, poți construi multe alte jocuri. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Nu ai instrucțiuni noi. Combini ce știi deja: for, while și break pentru încercările limitate, random și randint pentru numărul secret, isdigit pentru citirea sigură, funcțiile cu def, return și main, și liste pentru statistici.
 
@@ -20,7 +20,7 @@ Al șaselea pas. Statistici și strategie. Păstrezi scorurile într-o listă ș
 
 Al șaptelea pas. Jocul final. Pui totul laolaltă, cu cuvintele și ideile tale.
 
-Al optulea pas. Verificarea modulului. Rezolvi pe foaie, fără să te uiți în lecții. Răspunsurile sunt la final.
+Al optulea pas. Verificarea modulului. Răspunzi pe ecran, în lecție, fără să te uiți în lecțiile trecute. Răspunsurile sunt la final.
 
 Greșeli frecvente. Type Error: ai comparat textul din input cu un număr, deci folosești int. Value Error: ai scris litere unde se așteaptă un număr, deci validezi cu isdigit. Secretul se schimbă la fiecare încercare: l-ai ales în buclă, nu înainte de ea.
 

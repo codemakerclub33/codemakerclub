@@ -2,7 +2,7 @@ Lecția unu din Modulul patru. Ecranul meu de start.
 
 Astăzi începem să facem jocuri adevărate cu Pygame. Proiectul se numește Ecranul meu de start. Fișierul se numește: Prenume, linie jos, Nume, linie jos, P patru, linie jos, L unu, punct P Y.
 
-Ce facem azi. La final ai Pygame instalat, deschizi o fereastră, o ții deschisă cu bucla jocului, o închizi corect, cu butonul X sau cu tasta Escape, schimbi culoarea fundalului, citești tastele și scrii text pe ecran. Orice joc are aceeași structură: o buclă care se repetă de zeci de ori pe secundă. La fiecare repetare, jocul citește ce faci tu, schimbă lumea jocului și desenează totul din nou. Azi construim acest schelet, iar în lecțiile următoare îl umplem cu personaje.
+Ce facem azi. La final ai Pygame instalat, deschizi o fereastră, o ții deschisă cu bucla jocului, o închizi corect, cu butonul X sau cu tasta Escape, schimbi culoarea fundalului, citești tastele și scrii text pe ecran. Orice joc are aceeași structură: o buclă care se repetă de zeci de ori pe secundă. La fiecare repetare, jocul citește ce faci tu, schimbă lumea jocului și desenează totul din nou. Azi construim acest schelet, iar în lecțiile următoare îl umplem cu personaje. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Init pornește Pygame, iar display set mode creează fereastra, cu lățime și înălțime. Bucla jocului este un while care, la fiecare repetare, citește evenimentele. Fill umple ecranul cu o culoare, iar flip arată pe ecran cadrul desenat. KEYDOWN apare când apeși o tastă. Tick limitează jocul la șaizeci de cadre pe secundă. Render creează textul, iar blit îl lipește pe ecran.
 

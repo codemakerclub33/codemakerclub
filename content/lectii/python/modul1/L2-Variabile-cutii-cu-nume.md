@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei știi să creezi o variabilă cu `=`, să o afișezi, să îi schimbi valoarea, să calculezi cu ea și să alegi nume bune pentru variabile. Într-un joc, scorul se schimbă tot timpul. Programul trebuie să îl țină undeva. Locul acela este o **variabilă**. Fără variabile, nu ai jocuri, aplicații sau calculatoare.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -418,7 +420,7 @@ print(a, b, c)
 
 ### Încă două exerciții
 
-**Ce afișează?** Gândește-te și scrie pe foaie ce afișează programul, apoi rulează-l ca să verifici:
+**Ce afișează?** Gândește-te, apoi verifică în Thonny:
 
 ```python
 x = 5

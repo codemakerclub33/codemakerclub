@@ -2,7 +2,7 @@ Lecția nouă din Modulul trei. Panglica magică.
 
 Astăzi legi un inel de LED-uri NeoPixel și faci efecte de lumină. Proiectul se numește Panglica magică. Numele circuitului este: Prenume, linie jos, Nume, linie jos, A trei, linie jos, L zero nouă.
 
-Ce facem azi. La final ai două proiecte: Panglica magică, cu o rază care aleargă, un curcubeu și o respirație de culori, schimbate cu un buton, cu luminozitatea din potențiometru, și un indicator de nivel, care aprinde tot mai multe LED-uri, de la verde la roșu, ca la un VU-metru. Luminile inteligente, pantofii care se aprind și ecranele LED mari folosesc LED-uri adresabile: orice culoare, pe orice LED, cu un singur pin Arduino.
+Ce facem azi. La final ai două proiecte: Panglica magică, cu o rază care aleargă, un curcubeu și o respirație de culori, schimbate cu un buton, cu luminozitatea din potențiometru, și un indicator de nivel, care aprinde tot mai multe LED-uri, de la verde la roșu, ca la un VU-metru. Luminile inteligente, pantofii care se aprind și ecranele LED mari folosesc LED-uri adresabile: orice culoare, pe orice LED, cu un singur pin Arduino. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Obiectul NeoPixel se creează cu numărul de pixeli și pinul. Color primește roșu, verde și albastru, între zero și două sute cincizeci și cinci. Set Pixel Color pune o culoare pe un pixel, de la zero. Show trimite culorile la LED-uri, iar fără el nu se vede nimic. Clear stinge toți pixelii, iar Set Brightness limitează luminozitatea. Condiția i mai mic decât nivelul aprinde doar primii pixeli.
 

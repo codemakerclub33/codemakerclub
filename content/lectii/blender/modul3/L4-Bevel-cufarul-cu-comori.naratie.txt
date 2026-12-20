@@ -2,7 +2,7 @@ Lecția patru. Cufărul cu comori. Bevel.
 
 Astăzi înveți Bevel: rotunjește muchiile. Lumina prinde colțul și obiectul arată făcut, nu tăiat din calculator. Faci un cufăr, cu corp, capac rotund, benzi și câteva monede. Proiectul se numește Cufărul cu comori. Fișierul se numește: Prenume, linie jos, Nume, linie jos, B trei, linie jos, L zero patru, punct blend.
 
-Ce facem azi. La final ai un cufăr cu capac de semicilindru. Muchiile sunt rotunde pentru că Bevel stă în listă. Nu apeși Apply. Înainte de Bevel apeși Control plus A, Scale, altfel rotunjirea iese ovală.
+Ce facem azi. La final ai un cufăr cu capac de semicilindru. Muchiile sunt rotunde pentru că Bevel stă în listă. Nu apeși Apply. Înainte de Bevel apeși Control plus A, Scale, altfel rotunjirea iese ovală. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Add Modifier, Generate, Bevel rotunjește muchiile. Width spune cât de lată este rotunjirea: zero virgulă zero patru pe corp. Segments spune cât de netedă este: unu înseamnă tăiată, trei înseamnă rotundă. Limit Method Angle rotunjește doar muchiile ascuțite. Metallic face materialul metal, pentru monede. Din lecțiile trecute reții Control plus A, Scale. Affect rămâne pe Edges. Dacă este pe Vertices, se rotunjesc doar colțurile.
 
@@ -12,7 +12,7 @@ Al doilea pas. Capacul. Adaugi un cilindru cu treizeci și două de laturi, raza
 
 Al treilea pas. Benzi, lacăt, monede. Un cub subțire, cu X zero virgulă unu, Y unu virgulă douăzeci și opt și Z unu virgulă zero doi, pus la X minus zero virgulă cincizeci și cinci și Z zero virgulă cinci. Control plus A, Scale. Numele este Banda. Bevel cu Width zero virgulă zero unu cinci și Segments doi. O copiezi și o muți cu G, X, unu virgulă unu. Lacătul este un cub mic, X zero virgulă douăzeci și doi, Y zero virgulă zero opt, Z zero virgulă douăzeci și opt, pus la Y zero virgulă șaizeci și șase și Z zero virgulă cinci. Bevel cu Width zero virgulă zero doi și Segments trei. Moneda este un cilindru cu douăzeci și patru de laturi, raza zero virgulă doisprezece și grosimea zero virgulă zero trei, cu Bevel zero virgulă zero zero opt și Segments doi. O copiezi de încă două ori și le așezi în față, rotite puțin. Benzile și lacătul sunt gri închis, cu Metallic unu și Roughness zero virgulă treizeci și cinci. Monedele sunt galbene, cu Metallic unu și Roughness zero virgulă douăzeci și cinci.
 
-Pasul de creație. Muți monedele sau schimbi Width pe corp. Un coleg spune ce s-a schimbat.
+Pasul de creație. Muți monedele sau schimbi Width pe corp. Verifici pe ecran ce s-a schimbat.
 
 Greșeli frecvente. Rotunjirea este ovală: nu ai aplicat scala. Se rotunjesc doar colțurile: Affect este pe Vertices. Capacul este un tub: ai șters fețe, nu vârfuri. Bevel nu se vede pe capac: îl tragi sub Solidify. Muchiile par zdrobite: Width este prea mare, sau bifezi Clamp Overlap. Monedele nu par de aur: Metallic este zero. Ai apăsat Apply: Control plus Z.
 
@@ -22,4 +22,4 @@ Provocare, trei stele. Cufărul deschis. Doar dacă ai terminat varianta complet
 
 Recapitulare. Bevel rotunjește muchiile. Segments trei le face rotunde. Control plus A, Scale vine înainte de Bevel. Angle lasă fețele netede și prinde doar muchiile ascuțite. Metallic unu face aurul și fierul. Apply nu se apasă.
 
-Tema. Alegi un recipient cu capac bombat din casă, o cutie de biscuiți rotundă, un bol cu capac sau o caserolă, și îl refaci în Blender, cu modificatorul Bevel. Desenezi pe foaie recipientul și capacul și marchezi muchiile rotunjite. Construiești corpul și capacul. Control plus A, Scale, apoi Bevel cu Segments cel puțin doi. Dai fiecărei piese un nume, cu F doi, și salvezi fișierul cu numele din lecție, plus Tema. Succes!
+Tema. Alegi un recipient cu capac bombat din casă, o cutie de biscuiți rotundă, un bol cu capac sau o caserolă, și îl refaci în Blender, cu modificatorul Bevel. În Blender faci mai întâi o machetă simplă: recipientul și capacul. Marchezi muchiile rotunjite. Construiești corpul și capacul. Control plus A, Scale, apoi Bevel cu Segments cel puțin doi. Dai fiecărei piese un nume, cu F doi, și salvezi fișierul cu numele din lecție, plus Tema. Succes!

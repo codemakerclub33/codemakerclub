@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei folosești `and`, `or` și `not`, înțelegi tabelele de adevăr, scrii condiții pentru intervale și respecți ordinea în care Python le evaluează. Jocurile și aplicațiile iau decizii cu mai multe condiții deodată: „dacă jucătorul are cheia **și** ușa e aproape”, „dacă are 0 vieți **sau** timpul a expirat”. Fără `and` și `or`, ar trebui să scrii zeci de `if`-uri imbricate.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

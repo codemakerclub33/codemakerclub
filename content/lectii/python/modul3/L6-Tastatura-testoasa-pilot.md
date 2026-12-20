@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei legi o tastă de o funcție cu `onkeypress` / `onkey`, miști țestoasa cu săgețile, schimbi culoarea și grosimea cu litere, cobori și ridici creionul din tastatură, faci țestoasa să meargă singură cu un cronometru (`ontimer`) și construiești o tablă de desen. Jocurile și aplicațiile **reacționează la ce faci tu**: apeși, miști mouse-ul, dai click. Acest mod de lucru se numește **programare cu evenimente**: programul spune „când apeși tasta X, execută funcția Y”. Vei folosi aceeași idee în Pygame.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -540,7 +542,7 @@ Pornește de la Exemplul 8 și fă Tabla de desen **a ta**. Adaugă:
 3. Adaugă o tastă `"t"` care face pasul `sus` de **trei ori mai mare**, păstrat într-un dicționar `setari`, și o tastă `"n"` care îl readuce la normal.  
 4. Adaugă o tastă care desenează un **pătrat** în locul țestoasei.  
 5. **Bonus:** fă un **labirint simplu**: desenează 4 pereți și conduci țestoasa cu săgețile.  
-6. Pe foaie, răspunde: de ce nu scriem paranteze după numele funcției în `onkeypress(sus, "Up")`? La ce folosește `screen.listen()`? Ce diferență este între `onkey` și `onkeypress`?  
+6. În comentarii, în Thonny, răspunde: de ce nu scriem paranteze după numele funcției în `onkeypress(sus, "Up")`? La ce folosește `screen.listen()`? Ce diferență este între `onkey` și `onkeypress`?  
 7. Salvează totul ca `Tema_P3_L6_Prenume_Nume.py`.
 
 ### Exemple pentru acasă

@@ -2,7 +2,7 @@ Lecția șase din Modulul trei. Tabla de desen.
 
 Până acum țestoasa făcea exact ce scria în program, de la început până la sfârșit. Azi ea ascultă de tine: apeși o săgeată și ea merge, apeși o literă și își schimbă culoarea. Așa începe orice joc: programul așteaptă ce faci tu. Proiectul se numește Tabla de desen. Fișierul se numește: Prenume, linie jos, Nume, linie jos, P trei, linie jos, L șase, punct P Y.
 
-Ce facem azi. La final legi o tastă de o funcție, miști țestoasa cu săgețile, schimbi culoarea și grosimea cu litere, cobori și ridici creionul din tastatură, faci țestoasa să meargă singură cu un cronometru și construiești o tablă de desen. Acest mod de lucru se numește programare cu evenimente: programul spune, când apeși tasta, execută funcția. Vei folosi aceeași idee în Pygame.
+Ce facem azi. La final legi o tastă de o funcție, miști țestoasa cu săgețile, schimbi culoarea și grosimea cu litere, cobori și ridici creionul din tastatură, faci țestoasa să meargă singură cu un cronometru și construiești o tablă de desen. Acest mod de lucru se numește programare cu evenimente: programul spune, când apeși tasta, execută funcția. Vei folosi aceeași idee în Pygame. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Screen punct listen: ecranul începe să asculte tastatura. Screen punct on key press: leagă tasta de o funcție și se repetă cât ții tasta apăsată. Screen punct on key: funcția rulează o singură dată, când lași tasta. T punct is down: răspunde adevărat dacă creionul este jos. T punct clear șterge desenul, iar t punct home mută țestoasa în centru. Screen punct on timer apelează o funcție peste un număr de milisecunde.
 

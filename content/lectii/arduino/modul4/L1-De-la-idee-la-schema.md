@@ -9,7 +9,9 @@
 ---
 
 ## Ce facem azi
-La finalul orei ai **planul** unui proiect: o idee clară în două propoziții, lista de piese, tabelul de pini, schema desenată și un **program de test** care verifică piesele pe rând. Inginerii petrec mai mult timp **planificând** decât lipind fire: un proiect cu plan se termină, unul fără plan se blochează la jumătate și nu mai știi ce fir merge unde.
+La finalul orei ai **planul** unui proiect: o idee clară în două propoziții, lista de piese, tabelul de pini, schema în Tinkercad și un **program de test** care verifică piesele pe rând. Inginerii petrec mai mult timp **planificând** decât lipind fire: un proiect cu plan se termină, unul fără plan se blochează la jumătate și nu mai știi ce fir merge unde.
+
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
 
 ---
 
@@ -21,7 +23,7 @@ La finalul orei ai **planul** unui proiect: o idee clară în două propoziții,
 | 15–40 | Alegem ideea |
 | 40–75 | Tabelul de pini și schema |
 | 75–110 | Programul de test |
-| 110–120 | Recap, galerie · **Bonus ★★★** pentru cine termină devreme |
+| 110–120 | Recap, verifici circuitul singur · **Bonus ★★★** pentru cine termină devreme |
 
 **Componente azi:** Arduino Uno · Breadboard · LED + Resistor 220 Ω · Pushbutton · Piezo · piese după ideea ta (le alegi în lecție) · Micro Servo (doar la Bonus) · fire
 
@@ -31,7 +33,7 @@ La finalul orei ai **planul** unui proiect: o idee clară în două propoziții,
 
 | Ce scriem | Ce face | Exemplu |
 |-----------|---------|---------|
-| tabelul de pini | Hârtia în care fiecare piesă primește **un pin**, fără conflicte | `TMP36 → A1`, `LED → 7` |
+| tabelul de pini | Comentariile în care fiecare piesă primește **un pin**, fără conflicte | `TMP36 → A1`, `LED → 7` |
 | `void testLed()` | Câte o funcție de test pentru fiecare piesă | `testLed();` în `setup()` |
 | `Serial.println(...)` | Mesaje care îți spun ce test rulează | `Serial.println("Test LED...");` |
 | `condiție ? text1 : text2` | Alege între două texte, într-o singură linie | `digitalRead(BUTON) == LOW ? "APASAT" : "liber"` |
@@ -70,15 +72,15 @@ Exemple de idei, ca inspirație:
 **Regulă:** proiectul tău trebuie să aibă cel puțin **2 intrări** și **2 ieșiri diferite**. Alege ceva ce poți termina în 4–5 ore în total.
 
 ### 3) Descrierea în 2 propoziții
-Completează:
+Completează în comentarii, deasupra codului:
 
-> **Proiectul se numește** ____________.  
-> **Când** ____________ (intrare), **atunci** ____________ (ieșire).
+> **Proiectul se numește** …  
+> **Când** … (intrare), **atunci** … (ieșire).
 
 Exemplu: „Sera automată. Când pământul e uscat, se aprinde un LED, iar când e cald pornește ventilatorul.”
 
 ### 4) Lista de componente
-Scrie fiecare piesă și **de câte ori** o ai nevoie:
+În comentarii scrii fiecare piesă și **de câte ori** o ai nevoie:
 
 | Piesă | Cantitate | Rol |
 |-------|-----------|-----|
@@ -88,7 +90,7 @@ Scrie fiecare piesă și **de câte ori** o ai nevoie:
 | … | | |
 
 ### 5) Tabelul de pini
-Cea mai importantă hârtie din proiect. Alocă **câte un pin** fiecărei piese:
+Cel mai important tabel din proiect. Îl scrii în comentarii, deasupra codului. Alocă **câte un pin** fiecărei piese:
 
 | Piesă | Pin Arduino | Tip |
 |-------|-------------|-----|
@@ -109,8 +111,8 @@ Cea mai importantă hârtie din proiect. Alocă **câte un pin** fiecărei piese
 | LCD-ul consumă **6 pini** (12, 11, 5, 4, 3, 2) | planifică restul |
 | A0–A5 pot fi și pini digitali | util când rămâi fără pini |
 
-### 6) Schema pe hârtie
-Desenează o schemă simplă: Arduino la mijloc, piesele în jur, cu liniile firelor și etichetele pinilor. Nu trebuie să fie perfectă, dar trebuie să se **înțeleagă**.
+### 6) Schema în Tinkercad
+În **Tinkercad Circuits** faci schema ca machetă: Arduino la mijloc, piesele în jur, firele trase și etichetele pinilor. Încă nu scrii programul mare. Schema trebuie să se **înțeleagă**.
 
 ### 7) Complet — programul de test
 Înainte de program mare, verifici piesele **pe rând**. Un program de test îți spune imediat dacă o piesă sau un fir sunt greșite:
@@ -188,7 +190,7 @@ Fiecare piesă are **propria funcție de test**. Adaugi altele (servo, LCD, moto
 | | Ce trebuie |
 |--|------------|
 | **Minim** | Idee în 2 propoziții + piese + tabel de pini |
-| **Complet** | Minim + schema desenată + program de test pe piese |
+| **Complet** | Minim + schema în Tinkercad + program de test pe piese |
 
 ### Pasul 1 — Minim
 - [ ] Ideea în 2 propoziții  
@@ -196,7 +198,7 @@ Fiecare piesă are **propria funcție de test**. Adaugi altele (servo, LCD, moto
 - [ ] Tabelul de pini fără conflicte  
 
 ### Pasul 2 — Complet
-- [ ] Schema desenată  
+- [ ] Schema în Tinkercad  
 - [ ] Program de test care compilează și rulează  
 - [ ] Numele `A4_L01` e corect
 
@@ -227,7 +229,7 @@ La proiectele reale se mai adaugă: sursa de alimentare, cutia (carcasa), lipitu
 - Ce pini nu-i folosești niciodată pentru piese, și de ce?  
 
 ## Temă
-Alege și **scrie** ideea proiectului tău final (lecția 9) și arată-o unui adult: se înțelege clar ce face?
+Alege ideea proiectului tău final (lecția 9). O scrii în comentarii, în două propoziții, apoi o recitești: se înțelege clar ce face?
 
 ---
 

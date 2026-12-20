@@ -1,8 +1,8 @@
 Lecția nouă. Poza finală.
 
-Astăzi transformi scena trei D într-o imagine reală, pe care o poți trimite prietenilor. Procesul se numește randare, în engleză render. Proiectul se numește Poza finală. Obții două fișiere: Prenume, linie jos, Nume, linie jos, B unu, linie jos, L nouă, punct blend, și același nume cu punct P N G.
+Astăzi transformi scena trei D într-o imagine reală, pe care o salvezi pe calculator. Procesul se numește randare, în engleză render. Proiectul se numește Poza finală. Obții două fișiere: Prenume, linie jos, Nume, linie jos, B unu, linie jos, L nouă, punct blend, și același nume cu punct P N G.
 
-Ce facem azi. La final ai o imagine salvată, în format P N G, cu scena ta. Până acum ai lucrat în viewport. Randarea face imaginea finală: calculează lumina, umbrele și reflexiile cu mare atenție. Este fotografia scenei tale.
+Ce facem azi. La final ai o imagine salvată, în format P N G, cu scena ta. Până acum ai lucrat în viewport. Randarea face imaginea finală: calculează lumina, umbrele și reflexiile cu mare atenție. Este fotografia scenei tale. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. F doisprezece randează imaginea. Image, apoi Save As, o salvează. EEVEE și Cycles sunt cele două motoare de randare: EEVEE este rapid, Cycles este realist. La Output alegi rezoluția. La Film, bifa Transparent face fundalul transparent.
 
@@ -16,11 +16,11 @@ Al treilea pas. Cele două motoare. EEVEE este rapid, durează secunde, arată f
 
 Al patrulea pas. Rezoluția, în Properties, la fila Output, cea cu imprimanta. Resolution X și Y recomandate: o mie nouă sute douăzeci pe o mie optzeci. Resolution procent: cincizeci la sută pentru teste și o sută la sută pentru imaginea finală. Frame Range nu ne interesează, pentru că facem o singură imagine. Truc: testează cu cincizeci la sută, ca să mergi rapid, iar pentru poza finală treci la o sută la sută.
 
-Al cincilea pas. Experiment cu Cycles. Alegi Cycles ca motor. În panoul Sampling, la rândul Render, pui Max Samples la șaizeci și patru. Tot acolo bifezi Denoise, sub Max Samples, ca imaginea să arate curat și cu puține puncte. Apeși F doisprezece. Compari cu EEVEE: sunt umbrele și reflexiile mai fine? Notezi cât a durat. Dacă este prea lent, scazi Resolution procent.
+Al cincilea pas. Experiment cu Cycles. Alegi Cycles ca motor. În panoul Sampling, la rândul Render, pui Max Samples la șaizeci și patru. Tot acolo bifezi Denoise, sub Max Samples, ca imaginea să arate curat și cu puține puncte. Apeși F doisprezece. Compari cu EEVEE: sunt umbrele și reflexiile mai fine? Verifici cât a durat. Dacă este prea lent, scazi Resolution procent.
 
 Al șaselea pas, pentru varianta completă. Fundal transparent. Vrei tabăra fără cer, ca să lipești tabăra pe altă imagine. În Properties, la fila Render, derulezi în jos până la panoul Film, îl deschizi cu săgeata și bifezi Transparent. Apoi mergi la fila Output, cea cu imprimanta, panoul Output, și în File Format alegi P N G, iar la Color alegi R G B A. Apeși F doisprezece și salvezi. În editorul de imagini vezi pătrățele gri și albe în loc de fundal.
 
-Pasul de creație. Trei poze, trei povești. Faci trei poze ale aceleiași scene și schimbi de fiecare dată un singur lucru: culoarea cerului, unghiul camerei și lumina. Randezi cu EEVEE, la o mie două sute optzeci pe șapte sute douăzeci, și salvezi imaginile cu litere în nume. Pe o foaie notezi ce ai schimbat și care poză îți place cel mai mult.
+Pasul de creație. Trei poze, trei povești. Faci trei poze ale aceleiași scene și schimbi de fiecare dată un singur lucru: culoarea cerului, unghiul camerei și lumina. Randezi cu EEVEE, la o mie două sute optzeci pe șapte sute douăzeci, și salvezi imaginile cu litere în nume. Compari cele trei poze pe ecran și alegi care îți place cel mai mult.
 
 Greșeli frecvente. Imaginea este neagră: camera nu vede nimic sau lumina lipsește. Randarea durează o veșnicie: ai Cycles cu multe Samples, treci pe EEVEE sau scade Samples. Fișierul nu a fost salvat: randarea nu se salvează automat, folosește Image, Save As. Imaginea este mică: rezoluția este prea mică sau procentul este cincizeci. Fundalul nu este transparent: lipsește Film, Transparent sau formatul P N G cu R G B A.
 

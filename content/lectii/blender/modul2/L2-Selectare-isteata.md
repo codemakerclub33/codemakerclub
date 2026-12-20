@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai un **peisaj 3D** cu dealuri, un munte, o vale și un lac, făcut dintr-o singură grilă. Un model are sute de piese. Dacă le selectezi pe rând, pierzi mult timp. Metodele isteațe fac același lucru dintr-o singură mișcare.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai un **peisaj 3D** cu dealuri, un munte, o vale și un lac, fă
 | 25–50 | Box select, Shift, A / Alt + A, X-ray |
 | 50–75 | Bucla de muchii, selectare legată, inversare |
 | 75–105 | Peisajul din grilă |
-| 105–120 | Recap, quiz, galerie |
+| 105–120 | Recap, quiz, verifici lucrarea singur |
 
 **Ce ai nevoie:** Blender 4.2 · scena de start (cubul de start îl ștergi)
 
@@ -166,7 +168,7 @@ Pune totul laolaltă:
 - [ ] Am o grilă 10 × 10  
 - [ ] Am făcut 2 dealuri cu Box select  
 
-**→ Minim când:** un coleg recunoaște ce ai făcut, fără explicații.
+**→ Minim când:** recunoști pe ecran ce ai făcut, fără explicații.
 
 ### Pasul 2 — Complet
 - [ ] Am folosit **Alt + click**, **L** și **Ctrl + I**  
@@ -204,6 +206,6 @@ Privește un peisaj real, pe fereastră sau într-o poză. Care sunt „dealuril
 
 ## Temă
 Alege un loc cunoscut (o curte, un parc, o piață) și **refă-l ca relief în Blender**, pe o grilă.
-- Schițează pe foaie unde sunt dealurile, apa și zonele plate.
-- Construiește relieful cu cel puțin două metode de selectare din lecție (box, buclă sau `L`) și notează-le pe foaie.
+- În Blender așezi pe grilă dealurile, apa și zonele plate, apoi verifici de sus.
+- Construiește relieful cu cel puțin două metode de selectare din lecție (box, buclă sau `L`) și verifică-le pe ecran.
 - Dă fiecărei piese un nume (`F2`) și salvează fișierul `Prenume_Nume_B2_L02_Tema.blend`.

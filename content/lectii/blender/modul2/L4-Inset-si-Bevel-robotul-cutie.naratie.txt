@@ -2,7 +2,7 @@ Lecția patru. Robotul cutie. Inset, Extrude și Bevel.
 
 Astăzi construiești un personaj cu unelte de detaliu: Inset și Extrude pentru ochi și butoane, Bevel pentru colțuri rotunjite, ca la jucăriile din plastic. Începi de la două cuburi și termini cu un robot simpatic. Proiectul se numește Robotul cutie. Fișierul se numește: Prenume, linie jos, Nume, linie jos, B doi, linie jos, L patru, punct blend.
 
-Ce facem azi. La final ai un robot cu corp, cap, ochi, gură, antenă, brațe și butoane, cu colțurile rotunjite. Detaliile mici fac diferența între o cutie și un personaj. Rețeta Inset plus Extrude, din lecția trecută, pune ochi, butoane și ferestre. Bevel rotunjește muchiile.
+Ce facem azi. La final ai un robot cu corp, cap, ochi, gură, antenă, brațe și butoane, cu colțurile rotunjite. Detaliile mici fac diferența între o cutie și un personaj. Rețeta Inset plus Extrude, din lecția trecută, pune ochi, butoane și ferestre. Bevel rotunjește muchiile. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. I și apoi E, împreună, fac un chenar și apoi trag sau împing fața: ochi, butoane, ferestre. Control plus B este Bevel și rotunjește muchiile selectate. Rotița mouse-ului în timpul Bevel schimbă numărul de segmente. Shift plus A în Edit Mode adaugă o piesă nouă în același obiect. Control plus A, apoi Scale, fixează scara unui obiect: obiectul arată la fel, dar scara devine unu, iar măsurătorile din Edit Mode ies exacte.
 
@@ -20,7 +20,7 @@ Al șaselea pas. Butoanele de pe piept. Cu corpul în Edit Mode, Shift plus A, M
 
 Al șaptelea pas, varianta completă. Rotunjim și colorăm. În Object Mode selectezi corpul și apoi, cu Control plus click în Outliner, și capul. Tab, A, Control plus B, scrii zero virgulă unu, alegi trei segmente cu rotița și Enter. Ca în Modulul unu, lecția șapte, faci un material pentru corp, unul pentru ochi și unul pentru butoane. Dai nume pieselor cu F doi.
 
-Pasul de creație. Faci robotul al tău: schimbi proporțiile, forma ochilor sau culorile. Un coleg trebuie să ghicească ce ai schimbat.
+Pasul de creație. Faci robotul al tău: schimbi proporțiile, forma ochilor sau culorile. Verifici pe ecran ce ai schimbat.
 
 Greșeli frecvente. Bevel-ul face o formă ciudată: ai selectat și piese din interior. Inset-ul iese din față: scrie numărul, nu folosi mouse-ul. Ochiul iese în loc să intre: ai scris numărul pozitiv, nu minus. Brațele se intersectează cu corpul: nu ai extrudat suficient. Prea multe piese: prea multe segmente la Bevel. Piesele nu se potrivesc: verifică din față și din lateral.
 
@@ -30,4 +30,4 @@ Provocare, trei stele. Familia de roboți. Doar dacă ai terminat varianta compl
 
 Recapitulare. I este inset, E este extrude. Inset plus Extrude negativ face adâncitură, iar pozitiv face ieșitură. Control plus B rotunjește muchiile. Shift plus A în Edit Mode adaugă piese în același obiect. Verifici mereu din față și din lateral.
 
-Tema. Alegi un obiect cu colțuri rotunjite din casă, o telecomandă, o cutie sau un aparat mic, și îl refaci în Blender cu Inset, Extrude și Bevel. Notezi pe foaie câte butoane, goluri sau ieșituri are. Rotunjești colțurile cu Control plus B și notezi valoarea și numărul de segmente. Dai nume pieselor și salvezi fișierul cu numele din lecție, plus Tema. Succes!
+Tema. Alegi un obiect cu colțuri rotunjite din casă, o telecomandă, o cutie sau un aparat mic, și îl refaci în Blender cu Inset, Extrude și Bevel. Numeri pe ecran câte butoane, goluri sau ieșituri are, după ce le modelezi. Rotunjești colțurile cu Control plus B și verifici în Properties valoarea și numărul de segmente. Dai nume pieselor și salvezi fișierul cu numele din lecție, plus Tema. Succes!

@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei folosești `while` cu o condiție, ai grijă ca bucla să se **oprească**, citești date până când utilizatorul scrie ce trebuie și alegi între `for` și `while`. Un joc rulează „cât timp jucătorul mai are vieți”. O aplicație cere parola „cât timp nu este corectă”. Nu știi dinainte câte încercări vor fi, de aceea ai nevoie de `while`.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

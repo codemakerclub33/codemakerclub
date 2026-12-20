@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei folosești variabila `i` din bucla `for` ca să schimbi lungimea, culoarea și grosimea liniei, desenezi spirale și rozete, folosești o buclă în altă buclă și construiești un desen cu mai multe brațe colorate. În jocuri și în grafică, un model frumos se repetă de multe ori. Dacă înțelegi cum o variabilă dintr-o buclă „creează” modele, poți desena aproape orice: de la o tapetă la un fulg de zăpadă.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

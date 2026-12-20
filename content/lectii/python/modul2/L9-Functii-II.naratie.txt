@@ -2,7 +2,7 @@ Lecția nouă. Calculatorul cu funcții.
 
 Astăzi faci funcțiile să lucreze împreună și îți organizezi programul. Proiectul se numește Calculatorul cu funcții. Fișierul se numește: Prenume, linie jos, Nume, linie jos, P doi, linie jos, L nouă, punct P Y.
 
-Ce facem azi. La final dai liste ca parametri, returnezi mai multe valori, apelezi funcții din alte funcții, folosești argumente cu nume, documentezi o funcție, validezi datele introduse și organizezi un program cu o funcție main. Programele mari nu sunt scrise într-un singur bloc lung, ci din piese mici, fiecare cu un rol. Așa le poți testa pe rând, le poți reutiliza și le înțelegi mai ușor. Aceasta este arta de a organiza codul.
+Ce facem azi. La final dai liste ca parametri, returnezi mai multe valori, apelezi funcții din alte funcții, folosești argumente cu nume, documentezi o funcție, validezi datele introduse și organizezi un program cu o funcție main. Programele mari nu sunt scrise într-un singur bloc lung, ci din piese mici, fiecare cu un rol. Așa le poți testa pe rând, le poți reutiliza și le înțelegi mai ușor. Aceasta este arta de a organiza codul. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. O funcție poate primi o listă ca parametru. Return poate trimite două valori deodată. Argumentele pot avea nume și le dai în orice ordine. Descrierea unei funcții se scrie între ghilimele triple, chiar sub def. Funcția main adună tot programul și se apelează o singură dată.
 

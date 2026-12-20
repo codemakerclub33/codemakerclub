@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai o lampă a cărei lumină crește sau scade când rotești potențiometrul. Până acum totul era **aprins / stins**. Lumea reală e plină de **valori între**: volum, lumină, viteză. Azi înveți cum citește Arduino o valoare între 0 și 1023 și cum o trimite înapoi ca „aproape aprins”.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

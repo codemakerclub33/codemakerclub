@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai un castel văzut noaptea. Două turnuri sunt același obiect, legat. Între ele e un zid cu poartă. În ferestre stă o lumină caldă. Cerul rămâne întunecat.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai un castel văzut noaptea. Două turnuri sunt același obiect,
 | 35–65 | Alt + D, al doilea turn |
 | 65–90 | Zidul și poarta |
 | 90–110 | Noapte și ferestre |
-| 110–120 | Recap, quiz, galerie |
+| 110–120 | Recap, quiz, verifici lucrarea singur |
 
 **Ce ai nevoie:** Blender 4.2 · fișier nou, General
 
@@ -89,7 +91,7 @@ Dacă zidul dispare, Boolean e pe Intersect. Îl pui pe **Difference**.
 - [ ] Numele din fișier este `Prenume_Nume_B4_L09`  
 
 ### 5) Creează tu — castelul tău
-Adaugă încă o fereastră cu **Alt + D** sau schimbă înălțimea turnului. Pentru că sunt legate, măsori o dată. Un coleg spune câte ferestre luminoase vede.
+Adaugă încă o fereastră cu **Alt + D** sau schimbă înălțimea turnului. Pentru că sunt legate, măsori o dată. Numeri pe ecran câte ferestre luminoase se văd.
 
 ---
 
@@ -119,7 +121,7 @@ Adaugă încă o fereastră cu **Alt + D** sau schimbă înălțimea turnului. P
 - [ ] Crenelurile stau pe vârf  
 - [ ] O modificare pe unul se vede la amândoi  
 
-**→ Minim când:** un coleg spune „castel”, fără explicații.
+**→ Minim când:** pe ecran se citește „castel”, fără explicații.
 
 ### Pasul 2 — Complet
 - [ ] Zidul dintre turnuri are o poartă goală  

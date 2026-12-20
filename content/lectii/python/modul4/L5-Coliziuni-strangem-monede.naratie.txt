@@ -2,7 +2,7 @@ Lecția cinci din Modulul patru. Strânge monedele.
 
 Astăzi înveți cum afli dacă două lucruri se ating. Proiectul se numește Strânge monedele. Fișierul se numește: Prenume, linie jos, Nume, linie jos, P patru, linie jos, L cinci, punct P Y.
 
-Ce facem azi. La final verifici dacă două dreptunghiuri se ating, cu colliderect, dacă un punct este într-un dreptunghi, cu collidepoint, cauți într-o listă, cu collidelist, blochezi personajul la pereți, strângi obiecte dintr-o listă și construiești un joc cu monede și timp. Fără coliziuni, un joc nu are reguli: personajul ar trece prin pereți și ar ignora monedele și inamicii.
+Ce facem azi. La final verifici dacă două dreptunghiuri se ating, cu colliderect, dacă un punct este într-un dreptunghi, cu collidepoint, cauți într-o listă, cu collidelist, blochezi personajul la pereți, strângi obiecte dintr-o listă și construiești un joc cu monede și timp. Fără coliziuni, un joc nu are reguli: personajul ar trece prin pereți și ar ignora monedele și inamicii. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Colliderect spune dacă două dreptunghiuri se suprapun. Collidepoint spune dacă un punct este în interiorul unui dreptunghi, de exemplu mouse-ul pe un buton. Collidelist dă numărul primului dreptunghi atins din listă, sau minus unu dacă nu atinge nimic, iar collidelistall dă lista celor atinse. Cu monede, două puncte, două puncte, ramase, schimbi lista existentă, ca să scoți monedele luate. Imunitatea înseamnă că loviturile se numără doar după o pauză. Time time dă secundele trecute, pentru cronometru.
 

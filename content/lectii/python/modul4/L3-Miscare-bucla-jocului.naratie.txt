@@ -2,7 +2,7 @@ Lecția trei din Modulul patru. Mingile care ricoșează.
 
 Astăzi pui lucrurile în mișcare. Proiectul se numește Mingile care ricoșează. Fișierul se numește: Prenume, linie jos, Nume, linie jos, P patru, linie jos, L trei, punct P Y.
 
-Ce facem azi. La final miști obiecte schimbând x și y la fiecare cadru, le faci să ricoșeze, să cadă și să lase o urmă, iar mai multe mingi le ții într-o listă. Toate jocurile se mișcă: personajele aleargă, gloanțele zboară, mașinile circulă. Ecranul tău este ca un film: de șaizeci de ori pe secundă desenezi aceeași scenă, cu obiectele puțin mutate, iar ochiul vede mișcare.
+Ce facem azi. La final miști obiecte schimbând x și y la fiecare cadru, le faci să ricoșeze, să cadă și să lase o urmă, iar mai multe mingi le ții într-o listă. Toate jocurile se mișcă: personajele aleargă, gloanțele zboară, mașinile circulă. Ecranul tău este ca un film: de șaizeci de ori pe secundă desenezi aceeași scenă, cu obiectele puțin mutate, iar ochiul vede mișcare. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. X plus egal viteza mută obiectul la fiecare cadru. Când schimbi semnul vitezei, obiectul ricoșează la margine. Get rect dă dreptunghiul unei imagini, pe care îl folosim ca poziție. O listă de dicționare păstrează mai multe mingi, iar un for le parcurge. Set alpha face un strat semitransparent, bun pentru urme. Gravitația înseamnă că viteza crește la fiecare cadru. Random alege valori la întâmplare.
 

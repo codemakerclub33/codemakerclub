@@ -2,7 +2,7 @@ Lecția zece. Dormitorul. Proiectul final al modulului trei.
 
 Gogoașa, ghiveciul, ceasul, cufărul, cheia, barca, ochelarii, acvariul și lanterna stau în fișiere separate. Azi le aduci într-un dormitor, noaptea, și lanterna luminează camera. Proiectul se numește Dormitorul. Fișierul se numește: Prenume, linie jos, Nume, linie jos, B trei, linie jos, L unu zero, punct blend. Poza are același nume, cu punct p n g.
 
-Ce facem azi. La final ai o cameră cu pat, noptieră și cinci lucruri făcute în modul. Le aduci cu Append, nu le modelezi din nou. În Rendered, lanterna aprinde noptiera. Restul camerei rămâne întunecat. Dacă îți lipsește un fișier, refaci varianta minim din lecția respectivă.
+Ce facem azi. La final ai o cameră cu pat, noptieră și cinci lucruri făcute în modul. Le aduci cu Append, nu le modelezi din nou. În Rendered, lanterna aprinde noptiera. Restul camerei rămâne întunecat. Dacă îți lipsește un fișier, refaci varianta minim din lecția respectivă. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. File, Append, aduce obiecte dintr-un alt blend. Panoul N, Dimensions, spune cât de mari sunt. Zero de la numpad arată vederea camerei. F doisprezece randează poza. Din lecția trecută reții World mic, ca lanterna să rămână sursa de lumină.
 
@@ -22,4 +22,4 @@ Provocare, trei stele. Noptiera aprinsă. Doar dacă ai terminat varianta comple
 
 Recapitulare, tot modulul. Subdivision rotunjește cușca, la gogoașă. Solidify dă grosime, la ghiveci. Array repetă în cerc, la ceas. Bevel înmoaie muchiile, la cufăr. Boolean taie, la cheie. Curbele fac carena, la barcă. Transmission face sticla, la ochelari. I O R deosebește sticla de apă, la acvariu. Emission strălucește, Point și Spot luminează, la lanternă. Append aduce piesele într-o singură scenă, la dormitor.
 
-Tema. Alegi noptiera din camera ta și o refaci în Blender, cu o lampă și un obiect mic de pe ea. Desenezi pe foaie noptiera, lampa și obiectul și marchezi unde cade lumina. Lampa are un Point sau un Spot. World rămâne întunecat. În Rendered, obiectul mic este luminat. Dai fiecărei piese un nume, cu F doi. Salvezi fișierul cu numele din lecție, plus Tema, și poza cu punct p n g. Succes!
+Tema. Alegi noptiera din camera ta și o refaci în Blender, cu o lampă și un obiect mic de pe ea. În Blender faci mai întâi o machetă simplă: noptiera, lampa și obiectul. Marchezi unde cade lumina, în Rendered. Lampa are un Point sau un Spot. World rămâne întunecat. În Rendered, obiectul mic este luminat. Dai fiecărei piese un nume, cu F doi. Salvezi fișierul cu numele din lecție, plus Tema, și poza cu punct p n g. Succes!

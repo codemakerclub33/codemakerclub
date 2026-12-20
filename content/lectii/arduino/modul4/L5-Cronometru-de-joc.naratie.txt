@@ -2,7 +2,7 @@ Lecția cinci din Modulul patru. Cronometru de joc.
 
 Astăzi construiești un cronometru cu ecran, pornire, oprire, tur și numărătoare inversă pentru jocuri de societate. Totul cu millis. Proiectul se numește Cronometru de joc. Numele circuitului este: Prenume, linie jos, Nume, linie jos, A patru, linie jos, L zero cinci.
 
-Ce facem azi. La final ai două proiecte: un cronometru de joc, cu pornire și oprire, tur, reset și numărătoare inversă de treizeci de secunde cu buzzer, și un cronometru de șah pentru doi jucători, cu câte șaizeci de secunde fiecare. Placa numără timpul, citește butoanele și actualizează ecranul în același timp, fără pauze lungi.
+Ce facem azi. La final ai două proiecte: un cronometru de joc, cu pornire și oprire, tur, reset și numărătoare inversă de treizeci de secunde cu buzzer, și un cronometru de șah pentru doi jucători, cu câte șaizeci de secunde fiecare. Placa numără timpul, citește butoanele și actualizează ecranul în același timp, fără pauze lungi. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Millis minus start arată cât timp a trecut de la un moment notat. Împărțirea întreagă și restul ei transformă milisecundele în minute și secunde. Tipul pentru numere mari, fără minus, este potrivit pentru timp. Cu semnul întrebării și două puncte alegi între două valori, într-o singură linie. O variabilă cu valorile zero, unu și doi ține minte al cui este rândul. Diferența dintre acum și ultima trecere arată cât timp a trecut prin bucla principală.
 

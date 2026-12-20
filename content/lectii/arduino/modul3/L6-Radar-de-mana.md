@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai **două proiecte**: **Radarul** (un senzor de distanță pe un servo, care scanează 0–180°, dă alerta când găsește ceva aproape și reține unghiul obiectului celui mai apropiat) și un **radar care arată spre țintă**: după scanare se oprește exact în direcția obiectului. Radarele, sonarele și LIDAR-ul mașinilor autonome fac același lucru: **rotesc un senzor** și construiesc o „hartă” a ce e în jur.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai **două proiecte**: **Radarul** (un senzor de distanță pe u
 | 25–50 | **Proiectul 1** · scanarea 0–180° și funcția `scaneaza` |
 | 50–75 | **Proiectul 1** · alertă și cel mai apropiat obiect |
 | 75–110 | **Proiectul 2** · radarul care arată spre țintă |
-| 110–120 | Recap, quiz, galerie · **Bonus ★★★** pentru cine termină devreme |
+| 110–120 | Recap, quiz, verifici circuitul singur · **Bonus ★★★** pentru cine termină devreme |
 
 **Componente azi:** Arduino Uno · Breadboard · Micro Servo · HC-SR04 · LED roșu · Resistor 220 Ω · Piezo · Pushbutton (doar la Bonus) · fire
 
@@ -381,7 +383,7 @@ Servo-urile mici vibrează și pot strica măsurătorile; fixează senzorul bine
 - Ce se întâmplă dacă uiți `celMaiApropiat = 999;` la începutul scanării?  
 
 ## Temă
-Desenează pe hârtie o „hartă” de radar în formă de semicerc și marchează unde ar apărea 3 obiecte.
+În **Tinkercad 3D Design** faci o hartă de radar în formă de semicerc și marchezi unde ar apărea 3 obiecte. Apoi compari cu unghiurile din Serial Monitor.
 
 ---
 

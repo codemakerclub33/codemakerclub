@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai un ghiveci cu pereți groși, pământ și un cactus cu două brațe. Cilindrul pornește fără capac. **Solidify** îi face pereții și fundul. Modificatorul rămâne în listă: nu apeși **Apply**.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai un ghiveci cu pereți groși, pământ și un cactus cu două
 | 35–70 | Pământul și cactusul |
 | 70–95 | Brațele și culorile |
 | 95–110 | Țepii |
-| 110–120 | Recap, quiz, galerie |
+| 110–120 | Recap, quiz, verifici lucrarea singur |
 
 **Ce ai nevoie:** Blender 4.2 · fișier nou, General
 
@@ -100,7 +102,7 @@ Pereții au grosime spre interior. Gaura de sus primește o margine, pentru că 
 - [ ] Cele trei culori sunt diferite  
 
 ### 5) Creează tu — cactusul tău
-Schimbă înălțimea cactusului sau lățimea gurii. Un coleg trebuie să spună ce ai schimbat.
+Schimbă înălțimea cactusului sau lățimea gurii. Verifici pe ecran ce ai schimbat.
 
 ---
 
@@ -132,7 +134,7 @@ Schimbă înălțimea cactusului sau lățimea gurii. Un coleg trebuie să spun�
 - [ ] Pereții au grosime, Offset **−1**  
 - [ ] Cactusul stă în pământ  
 
-**→ Minim când:** un coleg spune „ghiveci cu cactus”, fără explicații.
+**→ Minim când:** pe ecran se citește „ghiveci cu cactus”, fără explicații.
 
 ### Pasul 2 — Complet
 1. **Shift + A → Mesh → Cone**. **Vertices = 6**, **Radius 1 = 0.02**, **Depth = 0.07**.  

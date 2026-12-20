@@ -2,7 +2,7 @@ Lecția șapte. Ochelarii. Sticlă.
 
 Astăzi înveți sticla: lasă lumina să treacă prin obiect. Faci ochelari, cu două rame, două lentile și brațele prinse de ele. Lentila nu este albă. Are Transmission Weight. Proiectul se numește Ochelarii. Fișierul se numește: Prenume, linie jos, Nume, linie jos, B trei, linie jos, L zero șapte, punct blend.
 
-Ce facem azi. La final ai o pereche de ochelari. Ramele, podul și brațele sunt plastic. Lentilele sunt sticlă. Ca să vezi sticla, treci viewport-ul în Material Preview, cu tasta Z. Modificatorul Mirror rămâne în listă. Nu apeși Apply.
+Ce facem azi. La final ai o pereche de ochelari. Ramele, podul și brațele sunt plastic. Lentilele sunt sticlă. Ca să vezi sticla, treci viewport-ul în Material Preview, cu tasta Z. Modificatorul Mirror rămâne în listă. Nu apeși Apply. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Transmission Weight unu lasă lumina să treacă. Roughness mic ține suprafața lucioasă: zero virgulă zero cinci la sticlă. I O R spune cât de tare se îndoaie lumina: unu virgulă cinci pentru sticlă. Z, apoi Material Preview, arată materialul. Fără el, sticla pare plastic. Din lecțiile trecute reții Mirror, care dublează jumătatea. Originea rămâne în centrul scenei. Forma se mută în Edit Mode.
 
@@ -12,7 +12,7 @@ Al doilea pas. Lentilele. Un cilindru cu treizeci și două de laturi, raza zero
 
 Al treilea pas. Podul și brațele. Un cub cu X zero virgulă douăzeci și patru, Y zero virgulă zero trei și Z zero virgulă zero patru. Control plus A, Scale. Numele este Pod. Stă în golul dintre rame, negru. Încă un cub, X zero virgulă zero cinci, Y zero virgulă nouă, Z zero virgulă zero patru. Control plus A, Scale. Numele este Brat. Tab. G, X, minus unu. G, Y, minus zero virgulă patruzeci și cinci. Un capăt atinge rama din stânga, restul merge în spate. Tab. Mirror pe X. Apare și brațul drept.
 
-Pasul de creație. Faci o copie a materialului Sticla și schimbi puțin culoarea, spre gri sau spre verde. Un coleg spune ce nuanță vede.
+Pasul de creație. Faci o copie a materialului Sticla și schimbi puțin culoarea, spre gri sau spre verde. Verifici pe ecran ce nuanță se vede.
 
 Greșeli frecvente. O singură ramă, sau două una peste alta: ai mutat torul în Object Mode. Lentila pare albă: ești în Solid, sau Transmission Weight este zero. Sticla este lăptoasă: Roughness este prea mare. Lentila iese din ramă: raza ei este prea mare. Brațul nu atinge rama: îl muți în Edit Mode. Ai apăsat Apply pe Mirror: anulezi cu Control plus Z.
 
@@ -22,4 +22,4 @@ Provocare, trei stele. Două nuanțe și un lanț. Doar dacă ai terminat varian
 
 Recapitulare. Transmission Weight unu face sticla. Roughness mic o ține limpede. I O R unu virgulă cinci este sticla obișnuită. Material Preview este vederea în care se vede diferența. Mirror dublează jumătatea doar dacă originea stă în centru. Apply nu se apasă.
 
-Tema. Alegi un obiect transparent din casă, altul decât ochelarii: o lupă, un glob de lampă sau o bilă de sticlă. Îl refaci în Blender, cu sticlă. Îl desenezi pe foaie și marchezi ce este sticlă și ce este opac. Pui Transmission Weight unu și Roughness mic pe părțile de sticlă. Verifici în Material Preview. Dai fiecărei piese un nume, cu F doi, și salvezi fișierul cu numele din lecție, plus Tema. Succes!
+Tema. Alegi un obiect transparent din casă, altul decât ochelarii: o lupă, un glob de lampă sau o bilă de sticlă. Îl refaci în Blender, cu sticlă. În Blender faci mai întâi o machetă simplă și marchezi, cu nume în Outliner, ce este sticlă și ce este opac. Pui Transmission Weight unu și Roughness mic pe părțile de sticlă. Verifici în Material Preview. Dai fiecărei piese un nume, cu F doi, și salvezi fișierul cu numele din lecție, plus Tema. Succes!

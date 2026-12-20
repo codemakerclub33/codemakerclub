@@ -2,7 +2,7 @@ Lecția opt. Regizorul de lumini.
 
 Astăzi ești regizorul unei scene de film: construiești o tabără de noapte, cu cort și foc, apoi o luminezi și îți alegi camera, ca într-un film adevărat. Proiectul se numește Regizorul de lumini. Fișierul se numește: Prenume, linie jos, Nume, linie jos, B unu, linie jos, L opt, punct blend.
 
-Ce facem azi. La final ai o tabără de noapte: un cort, un foc cu bușteni și o lună. Scena este luminată de focul din mijloc și de lumina lunii, iar camera privește frumos către ea. Aceeași tabără arată foarte diferit la apus și la miezul nopții. Lumina face jumătate din frumusețea unui model, iar camera hotărăște ce vede privitorul.
+Ce facem azi. La final ai o tabără de noapte: un cort, un foc cu bușteni și o lună. Scena este luminată de focul din mijloc și de lumina lunii, iar camera privește frumos către ea. Aceeași tabără arată foarte diferit la apus și la miezul nopții. Lumina face jumătate din frumusețea unui model, iar camera hotărăște ce vede privitorul. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Shift plus A, apoi Light, adaugă o lumină. Alegi între Point, Sun, Spot și Area. Color și Power reglează culoarea și puterea. Control plus Alt plus Numpad zero aduce camera la vederea ta. Focal Length schimbă lentila camerei.
 
@@ -22,7 +22,7 @@ Al șaptelea pas. Regula treimilor și lentila. Împarte cu gândul ecranul în 
 
 Al optulea pas, pentru varianta completă. Noaptea cu foc și lună. Un Point portocaliu deasupra focului, cu Power cinci sute. Un Sun albastru deschis, cu Strength zero virgulă trei, ca lumină de lună. Camera la treizeci și cinci de milimetri, așezată dintr-un colț, ca să vezi cortul și focul în aceeași poză.
 
-Pasul de creație. Dispoziția taberei. Alegi ce simte cine se uită la poza taberei: apus liniștit, noapte cu lună plină, furtună sau petrecere la foc. Folosești cel puțin două lumini cu culori diferite și le dai nume. Pui camera într-un alt colț și respecți regula treimilor. Notezi tipul și puterea luminilor și o propoziție despre ce simte privitorul.
+Pasul de creație. Dispoziția taberei. Alegi ce simte cine se uită la poza taberei: apus liniștit, noapte cu lună plină, furtună sau petrecere la foc. Folosești cel puțin două lumini cu culori diferite și le dai nume. Pui camera într-un alt colț și respecți regula treimilor. Verifici în Properties tipul și puterea luminilor și te uiți la poză, ca să vezi dispoziția.
 
 Greșeli frecvente. Totul este întunecat: Power este prea mic sau lumina este în spatele obiectelor. Lumina Sun nu schimbă nimic când o muți: pentru Sun contează doar rotația. Camera nu vede tabăra: apasă Control plus Alt plus zero, apoi verifică cu zero. Nu ai umbre: treci în modul Rendered. Camera se mișcă singură: ai uitat Camera to View bifat, debifează opțiunea. Cortul arată ca o piramidă strâmbă: nu ai aplicat rotirea, apasă R, Z, patruzeci și cinci, apoi Control plus A, Rotation.
 

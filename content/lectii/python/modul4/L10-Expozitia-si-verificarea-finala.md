@@ -3,18 +3,20 @@
 **Modulul 4 · Jocuri cu Pygame · 2 ore**  
 **Code Maker Club · Game Creator**
 
-> Ultima lecție din cursul de Python! Azi dăm jocului tău **ultimele retușuri** (ecran de reguli, credite, tranziții, captură de ecran), apoi organizăm **Expoziția de jocuri**: prezinți ce ai făcut și joci jocurile colegilor. La final facem **testul final** și recapitulăm drumul parcurs: de la primul `print` până la un joc complet.  
+> Ultima lecție din cursul de Python! Azi dăm jocului tău **ultimele retușuri** (ecran de reguli, credite, tranziții, captură de ecran), apoi verifici jocul singur, pe ecran. La final faci **testul final** și recapitulezi drumul parcurs: de la primul `print` până la un joc complet.  
 > Proiect: **„Expoziția”** · fișier: `Prenume_Nume_P4_L10.py`
 
 ---
 
 ## Ce facem azi
 
-La final ai un joc **finisat**, cu ecran de reguli, credite și tranziții, l-ai prezentat colegilor, ai primit și ai dat păreri, iar apoi ai rezolvat testul final al modulului și al cursului.
+La final ai un joc **finisat**, cu ecran de reguli, credite și tranziții, l-ai verificat singur, pe ecran, iar apoi ai rezolvat testul final al modulului și al cursului.
 
-Un joc bun este **terminat și arătat altora**. Când îl prezinți, înveți să explici ce ai făcut, să asculți păreri și să îți îmbunătățești munca. Exact așa lucrează și programatorii adevărați.
+Un joc bun este **terminat și verificat**. Când îl rulezi de la început până la final, vezi ce merge, ce lipsește și ce poți îmbunătăți. Exact așa lucrează și programatorii adevărați.
 
-Azi dai jocului tău ultimele retușuri, apoi organizăm **Expoziția de jocuri**: prezinți ce ai făcut și joci jocurile colegilor.
+Azi dai jocului tău ultimele retușuri, apoi îl verifici singur, pe ecran.
+
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
 
 ---
 
@@ -25,7 +27,7 @@ Azi dai jocului tău ultimele retușuri, apoi organizăm **Expoziția de jocuri*
 | 0–10 | Recapitulare și pregătirea expoziției |
 | 10–40 | Retușuri: reguli, fade, captură, FPS, credite, cod curat (**Exemplele 1–7**) |
 | 40–55 | Cadrul expoziției, aplicat jocului tău (**Exemplul 8**) |
-| 55–95 | **Expoziția**: prezentări și joc între colegi, cu fișe de feedback |
+| 55–95 | **Verificarea jocului tău**, singur, pe ecran |
 | 95–115 | **Verificare finală** (Modulul 4 și cursul) |
 | 115–120 | Recapitulare, diplome și mulțumiri |
 
@@ -220,7 +222,7 @@ captura_19700101_000000.png
 
 **Ce vezi pe ecran:** o **minge galbenă** care traversează ecranul. Când apeși **F12**, imaginea curentă se **salvează** ca fișier `.png` în folderul programului, iar sus apare pentru 2 secunde mesajul verde **„Salvat: captura_…png”**.
 
-Numele conține data și ora (`strftime` le scrie sub forma `AnLunaZi_OraMinutSecunda`), ca să nu suprascrii niciodată o captură veche. Testul de la început folosește momentul `gmtime(0)` (1 ianuarie 1970), ca să vedem cum arată un nume. Capturile de ecran sunt ideale pentru **prezentare** și pentru **portofoliul** tău.
+Numele conține data și ora (`strftime` le scrie sub forma `AnLunaZi_OraMinutSecunda`), ca să nu suprascrii niciodată o captură veche. Testul de la început folosește momentul `gmtime(0)` (1 ianuarie 1970), ca să vedem cum arată un nume. Capturile de ecran sunt ideale pentru **verificarea** jocului și pentru **portofoliul** tău.
 
 ### Exemplul 4 — Contor FPS (pentru depanare)
 
@@ -357,7 +359,7 @@ Controale:
 ================================
 ```
 
-Înainte să-ți prezinți jocul, completează o **fișă**: titlu, autor, tip, idee, controale. Iată cum o poți face și în cod. Un dicționar păstrează informațiile, iar o funcție le afișează frumos. `"=" * 32` repetă semnul `=` de 32 de ori, pentru o linie despărțitoare. Aceleași informații le poți pune în **ecranul de reguli** și în **credite**.
+Înainte să verifici jocul, completează o **fișă**: titlu, autor, tip, idee, controale. Iată cum o poți face și în cod. Un dicționar păstrează informațiile, iar o funcție le afișează frumos. `"=" * 32` repetă semnul `=` de 32 de ori, pentru o linie despărțitoare. Aceleași informații le poți pune în **ecranul de reguli** și în **credite**.
 
 ### Exemplul 7 — Codul curat: constante cu nume
 
@@ -621,28 +623,28 @@ pygame.quit()
 
 ---
 
-## 4. Expoziția de jocuri
+## 4. Verificarea jocului tău
 
-### Cum prezentăm (2 minute pentru fiecare)
+### Cum verifici jocul (2 minute)
 1. **Titlul și ideea** (o propoziție): „Jocul meu se numește... și în el...”  
 2. **Cum se joacă** (controale, scop).  
-3. **Demonstrație** pe viu (30–60 de secunde).  
+3. **O rundă întreagă** pe ecran (30–60 de secunde).  
 4. **Ce ai inventat tu** (ce este diferit față de exemplele din lecții).  
 5. **Ce a fost greu** și cum ai rezolvat.  
 
-### Cum jucăm jocurile colegilor
-- Joacă **cel puțin două** jocuri ale colegilor.  
-- Completează pentru fiecare o **fișă de feedback** (mai jos).  
-- Feedback-ul trebuie să fie **frumos și de ajutor**: spune ce ți-a plăcut și ce ar putea fi îmbunătățit.
+### Cum verifici jocul singur
+- Rulează jocul de la meniu până la final.  
+- Completează **fișa de verificare** (mai jos), în comentarii.  
+- Notează ce merge bine și ce poți îmbunătăți.
 
-### Fișa de feedback
+### Fișa de verificare
 
-| Joc: ______________ | Autor: ______________ |
-|---------------------|-----------------------|
-| Ce mi-a plăcut cel mai mult | |
+| Joc: titlul tău | Autor: numele tău |
+|-----------------|-------------------|
+| Ce merge cel mai bine | |
 | Ce aș schimba / ce a fost greu de înțeles | |
 | O idee nouă pentru joc | |
-| Notă de la 1 la 5 pentru: idee / grafică / cât de distractiv e | ☐ ☐ ☐ |
+| Verific pe ecran: idee / grafică / cât de clar se joacă | |
 
 ---
 
@@ -652,25 +654,25 @@ pygame.quit()
 
 | Nivel | Ce trebuie să ai |
 |-------|------------------|
-| **Minim** | Jocul tău funcționează și îl prezinți în 2 minute |
-| **Complet** | Minim + ecran de reguli, credite, record salvat, captură de ecran, fișa jocului, prezentare și feedback pentru colegi |
+| **Minim** | Jocul tău funcționează și îl verifici singur, pe ecran, în 2 minute |
+| **Complet** | Minim + ecran de reguli, credite, record salvat, captură de ecran, fișa jocului și verificarea singur, pe ecran |
 
 ### Pasul 1 — Minim
-Pregătește jocul pentru expoziție: **pornește fără erori**, se poate **juca din nou** după GAME OVER, iar tu ai pregătit **prezentarea de 2 minute**.
+Pregătește jocul pentru verificare: **pornește fără erori**, se poate **juca din nou** după GAME OVER, iar tu îl verifici singur, pe ecran, **2 minute**.
 
 ### Pasul 2 — Complet
 Pornește de la jocul tău din Lecția 9 și de la cadrul din Exemplul 8 și adaugă:
 1. **ecran de reguli** și **credite** cu numele tău;
 2. **recordul salvat în fișier**;
 3. o **captură de ecran** a jocului (**F12**) și **fișa jocului**;
-4. **prezentarea de 2 minute**;
-5. **două jocuri ale colegilor** jucate și câte o **fișă de feedback** completată pentru fiecare; alege **un lucru** pe care vrei să-l încerci și tu la jocul tău.
+4. **verificarea de 2 minute**, singur, pe ecran;
+5. **fișa de verificare** completată în comentarii; alege **un lucru** pe care vrei să-l îmbunătățești la jocul tău.
 
 **Gata când:**
 - [ ] Jocul funcționează și se poate juca din nou după final  
 - [ ] Are ecran de reguli, credite și record salvat  
 - [ ] Ai o captură de ecran și o fișă a jocului  
-- [ ] Ai prezentat jocul și ai completat două fișe de feedback  
+- [ ] Ai verificat jocul singur, pe ecran, și ai completat fișa de verificare  
 - [ ] Fișierul se numește `Prenume_Nume_P4_L10.py`
 
 ---
@@ -704,14 +706,14 @@ Pornește de la jocul tău din Lecția 9 și de la cadrul din Exemplul 8 și ada
 
 - Un joc finisat are **meniu, reguli, credite**, tranziții și record salvat.
 - **Constantele cu nume** fac codul mai clar și mai ușor de schimbat.
-- Capturile de ecran și fișa jocului te ajută la **prezentare**.
-- Când arăți jocul altora, afli ce merge bine și ce poate fi îmbunătățit.
+- Capturile de ecran și fișa jocului te ajută la **verificare**.
+- Când rulezi jocul de la început până la final, vezi ce merge bine și ce poate fi îmbunătățit.
 
 ---
 
 ## Verificare Modul 4
 
-Răspunde pe foaie (apoi verifică cu profesorul):
+Răspunde pe ecran, în lecție. Răspunsurile sunt mai jos:
 
 1. Ce face `pygame.display.flip()`?  
 2. La ce folosește `ceas.tick(60)`?  
@@ -743,13 +745,13 @@ Bifează ce poți face **singur**:
 - [ ] afișez scor, vieți și stări de joc
 - [ ] scriu clase și folosesc obiecte
 - [ ] salvez recordul într-un fișier și tratez erorile
-- [ ] construiesc și prezint un joc complet
+- [ ] construiesc și verific singur un joc complet
 
 ---
 
 ## Verificare finală — Cursul de Python
 
-Răspunde pe foaie (apoi verifică cu profesorul):
+Răspunde pe ecran, în lecție. Răspunsurile sunt mai jos:
 
 1. Ce afișează `print(7 // 2, 7 % 2, 7 / 2)`?  
 2. Ce afișează `print("ab" * 3)`?  
@@ -783,7 +785,7 @@ Bifează ce poți face **singur**:
 - [ ] desenez cu Turtle și fac jocuri simple
 - [ ] fac un joc cu Pygame, cu clase și fișiere
 - [ ] caut și repar erorile din cod
-- [ ] prezint un proiect și dau feedback colegilor
+- [ ] verific singur un proiect, pe ecran
 
 ---
 
@@ -791,7 +793,7 @@ Bifează ce poți face **singur**:
 - Ce trebuie să aibă un joc finisat?  
 - De ce folosim constante cu nume?  
 - La ce te ajută capturile de ecran și fișa jocului?  
-- Ce afli când arăți jocul altora?  
+- Ce verifici când rulezi jocul de la început până la final?  
 - Care e partea ta preferată din jocul făcut de tine?  
 
 ---
@@ -799,11 +801,11 @@ Bifează ce poți face **singur**:
 ---
 
 ## Temă
-1. Mai joacă-ți jocul cu **3 persoane** și notează ce îmbunătățiri propun.  
-2. Pune în joc **cel puțin două** îmbunătățiri propuse de colegi sau de familie.  
-3. Pune pe un document **fișa jocului**, **o captură de ecran** și **codul** (acesta este începutul portofoliului tău!).  
-4. **Explică pe foaie:** Care este cel mai bun lucru la jocul tău? Ce ai face diferit dacă ai începe din nou? Ce ai învățat în acest curs și ce vrei să înveți mai departe?  
-5. **Bonus:** alege **următorul tău proiect** (un joc nou, o aplicație sau un desen animat) și fă un plan de o pagină.  
+1. Mai joacă-ți jocul de **3 ori** și notează în comentarii ce ai îmbunătăți.  
+2. Pune în joc **cel puțin două** îmbunătățiri alese de tine, după verificare.  
+3. Salvează în același folder **fișa jocului**, **o captură de ecran** și **codul** (acesta este începutul portofoliului tău!).  
+4. **Explică în comentarii, în Thonny:** Care este cel mai bun lucru la jocul tău? Ce ai face diferit dacă ai începe din nou? Ce ai învățat în acest curs și ce vrei să înveți mai departe?  
+5. **Bonus:** alege **următorul tău proiect** (un joc nou, o aplicație sau un desen animat) și scrie planul în comentarii, în Thonny.  
 6. Salvează totul ca `Tema_P4_L10_Prenume_Nume.py`.
 
 ### Exemple pentru acasă
@@ -1766,6 +1768,6 @@ Felicitări! Ai parcurs **cele patru module** ale cursului de Python:
 - continuă să-ți **îmbunătățești jocurile** și să inventezi altele noi;
 - învață despre **sunete, imagini și animații** în Pygame (documentația este pe pygame.org);
 - încearcă alte cursuri din **Code Maker Club**, de exemplu cel de **Blender** (grafică 3D);
-- ține un **portofoliu** cu jocurile tale și arată-le prietenilor și familiei.
+- ține un **portofoliu** cu jocurile tale, salvate pe calculator.
 
 **Mulțumim că ai fost parte din Code Maker Club!** Cel mai important lucru pe care l-ai învățat nu este o instrucțiune, ci felul în care **gândești**: cum împarți o problemă mare în pași mici și cum nu te dai bătut când ceva nu merge. Programatorii adevărați repară erori în fiecare zi, iar tu ai exersat exact asta. Ne vedem la următorul proiect!

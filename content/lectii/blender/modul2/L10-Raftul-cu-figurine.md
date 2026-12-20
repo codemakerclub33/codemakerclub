@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai un **raft cu trei rafturi** în care stau **6 figurine** făcute de tine în acest modul, cu lumină și o imagine randată. Înveți să aduci obiecte din alte fișiere cu **Append**, să le pui la aceeași mărime și să le așezi.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai un **raft cu trei rafturi** în care stau **6 figurine** făc
 | 30–60 | Aducem figurinele (Append) |
 | 60–85 | Mărime și așezare |
 | 85–105 | Lumină, cameră, randare |
-| 105–120 | Verificare finală Modul 2, galerie |
+| 105–120 | Verificare finală Modul 2, verifici lucrarea singur |
 
 **Ce ai nevoie:** Blender 4.2 · fișierele tale din L4, L5, L7, L8 și L9
 
@@ -127,9 +129,9 @@ Bifează ce poți face **singur**:
 **Încearcă tu — verificarea (4 min)**  
 - [ ] Alegi 2 puncte din listă și le refaci pe un cub nou, fără să te uiți în lecție  
 - [ ] Salvezi fișierul final cu numele corect (`B2_L10`)  
-- [ ] Îi arăți raftul unui coleg și îi spui din ce lecție vine fiecare figurină  
+- [ ] Verifici raftul pe ecran și spui, pentru tine, din ce lecție vine fiecare figurină  
 ### 7) Creează tu — raftul tău
-Schimbă ceva: altă ordine a figurinelor, alt număr de rafturi sau altă culoare a lemnului. Un coleg trebuie să ghicească ce ai schimbat.
+Schimbă ceva: altă ordine a figurinelor, alt număr de rafturi sau altă culoare a lemnului. Verifici pe ecran ce ai schimbat.
 
 ---
 
@@ -159,7 +161,7 @@ Schimbă ceva: altă ordine a figurinelor, alt număr de rafturi sau altă culoa
 - [ ] Raft cu nișă și rafturi  
 - [ ] 3 figurine aduse cu Append  
 
-**→ Minim când:** un coleg recunoaște ce ai făcut, fără explicații.
+**→ Minim când:** recunoști pe ecran ce ai făcut, fără explicații.
 
 ### Pasul 2 — Complet
 - [ ] 6 figurine, la aceeași înălțime  
@@ -199,6 +201,6 @@ Alege o jucărie de acasă. Din ce forme simple e făcută și cu ce unelte din 
 
 ## Temă
 Alege 3 obiecte din casă și fă pentru ele **un al doilea raft** în Blender, cu figurine noi.
-- Desenează pe foaie raftul și locul fiecărui obiect.
+- În Blender faci mai întâi o machetă simplă: raftul și locul fiecărui obiect.
 - Modelează cele 3 obiecte simplu, pune-le la aceeași înălțime și așază-le pe raft.
-- Randează imaginea și salvează `Prenume_Nume_B2_L10_Tema.png`; notează pe foaie ce lumină ai folosit.
+- Randează imaginea și salvează `Prenume_Nume_B2_L10_Tema.png`. Tipul și puterea luminii le verifici în Properties.

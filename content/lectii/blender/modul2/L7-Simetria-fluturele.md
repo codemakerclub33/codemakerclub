@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai un **fluture simetric**, cu aripa modelată o singură dată, cu pete, corp, cap și antene. Modelezi de **două ori mai repede**, iar cele două jumătăți ies identice. Modelatorii folosesc Mirror mereu pentru personaje, avioane și animale.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai un **fluture simetric**, cu aripa modelată o singură dată,
 | 25–60 | Aripa |
 | 60–80 | Corpul și antenele |
 | 80–105 | Pete și culori |
-| 105–120 | Recap, quiz, galerie |
+| 105–120 | Recap, quiz, verifici lucrarea singur |
 
 **Ce ai nevoie:** Blender 4.2 · scena de start
 
@@ -134,7 +136,7 @@ Corpul nu are nevoie de Mirror: e deja simetric.
 - [ ] Obiectele au nume (`Aripa`, `Corp`, `Cap`, `Antena`)  
 
 ### 9) Creează tu — fluturele tău
-Schimbă ceva: culorile, forma aripii sau numărul de pete. Un coleg trebuie să ghicească ce ai schimbat.
+Schimbă ceva: culorile, forma aripii sau numărul de pete. Verifici pe ecran ce ai schimbat.
 
 ---
 
@@ -164,7 +166,7 @@ Schimbă ceva: culorile, forma aripii sau numărul de pete. Un coleg trebuie să
 - [ ] Mirror cu Clipping  
 - [ ] Corp  
 
-**→ Minim când:** un coleg recunoaște ce ai făcut, fără explicații.
+**→ Minim când:** recunoști pe ecran ce ai făcut, fără explicații.
 
 ### Pasul 2 — Complet
 - [ ] Aripi de sus și de jos  
@@ -205,6 +207,6 @@ Caută poze cu fluturi sau avioane și observă simetria. Ce altceva ai modela c
 
 ## Temă
 Alege un obiect simetric din casă (o jucărie, o pereche de ochelari, un avion de hârtie) și **refă-l în Blender**, cu **Mirror**.
-- Desenează pe foaie jumătatea pe care o modelezi.
+- În Blender modelezi jumătatea și verifici din față, cu Mirror.
 - Construiește jumătatea, adaugă `Mirror` cu `Clipping` și verifică din față că nu rămâne nicio linie la mijloc.
 - Dă fiecărei piese un nume (`F2`) și salvează fișierul `Prenume_Nume_B2_L07_Tema.blend`.

@@ -2,7 +2,7 @@ Lecția opt din Modulul trei. Seiful cu cod.
 
 Astăzi construiești un seif care se deschide doar cu codul corect. Proiectul se numește Seiful cu cod. Numele circuitului este: Prenume, linie jos, Nume, linie jos, A trei, linie jos, L zero opt.
 
-Ce facem azi. La final ai două proiecte: Seiful cu cod, cu tastatură, ecran cu stelute, servo care deschide ușa și blocare după trei încercări greșite, și un seif cu cod schimbabil: cine știe codul vechi poate alege unul nou. Parolele, codurile PIN și lacătele electronice funcționează așa: compari ce a tastat cineva cu ce știi tu și decizi. Azi pui laolaltă tot ce ai învățat: ecran, servo, LED-uri, funcții și stări.
+Ce facem azi. La final ai două proiecte: Seiful cu cod, cu tastatură, ecran cu stelute, servo care deschide ușa și blocare după trei încercări greșite, și un seif cu cod schimbabil: cine știe codul vechi poate alege unul nou. Parolele, codurile PIN și lacătele electronice funcționează așa: compari ce a tastat cineva cu ce știi tu și decizi. Azi pui laolaltă tot ce ai învățat: ecran, servo, LED-uri, funcții și stări. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Obiectul Keypad creează tastatura, cu tastele și pinii ei. Get Key dă tasta apăsată, sau zero dacă nu este nicio tastă. Plus egal adaugă o literă la un text. Două semne egal compară două texte. Un cod fără const poate fi schimbat. Enum dă seifului mai multe moduri, ca stările de la barieră.
 

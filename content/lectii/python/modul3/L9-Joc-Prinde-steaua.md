@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei construiești un joc cu Turtle: un jucător controlat de tastatură, o stea care apare la întâmplare, coliziuni (atingeri), scor și o bombă care ricoșează. Orice joc are aceleași părți: **jucător**, **ținte**, **pericole**, **scor** și **sfârșit**. Dacă înțelegi cum se leagă între ele, poți face jocuri cu orice temă: spațiu, pădure, mașini. Aceleași idei le vei folosi și în Pygame. Viețile, timpul, nivelurile și recordul sunt în provocarea de la final.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -631,7 +633,7 @@ Pornește de la Exemplul 8 și fă jocul **al tău**. Trebuie să ai:
 - [ ] Jocul are scor, bombă și GAME OVER  
 - [ ] Bomba ricoșează de toate marginile  
 - [ ] Ai schimbat tema (culori, titlu)  
-- [ ] Ai explicat pe foaie bucla jocului și coliziunea  
+- [ ] Ai explicat în comentarii bucla jocului și coliziunea  
 - [ ] Fișierul se numește `Prenume_Nume_P3_L9.py`  
 
 ---
@@ -684,9 +686,9 @@ Pornește de la Exemplul 8 și fă jocul **al tău**. Trebuie să ai:
 1. Refă **Exemplele 1–8** în Thonny.  
 2. Schimbă tema jocului: **pește care mănâncă pește mic**, **rachetă care strânge stele** sau altă idee.  
 3. Pornind de la lista `runde = [4, 9, 7, 12, 3]`, scrie un program care afișează, pentru fiecare rundă, dacă este **record nou**.  
-4. Joacă jocul cu un prieten și notează cât a fost scorul maxim.  
+4. Joci jocul singur și notezi în comentarii scorul maxim.  
 5. **Bonus:** schimbă fundalul la fiecare nivel nou (folosește `screen.bgcolor(...)`).  
-6. Pe foaie, răspunde: ce face `bucla()` și de ce se programează singură cu `ontimer`? Cum știm că două obiecte s-au atins? La ce folosește variabila `activ`?  
+6. În comentarii, în Thonny, răspunde: ce face `bucla()` și de ce se programează singură cu `ontimer`? Cum știm că două obiecte s-au atins? La ce folosește variabila `activ`?  
 7. Salvează totul ca `Tema_P3_L9_Prenume_Nume.py`.
 
 ### Exemple pentru acasă

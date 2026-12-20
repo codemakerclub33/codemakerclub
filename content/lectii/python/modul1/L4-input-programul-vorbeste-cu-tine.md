@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei folosești `input()` ca să citești text de la tastatură, transformi răspunsul în număr cu `int()` și `float()` și construiești programe care vorbesc cu utilizatorul. Aproape toate aplicațiile cer ceva de la utilizator: o parolă, un nume, o alegere. Cu `input()` programele tale devin **interactive**, adică se comportă diferit de fiecare dată, în funcție de ce scrie omul.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -266,7 +268,7 @@ Scrie un program care:
 ## Bonus ★★★ — Provocare: Interviul, mai lung
 *Doar dacă ai terminat Complet. Lucrezi pe **propriul tău** interviu: păstrează-l și adaugă la el, la sfârșit.*
 
-- [ ] Intervievează **încă o persoană** (un prieten): citește numele și vârsta lui, apoi afișează media celor două vârste  
+- [ ] Rulezi interviul de încă o dată, cu un al doilea nume și o a doua vârstă: citește-le cu `input`, apoi afișează media celor două vârste  
 - [ ] Calculează și afișează anul nașterii tale (`2026 - varsta`)  
 - [ ] Întreabă „Câte ore joci pe zi?” (cu `float(input(...))`) și afișează câte ore joci pe **săptămână**  
 - [ ] Pune jocul preferat într-un chenar cât lungimea numelui lui (`"=" * len(joc)`), sus și jos

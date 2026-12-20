@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai o **vulpe low-poly**, cu corp, patru picioare, cap cu bot, urechi, ochi și coadă stufoasă, modelată o singură dată pe jumătate și colorată. Animalele se fac din forme simple, trase în afară pas cu pas.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -23,7 +25,7 @@ La finalul orei ai o **vulpe low-poly**, cu corp, patru picioare, cap cu bot, ur
 | 50–75 | Capul și botul |
 | 75–90 | Urechile și ochii |
 | 90–105 | Coada și culorile |
-| 105–120 | Recap, quiz, galerie |
+| 105–120 | Recap, quiz, verifici lucrarea singur |
 
 **Ce ai nevoie:** Blender 4.2 · scena de start
 
@@ -127,7 +129,7 @@ Selectează fața din spate a corpului (jumătatea din dreapta, la **Y = 1**).
 - [ ] Imaginea PNG este salvată  
 
 ### 8) Creează tu — vulpea ta
-Schimbă ceva: botul mai lung, urechile mai mari, coada mai mică. Un coleg trebuie să ghicească ce ai schimbat.
+Schimbă ceva: botul mai lung, urechile mai mari, coada mai mică. Verifici pe ecran ce ai schimbat.
 
 ---
 
@@ -157,7 +159,7 @@ Schimbă ceva: botul mai lung, urechile mai mari, coada mai mică. Un coleg treb
 - [ ] 4 picioare  
 - [ ] Cap cu bot  
 
-**→ Minim când:** un coleg recunoaște ce ai făcut, fără explicații.
+**→ Minim când:** recunoști pe ecran ce ai făcut, fără explicații.
 
 ### Pasul 2 — Complet
 - [ ] Urechi și ochi  
@@ -197,6 +199,6 @@ Alege un animal din jurul tău. Din ce forme simple l-ai construi?
 
 ## Temă
 Alege un animal de jucărie sau din poze (o pisică, un câine, un iepure) și **refă-l în Blender**, cu **Mirror**.
-- Desenează pe foaie animalul din 4–5 cuburi și notează unealta pentru fiecare piesă.
+- În Blender faci mai întâi animalul din 4–5 cuburi. Unealta pentru fiecare piesă o verifici pe ecran.
 - Construiește-l pe jumătate, cu `Mirror`, `E` și `I`, apoi pune cel puțin 2 culori cu `Assign`.
 - Dă fiecărei piese un nume (`F2`) și salvează fișierul `Prenume_Nume_B2_L09_Tema.blend`.

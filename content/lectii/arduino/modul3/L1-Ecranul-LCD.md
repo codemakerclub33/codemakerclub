@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai **două proiecte**: **Cartea de vizită** (un ecran cu două rânduri de text, un contor în timp real și o inimioară desenată de tine) și un **panou cu mesaje** care se scriu literă cu literă. Ecranele LCD sunt în cuptoare, aparate de cafea și mașini, iar tu înveți să faci Arduino să **vorbească** fără calculator.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai **două proiecte**: **Cartea de vizită** (un ecran cu două 
 | 35–55 | **Proiectul 1** · primul text |
 | 55–75 | **Proiectul 1** · contor + caracter propriu |
 | 75–110 | **Proiectul 2** · mesaje care se scriu literă cu literă |
-| 110–120 | Recap, quiz, galerie · **Bonus ★★★** pentru cine termină devreme |
+| 110–120 | Recap, quiz, verifici circuitul singur · **Bonus ★★★** pentru cine termină devreme |
 
 **Componente azi:** Arduino Uno · Breadboard · **LCD 16 x 2** · Resistor 220 Ω · Potentiometer (opțional, contrast) · **Potentiometer pentru viteză** (doar la Bonus) · fire
 
@@ -171,7 +173,7 @@ void loop() {
 - `createChar(0, inima)` salvează desenul în locul **0** (poți avea până la 8).  
 - `lcd.write(byte(0))` îl afișează.
 
-Desenează pe o grilă din caiet și schimbă `inima` într-un **zâmbet**, o **stea** sau un **robot**.
+Pe grila din cod schimbi `inima` într-un **zâmbet**, o **stea** sau un **robot**. Apoi pornești simularea și vezi desenul pe LCD.
 
 **Gata când:**  
 - [ ] Codul complet se compilează fără erori  
@@ -316,7 +318,7 @@ Un LCD 16×2 fizic are aceiași 16 pini. Mulți au și un modul **I2C** care red
 - De ce nu scriem „Îmi place” pe LCD?  
 
 ## Temă
-Desenează pe grilă 5×8 trei caractere noi (ex. soare, floare, săgeată) și notează codul `B…` pentru ele.
+Pe grila 5×8 din cod faci trei caractere noi (ex. soare, floare, săgeată). Codul `B…` îl scrii în comentarii și le vezi pe LCD, în simulator.
 
 ---
 

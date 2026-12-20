@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei transformi obiecte precis, cu mouse-ul și cu **numere**. Tot ce faci în 3D începe cu cele trei mișcări pe care le-ai întâlnit deja în lecția 1. Acum le faci cu grijă și exact, ca să poți construi aproape orice din forme simple.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -138,12 +140,12 @@ Reguli:
 1. Folosești **numere exacte** (**G**, **R** sau **S** + axă + număr + Enter). Nu muți „din ochi”.  
 2. Treptele sunt la **distanțe egale**.  
 3. Cel puțin o dată folosești **panoul N** ca să verifici poziția unui obiect.  
-4. Pe o foaie notezi **numerele** folosite (de exemplu „înălțime treaptă: 0.4”).
+4. Numerele folosite le verifici în panoul **N** (de exemplu înălțimea treptei).
 
 **Gata când:**  
 - [ ] Construcția are cel puțin 8 piese, la distanțe egale  
-- [ ] Am notat numerele folosite  
-- [ ] Un coleg poate „urca” scara cu ochii, fără să vadă goluri sau piese suprapuse  
+- [ ] Am verificat în panoul N numerele folosite  
+- [ ] Verifici cu ochii că scara se poate urca, fără goluri sau piese suprapuse  
 
 ---
 
@@ -163,19 +165,19 @@ Reguli:
 | | Ce trebuie |
 |--|------------|
 | **Minim** | Mut, rotesc, scalez un cub |
-| **Complet** | Minim + axe + numere + scară cu 6 trepte + „Scara mea” (varianta ta, cu numerele notate) |
+| **Complet** | Minim + axe + numere + scară cu 6 trepte + „Scara mea” (varianta ta, cu numerele verificate în panoul N) |
 
 ### Pasul 1 — Minim
 - [ ] Folosesc **G**, **R**, **S**  
 - [ ] Știu să anulez cu **Esc**  
 
-**→ Minim când:** un coleg recunoaște ce ai făcut, fără explicații.  
+**→ Minim când:** recunoști pe ecran ce ai făcut, fără explicații.  
 
 ### Pasul 2 — Complet
 - [ ] Blochez pe axe cu **X / Y / Z**  
 - [ ] Folosesc numere exacte  
 - [ ] Scara are 6 trepte, la distanțe egale  
-- [ ] Am făcut „Scara mea”: construcție proprie cu cel puțin 8 piese, cu numerele notate  
+- [ ] Am făcut „Scara mea”: construcție proprie cu cel puțin 8 piese, cu numerele verificate în panoul N  
 - [ ] Numele `B1_L03` e corect
 
 ---
@@ -189,7 +191,7 @@ Construiește un portal ca în jocurile cu blocuri: un cadru de piatră cu un in
 - [ ] Cadrul e închis, fără goluri la colțuri (verifici din vederea din față, `1`)
 - [ ] Interiorul: o placă subțire, care umple golul din mijloc, fără să iasă din cadru
 - [ ] Portalul e simetric: din vederea din față, stâlpii sunt la aceeași distanță de centru
-- [ ] Notezi pe foaie valorile din panoul `N` pentru fiecare piesă
+- [ ] Verifici în panoul `N` valorile pentru fiecare piesă
 - [ ] Fiecare piesă are nume (`Stalp_1`, `Stalp_2`, `Bara_sus`, `Bara_jos`, `Interior`)
 
 *Ajutor:* faci un stâlp, îl duplici cu **Shift + D** și îl muți cu `G`, `X` și o valoare exactă, ca să ajungă simetric în partea cealaltă.
@@ -210,7 +212,7 @@ Uită-te la o scară reală și măsoară: ce înălțime are o treaptă? Încea
 
 ## Temă
 Alege un obiect simplu din casă (o carte, o cutie de pantofi, o telecomandă) și **refă-l în Blender**, cu **dimensiuni exacte**.
-- Măsoară obiectul real cu o riglă și notează lungimea, lățimea și înălțimea.
+- Privește obiectul real și alege lungimea, lățimea și înălțimea pe care le vei folosi în Blender.
 - Construiește-l din cuburi și alte forme de bază, cu `G`, `R`, `S`, axele și numerele exacte.
-- Verifică în panoul `N` că dimensiunile se potrivesc cu ce ai notat și scrie valorile pe foaie.
+- Verifică în panoul `N` că dimensiunile se potrivesc.
 - Dă fiecărei piese un nume (`F2`) și salvează fișierul `Prenume_Nume_B1_L03_Tema.blend`.

@@ -2,7 +2,7 @@ Lecția doi din Modulul patru. Orășelul meu.
 
 Astăzi desenezi în Pygame forme și imagini. Proiectul se numește Orășelul meu. Fișierul se numește: Prenume, linie jos, Nume, linie jos, P patru, linie jos, L doi, punct P Y.
 
-Ce facem azi. La final desenezi cu pygame punct draw dreptunghi, cerc, elipsă, linie și poligon, folosești obiecte Rect, creezi imagini proprii, le salvezi și le încarci din fișier și le lipești de mai multe ori pe ecran. Fiecare personaj, copac, monedă sau inamic dintr-un joc este o imagine sau o formă. Dacă știi să le creezi și să le așezi pe ecran, poți construi orice lume.
+Ce facem azi. La final desenezi cu pygame punct draw dreptunghi, cerc, elipsă, linie și poligon, folosești obiecte Rect, creezi imagini proprii, le salvezi și le încarci din fișier și le lipești de mai multe ori pe ecran. Fiecare personaj, copac, monedă sau inamic dintr-un joc este o imagine sau o formă. Dacă știi să le creezi și să le așezi pe ecran, poți construi orice lume. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Draw rect desenează un dreptunghi, draw circle un cerc cu centrul într-un punct, iar draw line, polygon și ellipse desenează linii, poligoane dintr-o listă de puncte și elipse. Rect este un dreptunghi cu margini și centru calculate. Surface este o imagine nouă, iar cu SRCALPHA are fundal transparent. Blit lipește o imagine pe ecran. Image save salvează o imagine într-un fișier, iar image load o încarcă din fișier.
 

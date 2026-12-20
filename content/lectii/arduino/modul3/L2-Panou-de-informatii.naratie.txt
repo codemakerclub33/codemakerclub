@@ -2,7 +2,7 @@ Lecția doi din Modulul trei. Panou de informații.
 
 Astăzi transformi ecranul într-un panou care schimbă pagini la apăsarea unui buton: temperatura, lumina și un mesaj. Proiectul se numește Panou de informații. Numele circuitului este: Prenume, linie jos, Nume, linie jos, A trei, linie jos, L zero doi.
 
-Ce facem azi. La final ai două proiecte: panoul de informații, cu trei pagini schimbate cu un buton, și un termometru cu minim și maxim, care ține minte cea mai rece și cea mai caldă valoare. Aproape orice aparat cu ecran are pagini și valori care se actualizează singure, fără clipiri.
+Ce facem azi. La final ai două proiecte: panoul de informații, cu trei pagini schimbate cu un buton, și un termometru cu minim și maxim, care ține minte cea mai rece și cea mai caldă valoare. Aproape orice aparat cu ecran are pagini și valori care se actualizează singure, fără clipiri. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Print cu o zecimală afișează un număr cu o zecimală. Semnul procent dă restul împărțirii și face ciclul zero, unu, doi, zero. Frontul înseamnă că acționezi doar în clipa apăsării butonului. Millis face ceva periodic, fără delay. Funcțiile împart desenul în părți. Pornești minimul cu o valoare uriașă, pe care orice măsurătoare o bate.
 

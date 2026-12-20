@@ -16,6 +16,8 @@ Ai doborât recordul, închizi jocul... și a doua zi recordul a dispărut! Vari
 
 La final ai **„Click rapid”**: un joc cu top 5 salvat în fișier.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -516,7 +518,7 @@ Pornește de la Exemplul 8 și fă jocul **al tău**:
 2. **Jurnalul meu.** Scrie un program care te întreabă (`input`) ce ai făcut azi și **adaugă** răspunsul într-un fișier `jurnal.txt` (cu `"a"`). La final, citește fișierul și afișează toate zilele salvate, numerotate.  
 3. Fă un joc la alegere (de exemplu „Strânge monedele” din Lecția 5) care **salvează recordul** într-un fișier.  
 4. Adaugă în „Click rapid” **trei dificultăți** (ușor, mediu, greu), fiecare cu **topul ei** (un fișier pentru fiecare).  
-5. **Explică pe foaie:** De ce dispar variabilele când închizi programul și cum rezolvăm asta? Care este diferența dintre `"w"` și `"a"`? La ce folosește `try / except`? Dă un exemplu.  
+5. **Explică în comentarii, în Thonny:** De ce dispar variabilele când închizi programul și cum rezolvăm asta? Care este diferența dintre `"w"` și `"a"`? La ce folosește `try / except`? Dă un exemplu.  
 6. **Bonus:** salvează cu `json` tot progresul unui joc (nivel, vieți, scor) și reia-l la următoarea pornire.  
 7. Salvează totul ca `Tema_P4_L8_Prenume_Nume.py`.
 

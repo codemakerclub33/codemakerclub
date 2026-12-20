@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai o pălărie violet, cu bor lat, bandă de aur și vârful îndoit într-o parte. Îndoirea stă într-o cușcă. Muți un punct din cușcă și vârful se mută.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai o pălărie violet, cu bor lat, bandă de aur și vârful în
 | 35–70 | Lattice pe vârf |
 | 70–95 | Banda și steaua |
 | 95–110 | Culori, nume |
-| 110–120 | Recap, quiz, galerie |
+| 110–120 | Recap, quiz, verifici lucrarea singur |
 
 **Ce ai nevoie:** Blender 4.2 · fișier nou, General
 
@@ -83,7 +85,7 @@ Vârful conului se apleacă. Borul rămâne pe grilă. Dacă se îndoaie toată 
 3. `Stea`: galben. **Roughness = 0.3**.
 
 ### 5) Creează tu — pălăria ta
-Mută punctele de sus ale cuștii și pe **Y**, nu doar pe X. Steaua e legată de pălărie, nu de vârful deformat: dacă rămâne în urmă, o lipești din nou cu **G**. Un coleg spune în ce parte cade vârful.
+Mută punctele de sus ale cuștii și pe **Y**, nu doar pe X. Steaua e legată de pălărie, nu de vârful deformat: dacă rămâne în urmă, o lipești din nou cu **G**. Verifici pe ecran în ce parte cade vârful.
 
 ---
 
@@ -114,7 +116,7 @@ Mută punctele de sus ale cuștii și pe **Y**, nu doar pe X. Steaua e legată d
 - [ ] Vârful e aplecat, borul e drept  
 - [ ] Cușca nu acoperă borul  
 
-**→ Minim când:** un coleg spune „pălărie de vrăjitor”, fără explicații.
+**→ Minim când:** pe ecran se citește „pălărie de vrăjitor”, fără explicații.
 
 ### Pasul 2 — Complet
 - [ ] Banda atinge conul  

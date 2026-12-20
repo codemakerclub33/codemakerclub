@@ -1,8 +1,8 @@
 Lecția nouă din Modulul patru. Proiectul final.
 
-Astăzi îți construiești proiectul final, cel pe care l-ai planificat în lecția unu. Nu mai e o lecție cu pași: ești inventator, iar eu sunt doar ghidul. Numele circuitului este: Prenume, linie jos, Nume, linie jos, A patru, linie jos, L zero nouă.
+Astăzi îți construiești proiectul final, cel pe care l-ai planificat în lecția unu. Nu mai e o lecție cu pași: ești inventator, iar lecția îți arată ordinea. Numele circuitului este: Prenume, linie jos, Nume, linie jos, A patru, linie jos, L zero nouă.
 
-Ce facem azi. La final proiectul funcționează, măcar în varianta de bază, are un program organizat pe secțiuni și un plan de teste. Proiectul final arată ce știi să faci singur. Nu trebuie să fie uriaș, ci funcțional, organizat și explicat.
+Ce facem azi. La final proiectul funcționează, măcar în varianta de bază, are un program organizat pe secțiuni și un plan de teste. Proiectul final arată ce știi să faci singur. Nu trebuie să fie uriaș, ci funcțional, organizat și explicat. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Un tip cu nume de stări înlocuiește numerele. O funcție poate răspunde dacă s-a apăsat acum butonul. Poți alege textul potrivit într-o singură linie. Comentariile sunt pentru oameni, iar placa le ignoră.
 
@@ -14,16 +14,16 @@ Al treilea pas. Structura unui program bun. Programul are cinci secțiuni: pinii
 
 Al patrulea pas. Planul de teste. Completezi un tabel cu cel puțin cinci teste, inclusiv unul cu probleme, de exemplu un senzor deconectat sau valori extreme.
 
-Al cincilea pas. Dacă te blochezi. Te întrebi ce ar trebui să facă piesa și ce face de fapt. O testezi singură. Verifici firele unul câte unul. Afișezi valorile în fereastra serială. Citești eroarea din prima linie a mesajului. Și, dacă tot nu merge, explici problema cuiva, sau unui obiect: de multe ori găsești singur răspunsul.
+Al cincilea pas. Dacă te blochezi. Te întrebi ce ar trebui să facă piesa și ce face de fapt. O testezi singură. Verifici firele unul câte unul. Afișezi valorile în fereastra serială. Citești eroarea din prima linie a mesajului. Și, dacă tot nu merge, cauți aceeași problemă în Greșeli frecvente. De multe ori găsești singur răspunsul.
 
 Greșeli frecvente. Tot proiectul într-un singur pas, greu de depanat. Nume vagi, când ar trebui să fie nume clare. Praguri în mijlocul codului, în loc să fie la setări. Pauze lungi, care blochează restul proiectului. Nicio copie de siguranță.
 
 Proiectul de azi. Proiectul final. Minim înseamnă circuitul complet și programul cu funcția principală. Complet înseamnă toate cele opt cerințe bifate și cinci teste.
 
-Provocare, trei stele. O piesă în plus față de plan. Alegi o singură piesă care nu era în plan. O conectezi și o testezi singură. Apoi o adaugi în proiect printr-o funcție nouă, de exemplu un efect, un sunet sau o glumă pe ecran. La final scrii un fișier de prezentare de cinci rânduri: ce face proiectul și cum se folosește.
+Provocare, trei stele. O piesă în plus față de plan. Alegi o singură piesă care nu era în plan. O conectezi și o testezi singură. Apoi o adaugi în proiect printr-o funcție nouă, de exemplu un efect, un sunet sau o glumă pe ecran. La final scrii în comentarii cinci rânduri: ce face proiectul și cum se folosește.
 
 Recapitulare. Planifici, apoi construiești. O piesă, un test. Programul are secțiuni: pini, setări, stare, funcții și setup cu loop. Testezi și cazurile ciudate.
 
-Ce urmează. În lecția zece prezinți proiectul, vezi proiectele colegilor și faci verificarea finală a cursului.
+Ce urmează. În lecția zece verifici proiectul singur și faci verificarea finală a cursului.
 
 Succes, inventatorule.

@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai **două proiecte**: un **oracol cu zar** (7 LED-uri aranjate ca pe un zar, animație de rostogolire, sunet și un răspuns pe LCD) și o **statistică a zarului**, care numără fiecare față și afișează la fiecare 5 aruncări care a ieșit cel mai des. Înveți **tablouri** (un rând din tabel pentru fiecare față) și vezi că probabilitatea se poate **măsura**.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai **două proiecte**: un **oracol cu zar** (7 LED-uri aranjate 
 | 30–55 | **Proiectul 1** · fețele zarului |
 | 55–80 | **Proiectul 1** · animație, sunet și oracol |
 | 80–110 | **Proiectul 2** · statistica zarului |
-| 110–120 | Recap, quiz, galerie · **Bonus ★★★** pentru cine termină devreme |
+| 110–120 | Recap, quiz, verifici circuitul singur · **Bonus ★★★** pentru cine termină devreme |
 
 **Componente azi:** Arduino Uno · Breadboard · 7 × LED · 7 × Resistor 220 Ω · LCD 16 x 2 · Pushbutton · Piezo · LED galben + Resistor 220 Ω (doar la Bonus) · fire
 
@@ -289,7 +291,7 @@ void arataStatistica() {
 | 1 | Arunci zarul de 5 ori | Zarul și răspunsul, apoi statistica |
 | 2 | Verifici `Aruncari: 5` | Numărul e corect |
 | 3 | Arunci încă 5 ori | `Aruncari: 10` și față care a ieșit cel mai des |
-| 4 | Notezi pe hârtie fețele ieșite și le numeri | Se potrivește cu ce arată LCD-ul |
+| 4 | Numeri pe LCD fețele ieșite și le scrii în comentarii | Se potrivește cu statistica de pe ecran |
 
 **Gata când:**  
 - [ ] Am încercat fiecare pas din listă  
@@ -360,7 +362,7 @@ Un zar „adevărat” ar putea fi pornit prin **scuturare**, cu un senzor de î
 - De ce `numarari` are 7 locuri, deși zarul are 6 fețe?  
 
 ## Temă
-Scrie 6 răspunsuri amuzante pentru oracol (fiecare, maxim 16 caractere).
+Scrie în comentarii 6 răspunsuri amuzante pentru oracol (fiecare, maxim 16 caractere). Apoi le pui în program și le vezi pe LCD.
 
 ---
 

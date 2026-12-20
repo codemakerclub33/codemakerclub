@@ -3,13 +3,15 @@
 **Modulul 4 · Proiecte complete**  
 **Code Maker Club · Arduino Creator**
 
-> Ultima oră din cursul de Arduino! Îți **prezinți proiectul**, vezi proiectele colegilor și faci **verificarea finală** a tot ce ai învățat.  
+> Ultima oră din cursul de Arduino! Îți **verifici proiectul** singur și faci **verificarea finală** a tot ce ai învățat.  
 > Proiect: **„Consola de comandă”** · `Prenume_Nume_A4_L10`
 
 ---
 
 ## Ce facem azi
-La finalul orei ai **două proiecte**: **Consola de comandă** (o consolă cu 4 moduri, schimbate cu un buton: termometru, zar, reflexe și cronometru) și o **consolă cu somn**, care adoarme după 20 de secunde fără apăsări și se trezește la orice buton. Pui laolaltă piesele din tot modulul: **funcții**, **`millis()`**, **`random`**, **senzor** și **LCD**. Apoi îți prezinți proiectul și faci **verificarea finală** a cursului.
+La finalul orei ai **două proiecte**: **Consola de comandă** (o consolă cu 4 moduri, schimbate cu un buton: termometru, zar, reflexe și cronometru) și o **consolă cu somn**, care adoarme după 20 de secunde fără apăsări și se trezește la orice buton. Pui laolaltă piesele din tot modulul: **funcții**, **`millis()`**, **`random`**, **senzor** și **LCD**. Apoi îți verifici proiectul singur și faci **verificarea finală** a cursului.
+
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
 
 ---
 
@@ -22,7 +24,7 @@ La finalul orei ai **două proiecte**: **Consola de comandă** (o consolă cu 4 
 | 20–45 | **Proiectul 1** · moduri: termometru și zar |
 | 45–65 | **Proiectul 1** · reflexe și cronometru |
 | 65–85 | **Proiectul 2** · somn |
-| 85–100 | Prezentarea de 2 minute și feedback |
+| 85–100 | Verificarea proiectului, 2 minute |
 | 100–120 | Verificare finală, diplome · **Bonus ★★★** pentru cine termină devreme |
 
 **Componente azi:** Arduino Uno · Breadboard · LCD 16 x 2 · TMP36 · 2 × Pushbutton · LED · Resistor 220 Ω · Piezo · Potențiometru (doar la Bonus) · fire
@@ -446,32 +448,32 @@ void loop() {
 - [ ] Am încercat fiecare pas din listă  
 - [ ] Am notat ce nu a mers și am corectat  
 
-### 9) Prezentarea de 2 minute
+### 9) Verificarea proiectului (2 minute)
 
-| Secundă | Ce spui |
-|---------|---------|
+| Secundă | Ce verifici |
+|---------|-------------|
 | 0–15 | **Cum se numește** proiectul și **ce problemă** rezolvă |
 | 15–45 | **Ce piese** are (intrări și ieșiri) și **de ce** le-ai ales |
-| 45–90 | **Demonstrația**: arăți cum merge, în direct |
-| 90–110 | Cea mai grea **problemă** întâlnită și cum ai rezolvat-o |
+| 45–90 | **Simularea**: pornești proiectul și urmărești cum merge |
+| 90–110 | Cea mai grea **problemă** întâlnită și cum ai găsit cauza în **Greșeli frecvente** |
 | 110–120 | Ce ai **îmbunătăți** dacă ai mai avea timp |
 
-Prezinți **Proiectul final** din lecția 9 (sau Consola de comandă, dacă nu ai terminat proiectul final). Exersează o dată cu un cronometru. Dacă ceva nu merge, spune calm ce ar fi trebuit să se întâmple și ce crezi că e problema: asta arată că **înțelegi**.
+Verifici **Proiectul final** din lecția 9 (sau Consola de comandă, dacă nu ai terminat proiectul final). Pornești o dată simularea și urmărești lista. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**.
 
-### 10) Foaia de feedback
-Pentru **2 proiecte** ale colegilor, completează:
+### 10) Verificarea propriei lucrări
+Pentru **proiectul tău**, completează în comentarii:
 
 | Întrebare | Răspuns |
 |-----------|---------|
 | Numele proiectului | |
-| Ce mi-a plăcut cel mai mult | |
-| Ce idee mi-a dat mie | |
-| O sugestie prietenoasă | |
+| Ce merge cel mai bine | |
+| Ce ai învățat din el | |
+| O îmbunătățire concretă | |
 
-**Regulă:** feedback **politicos**, **concret** și **util**. Nu „e urât”, ci „aș încerca un LED de altă culoare ca să se vadă mai bine”.
+**Regulă:** răspuns **concret** și **util**. Scrii ce ai văzut în simulator, nu o părere generală.
 
 ### 11) Verificarea finală a cursului
-Răspunde în caiet sau în aplicație. Fiecare întrebare are **un singur răspuns corect**.
+Răspunde pe ecran, în lecție. Fiecare întrebare are **un singur răspuns corect**.
 
 **Partea A — Circuite**
 
@@ -551,7 +553,7 @@ Răspunde în caiet sau în aplicație. Fiecare întrebare are **un singur răsp
 - [ ] Afișez date în Serial Monitor sau pe un LCD  
 - [ ] Comand un servo și un motor  
 - [ ] Scriu funcții proprii și folosesc `millis()`  
-- [ ] Planific, construiesc, testez și prezint un proiect  
+- [ ] Planific, construiesc, testez și verific un proiect  
 
 ---
 
@@ -568,7 +570,7 @@ Termometrul își schimbă singur pragul de alertă. **Piesă nouă:** un poten�
 1. **Modul 1:** circuite de bază, LED-uri, butoane, sunete  
 2. **Modul 2:** senzori, praguri, Serial Monitor  
 3. **Modul 3:** LCD, servo, motoare, tastatură, NeoPixel, IR  
-4. **Modul 4:** proiecte complete, planificare, prezentare  
+4. **Modul 4:** proiecte complete, planificare, verificare  
 
 ## Pe placa reală *(opțional)*
 Dacă ai un kit Arduino, reia proiectul tău pe placa reală. Atenție la alimentare și polaritate, iar un adult te ajută la lipituri.
@@ -576,11 +578,11 @@ Dacă ai un kit Arduino, reia proiectul tău pe placa reală. Atenție la alimen
 ## Quiz scurt
 - Care a fost cea mai grea problemă din proiectul tău?  
 - Ce senzor nou ai vrea să încerci?  
-- Cum ai explica Arduino unui prieten, într-o frază?
+- Cum ai explica Arduino, într-o frază, după ce l-ai folosit azi?
 - De ce are consola o variabilă `somn`?  
 
 ## Temă
-**Felicitări, ești Arduino Creator!** Scrie 3 idei de proiecte pe care vrei să le faci după curs și păstrează lista.
+**Felicitări, ești Arduino Creator!** Scrie în comentarii 3 idei de proiecte pe care vrei să le faci după curs.
 
 ---
 

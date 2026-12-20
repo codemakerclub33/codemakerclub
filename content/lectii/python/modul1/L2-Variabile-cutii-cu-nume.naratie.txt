@@ -2,7 +2,7 @@ Lecția doi. Fișa de jucător.
 
 Astăzi înveți cum face un program să țină minte lucruri: numere, nume, scoruri. Folosim variabile, adică cutii cu etichetă. Proiectul se numește Fișa de jucător. Fișierul se numește: Prenume, linie jos, Nume, linie jos, P unu, linie jos, L doi, punct P Y.
 
-Ce facem azi. La final știi să creezi o variabilă cu semnul egal, să o afișezi, să îi schimbi valoarea, să calculezi cu ea și să alegi nume bune. Într-un joc, scorul se schimbă tot timpul. Programul trebuie să îl țină undeva. Locul acela este o variabilă. Fără variabile nu ai jocuri, aplicații sau calculatoare.
+Ce facem azi. La final știi să creezi o variabilă cu semnul egal, să o afișezi, să îi schimbi valoarea, să calculezi cu ea și să alegi nume bune. Într-un joc, scorul se schimbă tot timpul. Programul trebuie să îl țină undeva. Locul acela este o variabilă. Fără variabile nu ai jocuri, aplicații sau calculatoare. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Semnul egal pune o valoare într-o variabilă, adică într-o cutie cu nume. Scor egal scor plus unu schimbă valoarea. Print afișează valoarea variabilei, fără ghilimele. Numele bune folosesc litere mici și linie jos între cuvinte, fără spații și fără cifră la început.
 

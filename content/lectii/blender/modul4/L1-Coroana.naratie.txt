@@ -2,7 +2,7 @@ Lecția unu. Coroana. Array în cerc.
 
 Astăzi repeți un obiect în jurul unui centru. La ceas, Array a pus semnele pe o linie. Azi un Empty rotește repetiția: opt pietre stau în cerc pe o coroană. Proiectul se numește Coroana. Fișierul se numește: Prenume, linie jos, Nume, linie jos, B patru, linie jos, L zero unu, punct blend.
 
-Ce facem azi. La final ai o coroană de aur, cu o bandă rotunjită și opt pietre verzi, așezate egal. Pietrele sunt un singur con, copiat de modificator. Rotești Empty-ul și se mișcă toate.
+Ce facem azi. La final ai o coroană de aur, cu o bandă rotunjită și opt pietre verzi, așezate egal. Pietrele sunt un singur con, copiat de modificator. Rotești Empty-ul și se mișcă toate. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Shift plus A, Empty, Plain Axes face un punct care nu se randează: centrul coroanei. La Array, Object Offset repetă obiectul după rotația Empty-ului. Relative Offset se debifează, altfel pietrele fug într-un șir. Din lecțiile trecute reții Control plus B, care rotunjește muchia de aur.
 
@@ -14,7 +14,7 @@ Al treilea pas. Opt pietre. Cu Piatra selectată adaugi modificatorul Array. Cou
 
 Al patrulea pas. Culorile. Banda primește galben-auriu, Metallic unu, Roughness zero virgulă douăzeci și cinci. Piatra primește verde, Metallic zero, Roughness zero virgulă cincisprezece. Toate pietrele iau culoarea, pentru că sunt copii ale aceluiași obiect.
 
-Pasul de creație. Schimbi Count la șase sau la zece. La șase pietre rotești Empty-ul cu șaizeci de grade, pentru că trei sute șaizeci împărțit la șase este șaizeci. Un coleg spune câte pietre sunt.
+Pasul de creație. Schimbi Count la șase sau la zece. La șase pietre rotești Empty-ul cu șaizeci de grade, pentru că trei sute șaizeci împărțit la șase este șaizeci. Numeri pe ecran câte pietre sunt.
 
 Greșeli frecvente. Pietrele pleacă într-un șir: Relative Offset a rămas bifat. Toate pietrele sunt în același loc: Empty-ul nu e rotit. Pietrele stau în aer: Tab, G, Z în jos, Tab. Originea rămâne în centru. Culoarea se schimbă doar la una: ai copiat piatra cu Shift plus D, în loc să lucrezi pe obiectul cu Array. Banda e un cilindru înalt: Depth trebuie să fie zero virgulă douăzeci și opt.
 

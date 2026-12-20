@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai o tabără de noapte: un cort, un foc cu bușteni și o lună. Scena e luminată de focul din mijloc și de lumina lunii, iar camera privește frumos către ea. Aceeași tabără arată **foarte diferit** la apus și la miezul nopții. Lumina face jumătate din frumusețea unui model, iar camera hotărăște ce vede privitorul.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -159,13 +161,13 @@ Alegi tu ce simte cine se uită la poza taberei.
 1. Alege o dispoziție: **apus liniștit**, **noapte cu lună plină**, **furtună** sau **petrecere la foc**.  
 2. Folosește **cel puțin 2 lumini** cu **culori diferite** (de exemplu portocaliu cald și albastru rece). Dă fiecărei lumini un nume cu **F2** (`Foc_lumina`, `Luna`).  
 3. Pune camera într-un **alt colț** decât la „Complet” și respectă regula treimilor.  
-4. Scrie pe o foaie: tipul și puterea fiecărei lumini și o propoziție despre ce simte cine privește poza.
+4. Verifici în Properties tipul și puterea fiecărei lumini și te uiți la poză, ca să vezi dispoziția.
 
 **Gata când:**  
 - [ ] Cel puțin 2 lumini cu culori diferite și nume  
 - [ ] Camera vede tabăra dintr-un alt colț, cu compoziție în treimi  
-- [ ] Am notat valorile și propoziția  
-- [ ] Un coleg ghicește ce dispoziție ai ales  
+- [ ] Am verificat în Properties tipul și puterea luminilor  
+- [ ] Pe ecran se citește ce dispoziție ai ales  
 
 ---
 
@@ -186,20 +188,20 @@ Alegi tu ce simte cine se uită la poza taberei.
 | | Ce trebuie |
 |--|------------|
 | **Minim** | Tabără: sol, cort, foc, bușteni · o lumină · camera vede tabăra |
-| **Complet** | Minim + culori + 4 tipuri de lumină încercate + Point și Sun finale + regula treimilor + „Dispoziția taberei” (2 lumini colorate, valori notate) |
+| **Complet** | Minim + culori + 4 tipuri de lumină încercate + Point și Sun finale + regula treimilor + „Dispoziția taberei” (2 lumini colorate, valori verificate în Properties) |
 
 ### Pasul 1 — Minim
 - [ ] Tabăra e construită  
 - [ ] O lumină potrivită  
 - [ ] Camera vede tabăra (Numpad 0)  
 
-**→ Minim când:** un coleg recunoaște ce ai făcut, fără explicații.  
+**→ Minim când:** recunoști pe ecran ce ai făcut, fără explicații.  
 
 ### Pasul 2 — Complet
 - [ ] Am testat Point, Sun, Spot, Area  
 - [ ] Culoare și putere reglate  
 - [ ] Compoziție cu treimi  
-- [ ] Am făcut „Dispoziția taberei”, cu 2 lumini colorate și valorile notate  
+- [ ] Am făcut „Dispoziția taberei”, cu 2 lumini colorate și valorile verificate în Properties  
 - [ ] Numele `B1_L08` e corect
 
 ---
@@ -231,5 +233,5 @@ Fă poze ale aceluiași obiect la ore diferite și observă cum se schimbă umbr
 ## Temă
 Alege un obiect din casă (o cană, o jucărie) și **luminează-l în Blender** în două dispoziții, de exemplu zi și noapte.
 - Pentru fiecare dispoziție alege tipul, culoarea și puterea luminilor.
-- Notează pe foaie valorile alese pentru fiecare dispoziție.
+- Verifici în Properties valorile alese pentru fiecare dispoziție.
 - Salvează fișierul `Prenume_Nume_B1_L08_Tema.blend`.

@@ -2,7 +2,7 @@ Lecția opt. Pădurea low-poly. Stilul low-poly.
 
 Low-poly înseamnă modele cu puține fețe plate, ca niște bijuterii șlefuite. Este un stil modern, folosit în jocuri și ilustrații. Astăzi faci brazi și stânci în acest stil. Proiectul se numește Pădurea low-poly. Fișierul se numește: Prenume, linie jos, Nume, linie jos, B doi, linie jos, L opt, punct blend.
 
-Ce facem azi. La final ai o mică pădure cu brazi și stânci, randată cu umbre. Low-poly se face repede și arată bine chiar și fără detalii, pentru că fiecare față are o culoare puțin diferită, ca la o piatră tăiată.
+Ce facem azi. La final ai o mică pădure cu brazi și stânci, randată cu umbre. Low-poly se face repede și arată bine chiar și fără detalii, pentru că fiecare față are o culoare puțin diferită, ca la o piatră tăiată. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Shade Flat arată fețele plate, cu muchii vizibile. Control plus J unește mai multe obiecte într-unul singur. Din Mesh, Transform, Randomize, muți vârfurile puțin, la întâmplare, pentru o stâncă neregulată. Reții și Shift plus D, R, Z și S pentru copii variate.
 
@@ -18,7 +18,7 @@ Al cincilea pas. Pădurea. Un Plane mare ca pământ, cu S, zece, verde închis.
 
 Al șaselea pas, varianta completă. Randarea. O cameră care privește pădurea de la mică înălțime. Render, Render Image, F doisprezece, apoi Image, Save As, ca PNG. Încearcă tu: verifică dacă ai o imagine cu umbre vizibile, apoi încearcă alt unghi al camerei și randează din nou.
 
-Pasul de creație. Faci pădurea ta: un brad cu patru niveluri sau cu doar două, alte culori, stânci de altă mărime. Un coleg trebuie să ghicească ce ai schimbat.
+Pasul de creație. Faci pădurea ta: un brad cu patru niveluri sau cu doar două, alte culori, stânci de altă mărime. Verifici pe ecran ce ai schimbat.
 
 Greșeli frecvente. Suprafața e prea netedă: a rămas Smooth, treci pe Flat. Brazii arată identic: variază mărimea și rotația. Stânca e un balon: folosește Randomize și mută vârfuri. Umbrele lipsesc: adaugă un Sun și modul Rendered. Prea multe fețe: Cone cu șase sau opt laturi, nu treizeci și două.
 
@@ -28,4 +28,4 @@ Provocare, trei stele. Pădurea în patru anotimpuri. Doar dacă ai terminat var
 
 Recapitulare. Low-poly înseamnă puține fețe plate. Shade Flat arată fațetele. Control plus J unește piesele. Randomize face stânca neregulată. Variezi mărimea și rotația.
 
-Tema. Alegi un obiect din casă sau din curte, o căsuță, o mașinuță sau un cort, și îl refaci în stil low-poly, în Blender. Notezi pe foaie din ce forme simple îl faci. Folosești Shade Flat, puține fețe și cel puțin două culori, și verifici în Statistics că ai sub o sută cincizeci de fețe. Dai nume pieselor și salvezi fișierul cu numele din lecție, plus Tema. Succes!
+Tema. Alegi un obiect din casă sau din curte, o căsuță, o mașinuță sau un cort, și îl refaci în stil low-poly, în Blender. În Blender începi din formele simple și le dai nume în Outliner. Folosești Shade Flat, puține fețe și cel puțin două culori, și verifici în Statistics că ai sub o sută cincizeci de fețe. Dai nume pieselor și salvezi fișierul cu numele din lecție, plus Tema. Succes!

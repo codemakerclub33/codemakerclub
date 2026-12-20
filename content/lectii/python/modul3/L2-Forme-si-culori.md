@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei schimbi culoarea și grosimea liniei, schimbi fundalul, desenezi triunghiuri, poligoane și cercuri, umpli forme cu culoare și folosești culori scrise ca nume. Culorile fac desenul viu. În jocuri și aplicații, culorile arată ce este important: roșu pentru pericol, verde pentru „merge”. Aceleași comenzi le vei folosi și în Pygame.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

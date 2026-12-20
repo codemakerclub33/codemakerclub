@@ -3,7 +3,7 @@
 **Modulul 4 · Jocuri cu Pygame · 2 ore**  
 **Code Maker Club · Game Creator**
 
-> A venit momentul! Folosim tot ce am învățat în patru module și construim **un joc complet, al nostru**. Azi învățăm ultimele piese de care are nevoie un joc „adevărat”: **gloanțe**, **meteoriți**, **explozii**, **butoane de meniu**, **niveluri de dificultate** și **scut cu timp limitat**. Le punem apoi laolaltă într-un joc: „Apărătorii galaxiei”. După aceea, **îți faci jocul tău**, pe care îl vei prezenta în ultima lecție.  
+> A venit momentul! Folosim tot ce am învățat în patru module și construim **un joc complet, al nostru**. Azi învățăm ultimele piese de care are nevoie un joc „adevărat”: **gloanțe**, **meteoriți**, **explozii**, **butoane de meniu**, **niveluri de dificultate** și **scut cu timp limitat**. Le punem apoi laolaltă într-un joc: „Apărătorii galaxiei”. După aceea, **îți faci jocul tău**, pe care îl verifici în ultima lecție.  
 > Proiect: **„Jocul meu”** · fișier: `Prenume_Nume_P4_L9.py`
 
 ---
@@ -14,7 +14,9 @@ La final ai construit un joc complet din piese mici, „Apărătorii galaxiei”
 
 Azi folosim tot ce ai învățat în patru module. Un joc mare nu se scrie dintr-o suflare: se construiește din **piese mici** (clase, funcții și un dicționar de stare), adăugate **pe rând** și testate la fiecare pas.
 
-Ai „Apărătorii galaxiei” ca model, iar apoi faci **jocul tău**, pe care îl vei prezenta în ultima lecție.
+Ai „Apărătorii galaxiei” ca model, iar apoi faci **jocul tău**, pe care îl verifici în ultima lecție.
+
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
 
 ---
 
@@ -51,8 +53,8 @@ Ai „Apărătorii galaxiei” ca model, iar apoi faci **jocul tău**, pe care �
 - `try / except FileNotFoundError` și `ValueError`.
 - Topul și recordul se păstrează într-un fișier.
 
-### Cum plănuim un joc (5 minute pe hârtie!)
-Înainte de cod, răspunde pe foaie:
+### Cum plănuim un joc (5 minute în Thonny)
+Înainte de cod, scrii răspunsurile în comentarii:
 1. **Despre ce este jocul?** (o propoziție)
 2. **Cine ești tu** și **ce încerci să faci?**
 3. **Ce te încurcă?** (inamici, obstacole, timp)
@@ -956,9 +958,9 @@ Pornește de la scheletul din Exemplul 1 sau de la „Apărătorii galaxiei” (
 
 ## Temă
 1. Termină **jocul tău** acasă: bifează toate punctele din „Gata când”.  
-2. Joacă-l cu **trei persoane** și notează ce li s-a părut greu sau neclar. Îmbunătățește jocul după părerile lor.  
-3. Pregătește **prezentarea de 2 minute**: numele jocului, ideea, controlul, ce ai inventat tu.  
-4. **Explică pe foaie:** Care sunt părțile jocului tău (clase, funcții, stări)? De ce parcurgem o copie a listei (`lista[:]`) când scoatem elemente din ea? Ce ai învățat în acest modul și ce ți-a plăcut cel mai mult?  
+2. Joci jocul de trei ori și notezi în comentarii ce a fost greu sau neclar. Îmbunătățești jocul după ce ai observat.  
+3. Verifici jocul singur, pe ecran, timp de 2 minute: numele, ideea, controlul, ce ai inventat tu.  
+4. **Explică în comentarii, în Thonny:** Care sunt părțile jocului tău (clase, funcții, stări)? De ce parcurgem o copie a listei (`lista[:]`) când scoatem elemente din ea? Ce ai învățat în acest modul și ce ți-a plăcut cel mai mult?  
 5. **Bonus:** fă o copie a jocului cu un **alt aspect** (alte culori, alte personaje).  
 6. Salvează totul ca `Tema_P4_L9_Prenume_Nume.py`.
 
@@ -2470,4 +2472,4 @@ pygame.quit()
 
 ---
 ## Ce urmează — Lecția 10
-**Expoziția + verificare finală**: prezentăm jocurile, jucăm jocurile colegilor și facem **testul final** al modulului și al cursului.
+**Expoziția + verificare finală**: verifici jocul tău pe ecran și faci **testul final** al modulului și al cursului.

@@ -2,7 +2,7 @@ Lecția doi. Semnalizatorul de bicicletă.
 
 Astăzi folosești două LED-uri, variabile și bucla for, ca să faci un semnalizator care arată direcția. Proiectul se numește Semnalizatorul de bicicletă. Numele circuitului este: Prenume, linie jos, Nume, linie jos, A unu, linie jos, L zero doi.
 
-Ce facem azi. La final ai două LED-uri care clipesc pe rând, stânga și dreapta, și un program scris cu nume clare. Până acum ai comandat un singur pin. Acum comanzi mai mulți, înveți să dai nume lucrurilor și să repeți fără să copiezi.
+Ce facem azi. La final ai două LED-uri care clipesc pe rând, stânga și dreapta, și un program scris cu nume clare. Până acum ai comandat un singur pin. Acum comanzi mai mulți, înveți să dai nume lucrurilor și să repeți fără să copiezi. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Const int dă un nume unui număr care nu se schimbă. For repetă un grup de comenzi de câte ori vrei. O funcție cu parametri primește informații, de exemplu ce pin și de câte ori. Apelezi funcția scriind numele ei și valorile.
 

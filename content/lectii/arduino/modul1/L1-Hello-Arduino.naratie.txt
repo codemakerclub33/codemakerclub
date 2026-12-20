@@ -2,7 +2,7 @@ Lecția unu. LED-ul care clipește.
 
 Astăzi pornești simulatorul Tinkercad Circuits, cunoști placa Arduino Uno și faci primul LED să clipească. Proiectul se numește LED-ul care clipește. Numele circuitului este: Prenume, linie jos, Nume, linie jos, A unu, linie jos, L zero unu.
 
-Ce facem azi. La final ai un circuit cu un LED și un rezistor, legat la Arduino, și un program care îl face să clipească. Arduino este un mic calculator care primește comenzi de la tine și le transformă în lumină, sunet și mișcare. Orice proiect din curs pornește de la ce înveți azi: un pin, un LED și două comenzi. Lucrăm în simulator, deci nu strici nimic dacă greșești.
+Ce facem azi. La final ai un circuit cu un LED și un rezistor, legat la Arduino, și un program care îl face să clipească. Arduino este un mic calculator care primește comenzi de la tine și le transformă în lumină, sunet și mișcare. Orice proiect din curs pornește de la ce înveți azi: un pin, un LED și două comenzi. Lucrăm în simulator, deci nu strici nimic dacă greșești. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Setup rulează o dată, la pornire, iar loop rulează la nesfârșit. Pin Mode spune ce face pinul. Digital Write aprinde sau stinge pinul. Delay așteaptă un număr de milisecunde. Const int dă un nume unui număr.
 

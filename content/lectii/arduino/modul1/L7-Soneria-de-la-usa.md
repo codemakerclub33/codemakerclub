@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai o sonerie care scoate un sunet când apeși un buton. Sunetul e cel mai bun mod prin care un aparat **atrage atenția**: alarme, jocuri, aparate de bucătărie. Cu `tone` poți face note muzicale.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -21,7 +23,7 @@ La finalul orei ai o sonerie care scoate un sunet când apeși un buton. Sunetul
 | 10–30 | Circuitul cu buzzer + buton |
 | 30–60 | `tone` și `noTone` |
 | 60–100 | Ding-dong + LED |
-| 100–120 | Recap, quiz, galerie |
+| 100–120 | Recap, quiz, verifici circuitul singur |
 
 **Componente azi:** Arduino Uno · Breadboard · **Piezo** (buzzer) · Pushbutton · (Complet) LED + Resistor 220 Ω · fire
 
@@ -205,7 +207,7 @@ Buzzerul **pasiv** (fără generator propriu) se comportă ca în simulator. Cel
 - De ce punem `delay(300)` după soneria completă?
 
 ## Temă
-Compune soneria familiei tale: alege 3 note și scrie-le (frecvențele) într-un caiet.
+Compune soneria familiei tale: alege 3 note, le cânți în simulator și scrii frecvențele în comentarii, deasupra codului.
 
 ---
 

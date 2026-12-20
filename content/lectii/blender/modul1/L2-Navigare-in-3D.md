@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei te miști în 3D fără să te pierzi și găsești oricând obiectul. Un obiect 3D are **lățime, înălțime și adâncime**. Ca să modelezi bine obiectul, îl privești din mai multe părți, ca atunci când te uiți la o jucărie.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei te miști în 3D fără să te pierzi și găsești oricând obi
 | 45–75 | Vederi standard (față, dreapta, sus) |
 | 75–90 | Perspectivă / ortografic, joc „găsește obiectul” |
 | 90–110 | Creezi tu: turul ghidat |
-| 110–120 | Recap, quiz, galerie |
+| 110–120 | Recap, quiz, verifici lucrarea singur |
 
 **Ce ai nevoie:** Blender 4.2 · fișierul din L1 sau unul nou · mouse cu rotiță (sau emulare)
 
@@ -123,14 +125,14 @@ Cu **Numpad** (sau emulat, cu tastele de sus):
 - [ ] Faci turul: față, dreapta, sus, cameră  
 
 ### 7) Creează tu — „Turul ghidat”
-Acum aranjezi tu scena și o arăți altcuiva.
+Acum aranjezi tu scena și o verifici pe ecran.
 1. Folosești scena de la jocul „Găsește obiectul”, cu cele **3 obiecte** (con, torus, maimuță), la distanțe diferite față de centru. Nu mai adaugi altele. Dă fiecărui obiect un nume clar cu **F2** (`Con`, `Torus`, `Maimuta`).  
 2. Mută obiectele cu **G**, ca unul să fie **mai sus** decât celelalte și două să fie **aproape unul de altul**.  
-3. Răspunde la 3 întrebări, cu câte un nume de obiect (pe foaie sau în caiet):  
+3. Răspunde la 3 întrebări, cu câte un nume de obiect, verificând pe ecran:  
    - Apasă **1**: care obiect e cel mai **sus**?  
    - Apasă **7**: care două obiecte sunt cele mai **aproape** unul de altul?  
    - Apasă **3**: care obiect e cel mai **în față**? (în vederea din dreapta, cel mai în față e cel din **stânga** ecranului)  
-4. **Jocul:** un coleg sau un adult spune numele unui obiect, iar tu îl găsești în **mai puțin de 10 secunde** cu **Outliner** și **Numpad .**. Repetați de 3 ori.
+4. **Jocul:** alegi singur numele unui obiect din Outliner și îl găsești în **mai puțin de 10 secunde** cu **Outliner** și **Numpad .**. Repeți de 3 ori.
 
 **Gata când:**  
 - [ ] Cele 3 obiecte au nume  
@@ -161,7 +163,7 @@ Acum aranjezi tu scena și o arăți altcuiva.
 - [ ] Rotesc vederea  
 - [ ] Mă apropii și mă îndepărtez  
 
-**→ Minim când:** un coleg recunoaște ce ai făcut, fără explicații.  
+**→ Minim când:** recunoști pe ecran ce ai făcut, fără explicații.  
 
 ### Pasul 2 — Complet
 - [ ] Văd scena din față, dreapta, sus  
@@ -200,6 +202,6 @@ Joacă un joc de aventură 3D și observă cum se mișcă camera. Acolo, camera 
 
 ## Temă
 Alege un obiect simplu din casă (o cană, o jucărie, o cutie) și **refă-l în Blender**, din forme de bază: cuburi, cilindri, sfere.
-- Privește obiectul real din **față, dreapta și sus** și notează ce forme vezi.
+- Privește obiectul real din **față, dreapta și sus** și verifică pe ecran ce forme vezi, după ce îl construiești.
 - Construiește-l în Blender, cu `Shift + A`, `G`, `R` și `S`, și verifică-l din vederile `1`, `3` și `7`.
 - Dă fiecărei piese un nume (`F2`) și salvează fișierul `Prenume_Nume_B1_L02_Tema.blend`.

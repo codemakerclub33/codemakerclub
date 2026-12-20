@@ -16,6 +16,8 @@ Fără coliziuni, un joc nu are reguli: personajul ar trece prin pereți, ar ign
 
 La final ai **„Strânge monedele”**: un mic labirint cu monede, scor și timp.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -678,7 +680,7 @@ Pornește de la Exemplul 8 și fă jocul **al tău**:
 2. **Butonul de joc.** Desenează trei **butoane** („Joacă”, „Reguli”, „Ieși”). Când treci cu mouse-ul peste ele, își schimbă culoarea, iar când dai click, se afișează în Thonny numele butonului.  
 3. Fă un **labirint** cu intrare, ieșire și chei, în care trebuie să ajungi la ieșire.  
 4. Fă un joc în care **prinzi mere care cad** cu un coș (jucătorul merge doar stânga-dreapta).  
-5. **Explică pe foaie:** Ce înseamnă o coliziune și cum o verificăm cu `Rect`? De ce mutăm și verificăm separat pe `x` și pe `y` la pereți? La ce folosește imunitatea după o lovitură?  
+5. **Explică în comentarii, în Thonny:** Ce înseamnă o coliziune și cum o verificăm cu `Rect`? De ce mutăm și verificăm separat pe `x` și pe `y` la pereți? La ce folosește imunitatea după o lovitură?  
 6. **Bonus:** adaugă o **a doua monedă specială**, care îți dă 5 secunde în plus.  
 7. Salvează totul ca `Tema_P4_L5_Prenume_Nume.py`.
 

@@ -2,7 +2,7 @@ Lecția doi. Ghiveciul cu cactus. Solidify.
 
 Astăzi înveți Solidify: dă grosime unei suprafețe subțiri, ca o foaie. Faci un ghiveci gol pe dinăuntru și pui în el un cactus. Proiectul se numește Ghiveciul cu cactus. Fișierul se numește: Prenume, linie jos, Nume, linie jos, B trei, linie jos, L zero doi, punct blend.
 
-Ce facem azi. La final ai un ghiveci cu pereți groși, pământ și un cactus cu două brațe. Cilindrul pornește fără capac. Solidify îi face pereții și fundul. Modificatorul rămâne în listă. Nu apeși Apply.
+Ce facem azi. La final ai un ghiveci cu pereți groși, pământ și un cactus cu două brațe. Cilindrul pornește fără capac. Solidify îi face pereții și fundul. Modificatorul rămâne în listă. Nu apeși Apply. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Add Modifier, Generate, Solidify dă grosime suprafeței. Thickness spune cât de groși sunt pereții: zero virgulă unu. Offset minus unu trimite grosimea spre interior, iar gura rămâne la fel pe dinafară. Alt plus N, Recalculate Outside întoarce fețele care arată negru. Din lecțiile trecute reții X, Faces, care șterge o față.
 
@@ -14,7 +14,7 @@ Al treilea pas. Pământul și cactusul. Adaugi un cilindru cu douăzeci și pat
 
 Al patrulea pas. Brațele. Adaugi un cilindru cu opt laturi, raza zero virgulă unsprezece și înălțimea zero virgulă patruzeci și cinci. Îl rotești cu R, X, șaizeci și cinci și îl muți până când un capăt intră în cactus, în treimea de sus. Numele este Brat. Îl copiezi cu Shift plus D, îl rotești cu R, Z, o sută optzeci și îl muți pe partea cealaltă. Selectezi ambele brațe, apoi Shift plus click pe Cactus, și apeși Control plus J. Rămâne un singur obiect, cu numele Cactus. Ghiveciul este portocaliu, cu Roughness zero virgulă șase. Pământul este maro închis, cu Roughness zero virgulă opt. Cactusul este verde, cu Roughness zero virgulă cinci.
 
-Pasul de creație. Schimbi înălțimea cactusului sau lățimea gurii. Un coleg trebuie să spună ce ai schimbat.
+Pasul de creație. Schimbi înălțimea cactusului sau lățimea gurii. Verifici pe ecran ce ai schimbat.
 
 Greșeli frecvente. Ghiveciul este o foaie: lipsește Solidify sau grosimea este zero. Se îngroașă pe dinafară: Offset trebuie să fie minus unu. O față arată negru: Alt plus N, Recalculate Outside. Nu are fund: ai șters și fața de jos, deci anulezi. Pământul iese prin pereți: raza este prea mare. Cactusul plutește: îl cobori. Ai apăsat Apply: Control plus Z.
 

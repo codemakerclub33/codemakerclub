@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai **două proiecte**: un **robot care ocolește obstacolele** (două motoare, un senzor de distanță și un servo care „se uită” în stânga și în dreapta și alege partea cu mai mult loc) și un **robot cu viteză adaptată**, care încetinește când se apropie de un obstacol și își numără ocolirile. Robotul autonom pune cap la cap tot ce știi: **simte**, **decide**, **acționează**.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai **două proiecte**: un **robot care ocolește obstacolele** (
 | 35–60 | **Proiectul 1** · mersul și întoarcerea |
 | 60–80 | **Proiectul 1** · servo care alege direcția |
 | 80–110 | **Proiectul 2** · viteză adaptată și contor de ocoliri |
-| 110–120 | Recap, quiz, galerie · **Bonus ★★★** pentru cine termină devreme |
+| 110–120 | Recap, quiz, verifici circuitul singur · **Bonus ★★★** pentru cine termină devreme |
 
 **Componente azi:** Arduino Uno · Breadboard · 2 × DC Motor · 2 × NPN transistor · 2 × Diodă · 2 × Resistor 1 kΩ · HC-SR04 · Micro Servo · Pushbutton · LED · Resistor 220 Ω · LED roșu + Resistor 220 Ω (doar la Bonus) · fire
 
@@ -416,7 +418,7 @@ Un robot real are nevoie de **șasiu**, roți, baterii separate pentru motoare �
 - De ce folosim `constrain` înainte de `map` la viteză?  
 
 ## Temă
-Desenează pe hârtie un labirint simplu și urmărește cum ar trece robotul prin el, pas cu pas.
+În **Tinkercad 3D Design** faci un labirint simplu. Apoi urmărești, pas cu pas, cum ar trece robotul prin el.
 
 ---
 

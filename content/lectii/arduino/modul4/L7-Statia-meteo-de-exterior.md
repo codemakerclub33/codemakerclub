@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai **două proiecte**: o **stație meteo de exterior** (temperatură, lumină, umiditatea solului, istoric, minim, maxim, medie, grafic cu bare și LED de alertă) și o **funcție de tendință**, care îți spune dacă temperatura **se încălzește**, **se răcește** sau e **stabilă**. Datele valoroase sunt cele **adunate în timp**: așa lucrează meteorologii, fermierii și cercetătorii.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai **două proiecte**: o **stație meteo de exterior** (temperat
 | 25–50 | **Proiectul 1** · pagini cu valori |
 | 50–80 | **Proiectul 1** · istoric, statistici, grafic |
 | 80–110 | **Proiectul 2** · tendința |
-| 110–120 | Recap, quiz, galerie · **Bonus ★★★** pentru cine termină devreme |
+| 110–120 | Recap, quiz, verifici circuitul singur · **Bonus ★★★** pentru cine termină devreme |
 
 **Componente azi:** Arduino Uno · Breadboard · TMP36 · Photoresistor · Resistor 10 kΩ · Soil Moisture Sensor · LCD 16 x 2 · Pushbutton · LED · Resistor 220 Ω · LED albastru + Resistor 220 Ω (doar la Bonus) · fire
 
@@ -488,7 +490,7 @@ Un datalogger adevărat salvează pe **card SD** sau în memoria **EEPROM**, ca 
 - Cum afli cea mai veche valoare dintr-un tablou circular?  
 
 ## Temă
-Alege un loc din grădină sau de pe balcon și scrie ce ai măsura acolo într-o săptămână și de ce.
+Alege un loc din grădină sau de pe balcon. În comentarii scrii ce ai măsura acolo într-o săptămână și de ce.
 
 ---
 

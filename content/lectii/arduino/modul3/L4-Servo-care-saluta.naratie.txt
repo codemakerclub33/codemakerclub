@@ -2,7 +2,7 @@ Lecția patru din Modulul trei. Robotul care salută.
 
 Astăzi conectezi un servomotor și faci un braț de robot care salută. Proiectul se numește Robotul care salută. Numele circuitului este: Prenume, linie jos, Nume, linie jos, A trei, linie jos, L zero patru.
 
-Ce facem azi. La final ai două proiecte: Robotul care salută, cu un servo care merge la unghiuri fixe, se mișcă lin, ascultă de un potențiometru și face cu mâna la apăsarea unui buton, și un braț cu gesturi, da, nu și salut, cu viteza reglată din potențiometru. Brațele de roboți, flapsurile avioanelor și direcția mașinilor de jucărie folosesc servomotoare: un servo știe unde este și se oprește exact la unghiul cerut.
+Ce facem azi. La final ai două proiecte: Robotul care salută, cu un servo care merge la unghiuri fixe, se mișcă lin, ascultă de un potențiometru și face cu mâna la apăsarea unui buton, și un braț cu gesturi, da, nu și salut, cu viteza reglată din potențiometru. Brațele de roboți, flapsurile avioanelor și direcția mașinilor de jucărie folosesc servomotoare: un servo știe unde este și se oprește exact la unghiul cerut. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Incluzi biblioteca Servo și creezi un obiect de tip Servo. Attach îi spune pe ce pin este semnalul. Write îl duce la un unghi între zero și o sută optzeci de grade. O funcție, merge La, mută brațul grad cu grad până la țintă. While repetă cât timp condiția este adevărată. Operatorul procent trece la următorul gest, în cerc.
 

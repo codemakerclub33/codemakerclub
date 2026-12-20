@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai o gogoașă pe o farfurie. Inelul pornește cu puține segmente, ca să vezi colțurile. **Ctrl + 2** îl rotunjește. Glazura este același inel, tăiat pe jumătate și pus deasupra. Modificatorul rămâne în listă: nu apeși **Apply**, ca să poți reveni la forma simplă.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai o gogoașă pe o farfurie. Inelul pornește cu puține segmen
 | 35–70 | Subdivision Surface |
 | 70–95 | Glazura |
 | 95–110 | Farfurie, culori, nume |
-| 110–120 | Recap, quiz, galerie |
+| 110–120 | Recap, quiz, verifici lucrarea singur |
 
 **Ce ai nevoie:** Blender 4.2 · fișier nou, General
 
@@ -100,7 +102,7 @@ Glazura are deja Subdivision, pentru că ai copiat gogoașa după modificator.
 - [ ] Stau pe farfurie, cu numele `Gogoasa`, `Glazura`, `Farfurie`  
 
 ### 5) Creează tu — gogoașa ta
-Schimbă grosimea inelului (**Minor Radius**, pe o copie, înainte de Subdivision) sau culoarea glazurii. Un coleg trebuie să spună ce ai schimbat.
+Schimbă grosimea inelului (**Minor Radius**, pe o copie, înainte de Subdivision) sau culoarea glazurii. Verifici pe ecran ce ai schimbat.
 
 ---
 
@@ -131,7 +133,7 @@ Schimbă grosimea inelului (**Minor Radius**, pe o copie, înainte de Subdivisio
 - [ ] După **Ctrl + 2** este neted  
 - [ ] Stă pe farfurie  
 
-**→ Minim când:** un coleg spune „gogoașă”, fără explicații.
+**→ Minim când:** pe ecran se citește „gogoașă”, fără explicații.
 
 ### Pasul 2 — Complet
 - [ ] `Glazura` acoperă doar partea de sus  

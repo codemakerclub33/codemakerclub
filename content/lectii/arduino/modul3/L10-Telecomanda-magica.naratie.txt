@@ -2,7 +2,7 @@ Lecția zece din Modulul trei. Telecomanda magică.
 
 Astăzi, la proiectul modulului, controlezi LED-uri de la distanță cu o telecomandă cu infraroșu, ca la televizor. Proiectul se numește Telecomanda magică. Numele circuitului este: Prenume, linie jos, Nume, linie jos, A trei, linie jos, L zece.
 
-Ce facem azi. La final ai două proiecte: Telecomanda magică, cu trei butoane care comută trei LED-uri, un buton Power care stinge totul și butoane de volum care schimbă luminozitatea, și o încuietoare cu telecomandă, care se deschide doar dacă apeși butoanele în ordinea secretă. Telecomenzile de televizor, aerul condiționat și boxele folosesc infraroșu: un LED trimite impulsuri de lumină invizibilă, iar un receptor le transformă în coduri. Azi citești și folosești aceste coduri.
+Ce facem azi. La final ai două proiecte: Telecomanda magică, cu trei butoane care comută trei LED-uri, un buton Power care stinge totul și butoane de volum care schimbă luminozitatea, și o încuietoare cu telecomandă, care se deschide doar dacă apeși butoanele în ordinea secretă. Telecomenzile de televizor, aerul condiționat și boxele folosesc infraroșu: un LED trimite impulsuri de lumină invizibilă, iar un receptor le transformă în coduri. Azi citești și folosești aceste coduri. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Obiectul I R recv creează receptorul pe un pin, iar enable I R In îl pornește. Decode este adevărat când a sosit un cod. Value este codul, iar resume pregătește receptorul pentru următorul. Funcția comută inversează un LED. Un tablou de coduri și o poziție dau o secvență secretă.
 

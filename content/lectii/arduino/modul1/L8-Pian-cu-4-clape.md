@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai un pian cu 4 clape care cântă **Do, Re, Mi, Fa**. Un tablou (`array`) e o **listă cu nume**: în loc de 4 variabile separate ai una singură cu 4 valori. Ajută la tot: note, culori, pini, scoruri.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -21,7 +23,7 @@ La finalul orei ai un pian cu 4 clape care cântă **Do, Re, Mi, Fa**. Un tablou
 | 10–35 | Circuitul cu 4 butoane + buzzer |
 | 35–65 | Cod simplu, apoi cu tablou și `for` |
 | 65–100 | Butonul de melodie |
-| 100–120 | Recap, quiz, concert |
+| 100–120 | Recap, quiz, verifici circuitul singur |
 
 **Componente azi:** Arduino Uno · Breadboard · **Piezo** · **5 × Pushbutton** · fire
 

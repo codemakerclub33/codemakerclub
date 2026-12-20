@@ -2,7 +2,7 @@ Lecția opt. Acvariul. Sticlă și apă.
 
 Sticla și apa se fac la fel, cu Transmission Weight, și se deosebesc prin I O R. Sticla are unu virgulă cinci. Apa are unu virgulă treizeci și trei. Azi le pui pe același acvariu: pereți de sticlă, apă înăuntru, nisip și un pește. Proiectul se numește Acvariul. Fișierul se numește: Prenume, linie jos, Nume, linie jos, B trei, linie jos, L zero opt, punct blend.
 
-Ce facem azi. La final ai un acvariu deschis sus. Pereții au grosime. Apa nu dă pe dinafară și nu ajunge până la buză. Peștele stă în apă, nu în aer. Vezi diferența în Material Preview. Solidify rămâne în listă. Nu apeși Apply.
+Ce facem azi. La final ai un acvariu deschis sus. Pereții au grosime. Apa nu dă pe dinafară și nu ajunge până la buză. Peștele stă în apă, nu în aer. Vezi diferența în Material Preview. Solidify rămâne în listă. Nu apeși Apply. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. I O R unu virgulă treizeci și trei îndoaie lumina ca în apă. I O R unu virgulă cinci o îndoaie ca în sticlă. Solidify, cu Offset minus unu, trimite grosimea spre interior. Din lecția trecută reții Transmission Weight unu și vederea Material Preview.
 
@@ -12,7 +12,7 @@ Al doilea pas. Apa. Un cub cu X unu virgulă optzeci și patru, Y zero virgulă 
 
 Al treilea pas. Nisipul și peștele. Un cub cu aceleași X și Y ca apa, înălțimea zero virgulă doisprezece, la Z zero virgulă unu. Numele este Nisip. Galben spre maro, Roughness zero virgulă optzeci și cinci, Transmission Weight zero. Peștele este o sferă lungită: S, X, zero virgulă douăzeci și doi, S, Y, zero virgulă unu, S, Z, zero virgulă unu, urcată la Z zero virgulă patruzeci și cinci. Numele este Peste. Coada este un con, raza zero virgulă zero opt și lungimea zero virgulă doisprezece, rotit cu R, Y, nouăzeci, lipit de corp. Ochiul este o sferă mică, neagră, raza zero virgulă zero doi cinci. Peștele și coada sunt portocalii. Corpul stă în întregime în cubul de apă.
 
-Pasul de creație. Rotești peștele sau îl muți în apă. Un coleg spune încotro înoată. Dacă iese din apă, îl aduci înapoi.
+Pasul de creație. Rotești peștele sau îl muți în apă. Verifici pe ecran încotro înoată. Dacă iese din apă, îl aduci înapoi.
 
 Greșeli frecvente. Vasul nu are grosime: lipsește Solidify. Apa și sticla arată la fel: I O R este greșit sau ești în Solid. Apa trece prin pereți: cubul este prea lat. Apa dă pe dinafară: este prea sus. Peștele plutește: îl cobori. Fețe negre: Alt plus N, Recalculate Outside. Ai apăsat Apply: Control plus Z.
 
@@ -22,4 +22,4 @@ Provocare, trei stele. Borcanul din apă. Doar dacă ai terminat varianta comple
 
 Recapitulare. Sticla și apa au amândouă Transmission Weight unu. Le deosebește I O R: unu virgulă cinci sticla, unu virgulă treizeci și trei apa. Apa este mai mică decât interiorul și se oprește sub buză. Ce este în acvariu stă în cubul de apă. Apply nu se apasă.
 
-Tema. Alegi un borcan sau un castron din casă și pui în el apă, în Blender. Desenezi pe foaie vasul, linia apei și un obiect mic dinăuntru: o bilă, o scoică sau o pietricică. Vasul are I O R unu virgulă cinci. Apa are I O R unu virgulă treizeci și trei și se oprește sub buză. Obiectul mic stă în apă. Dai fiecărei piese un nume, cu F doi, și salvezi fișierul cu numele din lecție, plus Tema. Succes!
+Tema. Alegi un borcan sau un castron din casă și pui în el apă, în Blender. În Blender faci mai întâi o machetă simplă: vasul, linia apei și un obiect mic dinăuntru: o bilă, o scoică sau o pietricică. Vasul are I O R unu virgulă cinci. Apa are I O R unu virgulă treizeci și trei și se oprește sub buză. Obiectul mic stă în apă. Dai fiecărei piese un nume, cu F doi, și salvezi fișierul cu numele din lecție, plus Tema. Succes!

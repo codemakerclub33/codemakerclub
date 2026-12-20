@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei scrii funcții de desen cu parametri (poziție, mărime, culoare), construiești forme mari din forme mici (casă = pătrat + triunghi), desenezi o floare din petale și compui un peisaj cu mai multe funcții. Un program mare nu se scrie dintr-o bucată: se împarte în **piese mici** (funcții), iar piesele se combină. Într-un joc vei avea funcții pentru `deseneaza_jucator()`, `deseneaza_inamic()` și altele. Azi exersăm exact asta.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

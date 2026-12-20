@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai o sabie dreaptă, simetrică. Lama pornește dintr-un cub tăiat pe jumătate. Gardă și mânerul stau pe aceeași axă. Muchiile lamei sunt teșite.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai o sabie dreaptă, simetrică. Lama pornește dintr-un cub tă
 | 40–70 | Vârful, garda, mânerul |
 | 70–95 | Bevel pe lamă |
 | 95–110 | Metal, piele, nume |
-| 110–120 | Recap, quiz, galerie |
+| 110–120 | Recap, quiz, verifici lucrarea singur |
 
 **Ce ai nevoie:** Blender 4.2 · fișier nou, General
 
@@ -81,7 +83,7 @@ Dacă garda nu atinge lama, nu schimbi cifrele la întâmplare: o muți cu **G Z
 - [ ] Numele din fișier este `Prenume_Nume_B4_L03`  
 
 ### 4) Creează tu — sabia ta
-Lungește vârful cu încă un **E Z** sau schimbă lățimea gărzii. Un coleg spune ce e diferit. Mirror rămâne pornit.
+Lungește vârful cu încă un **E Z** sau schimbă lățimea gărzii. Verifici pe ecran ce e diferit. Mirror rămâne pornit.
 
 ---
 
@@ -111,7 +113,7 @@ Lungește vârful cu încă un **E Z** sau schimbă lățimea gărzii. Un coleg 
 - [ ] Mijlocul e lipit  
 - [ ] Lama e lungă și subțire  
 
-**→ Minim când:** un coleg spune „sabie”, fără explicații.
+**→ Minim când:** pe ecran se citește „sabie”, fără explicații.
 
 ### Pasul 2 — Complet
 - [ ] Vârful, garda, mânerul și pomul sunt pe axă  

@@ -2,7 +2,7 @@ Lecția opt din Modulul trei. Cursa țestoaselor.
 
 Până acum aveai o singură țestoasă. Azi sunt cinci, și aleargă una contra alteia! Care ajunge prima? Nu se știe: fiecare pas este ales la întâmplare. Poți și să pariezi pe câștigătoare. Fișierul se numește: Prenume, linie jos, Nume, linie jos, P trei, linie jos, L opt, punct P Y.
 
-Ce facem azi. La final creezi mai multe țestoase, le ții într-o listă, le muți cu pași aleatori, oprești cursa când una trece de linia de sosire, afli câștigătoarea, faci un clasament și construiești o cursă cu pariu. Aproape orice joc are mai multe personaje care se mișcă în același timp. Ca să le gestionezi, le pui într-o listă și le muți cu o buclă.
+Ce facem azi. La final creezi mai multe țestoase, le ții într-o listă, le muți cu pași aleatori, oprești cursa când una trece de linia de sosire, afli câștigătoarea, faci un clasament și construiești o cursă cu pariu. Aproape orice joc are mai multe personaje care se mișcă în același timp. Ca să le gestionezi, le pui într-o listă și le muți cu o buclă. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Creezi mai multe țestoase și le păstrezi într-o listă, cu append. While repetă cursa până când o țestoasă ajunge la linie. Time punct sleep face o pauză mică, ca să vedem cursa. Max găsește valoarea cea mai mare, iar index îți spune la ce poziție se află. Sort cu reverse true sortează descrescător. Screen punct text input este ca input, dar într-o căsuță de dialog.
 

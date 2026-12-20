@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei folosești `for` cu `range(...)` (cu unul, doi sau trei numere), parcurgi un text, calculezi sume cu o buclă și afișezi pe același rând cu `end`. Un joc verifică în fiecare secundă dacă ai atins un inamic. O aplicație trimite același mesaj către toți prietenii tăi. Fără bucle, ai scrie aceleași linii de sute de ori. Cu `for`, o scrii o singură dată.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

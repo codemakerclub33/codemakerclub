@@ -16,6 +16,8 @@ Controlul este ceea ce transformă o animație într-un **joc**. O tastă apăsa
 
 La final ai **„Nava mea”**: o navă spațială pe care o conduci și cu care tragi.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -626,7 +628,7 @@ Pornește de la Exemplul 8 și fă nava **a ta**:
 2. **Săritura dublă.** Modifică „Acasă 2” astfel încât personajul să poată **sări de două ori** (a doua săritură în aer). Indiciu: un contor `sarituri_ramase`.  
 3. Fă un joc în care **un pătrat roșu** (inamic) coboară de sus, iar tu **tragi în el**, fără să-l lovești încă (coliziunile vin la lecția următoare).  
 4. Fă un **labirint pe pătrățele**, cu pereți desenați, în care mergi un pas la o apăsare.  
-5. **Explică pe foaie:** Când folosim `KEYDOWN` și când `get_pressed()`? Ce face `clamp_ip`? De ce ștergem gloanțele care ies din ecran?  
+5. **Explică în comentarii, în Thonny:** Când folosim `KEYDOWN` și când `get_pressed()`? Ce face `clamp_ip`? De ce ștergem gloanțele care ies din ecran?  
 6. **Bonus:** fă un personaj care **aleargă și sare** peste un obstacol care vine din dreapta.  
 7. Salvează totul ca `Tema_P4_L4_Prenume_Nume.py`.
 

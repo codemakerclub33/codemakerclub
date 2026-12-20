@@ -2,7 +2,7 @@ Lecția cinci. Calculatorul de buzunar.
 
 Python este un calculator uriaș. Azi înveți toți operatorii: cei de la matematică și doi secreți, câtul și restul împărțirii, plus ordinea în care se fac calculele. Proiectul se numește Calculatorul de buzunar. Fișierul se numește: Prenume, linie jos, Nume, linie jos, P unu, linie jos, L cinci, punct P Y.
 
-Ce facem azi. La final folosești plus, minus, steluță și bară pentru împărțire, ridicarea la putere cu două steluțe, câtul cu două bare, restul cu procent, respecți ordinea operațiilor și folosești parantezele și prescurtările plus egal, minus egal, steluță egal. Jocurile calculează tot timpul: viteze, distanțe, scoruri, câte vieți au mai rămas. Restul împărțirii se folosește peste tot: ca să afli dacă un număr este par, ca să rotești un personaj sau ca să faci un ceas.
+Ce facem azi. La final folosești plus, minus, steluță și bară pentru împărțire, ridicarea la putere cu două steluțe, câtul cu două bare, restul cu procent, respecți ordinea operațiilor și folosești parantezele și prescurtările plus egal, minus egal, steluță egal. Jocurile calculează tot timpul: viteze, distanțe, scoruri, câte vieți au mai rămas. Restul împărțirii se folosește peste tot: ca să afli dacă un număr este par, ca să rotești un personaj sau ca să faci un ceas. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Plus, minus, înmulțit și împărțit sunt cele patru operații de bază. Două steluțe înseamnă ridicare la putere. Două bare oblice dau câtul împărțirii, iar procentul dă restul. Plus egal, minus egal și steluță egal sunt prescurtări, iar parantezele schimbă ordinea calculelor.
 

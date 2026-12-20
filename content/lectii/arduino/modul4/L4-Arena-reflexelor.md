@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai **două proiecte**: **Arena reflexelor** (un LED se aprinde la un moment imprevizibil, iar tu apeși cât mai repede; 5 runde, medie, record și „start greșit”) și o **arenă cu vieți**, în care ai 3 vieți, timpul tău de reacție scade la fiecare rundă reușită și pierzi o viață dacă ești prea lent. Jocurile electronice sunt făcute din aceleași ingrediente: **timp**, **aleatoriu**, **reguli** și **scor**.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai **două proiecte**: **Arena reflexelor** (un LED se aprinde l
 | 25–55 | **Proiectul 1** · runda simplă |
 | 55–80 | **Proiectul 1** · reguli, 5 runde, record |
 | 80–110 | **Proiectul 2** · arena cu vieți |
-| 110–120 | Recap, quiz, galerie · **Bonus ★★★** pentru cine termină devreme |
+| 110–120 | Recap, quiz, verifici circuitul singur · **Bonus ★★★** pentru cine termină devreme |
 
 **Componente azi:** Arduino Uno · Breadboard · LCD 16 x 2 · LED verde · Resistor 220 Ω · Pushbutton · Piezo · LED roșu + Resistor 220 Ω (doar la Bonus) · fire
 
@@ -427,7 +429,7 @@ Butonul fizic poate avea „zgomot” (trepidații); `delay(50)` după apăsare 
 - Ce trei rezultate poate returna `runda()` în proiectul 2?  
 
 ## Temă
-Joacă-te cu 3 prieteni și notează media fiecăruia. Cine e cel mai rapid?
+Joacă 3 runde singur. Media fiecărei runde o citești pe ecran și o scrii în comentarii. Care rundă a fost cea mai rapidă?
 
 ---
 

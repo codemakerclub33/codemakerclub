@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai **două proiecte**: **Jurnalul plăcii** (valorile unui potențiometru și ale unui buton, afișate în Serial Monitor, într-un format ușor de citit) și **Voltmetrul cu bară** (aceeași valoare, desenată ca o bară care crește și scade). Un senzor nu face nimic singur: trimite **un număr**. Dacă știi să citești și să **vezi** numărul, poți face orice cu el. Serial Monitor e „fereastra” ta în mintea plăcii, pe care o vei folosi în tot modulul.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai **două proiecte**: **Jurnalul plăcii** (valorile unui poten
 | 25–50 | `Serial.print` / `Serial.println` |
 | 50–75 | **Proiectul 1** · volți cu zecimale (`float`) + mesaje |
 | 75–110 | **Proiectul 2** · voltmetrul cu bară |
-| 110–120 | Recap, quiz, galerie · **Bonus ★★★** pentru cine termină devreme |
+| 110–120 | Recap, quiz, verifici circuitul singur · **Bonus ★★★** pentru cine termină devreme |
 
 **Componente azi:** Arduino Uno · Breadboard · Potentiometer · Pushbutton · Piezo (doar la Bonus) · fire
 

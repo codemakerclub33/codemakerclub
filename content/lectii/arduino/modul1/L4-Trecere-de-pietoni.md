@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai un semafor cu 3 LED-uri pentru mașini, un LED verde pentru pietoni și un buton care **cere traversarea**. Semafoarele sunt un exemplu perfect de **stări**: ceva se află într-o stare (verde, galben, roșu) și trece în alta când se întâmplă ceva. Aceeași idee e în jocuri, în ascensoare, în orice aparat.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -21,7 +23,7 @@ La finalul orei ai un semafor cu 3 LED-uri pentru mașini, un LED verde pentru p
 | 10–35 | Cele 3 LED-uri pentru mașini |
 | 35–60 | Semafor automat, cu funcții |
 | 60–95 | Buton pentru pietoni |
-| 95–120 | Recap, quiz, galerie |
+| 95–120 | Recap, quiz, verifici circuitul singur |
 
 **Componente azi:** Arduino Uno · Breadboard · LED roșu, galben, verde (mașini) · LED verde sau alb (pietoni) · 4 × Resistor 220 Ω · Pushbutton · fire
 
@@ -237,7 +239,7 @@ Cu LED-uri și buton pe breadboard, codul rămâne la fel. Verifică din nou rez
 - Cum știe Arduino că pietonul vrea să traverseze?
 
 ## Temă
-Desenează un semafor cu 5 stări (verde, galben, roșu, pieton verde, pieton roșu) și scrie ce LED-uri sunt aprinse în fiecare stare.
+În **Tinkercad Circuits** construiești semaforul cu 5 stări (verde, galben, roșu, pieton verde, pieton roșu). Pornești simularea, treci prin fiecare stare și, în comentarii, scrii ce LED-uri sunt aprinse.
 
 ---
 

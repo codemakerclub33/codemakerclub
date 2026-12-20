@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai o galerie interactivă cu cel puțin 5 opere, un meniu pe ecran, taste pentru fiecare operă, ștergerea ecranului și semnătura ta pe fiecare desen. Un proiect mare nu este „o singură bucată de cod”, ci **piese mici care se potrivesc**: funcții pentru desen, un dicționar care le leagă de taste, un meniu. Așa arată programele adevărate, iar tu poți adăuga oricând o piesă nouă.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -586,7 +588,7 @@ Pornește de la Exemplul 8 și fă galeria **a ta**:
 - [ ] Galeria are cel puțin 7 opere (5 din model + 2 ale tale)  
 - [ ] Fiecare operă este o funcție, are semnătură și tastă proprie  
 - [ ] Meniul arată toate operele  
-- [ ] Ai explicat pe foaie cum adaugi o operă nouă  
+- [ ] Ai explicat în comentarii cum adaugi o operă nouă  
 - [ ] Fișierul se numește `Prenume_Nume_P3_L10.py`  
 
 ---
@@ -628,7 +630,7 @@ Pornește de la Exemplul 8 și fă galeria **a ta**:
 
 ## Verificare Modul 3
 
-Răspunde pe foaie (apoi verifică cu profesorul):
+Răspunde pe ecran, în lecție. Răspunsurile sunt mai jos:
 
 1. Ce face `turtle.done()` și ce se întâmplă dacă îl uiți?  
 2. Care este unghiul de rotire pentru un hexagon?  
@@ -675,9 +677,9 @@ Bifează ce poți face **singur**:
 ## Temă
 1. Termină galeria cu cele 7 opere și testează fiecare tastă.  
 2. Fă o fotografie sau o captură de ecran a operei tale preferate.  
-3. Arată galeria familiei și notează opera care a plăcut cel mai mult.  
-4. **Bonus:** pregătește o scurtă prezentare a galeriei pentru colegi.  
-5. Pe foaie, răspunde: de ce este mai bine ca fiecare operă să fie o funcție? De ce meniul este scris de o altă țestoasă? Cum adaugi o operă nouă în galerie?  
+3. Rulezi galeria, apeși fiecare tastă și notezi în comentarii opera care ți-a plăcut cel mai mult.  
+4. **Bonus:** verifici galeria singur, pe ecran: fiecare tastă deschide opera potrivită.  
+5. În comentarii, în Thonny, răspunde: de ce este mai bine ca fiecare operă să fie o funcție? De ce meniul este scris de o altă țestoasă? Cum adaugi o operă nouă în galerie?  
 6. Salvează totul ca `Tema_P3_L10_Prenume_Nume.py`.
 
 ### Exemple pentru acasă

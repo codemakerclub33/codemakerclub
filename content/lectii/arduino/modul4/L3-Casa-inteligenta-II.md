@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai **două proiecte**: **Casa inteligentă, partea a II-a** (alarmă PIR armabilă cu buton, sirenă, ușă cu servo și mesaje pe LCD, în același circuit cu lumini și climat) și o **alarmă cu întârziere de ieșire și jurnal de intruziuni**, care îți dă 5 secunde să pleci și numără alarmele. Aici înveți să **extinzi un proiect existent** fără să-l strici: copiezi circuitul, adaugi funcții noi și le chemi din `loop()`.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai **două proiecte**: **Casa inteligentă, partea a II-a** (ala
 | 30–55 | **Proiectul 1** · alarma armabilă cu sirenă |
 | 55–80 | **Proiectul 1** · ușa, LCD și integrarea cu partea I |
 | 80–110 | **Proiectul 2** · întârziere de ieșire și jurnal |
-| 110–120 | Recap, quiz, galerie · **Bonus ★★★** pentru cine termină devreme |
+| 110–120 | Recap, quiz, verifici circuitul singur · **Bonus ★★★** pentru cine termină devreme |
 
 **Componente azi:** Arduino Uno · Breadboard · tot circuitul din lecția 2 · **PIR Sensor** · 3 × Pushbutton · **Micro Servo** · Piezo · LED roșu + Resistor 220 Ω · LED galben + Resistor 220 Ω (doar la Bonus) · fire
 

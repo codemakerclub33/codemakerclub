@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai **două proiecte**: **Veioza automată** (un LED care se aprinde singur când se face întuneric) și **Lumina de noapte cu 3 stări** (zi, amurg și noapte). Lămpile de stradă, luminile din telefon și farurile automate folosesc același lucru: un senzor de lumină și un **prag**.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai **două proiecte**: **Veioza automată** (un LED care se apri
 | 25–45 | Calibrăm pragul cu Serial Monitor |
 | 45–75 | **Proiectul 1** · prag, lumină proporțională, histerezis |
 | 75–110 | **Proiectul 2** · lumina de noapte cu 3 stări |
-| 110–120 | Recap, quiz, galerie · **Bonus ★★★** pentru cine termină devreme |
+| 110–120 | Recap, quiz, verifici circuitul singur · **Bonus ★★★** pentru cine termină devreme |
 
 **Componente azi:** Arduino Uno · Breadboard · **Photoresistor** · **Resistor 10 kΩ** · 2 × LED · 2 × Resistor 220 Ω · **Pushbutton** · fire
 
@@ -76,13 +78,13 @@ void loop() {
 }
 ```
 
-În Tinkercad, dai click pe fotorezistor și muți glisorul de lumină. Notează:
+În Tinkercad, dai click pe fotorezistor și muți glisorul de lumină. Valorile din Serial Monitor le scrii în comentarii:
 
 | Situație | Valoare aproximativă |
 |----------|----------------------|
-| Lumină multă | ____ |
-| Întuneric | ____ |
-| **Pragul tău** (la mijloc) | ____ |
+| Lumină multă | în comentarii |
+| Întuneric | în comentarii |
+| **Pragul tău** (la mijloc) | în comentarii |
 
 ### 4) Minim — se aprinde sub prag
 
@@ -314,7 +316,7 @@ Fotorezistorul fizic (LDR) are 2 picioare, fără polaritate. Valorile depind de
 - În ce ordine verifici pragurile în `if / else if`, și de ce?
 
 ## Temă
-Fotografiază pragul tău (valorile din Serial Monitor la 3 niveluri de lumină) și scrie-le într-un tabel.
+Citești în Serial Monitor valorile la 3 niveluri de lumină și le scrii în comentarii, ca tabel.
 
 ---
 

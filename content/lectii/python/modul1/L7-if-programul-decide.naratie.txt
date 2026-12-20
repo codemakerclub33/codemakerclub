@@ -2,7 +2,7 @@ Lecția șapte. Chestionarul.
 
 Până acum programele tale făceau mereu același lucru. Azi înveți instrucțiunea if: programul se uită la o situație și alege ce să facă. Proiectul se numește Chestionarul. Fișierul se numește: Prenume, linie jos, Nume, linie jos, P unu, linie jos, L șapte, punct P Y.
 
-Ce facem azi. La final scrii condiții cu egal egal, diferit, mai mic, mai mare, mai mic sau egal, mai mare sau egal, folosești if, else și elif, înțelegi rolul indentării și compari texte. Fiecare joc ia decizii: dacă jucătorul atinge monstrul, pierde o viață. Fiecare aplicație la fel: dacă parola este corectă, intri. Fără if, un program nu poate alege.
+Ce facem azi. La final scrii condiții cu egal egal, diferit, mai mic, mai mare, mai mic sau egal, mai mare sau egal, folosești if, else și elif, înțelegi rolul indentării și compari texte. Fiecare joc ia decizii: dacă jucătorul atinge monstrul, pierde o viață. Fiecare aplicație la fel: dacă parola este corectă, intri. Fără if, un program nu poate alege. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Operatorii de comparare compară două valori și dau adevărat sau fals. If face ceva doar dacă condiția este adevărată, iar liniile indentate sunt cele care depind de ea. Else face altceva. Elif adaugă alte variante, verificate pe rând. Lower acceptă răspunsul da în orice fel.
 

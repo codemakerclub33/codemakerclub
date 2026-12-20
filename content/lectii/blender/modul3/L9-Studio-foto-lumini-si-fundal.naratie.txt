@@ -2,7 +2,7 @@ Lecția nouă. Lanterna. Lumină.
 
 Flacăra se vede pentru că materialul are Emission. Masa se luminează pentru că lângă flacără stă o lumină Point. În Blender, una nu o înlocuiește pe cealaltă. Azi le pui într-o lanternă de sticlă. Proiectul se numește Lanterna. Fișierul se numește: Prenume, linie jos, Nume, linie jos, B trei, linie jos, L zero nouă, punct blend.
 
-Ce facem azi. La final ai o lanternă pe o masă, noaptea. Flacăra este portocalie în Material Preview. În Rendered, masa de sub lanternă este luminoasă, iar restul scenei rămâne întunecat. Geamul este sticla de la lecția trecută.
+Ce facem azi. La final ai o lanternă pe o masă, noaptea. Flacăra este portocalie în Material Preview. În Rendered, masa de sub lanternă este luminoasă, iar restul scenei rămâne întunecat. Geamul este sticla de la lecția trecută. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Emission Strength face materialul să strălucească singur. Light, Point, luminează obiectele din jur. Power spune cât de tare luminează. La World, Strength zero virgulă zero cinci ține camera pe noapte. Z, apoi Rendered, arată lumina pe obiecte. Din lecțiile trecute reții Transmission Weight și I O R unu virgulă cinci. În Material Preview vezi flacăra. În Rendered vezi dacă Point chiar luminează masa. Emission, singur, nu aprinde masa.
 
@@ -12,7 +12,7 @@ Al doilea pas. Flacăra și Point. Un con, raza zero virgulă zero șapte și î
 
 Al treilea pas. Geamul și toarta. Un cilindru cu șaisprezece laturi, raza zero virgulă douăzeci și opt și înălțimea zero virgulă șaizeci și patru, la Z zero virgulă patru. Numele este Geam. Materialul Sticla: Transmission Weight unu, Roughness zero virgulă zero doi, I O R unu virgulă cinci. Shade Smooth. Baza este un cilindru mai lat și scurt, pe masă, metal gri închis. Capacul este o copie a bazei, sus. Toarta este un tor, raza mare zero virgulă șaisprezece și raza mică zero virgulă zero doi, rotit cu R, X, nouăzeci și urcat deasupra capacului. Jumătatea de jos intră în capac.
 
-Pasul de creație. Schimbi Emission Strength între cinci și patruzeci. Un coleg spune dacă flacăra pare un tăciune sau un foc. Power rămâne la valoarea la care masa se citește.
+Pasul de creație. Schimbi Emission Strength între cinci și patruzeci. Verifici pe ecran dacă flacăra pare un tăciune sau un foc. Power rămâne la valoarea la care masa se citește.
 
 Greșeli frecvente. Flacăra este portocalie și masa este neagră: lipsește Point sau ești în vederea greșită. Toată scena este zi: World este prea tare. Masa este albă: Power este prea mare. Nu se vede flacăra prin geam: lipsește transmisia. Umbra este o linie tare: Radius este zero. Lanterna plutește: cobori baza pe masă.
 
@@ -22,4 +22,4 @@ Provocare, trei stele. Fasciculul. Doar dacă ai terminat varianta completă. Lu
 
 Recapitulare. Emission face obiectul să strălucească. Point luminează ce este în jur. Rendered este vederea în care verifici pata de pe masă. World mic ține scena pe noapte. Spot, cu Spot Size mic, aprinde un loc, nu toată camera.
 
-Tema. Alegi o lumânare din casă și aprinzi cu ea un obiect mic, în Blender. Desenezi pe foaie lumânarea, obiectul și unde cade lumina. Marchezi și umbra. Flacăra are Emission. Un Point portocaliu stă lângă ea. World rămâne întunecat. În Rendered, obiectul are o parte luminată și o parte în umbră. Dai fiecărei piese un nume, cu F doi, și salvezi fișierul cu numele din lecție, plus Tema. Succes!
+Tema. Alegi o lumânare din casă și aprinzi cu ea un obiect mic, în Blender. În Blender faci mai întâi o machetă simplă: lumânarea, obiectul și unde cade lumina. Marchezi și umbra, în Rendered. Flacăra are Emission. Un Point portocaliu stă lângă ea. World rămâne întunecat. În Rendered, obiectul are o parte luminată și o parte în umbră. Dai fiecărei piese un nume, cu F doi, și salvezi fișierul cu numele din lecție, plus Tema. Succes!

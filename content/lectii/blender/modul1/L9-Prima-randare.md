@@ -3,13 +3,15 @@
 **Modulul 1 · Primii pași în Blender**  
 **Code Maker Club · Blender Starter**
 
-> Azi transformi scena 3D într-o **imagine** reală, pe care o poți trimite prietenilor. Procesul se numește **randare** (render).  
+> Azi transformi scena 3D într-o **imagine** reală, pe care o salvezi pe calculator. Procesul se numește **randare** (render).  
 > Proiect: **„Poza finală”** · `Prenume_Nume_B1_L09.blend` + `Prenume_Nume_B1_L09.png`
 
 ---
 
 ## Ce facem azi
 La finalul orei ai o imagine salvată (PNG) cu scena ta. Până acum ai lucrat în viewport. Randarea face **imaginea finală**: calculează lumina, umbrele și reflexiile cu mare atenție. E „fotografia” scenei tale.
+
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
 
 ---
 
@@ -23,7 +25,7 @@ La finalul orei ai o imagine salvată (PNG) cu scena ta. Până acum ai lucrat �
 | 60–85 | Cycles vs EEVEE |
 | 85–100 | Fundal transparent |
 | 100–115 | Creezi tu: trei poze, trei povești |
-| 115–120 | Recap, galerie |
+| 115–120 | Recap, verifici lucrarea singur |
 
 **Ce ai nevoie:** Blender 4.2 · tabăra din L8 (cu cameră și lumină)
 
@@ -103,11 +105,11 @@ Pentru calculatoare mai slabe, rămâi pe **EEVEE**.
 2. În panoul **Sampling**, la rândul **Render**, pune **Max Samples** pe **64**.  
 3. Tot acolo, bifează **Denoise** (sub Max Samples), ca imaginea să arate curat și cu puține „puncte”.  
 4. F12. Compară cu EEVEE: umbrele și reflexiile sunt mai fine?  
-5. Notează cât a durat. Dacă e prea lent, scade **Resolution %**.
+5. Verifici cât a durat. Dacă e prea lent, scade **Resolution %**.
 
 **Încearcă tu — Cycles (3–4 min)**  
 - [ ] Ai randat cu Cycles, 64 Samples și **Denoise**  
-- [ ] Ai notat cât a durat și ai comparat cu EEVEE  
+- [ ] Ai verificat cât a durat și ai comparat cu EEVEE  
 
 ### 6) Complet — fundal transparent
 Vrei tabăra fără cer, ca să lipești tabăra pe altă imagine:
@@ -126,11 +128,11 @@ Faci trei poze ale **aceleiași scene**. Schimbi de fiecare dată un singur lucr
 2. **Poza B:** schimbă **unghiul camerei** (alt colț sau mai de sus).  
 3. **Poza C:** schimbă **lumina** (culoare sau direcție).  
 4. Randează cu **EEVEE** (rapid), la 1280 × 720. Salvează imaginile ca `Prenume_Nume_B1_L09_A.png`, `_B.png`, `_C.png`.  
-5. Pe o foaie notează ce ai schimbat la fiecare și **care poză îți place cel mai mult** și de ce.
+5. Compari cele trei poze pe ecran și alegi **care poză îți place cel mai mult** și de ce.
 
 **Gata când:**  
 - [ ] Am 3 imagini salvate, cu litere în nume  
-- [ ] Am notat ce am schimbat la fiecare  
+- [ ] Am comparat pe ecran ce am schimbat la fiecare  
 - [ ] Am spus care îmi place cel mai mult și de ce  
 
 ---
@@ -157,13 +159,13 @@ Faci trei poze ale **aceleiași scene**. Schimbi de fiecare dată un singur lucr
 - [ ] F12 funcționează  
 - [ ] PNG-ul e salvat  
 
-**→ Minim când:** un coleg recunoaște ce ai făcut, fără explicații.  
+**→ Minim când:** recunoști pe ecran ce ai făcut, fără explicații.  
 
 ### Pasul 2 — Complet
 - [ ] 1920 × 1080  
 - [ ] Am comparat EEVEE și Cycles  
 - [ ] Am o variantă cu fundal transparent  
-- [ ] Am făcut „Trei poze, trei povești”: 3 imagini și notițele pe foaie  
+- [ ] Am făcut „Trei poze, trei povești”: 3 imagini, comparate pe ecran  
 - [ ] Numele `B1_L09` e corect
 
 ---
@@ -187,7 +189,7 @@ Construiește un tort de aniversare și randează-l ca pe o poză de cofetărie.
 4. **Film → Transparent** pentru fundal liber
 
 ## Mai departe *(opțional)*
-Trimite poza unui prieten sau a părinților și întreabă ce le place. Ce ai îmbunătăți?
+Deschide poza salvată și spune ce ai îmbunătăți.
 
 ## Quiz scurt
 - Care motor e mai rapid?  
@@ -199,4 +201,4 @@ Alege un desert sau un fruct din casă (un măr, un cupcake, o felie de pizză) 
 - Construiește-l simplu, din forme de bază, cu materiale potrivite.
 - Randează-l cu fundal transparent.
 - Salvează imaginea `Prenume_Nume_B1_L09_Tema.png`.
-- Notează pe foaie ce motor ai folosit (EEVEE sau Cycles) și cât a durat randarea.
+- Verifici pe ecran ce motor ai folosit (EEVEE sau Cycles) și cât a durat randarea.

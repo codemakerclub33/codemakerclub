@@ -16,6 +16,8 @@ Până acum, fiecare lucru din joc era o grămadă de variabile: `jucator_x`, `j
 
 La final ai **„Arena monedelor”**: un jucător, monede și inamici, toți făcuți cu clase.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -785,7 +787,7 @@ Pornește de la Exemplul 8 și fă jocul **al tău**:
 2. **Clasa `Animal`.** Scrie o clasă `Animal` cu `nume` și metoda `vorbeste()`. Fă clasele `Pisica` și `Caine` care moștenesc din `Animal` și **suprascriu** `vorbeste()` (de exemplu „Miau!” și „Ham!”). Creează câte un obiect din fiecare și pune-le într-o listă. Cu o buclă `for`, fă-le să vorbească.  
 3. Adaugă în „Arena monedelor” un tip nou de inamic (de exemplu o **fantomă**, care traversează ecranul de sus în jos și reapare sus).  
 4. Fă o clasă `Buton` pentru meniu (cu text, culoare și metoda `este_apasat(pozitie)`).  
-5. **Explică pe foaie:** Ce este o clasă și ce este un obiect? (folosește exemplul rețetei) Ce înseamnă `self`? Ce înseamnă că o clasă „moștenește” altă clasă?  
+5. **Explică în comentarii, în Thonny:** Ce este o clasă și ce este un obiect? (folosește exemplul rețetei) Ce înseamnă `self`? Ce înseamnă că o clasă „moștenește” altă clasă?  
 6. **Bonus:** fă un joc cu **obiecte care cad** (clase `Stea` și `Piatra` care moștenesc din `Obiect`).  
 7. Salvează totul ca `Tema_P4_L7_Prenume_Nume.py`.
 

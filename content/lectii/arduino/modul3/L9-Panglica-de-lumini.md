@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai **două proiecte**: **Panglica magică** (o rază care aleargă, un curcubeu, o respirație de culori, schimbate cu un buton, cu luminozitatea din potențiometru) și un **indicator de nivel** care aprinde tot mai multe LED-uri, de la verde la roșu, ca la un VU-metru. Luminile inteligente, pantofii care se aprind și ecranele LED mari folosesc LED-uri adresabile: **orice culoare, pe orice LED**, cu un singur pin Arduino.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai **două proiecte**: **Panglica magică** (o rază care alearg
 | 25–45 | **Proiectul 1** · culori și raza |
 | 45–75 | **Proiectul 1** · curcubeu, buton și luminozitate |
 | 75–110 | **Proiectul 2** · indicator de nivel |
-| 110–120 | Recap, quiz, galerie · **Bonus ★★★** pentru cine termină devreme |
+| 110–120 | Recap, quiz, verifici circuitul singur · **Bonus ★★★** pentru cine termină devreme |
 
 **Componente azi:** Arduino Uno · Breadboard · **NeoPixel Ring (12 × RGB LED)** · Potentiometer · Pushbutton · Piezo (doar la Bonus) · fire
 

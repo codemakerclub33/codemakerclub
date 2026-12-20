@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai un LED care răspunde la **apăsarea unui buton**. Până acum Arduino doar **trimitea** semnale. Acum **ascultă** și **hotărăște**. Orice aparat cu buton — lanternă, sonerie, joc — folosește ce înveți azi.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -21,7 +23,7 @@ La finalul orei ai un LED care răspunde la **apăsarea unui buton**. Până acu
 | 10–35 | Circuitul cu buton (`INPUT_PULLUP`) |
 | 35–60 | `digitalRead` + `if` / `else` |
 | 60–95 | Comutator + Serial Monitor |
-| 95–120 | Recap, quiz, galerie |
+| 95–120 | Recap, quiz, verifici circuitul singur |
 
 **Componente azi:** Arduino Uno · Breadboard · LED · Resistor 220 Ω · **Pushbutton** · fire
 

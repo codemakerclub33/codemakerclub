@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai o cheie de alamă, cu trei dinți și o gaură în cap. Tăietorii rămân în scenă, ascunși cu **H**. Modificatorul rămâne în listă: nu apeși **Apply**. Dacă muți un dinte, tăietura se mută după el.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai o cheie de alamă, cu trei dinți și o gaură în cap. Tăie
 | 35–70 | Boolean: dinții |
 | 70–95 | Gaura și alama |
 | 95–110 | Creezi tu |
-| 110–120 | Recap, quiz, galerie |
+| 110–120 | Recap, quiz, verifici lucrarea singur |
 
 **Ce ai nevoie:** Blender 4.2 · fișier nou, General
 
@@ -80,7 +82,7 @@ Apar trei crestături. Tăietorul este tot acolo, doar că nu se vede.
 - [ ] Numele fișierului este `Prenume_Nume_B3_L05`  
 
 ### 4) Creează tu — dinții tăi
-Cu **Alt + H**, mută dinții mai sus sau mai jos pe tijă. Un coleg spune ce s-a schimbat la cheie. Apoi ascunde tăietorii la loc, cu **H**.
+Cu **Alt + H**, mută dinții mai sus sau mai jos pe tijă. Verifici pe ecran ce s-a schimbat la cheie. Apoi ascunde tăietorii la loc, cu **H**.
 
 ---
 
@@ -111,7 +113,7 @@ Cu **Alt + H**, mută dinții mai sus sau mai jos pe tijă. Un coleg spune ce s-
 - [ ] Boolean are **Difference** și **Exact**  
 - [ ] Se văd trei crestături  
 
-**→ Minim când:** un coleg spune „cheie”, fără explicații.
+**→ Minim când:** pe ecran se citește „cheie”, fără explicații.
 
 ### Pasul 2 — Complet
 - [ ] Gaura trece prin cap  
@@ -159,6 +161,6 @@ Privește o cheie din casă și numără dinții de pe fiecare margine.
 
 ## Temă
 Alege o cheie din casă și **refă-o în Blender**, cu **Boolean**.
-- Desenează pe foaie capul, tija și dinții. Marchează ce este tăiat.  
+- În Blender faci mai întâi o machetă simplă: capul, tija și dinții. Marchezi ce este tăiat.  
 - Construiește cheia dintr-o tijă și un cap. Taie dinții și gaura cu **Difference** și **Solver Exact**.  
 - Dă fiecărei piese un nume (`F2`) și salvează fișierul `Prenume_Nume_B3_L05_Tema.blend`.

@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei folosești `break` ca să ieși dintr-o buclă, `continue` ca să sari peste un pas, cauți un lucru într-un șir de numere și verifici dacă un număr este prim. Când cauți o piesă într-o cutie cu 1000 de piese, te oprești când o găsești. La fel, un program nu trebuie să mai verifice restul numerelor după ce a găsit răspunsul. `break` și `continue` fac programele mai rapide și mai ușor de scris.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

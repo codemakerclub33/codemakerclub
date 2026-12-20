@@ -2,7 +2,7 @@ Lecția șapte din Modulul doi. Ghiveciul inteligent.
 
 Astăzi un senzor de umiditate a solului îți spune când planta are nevoie de apă. Proiectul se numește Ghiveciul inteligent. Numele circuitului este: Prenume, linie jos, Nume, linie jos, A doi, linie jos, L zero șapte.
 
-Ce facem azi. La final ai două proiecte: Ghiveciul inteligent, cu umiditatea în procente, trei LED-uri și buzzer, și o plantă care vorbește: îți amintește la zece secunde că îi este sete și îți spune mulțumesc după ce o uzi. Sistemele de irigații inteligente funcționează după aceeași idee: măsoară, decid și te anunță.
+Ce facem azi. La final ai două proiecte: Ghiveciul inteligent, cu umiditatea în procente, trei LED-uri și buzzer, și o plantă care vorbește: îți amintește la zece secunde că îi este sete și îți spune mulțumesc după ce o uzi. Sistemele de irigații inteligente funcționează după aceeași idee: măsoară, decid și te anunță. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Millis dă milisecundele de la pornire și face reamintiri fără delay. Unsigned long ține minte când ai făcut ceva ultima dată. Procentul anterior te lasă să compari valoarea de acum cu cea de dinainte. Două praguri diferite dau histerezis: pornește sub un prag și oprește peste altul, iar îl folosești la provocare.
 

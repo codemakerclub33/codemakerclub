@@ -16,6 +16,8 @@ Fiecare personaj, copac, monedă sau inamic dintr-un joc este o **imagine** sau 
 
 La final ai **„Orășelul meu”**: case, copaci, soare, nori și un drum, desenate cu forme și imagini.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -480,7 +482,7 @@ Pornește de la Exemplul 8 și fă orășelul **al tău**:
 2. Desenează o **tablă de șah** de 8 × 8 cu un `for` în `for`: pătrate de 50 de pixeli, alternând alb și negru.  
 3. **Personajul tău.** Desenează pe o `Surface` de 80 × 80 un personaj propriu (robot, pisică, extraterestru), cu cel puțin 6 forme. Salvează-l ca `personaj.png`, încarcă-l și lipește-l de **5 ori** pe ecran, o dată mărit, o dată rotit și o dată oglindit (vezi „Acasă 2”).  
 4. Creează **trei personaje diferite** și salvează-le ca imagini.  
-5. **Explică pe foaie:** De ce contează ordinea în care desenăm? Ce este o `Surface` și cum o folosim? De ce folosim `pygame.SRCALPHA` pentru personaje?  
+5. **Explică în comentarii, în Thonny:** De ce contează ordinea în care desenăm? Ce este o `Surface` și cum o folosim? De ce folosim `pygame.SRCALPHA` pentru personaje?  
 6. **Bonus:** desenează un **robot** din forme, pe o `Surface`, și rotește-l în 4 poziții.  
 7. Salvează totul ca `Tema_P4_L2_Prenume_Nume.py`.
 

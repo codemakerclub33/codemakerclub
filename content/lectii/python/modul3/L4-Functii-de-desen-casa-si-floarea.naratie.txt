@@ -2,7 +2,7 @@ Lecția patru din Modulul trei. Satul meu.
 
 Astăzi scrii funcții de desen: o casă, o floare, un copac. Le folosești de câte ori vrei, oriunde pe ecran, cu orice culoare. Așa se construiește un sat întreg. Proiectul se numește Satul meu. Fișierul se numește: Prenume, linie jos, Nume, linie jos, P trei, linie jos, L patru, punct P Y.
 
-Ce facem azi. La final scrii funcții de desen cu parametri, adică poziție, mărime și culoare, construiești forme mari din forme mici, de exemplu casă înseamnă pătrat plus triunghi, desenezi o floare din petale și compui un peisaj cu mai multe funcții. Un program mare nu se scrie dintr-o bucată. Se împarte în piese mici, adică funcții, iar piesele se combină. Într-un joc vei avea funcții pentru jucător, pentru inamic și altele. Azi exersăm exact asta.
+Ce facem azi. La final scrii funcții de desen cu parametri, adică poziție, mărime și culoare, construiești forme mari din forme mici, de exemplu casă înseamnă pătrat plus triunghi, desenezi o floare din petale și compui un peisaj cu mai multe funcții. Un program mare nu se scrie dintr-o bucată. Se împarte în piese mici, adică funcții, iar piesele se combină. Într-un joc vei avea funcții pentru jucător, pentru inamic și altele. Azi exersăm exact asta. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. O funcție de desen primește poziția, mărimea și culoarea. Fiecare funcție începe cu penup, goto, setheading zero și pendown. Circle cu două numere desenează doar un arc dintr-un cerc. O funcție poate apela alte funcții: casa apelează dreptunghiul și triunghiul.
 

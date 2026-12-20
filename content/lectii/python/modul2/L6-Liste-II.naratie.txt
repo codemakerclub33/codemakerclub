@@ -2,7 +2,7 @@ Lecția șase. Clasamentul.
 
 Astăzi sortezi liste, tai texte în cuvinte și lipești cuvinte în text. Proiectul se numește Clasamentul. Fișierul se numește: Prenume, linie jos, Nume, linie jos, P doi, linie jos, L șase, punct P Y.
 
-Ce facem azi. La final sortezi liste cu sort și sorted, folosești split și join, lucrezi cu liste de liste și copiezi corect o listă. Clasamentele din jocuri, listele de scoruri și tabelele cu date sunt liste sortate sau liste de liste. Capcana cu copierea listelor îi încurcă și pe programatorii cu experiență, așa că e bine s-o înveți acum.
+Ce facem azi. La final sortezi liste cu sort și sorted, folosești split și join, lucrezi cu liste de liste și copiezi corect o listă. Clasamentele din jocuri, listele de scoruri și tabelele cu date sunt liste sortate sau liste de liste. Capcana cu copierea listelor îi încurcă și pe programatorii cu experiență, așa că e bine s-o înveți acum. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Sort sortează lista pe loc. Sorted dă o listă sortată și lasă originalul neschimbat. Split taie un text în cuvinte, iar join lipește cuvintele la loc într-un singur text. O listă poate conține alte liste, ca un tabel. Copy face o copie adevărată a unei liste.
 

@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei folosești `import`, `random.randint()`, `random.choice()` și `random.random()`, pui valori într-o **listă simplă** și combini norocul cu `if`. Aproape orice joc folosește numere aleatoare: zarurile din jocurile de societate, locul în care apare o monedă, ce inamic vine acum. Aceeași tehnică stă și în spatele mesajelor „surpriză” din aplicații.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

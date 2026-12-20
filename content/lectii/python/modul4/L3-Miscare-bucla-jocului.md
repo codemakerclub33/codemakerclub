@@ -16,6 +16,8 @@ Toate jocurile se mișcă: personajele aleargă, gloanțele zboară, mașinile c
 
 La final ai **„Mingile care ricoșează”**: un screensaver cu mingi, urme și taste.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -623,7 +625,7 @@ Pornește de la Exemplul 8 și fă un screensaver **al tău**:
 2. **Două pătrate.** Fă două pătrate: unul care merge **spre dreapta** și altul **spre stânga**, pe rânduri diferite. Când ajung la margine, ricoșează. Apoi adaugă un al treilea, care merge **pe verticală**.  
 3. Fă **un joc de „ping”**: o minge care ricoșează între doi pereți și o bară jos care o ține (fără tastatură deocamdată: bara urmărește mouse-ul).  
 4. Fă o **ploaie**: 30 de picături care cad și reapar sus.  
-5. **Explică pe foaie:** Care sunt cele trei părți ale buclei jocului? De ce schimbăm semnul vitezei când mingea lovește un perete? De ce folosim `dt` (timpul dintre cadre)? (vezi „Acasă 2”)  
+5. **Explică în comentarii, în Thonny:** Care sunt cele trei părți ale buclei jocului? De ce schimbăm semnul vitezei când mingea lovește un perete? De ce folosim `dt` (timpul dintre cadre)? (vezi „Acasă 2”)  
 6. **Bonus:** fă o **mașinuță** care merge pe o șosea, reapare din stânga și accelerează la tasta SPAȚIU.  
 7. Salvează totul ca `Tema_P4_L3_Prenume_Nume.py`.
 

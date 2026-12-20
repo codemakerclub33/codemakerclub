@@ -1,7 +1,7 @@
 # Modul 4 — Proiecte complete
 
 **Badge:** Arduino Creator  
-**Focus:** planificare, schemă, proiecte care combină tot, prezentare
+**Focus:** planificare, schemă, proiecte care combină tot, verificare
 
 | # | Lecție | Obiectiv | Proiectul 1 | Proiectul 2 |
 |---|--------|----------|-------------|-------------|
@@ -14,6 +14,6 @@
 | 7 | Stația meteo de exterior | Istoric, tablou circular | Temperatură, lumină, sol, grafic | Tendința |
 | 8 | Robotul care ocolește | Motoare + ultrasunete | Robot cu servo care alege direcția | Viteză adaptată și contor de ocoliri |
 | 9 | Proiectul final | Construcție pe etape | Circuit + cod finalizate | — (lecție de proces) |
-| 10 | Consola de comandă | Meniu cu moduri, prezentare, verificare finală | Consolă cu 4 moduri: termometru, zar, reflexe, cronometru | Consola cu somn |
+| 10 | Consola de comandă | Meniu cu moduri, verificare singur, verificare finală | Consolă cu 4 moduri: termometru, zar, reflexe, cronometru | Consola cu somn |
 
 **Salvare sugerată:** `Prenume_Nume_A4_L01` … `A4_L10`

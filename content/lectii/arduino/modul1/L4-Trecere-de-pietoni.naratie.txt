@@ -2,7 +2,7 @@ Lecția patru. Trecerea de pietoni.
 
 Astăzi construiești un semafor pentru mașini, cu buton de traversare pentru pietoni. Proiectul se numește Trecerea de pietoni. Numele circuitului este: Prenume, linie jos, Nume, linie jos, A unu, linie jos, L zero patru.
 
-Ce facem azi. La final ai un semafor cu trei LED-uri pentru mașini, un LED verde pentru pietoni și un buton care cere traversarea. Semafoarele sunt un exemplu perfect de stări. Ceva se află într-o stare, verde, galben sau roșu, și trece în alta când se întâmplă ceva. Aceeași idee apare în jocuri și în ascensoare.
+Ce facem azi. La final ai un semafor cu trei LED-uri pentru mașini, un LED verde pentru pietoni și un buton care cere traversarea. Semafoarele sunt un exemplu perfect de stări. Ceva se află într-o stare, verde, galben sau roșu, și trece în alta când se întâmplă ceva. Aceeași idee apare în jocuri și în ascensoare. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Funcția lumini setează toate luminile dintr-o dată, cu patru valori: adevărat sau fals. Dacă butonul este apăsat, rulează funcția traversare, care ține tot scenariul. Un for cu pauze face pietonul să clipească.
 

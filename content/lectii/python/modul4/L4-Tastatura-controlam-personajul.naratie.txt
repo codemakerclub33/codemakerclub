@@ -2,7 +2,7 @@ Lecția patru din Modulul patru. Nava mea.
 
 Astăzi comanzi un personaj de la tastatură. Proiectul se numește Nava mea. Fișierul se numește: Prenume, linie jos, Nume, linie jos, P patru, linie jos, L patru, punct P Y.
 
-Ce facem azi. La final citești tastatura cu evenimente și cu get pressed, miști un personaj în patru direcții, îl ții în fereastră, îl faci să tragă și folosești o pauză între focuri. Controlul transformă o animație într-un joc. O tastă apăsată trebuie să se simtă imediat și să fie ușor de folosit.
+Ce facem azi. La final citești tastatura cu evenimente și cu get pressed, miști un personaj în patru direcții, îl ții în fereastră, îl faci să tragă și folosești o pauză între focuri. Controlul transformă o animație într-un joc. O tastă apăsată trebuie să se simtă imediat și să fie ușor de folosit. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. KEYDOWN apare o singură dată, când apeși o tastă. Get pressed spune ce taste sunt apăsate acum, deci personajul merge continuu cât ții tasta. Clamp ip ține un dreptunghi în interiorul unei zone. Tasta Shift ținută apăsată poate da turbo. Glonțul se așază în fața navei cu midbottom egal cu midtop al navei. Get ticks dă milisecundele de la pornirea jocului și ne ajută la pauza între focuri.
 

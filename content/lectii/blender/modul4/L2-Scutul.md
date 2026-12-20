@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai un scut rotund, cu o umflătură în mijloc, o cruce și o mâner pe spate. Marginile prinzătoare sunt rotunjite de modificator. Fețele mari rămân plate.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai un scut rotund, cu o umflătură în mijloc, o cruce și o m�
 | 30–60 | Umflătura și crucea |
 | 60–85 | Bevel după unghi |
 | 85–110 | Mâner, metal, nume |
-| 110–120 | Recap, quiz, galerie |
+| 110–120 | Recap, quiz, verifici lucrarea singur |
 
 **Ce ai nevoie:** Blender 4.2 · fișier nou, General
 
@@ -98,7 +100,7 @@ Muchia discului și crucea se rotunjesc. Fața mare rămâne netedă. Dacă tot 
 - [ ] Numele din fișier este `Prenume_Nume_B4_L02`  
 
 ### 5) Creează tu — scutul tău
-Schimbă **Width** între **0.008** și **0.03** și alege o culoare de metal. Un coleg spune dacă muchiile sunt mai ascuțite sau mai moi.
+Schimbă **Width** între **0.008** și **0.03** și alege o culoare de metal. Verifici pe ecran dacă muchiile sunt mai ascuțite sau mai moi.
 
 ---
 
@@ -128,7 +130,7 @@ Schimbă **Width** între **0.008** și **0.03** și alege o culoare de metal. U
 - [ ] Muchiile ascuțite sunt teșite, fețele mari nu  
 - [ ] Stă pe grilă  
 
-**→ Minim când:** un coleg spune „scut”, fără explicații.
+**→ Minim când:** pe ecran se citește „scut”, fără explicații.
 
 ### Pasul 2 — Complet
 - [ ] Crucea se citește pe umflătură  

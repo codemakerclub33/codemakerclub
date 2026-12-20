@@ -2,7 +2,7 @@ Lecția șapte. Focul de tabără. Lumea, noaptea.
 
 Astăzi noaptea vine din World. Cerul e slab și albastru închis, iar focul e singura lumină caldă. Lanterna aprindea un colț. Azi aprinzi o vatră. Proiectul se numește Focul de tabără. Fișierul se numește: Prenume, linie jos, Nume, linie jos, B patru, linie jos, L zero șapte, punct blend.
 
-Ce facem azi. La final ai un foc văzut noaptea: pietre în cerc, trei bușteni, flăcări care strălucesc și o lumină portocalie. În Rendered, iarba din jur rămâne întunecată.
+Ce facem azi. La final ai un foc văzut noaptea: pietre în cerc, trei bușteni, flăcări care strălucesc și o lumină portocalie. În Rendered, iarba din jur rămâne întunecată. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. World, Strength, spune cât de tare e lumina cerului. La noapte îl pui pe zero virgulă zero cinci. World, Color, este culoarea cerului, albastru închis. Emission pe flacără face obiectul vizibil și pe întuneric. Din lecțiile trecute reții lumina Point și Power, pentru pata caldă din jurul focului.
 
@@ -10,9 +10,9 @@ Primul pas. Noaptea. Fișier nou, ștergi cubul și lumina care vine cu fișieru
 
 Al doilea pas. Pietrele și buștenii. Un Empty în origine, numele Centru. O sferă cu opt segmente și raza zero virgulă optsprezece, numele Piatra. Originea rămâne lângă Centru. Tab, G, X, zero virgulă cincizeci și cinci, G, Z, zero virgulă optsprezece, Tab: piatra stă pe pământ, pe cerc. Array Count opt, Relative Offset oprit, Object Offset către Centru. Rotești Empty-ul cu R, Z, patruzeci și cinci. Bușteanul este un cilindru cu șase vârfuri, raza zero virgulă zero opt, adâncimea zero virgulă șapte, rotit cu R, Y, nouăzeci și R, Z, douăzeci, pus în mijloc. Numele Bustean, maro. Îl copiezi de două ori și rotești copiile cu R, Z, șaizeci și cu R, Z, minus șaizeci, ca să se încrucișeze. Încearcă tu: opt pietre în cerc, trei bușteni în mijloc, nimic în afara cercului.
 
-Al treilea pas. Flacăra și lumina. Un con cu opt vârfuri, raza zero virgulă doisprezece, adâncimea zero virgulă patruzeci și cinci, deasupra buștenilor. Numele Flacara. Îl copiezi, îl scalezi la zero virgulă șapte și îl urci cu G, Z, zero virgulă cincisprezece. Numele Flacara2. Prima flacără are Emission portocaliu, Strength patru. A doua are Emission galben, Strength șase. Adaugi o lumină Point în mijloc, portocalie, Power optzeci, cu numele Jar. În Rendered, pietrele se citesc, iar marginea planului rămâne închisă. Dacă toată scena e zi, cobori Power. Dacă focul nu se vede, urci Power până la o sută douăzeci, nu mai mult.
+Al treilea pas. Flacăra și lumina. Un con cu opt vârfuri, raza zero virgulă doisprezece, adâncimea zero virgulă patruzeci și cinci, deasupra buștenilor. Numele Flacara. Îl copiezi, îl scalezi la zero virgulă șapte și îl urci cu G, Z, zero virgulă cincisprezece. Numele Flacara doi. Prima flacără are Emission portocaliu, Strength patru. A doua are Emission galben, Strength șase. Adaugi o lumină Point în mijloc, portocalie, Power optzeci, cu numele Jar. În Rendered, pietrele se citesc, iar marginea planului rămâne închisă. Dacă toată scena e zi, cobori Power. Dacă focul nu se vede, urci Power până la o sută douăzeci, nu mai mult.
 
-Pasul de creație. Încerci Power între patruzeci și o sută douăzeci. Alegi valoarea la care vezi pietrele, iar colțurile pământului rămân întunecate. Un coleg spune dacă e prea zi sau prea beznă.
+Pasul de creație. Încerci Power între patruzeci și o sută douăzeci. Alegi valoarea la care vezi pietrele, iar colțurile pământului rămân întunecate. Verifici pe ecran dacă e prea zi sau prea beznă.
 
 Greșeli frecvente. Scena e ziua: World Strength a rămas unu, sau lumina implicită e încă în scenă. Flacăra e neagră: materialul trebuie să fie Emission, nu un portocaliu obișnuit. Pietrele fac un șir: Relative Offset trebuie oprit. Buștenii plutesc: îi cobori pe pământ. Tot planul e portocaliu: Power e prea mare.
 

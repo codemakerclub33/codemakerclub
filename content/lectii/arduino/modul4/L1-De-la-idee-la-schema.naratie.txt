@@ -2,21 +2,21 @@ Lecția unu din Modulul patru. Planul de inventator.
 
 Ultimul modul: nu mai copiezi proiecte, le gândești tu. Astăzi înveți cum arată un proiect bine pregătit, înainte să pui prima piesă. Proiectul se numește Planul de inventator. Numele circuitului este: Prenume, linie jos, Nume, linie jos, A patru, linie jos, L zero unu.
 
-Ce facem azi. La final ai planul unui proiect: o idee clară în două propoziții, lista de piese, tabelul de pini, schema desenată și un program de test care verifică piesele pe rând. Inginerii petrec mai mult timp planificând decât lipind fire. Un proiect cu plan se termină, unul fără plan se blochează la jumătate și nu mai știi ce fir merge unde.
+Ce facem azi. La final ai planul unui proiect: o idee clară în două propoziții, lista de piese, tabelul de pini, schema în Tinkercad și un program de test care verifică piesele pe rând. Inginerii petrec mai mult timp planificând decât lipind fire. Un proiect cu plan se termină, unul fără plan se blochează la jumătate și nu mai știi ce fir merge unde. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
-Instrucțiuni noi azi. Tabelul de pini este hârtia în care fiecare piesă primește un pin, fără conflicte. Pentru fiecare piesă scrii o funcție de test, iar mesajele din Serial Monitor îți spun ce test rulează. Un semn de întrebare între două texte alege unul dintre ele, într-o singură linie. Doar pinii trei, cinci, șase, nouă, zece și unsprezece pot face P W M.
+Instrucțiuni noi azi. Tabelul de pini stă în comentarii. Fiecare piesă primește un pin, fără conflicte. Pentru fiecare piesă scrii o funcție de test, iar mesajele din Serial Monitor îți spun ce test rulează. Un semn de întrebare între două texte alege unul dintre ele, într-o singură linie. Doar pinii trei, cinci, șase, nouă, zece și unsprezece pot face P W M.
 
 Primul pas. Ce piese știm deja. Intrările sunt butonul, potențiometrul, fotorezistorul, senzorul de temperatură, senzorul de distanță, senzorul de mișcare, senzorul de umiditate, senzorul de înclinare, tastatura și receptorul infraroșu. Ieșirile sunt LED-ul, LED-ul RGB, buzzerul, ecranul, afișajul cu șapte segmente, servomotorul, motorul și panglica de LED-uri. Orice proiect este o combinație: intrare, decizie în program, ieșire.
 
 Al doilea pas. Alege ideea. Răspunzi la trei întrebări: ce problemă rezolvă, ce simte și ce face. Proiectul tău trebuie să aibă cel puțin două intrări și două ieșiri diferite, și să poată fi terminat în patru sau cinci ore în total.
 
-Al treilea pas. Descrierea în două propoziții. Proiectul se numește așa și așa. Când se întâmplă ceva, adică o intrare, atunci se întâmplă altceva, adică o ieșire.
+Al treilea pas. Descrierea în două propoziții. O scrii în comentarii. Proiectul se numește așa și așa. Când se întâmplă ceva, adică o intrare, atunci se întâmplă altceva, adică o ieșire.
 
-Al patrulea pas. Lista de componente. Scrii fiecare piesă și de câte ori ai nevoie de ea.
+Al patrulea pas. Lista de componente. În comentarii scrii fiecare piesă și de câte ori ai nevoie de ea.
 
-Al cincilea pas. Tabelul de pini. Este cea mai importantă hârtie din proiect. Fiecare piesă primește câte un pin. Ține minte regulile: P W M merge doar pe anumiți pini, pinii zero și unu sunt pentru Serial, biblioteca Servo blochează P W M pe pinii nouă și zece, funcția tone blochează P W M pe pinii trei și unsprezece, iar ecranul consumă șase pini.
+Al cincilea pas. Tabelul de pini. Este cel mai important tabel din proiect. Îl scrii în comentarii. Fiecare piesă primește câte un pin. Ține minte regulile: P W M merge doar pe anumiți pini, pinii zero și unu sunt pentru Serial, biblioteca Servo blochează P W M pe pinii nouă și zece, funcția tone blochează P W M pe pinii trei și unsprezece, iar ecranul consumă șase pini.
 
-Al șaselea pas. Schema pe hârtie. Desenezi Arduino la mijloc, piesele în jur, firele și etichetele pinilor. Nu trebuie să fie perfectă, dar trebuie să se înțeleagă.
+Al șaselea pas. Schema în Tinkercad. Pui Arduino la mijloc, piesele în jur, tragi firele și pui etichetele pinilor. Încă nu scrii programul mare. Schema trebuie să se înțeleagă.
 
 Al șaptelea pas, pentru Complet. Programul de test. Înainte de programul mare verifici piesele pe rând. Fiecare piesă are propria funcție de test, iar când un test nu merge, știi exact unde este problema.
 

@@ -2,7 +2,7 @@ Lecția opt din Modulul patru. Click rapid.
 
 Astăzi jocul tău își amintește scorurile, chiar și după ce îl închizi. Proiectul se numește Click rapid. Fișierul se numește: Prenume, linie jos, Nume, linie jos, P patru, linie jos, L opt, punct P Y.
 
-Ce facem azi. La final scrii și citești fișiere text cu with open, adaugi linii la un fișier existent, tratezi erorile cu try și except, păstrezi un record și un top și construiești un joc care își amintește scorurile. Variabilele trăiesc doar cât rulează programul. Ca să păstrăm lucrurile, le scriem într-un fișier. Iar dacă fișierul nu există sau conține prostii, programul nu trebuie să se strice.
+Ce facem azi. La final scrii și citești fișiere text cu with open, adaugi linii la un fișier existent, tratezi erorile cu try și except, păstrezi un record și un top și construiești un joc care își amintește scorurile. Variabilele trăiesc doar cât rulează programul. Ca să păstrăm lucrurile, le scriem într-un fișier. Iar dacă fișierul nu există sau conține prostii, programul nu trebuie să se strice. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. With open, cu litera w, deschide fișierul pentru scris și șterge ce era înainte. Litera a deschide pentru adăugat, la sfârșit. Litera r citește fișierul, linie cu linie, cu un for. Try și except prind o eroare, de exemplu fișierul nu există. Strip și split taie o linie în bucăți, după virgulă. Sort cu reverse sortează descrescător, iar cu paranteze pătrate, două puncte, cinci, păstrezi primele cinci.
 

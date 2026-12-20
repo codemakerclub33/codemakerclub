@@ -2,7 +2,7 @@ Lecția doi. Scutul. Bevel pe muchiile ascuțite.
 
 Astăzi modificatorul Bevel caută singur muchiile ascuțite. La cufăr le teșeai una câte una cu Control plus B. Azi doar muchiile mai ascuțite decât un unghi se rotunjesc, ca la un scut de metal. Proiectul se numește Scutul. Fișierul se numește: Prenume, linie jos, Nume, linie jos, B patru, linie jos, L zero doi, punct blend.
 
-Ce facem azi. La final ai un scut rotund, cu o umflătură în mijloc, o cruce și un mâner pe spate. Marginile prinzătoare sunt rotunjite. Fețele mari rămân plate.
+Ce facem azi. La final ai un scut rotund, cu o umflătură în mijloc, o cruce și un mâner pe spate. Marginile prinzătoare sunt rotunjite. Fețele mari rămân plate. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Bevel modifier, cu Limit Method Angle, teșește doar muchiile ascuțite. Angle treizeci este pragul, în grade. Tasta I face Inset, o față mai mică în interior. Din lecțiile trecute reții E, Extrude, pentru umflătură.
 
@@ -14,7 +14,7 @@ Al treilea pas. Bevel după unghi. În Object Mode adaugi modificatorul Bevel. W
 
 Al patrulea pas. Mânerul și metalul. Cursorul pe scut, un cub subțire și înalt, mutat cu G, Y pe spatele scutului, cu numele Maner. Scutul primește gri-albastru, Metallic unu, Roughness zero virgulă trei. Mânerul primește maro, Roughness zero virgulă șase.
 
-Pasul de creație. Schimbi Width între zero virgulă zero zero opt și zero virgulă zero trei. Un coleg spune dacă muchiile sunt mai ascuțite sau mai moi.
+Pasul de creație. Schimbi Width între zero virgulă zero zero opt și zero virgulă zero trei. Verifici pe ecran dacă muchiile sunt mai ascuțite sau mai moi.
 
 Greșeli frecvente. Tot scutul e umflat: Limit trebuie să fie Angle, la treizeci. Nu se rotunjește nimic: ești în Edit Mode sau Width e zero. Crucea plutește în fața discului: cuburile nu intră în umflătură, le lipești cu G și apoi Control plus J. Mânerul plutește: îl lipești cu G. Discul e înalt: Depth trebuie să fie zero virgulă zero opt.
 

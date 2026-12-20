@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai **două proiecte**: **Telecomanda magică** (trei butoane care comută trei LED-uri, Power care stinge totul și volum +/− care schimbă luminozitatea) și o **încuietoare cu telecomandă**, care se deschide doar dacă apeși butoanele în ordinea secretă. Telecomenzile TV, aerul condiționat și boxele folosesc **infraroșu**: un LED trimite impulsuri de lumină invizibilă, iar un receptor le transformă în **coduri**. Azi citești și folosești aceste coduri.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai **două proiecte**: **Telecomanda magică** (trei butoane car
 | 25–45 | **Proiectul 1** · aflăm codurile și comandăm 3 LED-uri |
 | 45–70 | **Proiectul 1** · Power și luminozitate |
 | 70–105 | **Proiectul 2** · încuietoarea cu telecomandă |
-| 105–120 | Verificare finală Modul 3, galerie · **Bonus ★★★** pentru cine termină devreme |
+| 105–120 | Verificare finală Modul 3, verifici circuitul singur · **Bonus ★★★** pentru cine termină devreme |
 
 **Componente azi:** Arduino Uno · Breadboard · **IR Sensor** (receptor) · **IR Remote** · 4 × LED · 4 × Resistor 220 Ω · Piezo (doar la Bonus) · fire
 
@@ -100,16 +102,16 @@ void loop() {
 - `rezultat.value` e codul; `HEX` îl afișează în hexazecimal.  
 - `receptor.resume()` pregătește receptorul pentru **următorul** cod. Fără el, nu mai primești nimic.
 
-Apasă butoanele telecomenzii și notează codurile în tabel:
+Apasă butoanele telecomenzii. Codurile din Serial Monitor le scrii în comentarii:
 
 | Buton | Cod (hex) |
 |-------|-----------|
-| 1 | ____ |
-| 2 | ____ |
-| 3 | ____ |
-| Power | ____ |
-| Volum + | ____ |
-| Volum − | ____ |
+| 1 | în comentarii |
+| 2 | în comentarii |
+| 3 | în comentarii |
+| Power | în comentarii |
+| Volum + | în comentarii |
+| Volum − | în comentarii |
 
 > Dacă apare `FFFFFFFF`, e semnalul de **repetare** (buton ținut apăsat), nu un buton nou.
 
@@ -394,7 +396,7 @@ Receptorul fizic (VS1838B) are 3 pini: OUT, GND, VCC. Biblioteca `IRremote` din 
 - De ce ignorăm codul `FFFFFFFF` la încuietoare?  
 
 ## Temă
-Desenează o telecomandă pentru **robotul tău** (4 butoane) și scrie ce face fiecare.
+În **Tinkercad 3D Design** faci macheta unei telecomenzi pentru **robotul tău** (4 butoane). În comentarii scrii ce face fiecare buton.
 
 ---
 

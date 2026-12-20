@@ -2,7 +2,7 @@ Lecția trei. Lumina de veghe.
 
 Astăzi citești un buton cu Arduino și iei decizii cu if și else. Proiectul se numește Lumina de veghe. Numele circuitului este: Prenume, linie jos, Nume, linie jos, A unu, linie jos, L zero trei.
 
-Ce facem azi. La final ai un LED care răspunde la apăsarea unui buton. Până acum Arduino doar trimitea semnale. Acum ascultă și hotărăște. Orice aparat cu buton, o lanternă, o sonerie sau un joc, folosește ce înveți azi.
+Ce facem azi. La final ai un LED care răspunde la apăsarea unui buton. Până acum Arduino doar trimitea semnale. Acum ascultă și hotărăște. Orice aparat cu buton, o lanternă, o sonerie sau un joc, folosește ce înveți azi. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Pin Mode cu input pull up face un pin de intrare, ținut pe High. Digital Read citește starea pinului. If și else aleg între două drumuri. Bool ține minte adevărat sau fals, iar semnul exclamării îl răstoarnă. Serial println scrie un mesaj în Serial Monitor.
 

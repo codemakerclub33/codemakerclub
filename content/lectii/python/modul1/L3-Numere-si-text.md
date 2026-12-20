@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei cunoști tipurile `int`, `float`, `str` și `bool`, folosești `type()` și `len()`, lipești texte cu `+` și transformi valorile cu `int()`, `float()` și `str()`. Un calculator nu se încurcă între „5 mere” și „5 + 5”. Dar un program trebuie să știe dacă un lucru este **număr** sau **text**: cu numere calculezi, cu texte scrii mesaje. Cele mai multe greșeli ale începătorilor vin din amestecarea lor.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

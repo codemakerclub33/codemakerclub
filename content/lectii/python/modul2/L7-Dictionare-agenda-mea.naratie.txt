@@ -2,7 +2,7 @@ Lecția șapte. Agenda mea.
 
 Astăzi înveți să păstrezi date cu etichete, ca într-o agendă. Proiectul se numește Agenda mea. Fișierul se numește: Prenume, linie jos, Nume, linie jos, P doi, linie jos, L șapte, punct P Y.
 
-Ce facem azi. La final creezi dicționare, citești, adaugi, modifici și ștergi valori, verifici dacă o cheie există, parcurgi un dicționar cu for și folosești get, items, keys și values. Aplicațiile păstrează date cu etichete: nume Ana, scor o sută douăzeci, nivel trei. Asta este un dicționar. Același tip de date stă în spatele profilurilor de utilizator, al inventarului dintr-un joc și al dicționarelor adevărate.
+Ce facem azi. La final creezi dicționare, citești, adaugi, modifici și ștergi valori, verifici dacă o cheie există, parcurgi un dicționar cu for și folosești get, items, keys și values. Aplicațiile păstrează date cu etichete: nume Ana, scor o sută douăzeci, nivel trei. Asta este un dicționar. Același tip de date stă în spatele profilurilor de utilizator, al inventarului dintr-un joc și al dicționarelor adevărate. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Un dicționar păstrează perechi: o cheie și o valoare, între acolade. Citești și schimbi o valoare cu cheia între paranteze drepte. Get citește fără eroare, chiar dacă cheia lipsește. In verifică dacă o cheie există, iar del șterge o pereche. Items te lasă să parcurgi cheile și valorile cu for.
 

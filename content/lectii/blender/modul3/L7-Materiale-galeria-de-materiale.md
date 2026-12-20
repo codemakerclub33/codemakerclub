@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai o pereche de ochelari. Ramele, podul și brațele sunt plastic. Lentilele sunt sticlă. Ca să vezi sticla, treci viewport-ul în **Material Preview** (tasta **Z**). Modificatorul Mirror rămâne în listă. Nu apeși **Apply**.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai o pereche de ochelari. Ramele, podul și brațele sunt plasti
 | 35–70 | Lentilele de sticlă |
 | 70–95 | Podul și brațele |
 | 95–110 | Creezi tu |
-| 110–120 | Recap, quiz, galerie |
+| 110–120 | Recap, quiz, verifici lucrarea singur |
 
 **Ce ai nevoie:** Blender 4.2 · fișier nou, General
 
@@ -81,7 +83,7 @@ Originea obiectului rămâne în centrul scenei. Forma se mută în **Edit Mode*
 - [ ] Numele fișierului este `Prenume_Nume_B3_L07`  
 
 ### 4) Creează tu — nuanța ta
-Fă o copie a materialului `Sticla` și schimbă puțin culoarea, spre gri sau spre verde. Pune-o pe lentile. Un coleg spune ce nuanță vede.
+Fă o copie a materialului `Sticla` și schimbă puțin culoarea, spre gri sau spre verde. Pune-o pe lentile. Verifici pe ecran ce nuanță se vede.
 
 ---
 
@@ -112,7 +114,7 @@ Fă o copie a materialului `Sticla` și schimbă puțin culoarea, spre gri sau s
 - [ ] `Lentila` are materialul `Sticla`  
 - [ ] În Material Preview se vede prin lentile  
 
-**→ Minim când:** un coleg spune „ochelari”, fără explicații.
+**→ Minim când:** pe ecran se citește „ochelari”, fără explicații.
 
 ### Pasul 2 — Complet
 - [ ] `Pod` umple golul dintre rame  
@@ -158,6 +160,6 @@ Privește o fereastră și o lentilă de ochelari. Spune care ți se pare mai li
 
 ## Temă
 Alege un obiect transparent din casă, altul decât ochelarii: o lupă, un glob de lampă sau o bilă de sticlă. **Refă-l în Blender**, cu sticlă.
-- Desenează-l pe foaie și marchează ce este sticlă și ce este opac.  
+- În Blender faci mai întâi o machetă simplă și marchezi, cu nume în Outliner, ce este sticlă și ce este opac.  
 - Pune **Transmission Weight = 1** și **Roughness** mic pe părțile de sticlă. Verifică în **Material Preview**.  
 - Dă fiecărei piese un nume (`F2`) și salvează fișierul `Prenume_Nume_B3_L07_Tema.blend`.

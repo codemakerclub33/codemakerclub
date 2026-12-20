@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai un acvariu deschis sus. Pereții au grosime. Apa nu dă pe dinafară și nu ajunge până la buză. Peștele stă în apă, nu în aer. Vezi diferența în **Material Preview**. Solidify rămâne în listă. Nu apeși **Apply**.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai un acvariu deschis sus. Pereții au grosime. Apa nu dă pe di
 | 35–70 | Apa |
 | 70–95 | Nisipul și peștele |
 | 95–110 | Creezi tu |
-| 110–120 | Recap, quiz, galerie |
+| 110–120 | Recap, quiz, verifici lucrarea singur |
 
 **Ce ai nevoie:** Blender 4.2 · fișier nou, General
 
@@ -79,7 +81,7 @@ La finalul orei ai un acvariu deschis sus. Pereții au grosime. Apa nu dă pe di
 - [ ] Numele fișierului este `Prenume_Nume_B3_L08`  
 
 ### 4) Creează tu — peștele tău
-Rotește peștele cu **R Z** sau mută-l în apă. Un coleg spune încotro înoată. Dacă iese din apă, îl aduci înapoi.
+Rotește peștele cu **R Z** sau mută-l în apă. Verifici pe ecran încotro înoată. Dacă iese din apă, îl aduci înapoi.
 
 ---
 
@@ -111,7 +113,7 @@ Rotește peștele cu **R Z** sau mută-l în apă. Un coleg spune încotro înoa
 - [ ] `Apa` are IOR **1.33** și nu iese din vas  
 - [ ] Diferența se vede în Material Preview  
 
-**→ Minim când:** un coleg spune „acvariu”, fără explicații.
+**→ Minim când:** pe ecran se citește „acvariu”, fără explicații.
 
 ### Pasul 2 — Complet
 - [ ] `Nisip` este opac  
@@ -155,6 +157,6 @@ Privește un pahar cu apă și spune unde este linia apei față de buză.
 
 ## Temă
 Alege un borcan sau un castron din casă și **pune în el apă**, în Blender.
-- Desenează pe foaie vasul, linia apei și un obiect mic dinăuntru: o bilă, o scoică, o pietricică.  
+- În Blender faci mai întâi o machetă simplă: vasul, linia apei și un obiect mic dinăuntru: o bilă, o scoică, o pietricică.  
 - Vasul are **IOR 1.5**. Apa are **IOR 1.33** și se oprește sub buză. Obiectul mic stă în apă.  
 - Dă fiecărei piese un nume (`F2`) și salvează fișierul `Prenume_Nume_B3_L08_Tema.blend`.

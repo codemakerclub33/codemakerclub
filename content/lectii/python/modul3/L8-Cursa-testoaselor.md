@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei creezi mai multe țestoase, le ții într-o listă, le muți cu pași aleatori, oprești cursa când una trece de linia de sosire, afli câștigătoarea, faci un clasament și construiești o cursă cu pariu. Aproape orice joc are **mai multe personaje** care se mișcă în același timp: inamici, mașini, jucători. Ca să le gestionezi, le pui într-o **listă** și le muți cu o buclă. Așa vei face și în Pygame.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -494,7 +496,7 @@ Pornește de la Exemplul 8 și fă cursa **a ta**. Trebuie să ai:
 - [ ] Cursa are cel puțin 6 țestoase și pistă desenată  
 - [ ] Pariul și rezultatul apar și pe ecran, nu doar în text  
 - [ ] Clasamentul complet este afișat  
-- [ ] Ai explicat pe foaie de ce punem țestoasele într-o listă  
+- [ ] Ai explicat în comentarii de ce punem țestoasele într-o listă  
 - [ ] Fișierul se numește `Prenume_Nume_P3_L8.py`  
 
 ---
@@ -546,7 +548,7 @@ Pornește de la Exemplul 8 și fă cursa **a ta**. Trebuie să ai:
 ## Temă
 1. Refă **Exemplele 1–8** în Thonny.  
 2. Fă o cursă între **mașini** (alt `shape`, de exemplu `"square"`) în loc de țestoase.  
-3. Pe foaie, răspunde: de ce punem țestoasele într-o listă? Cum aflăm câștigătoarea după ce se oprește cursa? De ce `START` și `FINAL` se scriu cu litere mari?  
+3. În comentarii, în Thonny, răspunde: de ce punem țestoasele într-o listă? Cum aflăm câștigătoarea după ce se oprește cursa? De ce `START` și `FINAL` se scriu cu litere mari?  
 4. **Bonus:** fă o cursă **pe verticală**, de jos în sus.  
 5. Salvează totul ca `Tema_P3_L8_Prenume_Nume.py`.
 

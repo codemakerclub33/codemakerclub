@@ -9,7 +9,9 @@
 ---
 
 ## Ce facem azi
-Pui la un loc **proiectele tale din modul**, ca o expoziție: **Lampa cu reglaj** (lecția 5), **Lampa colorată** (lecția 6) și **Soneria de la ușă** (lecția 7). Fiecare devine un **mod** al panoului, iar un buton te mută de la unul la altul. Un proiect adevărat nu e o singură piesă, ci **mai multe care lucrează împreună**. La final îl prezinți.
+Pui la un loc **proiectele tale din modul**, ca o expoziție: **Lampa cu reglaj** (lecția 5), **Lampa colorată** (lecția 6) și **Soneria de la ușă** (lecția 7). Fiecare devine un **mod** al panoului, iar un buton te mută de la unul la altul. Un proiect adevărat nu e o singură piesă, ci **mai multe care lucrează împreună**. La final îl verifici singur, în simulator.
+
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
 
 ---
 
@@ -21,7 +23,7 @@ Pui la un loc **proiectele tale din modul**, ca o expoziție: **Lampa cu reglaj*
 | 15–40 | Circuitul complet (RGB + două butoane + potențiometru + buzzer) |
 | 40–75 | Modurile cu `switch`: lampa, lampa colorată, soneria |
 | 75–100 | Complet: petrecere + bip |
-| 100–120 | Prezentare + quiz final al modulului |
+| 100–120 | Verificare singur + quiz final al modulului |
 
 **Componente azi:** Arduino Uno · Breadboard · **RGB LED** · 3 × Resistor 220 Ω · **Potentiometer** · **2 × Pushbutton** · **Piezo** · fire
 
@@ -244,11 +246,11 @@ La modul 3, potențiometrul reglează **cât de repede** se schimbă culorile. A
 - [ ] Codul complet se compilează fără erori  
 - [ ] Simularea face tot ce scrie în „Complet”  
 
-### 6) Prezentare (2 minute)
-Spune colegilor:
+### 6) Verificare singur (2 minute)
+Pornești panoul și verifici, în ordine:
 1. Ce face panoul tău (câte moduri are).  
 2. Din ce lecții vine fiecare mod.  
-3. Ce lecție din modul a fost cea mai grea și cum ai rezolvat-o.
+3. Ce lecție din modul a fost cea mai grea și cum ai găsit cauza în **Greșeli frecvente**.
 
 ---
 
@@ -269,7 +271,7 @@ Spune colegilor:
 | | Ce trebuie |
 |--|------------|
 | **Minim** | 3 moduri cu `switch`: lampa, lampa colorată, soneria |
-| **Complet** | Minim + mod „petrecere” + bip + prezentare |
+| **Complet** | Minim + mod „petrecere” + bip + verificare singur |
 
 ### Pasul 1 — Minim
 - [ ] Circuit complet (RGB, potențiometru, două butoane, buzzer)  
@@ -279,7 +281,7 @@ Spune colegilor:
 ### Pasul 2 — Complet
 - [ ] Al patrulea mod: petrecere  
 - [ ] Buzzer cu bip diferit pentru fiecare mod  
-- [ ] Prezentare de 2 minute  
+- [ ] Verificare singur, 2 minute  
 - [ ] Numele `A1_L10` e corect
 
 ---
@@ -307,13 +309,13 @@ Panoul tău primește două moduri în plus.
 5. Funcțiile (`culoare`, `bip`) fac codul ușor de citit
 
 ## Pe placa reală *(opțional)*
-Același cod. Poți monta totul pe o foaie de carton ca panou de control adevărat.
+Același cod. Dacă ai placă reală, montezi piesele pe breadboard.
 
 ## Quiz final al modulului
-Alege **un** mod din panoul tău, adică una dintre lecțiile 5, 6 sau 7, și explică-l unui coleg în 1 minut.
+Alege **un** mod din panoul tău, adică una dintre lecțiile 5, 6 sau 7. Pornește-l în simulator și verifică, în 1 minut, că face exact ce scrie în lecția aceea.
 
 ## Temă
-Desenează panoul tău ideal pentru camera ta: ce proiecte din modul ar intra în el ca moduri și ce piese ar folosi.
+În **Tinkercad 3D Design** faci macheta panoului tău ideal pentru cameră. În comentarii scrii ce proiecte din modul ar intra în el ca moduri și ce piese ar folosi.
 
 ---
 

@@ -2,7 +2,7 @@ Lecția șase din Modulul patru. Oracolul cu zar.
 
 Astăzi construiești un zar electronic cu șapte LED-uri și un oracol care îți dă răspunsuri pe ecran. Proiectul se numește Oracolul cu zar. Numele circuitului este: Prenume, linie jos, Nume, linie jos, A patru, linie jos, L zero șase.
 
-Ce facem azi. La final ai două proiecte: un oracol cu zar, cu șapte LED-uri aranjate ca pe un zar, animație de rostogolire, sunet și un răspuns pe ecran, și o statistică a zarului, care numără fiecare față și afișează la fiecare cinci aruncări care a ieșit cel mai des. Înveți tablouri, adică un rând dintr-un tabel pentru fiecare față, și vezi că probabilitatea se poate măsura.
+Ce facem azi. La final ai două proiecte: un oracol cu zar, cu șapte LED-uri aranjate ca pe un zar, animație de rostogolire, sunet și un răspuns pe ecran, și o statistică a zarului, care numără fiecare față și afișează la fiecare cinci aruncări care a ieșit cel mai des. Înveți tablouri, adică un rând dintr-un tabel pentru fiecare față, și vezi că probabilitatea se poate măsura. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Un tablou cu rânduri și coloane ține câte un rând pentru fiecare față. Un tablou de texte ține răspunsurile oracolului. Random între unu și șapte dă un număr de la unu la șase, pentru că șapte nu intră. O buclă repetă pentru fiecare LED din tablou. Cu plus plus crești contorul feței ieșite. Restul împărțirii la cinci, egal cu zero, este adevărat la fiecare a cincea aruncare.
 
@@ -20,7 +20,7 @@ Al șaselea pas. Fețe corecte. Arăți pe rând fiecare față, câte o jumăta
 
 Al șaptelea pas. Proiectul doi, statistica zarului. Un zar corect ar trebui să dea fiecare față cam la fel de des. Programul numără de câte ori a ieșit fiecare față și, la fiecare cinci aruncări, arată câte aruncări au fost și care față a ieșit cel mai des. Un tablou cu șapte locuri te lasă să folosești direct numărul zarului. O buclă caută contorul cel mai mare.
 
-Al optulea pas. Testul. Arunci zarul de cinci ori și apare statistica. Mai arunci încă de cinci ori și numărul de aruncări crește. Notezi pe hârtie fețele ieșite și verifici dacă se potrivesc cu ecranul.
+Al optulea pas. Testul. Arunci zarul de cinci ori și apare statistica. Mai arunci încă de cinci ori și numărul de aruncări crește. Numeri pe ecran fețele ieșite, le scrii în comentarii și verifici dacă se potrivesc cu statistica.
 
 Greșeli frecvente. Aceleași numere la fiecare pornire, pentru că lipsește initializarea aleatoriului. Zar cu fața șapte, pentru că ai pus limita prea sus. Fețe greșite, pentru că LED-urile nu sunt la pinii din tablou. Răspunsul nu se potrivește, pentru că indexul este greșit. Prea multe fire, așa că pune rezistoarele pe rând. Statistica arată mereu zero, pentru că ai crescut contorul înainte să alegi zarul. Valori ciudate, pentru că tabloul are prea puține locuri. Statistica apare la fiecare aruncare, pentru că lipsește restul împărțirii la cinci.
 

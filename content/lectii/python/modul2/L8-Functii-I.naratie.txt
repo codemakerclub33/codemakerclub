@@ -2,7 +2,7 @@ Lecția opt. Cutia cu unelte.
 
 Astăzi înveți să-ți faci propriile comenzi. Proiectul se numește Cutia cu unelte. Fișierul se numește: Prenume, linie jos, Nume, linie jos, P doi, linie jos, L opt, punct P Y.
 
-Ce facem azi. La final definești funcții cu def, le apelezi, le dai parametri, folosești return pentru a primi un rezultat, înțelegi diferența dintre print și return și lucrezi cu valori implicite. Imaginează-ți că ai scris o dată cum se desenează un chenar frumos. Fără funcții, ai copia codul de fiecare dată. Cu o funcție, îi spui doar numele. Programele mari se fac din sute de funcții mici.
+Ce facem azi. La final definești funcții cu def, le apelezi, le dai parametri, folosești return pentru a primi un rezultat, înțelegi diferența dintre print și return și lucrezi cu valori implicite. Imaginează-ți că ai scris o dată cum se desenează un chenar frumos. Fără funcții, ai copia codul de fiecare dată. Cu o funcție, îi spui doar numele. Programele mari se fac din sute de funcții mici. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Def definește o funcție, adică o bucată de program cu nume. Parametrii sunt valorile pe care funcția le primește. Return trimite un rezultat înapoi. Poți da unui parametru o valoare implicită. O funcție se apelează cu numele ei și paranteze, iar definiția singură nu face nimic.
 

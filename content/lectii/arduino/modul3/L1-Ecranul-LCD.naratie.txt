@@ -2,7 +2,7 @@ Lecția unu din Modulul trei. Cartea de vizită.
 
 Astăzi Arduino începe să scrie pe un ecran L C D de șaisprezece pe două, nu doar în Serial Monitor. Proiectul se numește Cartea de vizită. Numele circuitului este: Prenume, linie jos, Nume, linie jos, A trei, linie jos, L zero unu.
 
-Ce facem azi. La final ai două proiecte: Cartea de vizită, cu două rânduri de text, un contor în timp real și o inimioară desenată de tine, și un panou cu mesaje care se scriu literă cu literă. Ecranele sunt în cuptoare, aparate de cafea și mașini, iar tu înveți să faci Arduino să vorbească fără calculator.
+Ce facem azi. La final ai două proiecte: Cartea de vizită, cu două rânduri de text, un contor în timp real și o inimioară desenată de tine, și un panou cu mesaje care se scriu literă cu literă. Ecranele sunt în cuptoare, aparate de cafea și mașini, iar tu înveți să faci Arduino să vorbească fără calculator. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Liquid Crystal creează ecranul, cu pinii în ordinea R S, E, D patru până la D șapte. Begin pornește ecranul, cu șaisprezece coloane și două rânduri. Set Cursor mută cursorul, de la zero. Print scrie un text sau un număr. Create Char înregistrează un caracter desenat de tine. Char At dă litera de pe o anumită poziție dintr-un text.
 

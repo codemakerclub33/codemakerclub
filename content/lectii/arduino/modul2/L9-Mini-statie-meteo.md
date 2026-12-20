@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai **două proiecte**: **Stația meteo** (temperatură, lumină, minime și maxime, mesaje) și o **Stație cu reset și medie**, care are buton de resetare și netezește citirile. Stațiile meteo adevărate fac același lucru: măsoară, rețin extremele și calculează medii.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai **două proiecte**: **Stația meteo** (temperatură, lumină,
 | 25–50 | Minim · două funcții, un raport |
 | 50–75 | **Proiectul 1** · min / max și mesaje |
 | 75–110 | **Proiectul 2** · buton de resetare și media ultimelor 5 citiri |
-| 110–120 | Recap, quiz, galerie · **Bonus ★★★** pentru cine termină devreme |
+| 110–120 | Recap, quiz, verifici circuitul singur · **Bonus ★★★** pentru cine termină devreme |
 
 **Componente azi:** Arduino Uno · Breadboard · TMP36 · Photoresistor · Resistor 10 kΩ · 2 × LED (al doilea, roșu, pentru Bonus) · 2 × Resistor 220 Ω · **Pushbutton** · fire
 

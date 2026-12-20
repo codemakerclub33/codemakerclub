@@ -2,7 +2,7 @@ Lecția șapte din Modulul trei. Paint-ul meu.
 
 Ai învățat să asculți tastatura. Acum ascultăm mouse-ul: la fiecare click, programul află unde ai dat click și poate desena acolo, schimba o culoare sau număra puncte. La final construiești un mic program de desen, ca Paint. Fișierul se numește: Prenume, linie jos, Nume, linie jos, P trei, linie jos, L șapte, punct P Y.
 
-Ce facem azi. La final legi un click de o funcție, folosești coordonatele x și y ale click-ului, desenezi puncte colorate, tragi țestoasa cu mouse-ul, verifici dacă ai dat click într-o zonă și construiești o paletă de culori. Ca să știi dacă jucătorul a lovit un inamic sau un buton, trebuie să știi unde a dat click.
+Ce facem azi. La final legi un click de o funcție, folosești coordonatele x și y ale click-ului, desenezi puncte colorate, tragi țestoasa cu mouse-ul, verifici dacă ai dat click într-o zonă și construiești o paletă de culori. Ca să știi dacă jucătorul a lovit un inamic sau un buton, trebuie să știi unde a dat click. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Screen punct on screen click: apelează funcția la fiecare click în fereastră. Funcția de click are exact doi parametri, x și y, adică locul click-ului. T punct on drag: țestoasa te urmează când o tragi cu mouse-ul. Un if cu două comparații verifică dacă click-ul este într-o zonă. Rădăcina din x la pătrat plus y la pătrat este distanța de la centru până la punctul tău.
 

@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei casa ta e colorată și ai încercat 3 aspecte diferite: mat, lucios, metalic. O scenă fără culoare arată ca un model de plastilină gri. **Materialele** spun cum arată suprafața: culoare, lucire, transparență.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei casa ta e colorată și ai încercat 3 aspecte diferite: mat, lu
 | 40–70 | Roughness și Metallic |
 | 70–90 | Copierea materialelor, casa colorată |
 | 90–110 | Creezi tu: scena cu temă |
-| 110–120 | Recap, quiz, galerie |
+| 110–120 | Recap, quiz, verifici lucrarea singur |
 
 **Ce ai nevoie:** Blender 4.2 · fișierul din L6 (sau al omulețului din L5)
 
@@ -137,13 +139,13 @@ Acum alegi tu culorile, nu le iei dintr-un tabel.
 2. Recolorează casa și omulețul (sau o scenă nouă, cu cel puțin 5 piese) după tema aleasă.  
 3. Folosește **cel puțin 4 culori** care se potrivesc între ele. O piesă să fie **lucioasă** sau **metalică**, dacă are sens (de exemplu o armură sau o lanternă).  
 4. Păstrează o copie a variantei vechi, salvată înainte cu numele `Prenume_Nume_B1_L07_v1.blend`. Varianta nouă o salvezi ca `Prenume_Nume_B1_L07.blend`.  
-5. Scrie pe o foaie o propoziție: de ce ai ales aceste culori pentru tema ta.
+5. Verifici pe ecran, în Material Preview, de ce se potrivesc culorile pentru tema ta.
 
 **Gata când:**  
 - [ ] Scena are o temă clară și cel puțin 4 culori potrivite  
 - [ ] Cel puțin o piesă are Roughness sau Metallic ales cu rost  
-- [ ] Am scris propoziția despre culori  
-- [ ] Un coleg ghicește tema fără să îi spui  
+- [ ] Am verificat pe ecran de ce se potrivesc culorile  
+- [ ] Pe ecran se citește tema, fără explicații  
 
 ---
 
@@ -169,7 +171,7 @@ Acum alegi tu culorile, nu le iei dintr-un tabel.
 - [ ] Material Preview pornit  
 - [ ] 4 materiale create  
 
-**→ Minim când:** un coleg recunoaște ce ai făcut, fără explicații.  
+**→ Minim când:** recunoști pe ecran ce ai făcut, fără explicații.  
 
 ### Pasul 2 — Complet
 - [ ] Am ales Roughness diferit  
@@ -209,5 +211,5 @@ Priveste în jur: ce e lucios, ce e mat? Cum ai descrie un măr, o monedă și u
 Alege un obiect din casă (o cană, o jucărie, un măr) și **colorează-l în Blender**.
 - Construiește-l simplu, din forme de bază.
 - Dă fiecărei piese materialul potrivit: mat, lucios sau metalic.
-- Notează pe foaie valorile `Roughness` și `Metallic` alese și de ce.
+- Verifici în Properties valorile `Roughness` și `Metallic` alese.
 - Dă nume pieselor (`F2`) și salvează fișierul `Prenume_Nume_B1_L07_Tema.blend`.

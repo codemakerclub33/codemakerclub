@@ -2,7 +2,7 @@ Lecția șapte din Modulul trei. Ventilatorul inteligent.
 
 Astăzi controlezi un motor cu Arduino, prin tranzistor, și construiești un ventilator. Proiectul se numește Ventilatorul inteligent. Numele circuitului este: Prenume, linie jos, Nume, linie jos, A trei, linie jos, L zero șapte.
 
-Ce facem azi. La final ai două proiecte: Ventilatorul inteligent, pornit cu un buton, cu viteză reglată din potențiometru și un mod automat care ține cont de temperatură, și un ventilator cu pornire moale, care accelerează și încetinește treptat, ca un aparat adevărat. Un pin Arduino dă doar douăzeci de miliamperi, iar un motor cere mult mai mult, de aceea folosim un tranzistor: un întrerupător electronic comandat de un curent mic.
+Ce facem azi. La final ai două proiecte: Ventilatorul inteligent, pornit cu un buton, cu viteză reglată din potențiometru și un mod automat care ține cont de temperatură, și un ventilator cu pornire moale, care accelerează și încetinește treptat, ca un aparat adevărat. Un pin Arduino dă doar douăzeci de miliamperi, iar un motor cere mult mai mult, de aceea folosim un tranzistor: un întrerupător electronic comandat de un curent mic. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Digital Write pornește sau oprește motorul, prin tranzistor. Analog Write dă viteza prin P W M, între zero și două sute cincizeci și cinci. Map transformă potențiometrul în viteză. Int în paranteze taie zecimalele, ca map să primească numere întregi. Plus plus și minus minus apropie treptat viteza de țintă. LED-ul se aprinde cât timp motorul se învârte.
 

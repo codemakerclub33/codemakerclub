@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai un cavaler din forme simple, simetric, cu coif și o sabie scurtă în mână. Coiful este copilul capului. Culorile despart armura de haină.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai un cavaler din forme simple, simetric, cu coif și o sabie sc
 | 40–70 | Coif, parent, sabie scurtă |
 | 70–95 | O mână ridicată |
 | 95–110 | Culori, nume |
-| 110–120 | Recap, quiz, galerie |
+| 110–120 | Recap, quiz, verifici lucrarea singur |
 
 **Ce ai nevoie:** Blender 4.2 · fișier nou, General
 
@@ -85,7 +87,7 @@ La finalul orei ai un cavaler din forme simple, simetric, cu coif și o sabie sc
 4. `Garda`: auriu. **Metallic = 1**.
 
 ### 5) Creează tu — cavalerul tău
-Schimbă culoarea hainei sau cât de sus stă brațul. Un coleg spune ce ai schimbat. Coiful rămâne copilul capului.
+Schimbă culoarea hainei sau cât de sus stă brațul. Verifici pe ecran ce ai schimbat. Coiful rămâne copilul capului.
 
 ---
 
@@ -115,7 +117,7 @@ Schimbă culoarea hainei sau cât de sus stă brațul. Un coleg spune ce ai schi
 - [ ] Coiful e copilul capului  
 - [ ] Capul se vede prin vizieră  
 
-**→ Minim când:** un coleg spune „cavaler”, fără explicații.
+**→ Minim când:** pe ecran se citește „cavaler”, fără explicații.
 
 ### Pasul 2 — Complet
 - [ ] Un braț e ridicat, celălalt atârnă  

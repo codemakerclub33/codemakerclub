@@ -2,7 +2,7 @@ Lecția șase. Căsuța din cuburi.
 
 Astăzi construiești o căsuță cu pereți, acoperiș, ușă și ferestre, folosind forme simple, duplicare și lipire pe grilă, numită snap. Proiectul se numește Căsuța din cuburi. Fișierul se numește: Prenume, linie jos, Nume, linie jos, B unu, linie jos, L șase, punct blend.
 
-Ce facem azi. La final ai o căsuță cu proporții bune, cu piesele așezate exact. Clădirile din jocuri și din filme se fac exact așa: din forme simple, așezate precis. Snap-ul te ajută să nu pierzi timp cu mutări făcute din ochi.
+Ce facem azi. La final ai o căsuță cu proporții bune, cu piesele așezate exact. Clădirile din jocuri și din filme se fac exact așa: din forme simple, așezate precis. Snap-ul te ajută să nu pierzi timp cu mutări făcute din ochi. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. În panoul N, la Dimensions, vezi și schimbi mărimea reală a obiectului. Snap, magnetul, lipește mutarea pe grilă, ca piesele să se așeze exact. Le știi deja: R, Z și patruzeci și cinci rotește pe axa Z cu patruzeci și cinci de grade, iar Shift plus D duplică.
 

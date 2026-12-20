@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai un cufăr cu capac de semicilindru. Muchiile sunt rotunde pentru că **Bevel** stă în listă. Nu apeși **Apply**. Înainte de Bevel apeși **Ctrl + A → Scale**, altfel rotunjirea iese ovală.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai un cufăr cu capac de semicilindru. Muchiile sunt rotunde pen
 | 35–70 | Capacul rotund |
 | 70–95 | Benzi, lacăt, monede |
 | 95–110 | Creezi tu |
-| 110–120 | Recap, quiz, galerie |
+| 110–120 | Recap, quiz, verifici lucrarea singur |
 
 **Ce ai nevoie:** Blender 4.2 · fișier nou, General
 
@@ -86,7 +88,7 @@ La finalul orei ai un cufăr cu capac de semicilindru. Muchiile sunt rotunde pen
 - [ ] Numele fișierului este `Prenume_Nume_B3_L04`  
 
 ### 4) Creează tu — comoara ta
-Mută monedele sau schimbă **Width** pe corp între **0.02** și **0.06**. Un coleg spune ce s-a schimbat.
+Mută monedele sau schimbă **Width** pe corp între **0.02** și **0.06**. Verifici pe ecran ce s-a schimbat.
 
 ---
 
@@ -118,7 +120,7 @@ Mută monedele sau schimbă **Width** pe corp între **0.02** și **0.06**. Un c
 - [ ] Capacul este jumătate de cilindru, cu Solidify și Bevel  
 - [ ] Niciun modificator nu este aplicat  
 
-**→ Minim când:** un coleg spune „cufăr”, fără explicații.
+**→ Minim când:** pe ecran se citește „cufăr”, fără explicații.
 
 ### Pasul 2 — Complet
 - [ ] Benzile și lacătul sunt metal  
@@ -163,6 +165,6 @@ Privește o cutie din casă și spune care muchii sunt rotunjite și care au ră
 
 ## Temă
 Alege un recipient cu capac bombat din casă (o cutie de biscuiți rotundă, un bol cu capac sau o caserolă) și **refă-l în Blender**, cu modificatorul **Bevel**.
-- Desenează pe foaie recipientul și capacul. Marchează muchiile rotunjite.  
+- În Blender faci mai întâi o machetă simplă: recipientul și capacul. Marchezi muchiile rotunjite.  
 - Construiește corpul și capacul. **Ctrl + A → Scale**, apoi Bevel cu **Segments** cel puțin **2**.  
 - Dă fiecărei piese un nume (`F2`) și salvează fișierul `Prenume_Nume_B3_L04_Tema.blend`.

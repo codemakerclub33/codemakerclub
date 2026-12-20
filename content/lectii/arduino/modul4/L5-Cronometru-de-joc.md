@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai **două proiecte**: un **cronometru de joc** (start/stop, tur, reset și numărătoare inversă de 30 de secunde, cu buzzer) și un **cronometru de șah** pentru doi jucători, cu câte 60 de secunde fiecare. Totul se face cu `millis()`, fără `delay()` lung: placa numără timpul **și** citește butoanele **și** actualizează ecranul în același timp.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai **două proiecte**: un **cronometru de joc** (start/stop, tur
 | 25–55 | **Proiectul 1** · start / stop |
 | 55–80 | **Proiectul 1** · tur, reset, numărătoare inversă |
 | 80–110 | **Proiectul 2** · cronometru de șah |
-| 110–120 | Recap, quiz, galerie · **Bonus ★★★** pentru cine termină devreme |
+| 110–120 | Recap, quiz, verifici circuitul singur · **Bonus ★★★** pentru cine termină devreme |
 
 **Componente azi:** Arduino Uno · Breadboard · LCD 16 x 2 · 2 × Pushbutton · Piezo · LED roșu + Resistor 220 Ω (doar la Bonus) · fire
 

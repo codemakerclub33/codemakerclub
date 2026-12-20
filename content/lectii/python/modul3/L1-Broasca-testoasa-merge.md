@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei pornești o fereastră Turtle, miști țestoasa cu `forward`, `backward`, `left` și `right`, desenezi un pătrat cu `for`, ridici și cobori creionul și muți țestoasa cu `goto`. Desenul este cea mai bună metodă să **vezi** ce face un program: dacă ceva nu merge, vezi imediat unde a greșit țestoasa. Desenele de azi sunt baza pentru jocurile din ultimele lecții ale modulului.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

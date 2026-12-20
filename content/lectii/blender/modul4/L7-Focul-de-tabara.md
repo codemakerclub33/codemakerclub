@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai un foc văzut noaptea: pietre în cerc, trei bușteni, flăcări care strălucesc și o lumină portocalie. În Rendered, iarba din jur rămâne întunecată.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai un foc văzut noaptea: pietre în cerc, trei bușteni, flăc�
 | 30–60 | Pietre și bușteni |
 | 60–85 | Flăcări și lumina Point |
 | 85–110 | Rendered, nume |
-| 110–120 | Recap, quiz, galerie |
+| 110–120 | Recap, quiz, verifici lucrarea singur |
 
 **Ce ai nevoie:** Blender 4.2 · fișier nou, General
 
@@ -79,7 +81,7 @@ La finalul orei ai un foc văzut noaptea: pietre în cerc, trei bușteni, flăc�
 - [ ] Numele din fișier este `Prenume_Nume_B4_L07`  
 
 ### 4) Creează tu — focul tău
-Schimbă Power între **40** și **120** și alege valoarea la care vezi pietrele, iar colțurile pământului rămân întunecate. Un coleg spune dacă e prea zi sau prea beznă.
+Schimbă Power între **40** și **120** și alege valoarea la care vezi pietrele, iar colțurile pământului rămân întunecate. Verifici pe ecran dacă e prea zi sau prea beznă.
 
 ---
 
@@ -109,7 +111,7 @@ Schimbă Power între **40** și **120** și alege valoarea la care vezi pietrel
 - [ ] Focul luminează pietrele  
 - [ ] Flacăra se vede și ea, nu doar lumina  
 
-**→ Minim când:** un coleg spune „foc de tabără”, fără explicații.
+**→ Minim când:** pe ecran se citește „foc de tabără”, fără explicații.
 
 ### Pasul 2 — Complet
 - [ ] Trei bușteni și opt pietre  

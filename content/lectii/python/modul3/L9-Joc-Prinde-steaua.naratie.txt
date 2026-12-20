@@ -2,7 +2,7 @@ Lecția nouă din Modulul trei. Prinde steaua.
 
 Azi facem primul nostru joc complet! Conduci o țestoasă cu săgețile și prinzi cât mai multe stele, dar ai grijă la bomba roșie care ricoșează prin ecran. Dacă te atinge, jocul se termină. Fișierul se numește: Prenume, linie jos, Nume, linie jos, P trei, linie jos, L nouă, punct P Y.
 
-Ce facem azi. La final construiești un joc cu un jucător controlat de tastatură, o stea care apare la întâmplare, atingeri, scor și o bombă care ricoșează. Orice joc are aceleași părți: jucător, ținte, pericole, scor și sfârșit. Dacă înțelegi cum se leagă între ele, poți face jocuri cu orice temă. Viețile, timpul, nivelurile și recordul sunt în provocarea de la final.
+Ce facem azi. La final construiești un joc cu un jucător controlat de tastatură, o stea care apare la întâmplare, atingeri, scor și o bombă care ricoșează. Orice joc are aceleași părți: jucător, ținte, pericole, scor și sfârșit. Dacă înțelegi cum se leagă între ele, poți face jocuri cu orice temă. Viețile, timpul, nivelurile și recordul sunt în provocarea de la final. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Distanța dintre două țestoase, mai mică decât o limită, înseamnă atingere. Screen punct tracer zero oprește desenarea automată, iar screen punct update reîmprospătează ecranul o dată pe cadru. Screen punct on timer cu douăzeci de milisecunde este bucla jocului: funcția se programează singură. Pentru ricoșeu, la un perete vertical direcția devine una sută optzeci minus unghiul, iar la un perete orizontal devine minus unghiul. Un dicționar numit stare păstrează tot ce se schimbă în joc. Register shape creează o formă nouă, de exemplu o stea.
 

@@ -2,7 +2,7 @@ Lecția nouă. Duelul de reflexe.
 
 Astăzi faci un joc de reflexe pentru doi jucători: un semnal verde apare după o pauză aleatorie, iar cine apasă primul câștigă. Proiectul se numește Duelul de reflexe. Numele circuitului este: Prenume, linie jos, Nume, linie jos, A unu, linie jos, L zero nouă.
 
-Ce facem azi. La final ai un joc cu două butoane și trei LED-uri, care decide câștigătorul. Jocurile au reguli, iar regulile se scriu cu if, else if și bucle. Aici folosești și numere aleatorii, ca jocul să nu fie la fel de fiecare dată.
+Ce facem azi. La final ai un joc cu două butoane și trei LED-uri, care decide câștigătorul. Jocurile au reguli, iar regulile se scriu cu if, else if și bucle. Aici folosești și numere aleatorii, ca jocul să nu fie la fel de fiecare dată. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Random cu două numere dă un număr aleatoriu. Random Seed pornește zarul, din zgomotul unui pin liber. While true repetă fără sfârșit, până când apare un break, care iese din buclă. Millis dă numărul de milisecunde de la pornire, ca să măsori timpul fără să blochezi programul.
 

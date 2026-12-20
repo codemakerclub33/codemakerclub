@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei desenezi o stea cu 5 colțuri, o generalizezi pentru orice număr impar de colțuri, pui desenul într-o funcție, aranjezi forme în cerc în jurul unui centru și construiești o mandală cu mai multe inele. Simetria este peste tot: în flori, în fulgi de zăpadă, în desenele de pe covoare. Un model simetric se obține repetând aceeași formă și rotind țestoasa cu **360 ÷ numărul de repetări**. Ideea o vei folosi și la jocuri, ca să așezi lucruri în cerc.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -456,7 +458,7 @@ Pornește de la Exemplul 8 și fă mandala **a ta**. Trebuie să ai:
 3. Desenează un **cer înstelat** cu 50 de stele, în doar 3 mărimi (mică, medie, mare).  
 4. Fă o **mandală nouă** cu 6 inele, în culori diferite față de cele din clasă.  
 5. **Bonus — steagul Uniunii Europene.** Fundal albastru și 12 stele galbene așezate în cerc. Ai nevoie de funcția `inel`: `inel(12, 20, 100, "gold")`.  
-6. Pe foaie, răspunde: de ce unghiul stelei este 144° și nu 72°? De ce rotim cu `360 / numar` când așezăm forme în cerc?  
+6. În comentarii, în Thonny, răspunde: de ce unghiul stelei este 144° și nu 72°? De ce rotim cu `360 / numar` când așezăm forme în cerc?  
 7. Salvează totul ca `Tema_P3_L5_Prenume_Nume.py`.
 
 ### Exemple pentru acasă

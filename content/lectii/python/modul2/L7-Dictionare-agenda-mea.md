@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei creezi dicționare, citești, adaugi, modifici și ștergi valori, verifici dacă o cheie există, parcurgi un dicționar cu `for` și folosești `.get()`, `.items()`, `.keys()` și `.values()`. Aplicațiile păstrează date cu etichete: „nume: Ana, scor: 120, nivel: 3”. Asta este un dicționar. Același tip de date stă în spatele profilurilor de utilizator, al inventarului dintr-un joc și al dicționarelor adevărate.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

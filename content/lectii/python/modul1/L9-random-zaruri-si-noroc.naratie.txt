@@ -2,7 +2,7 @@ Lecția nouă. Oracolul.
 
 Jocurile nu ar fi distractive dacă ar fi mereu la fel. Azi aduci norocul în programe: arunci zaruri, alegi la întâmplare și faci jocuri în care nimeni nu știe ce urmează. Proiectul se numește Oracolul. Fișierul se numește: Prenume, linie jos, Nume, linie jos, P unu, linie jos, L nouă, punct P Y.
 
-Ce facem azi. La final folosești import, random punct randint, random punct choice și random punct random, pui valori într-o listă simplă și combini norocul cu if. Aproape orice joc folosește numere aleatoare: zarurile din jocurile de societate, locul în care apare o monedă, ce inamic vine acum. Aceeași tehnică stă în spatele mesajelor surpriză din aplicații.
+Ce facem azi. La final folosești import, random punct randint, random punct choice și random punct random, pui valori într-o listă simplă și combini norocul cu if. Aproape orice joc folosește numere aleatoare: zarurile din jocurile de societate, locul în care apare o monedă, ce inamic vine acum. Aceeași tehnică stă în spatele mesajelor surpriză din aplicații. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Import random aduce modulul cu numere aleatoare. Random punct randint dă un număr întreg aleator, cu ambele capete incluse, de exemplu un zar. Random punct choice alege un element dintr-o listă. O listă ține mai multe valori sub un singur nume.
 

@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai **două proiecte**: **Avertizorul de căldură** (verde, galben, roșu și buzzer după temperatură) și un **Termostat cu histerezis**, care pornește și oprește un ventilator fără să clipească la limită. Așa funcționează aerul condiționat, frigiderul și ventilatorul din calculator.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai **două proiecte**: **Avertizorul de căldură** (verde, galb
 | 25–50 | Trepte de temperatură cu `if / else if` |
 | 50–75 | **Proiectul 1** · avertizor cu buzzer intermitent |
 | 75–110 | **Proiectul 2** · termostat cu histerezis |
-| 110–120 | Recap, quiz, galerie · **Bonus ★★★** pentru cine termină devreme |
+| 110–120 | Recap, quiz, verifici circuitul singur · **Bonus ★★★** pentru cine termină devreme |
 
 **Componente azi:** Arduino Uno · Breadboard · TMP36 · 3 × LED (verde, galben, roșu) · **LED albastru** · 4 × Resistor 220 Ω · Piezo · Pushbutton (doar la Bonus) · fire
 
@@ -291,7 +293,7 @@ Ca să testezi roșul, ține senzorul TMP36 între degete (se încălzește la ~
 - De ce termostatul pornește la 28 °C și se oprește la 25 °C?
 
 ## Temă
-Alege temperaturile potrivite pentru un **frigider** (verde / galben / roșu) și scrie-le într-un tabel.
+Alege temperaturile potrivite pentru un **frigider** (verde / galben / roșu) și scrie-le în comentarii, ca tabel. Apoi le încerci în simulator.
 
 ---
 

@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei dai liste ca parametri, returnezi mai multe valori, apelezi funcții din alte funcții, folosești argumente cu nume și documentezi o funcție, validezi datele introduse și organizezi un program cu o funcție `main()`. Programele mari nu sunt scrise într-un singur bloc lung, ci din **piese mici**, fiecare cu un rol. Așa le poți testa pe rând, le poți reutiliza și le înțelegi mai ușor. Aceasta este arta de a „organiza” codul.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

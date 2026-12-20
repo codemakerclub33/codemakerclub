@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai o insulă care plutește. Relieful vine dintr-un modificator, nu din sculptură. Sub ea stă un vârf de stâncă. Copacul e pe cel mai înalt loc. Apa e un plan albastru, mai jos.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai o insulă care plutește. Relieful vine dintr-un modificator,
 | 40–70 | Stânca de dedesubt și iarba |
 | 70–95 | Copacul |
 | 95–110 | Apa, culori, nume |
-| 110–120 | Recap, quiz, galerie |
+| 110–120 | Recap, quiz, verifici lucrarea singur |
 
 **Ce ai nevoie:** Blender 4.2 · fișier nou, General
 
@@ -114,7 +116,7 @@ Schimbă **Size** la nori între **0.3** și **0.9** și spune dacă dealurile s
 - [ ] Stânca atârnă sub insulă  
 - [ ] Modificatorul nu e aplicat  
 
-**→ Minim când:** un coleg spune „insulă plutitoare”, fără explicații.
+**→ Minim când:** pe ecran se citește „insulă plutitoare”, fără explicații.
 
 ### Pasul 2 — Complet
 - [ ] Copacul stă pe un deal, nu în apă  

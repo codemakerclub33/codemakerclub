@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai o mică **pădure cu brazi și stânci**, în stil low-poly, randată cu umbre. Low-poly e **rapid de făcut** și arată bine chiar și fără detalii: fiecare față are o culoare puțin diferită, ca la o piatră tăiată.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -23,7 +25,7 @@ La finalul orei ai o mică **pădure cu brazi și stânci**, în stil low-poly, 
 | 50–70 | Stânca |
 | 70–85 | Copacul rotund |
 | 85–105 | Pădurea și randarea |
-| 105–120 | Recap, quiz, galerie |
+| 105–120 | Recap, quiz, verifici lucrarea singur |
 
 **Ce ai nevoie:** Blender 4.2 · scena de start
 
@@ -122,7 +124,7 @@ Pădurea are nevoie și de copaci cu coroană rotundă, nu doar de brazi.
 - [ ] Imaginea PNG este salvată  
 
 ### 7) Creează tu — pădurea ta
-Schimbă forma unui brad (4 niveluri sau 2), culorile sau mărimea stâncilor. Un coleg trebuie să ghicească ce ai schimbat.
+Schimbă forma unui brad (4 niveluri sau 2), culorile sau mărimea stâncilor. Verifici pe ecran ce ai schimbat.
 
 ---
 
@@ -151,7 +153,7 @@ Schimbă forma unui brad (4 niveluri sau 2), culorile sau mărimea stâncilor. U
 - [ ] Brad din 3 conuri + trunchi  
 - [ ] Stâncă din Ico Sphere  
 
-**→ Minim când:** un coleg recunoaște ce ai făcut, fără explicații.
+**→ Minim când:** recunoști pe ecran ce ai făcut, fără explicații.
 
 ### Pasul 2 — Complet
 - [ ] Shade Flat peste tot  
@@ -191,6 +193,6 @@ Caută „low poly art” pe internet și observă cum arată scenele din jocuri
 
 ## Temă
 Alege un obiect din casă sau din curte (o căsuță, o mașinuță, un cort) și **refă-l în stil low-poly**, în Blender.
-- Notează pe foaie din ce forme simple îl faci.
+- În Blender începi din formele simple și le dai nume în Outliner.
 - Folosește `Shade Flat`, puține fețe și cel puțin 2 culori; verifică în `Statistics` că ai sub 150 de fețe.
 - Dă fiecărei piese un nume (`F2`) și salvează fișierul `Prenume_Nume_B2_L08_Tema.blend`.

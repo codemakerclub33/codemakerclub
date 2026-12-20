@@ -2,7 +2,7 @@ Lecția șapte din Modulul patru. Stația meteo de exterior.
 
 Astăzi construiești o stație meteo completă, care înregistrează valorile și le arată pe ecran ca pe un tablou de bord. Proiectul se numește Stația meteo de exterior. Numele circuitului este: Prenume, linie jos, Nume, linie jos, A patru, linie jos, L zero șapte.
 
-Ce facem azi. La final ai două proiecte: o stație meteo de exterior, cu temperatură, lumină, umiditatea solului, istoric, minim, maxim, medie, grafic cu bare și LED de alertă, și o funcție de tendință, care îți spune dacă temperatura se încălzește, se răcește sau este stabilă. Datele valoroase sunt cele adunate în timp. Așa lucrează meteorologii, fermierii și cercetătorii.
+Ce facem azi. La final ai două proiecte: o stație meteo de exterior, cu temperatură, lumină, umiditatea solului, istoric, minim, maxim, medie, grafic cu bare și LED de alertă, și o funcție de tendință, care îți spune dacă temperatura se încălzește, se răcește sau este stabilă. Datele valoroase sunt cele adunate în timp. Așa lucrează meteorologii, fermierii și cercetătorii. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Un tablou ține ultimele zece măsurători. După ultimul loc, poziția revine la zero, prin restul împărțirii. O buclă parcurge toate valorile din istoric. Poți crea un caracter propriu pe ecran. Poți desena un caracter propriu cu numărul lui. O funcție compară cea mai nouă valoare cu cea mai veche.
 

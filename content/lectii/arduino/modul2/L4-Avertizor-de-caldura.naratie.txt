@@ -2,7 +2,7 @@ Lecția patru din Modulul doi. Avertizor de căldură.
 
 Astăzi legi temperatura de lumini și sunet: verde înseamnă în regulă, galben înseamnă cald, roșu înseamnă pericol, și sună și buzzerul. Proiectul se numește Avertizor de căldură. Numele circuitului este: Prenume, linie jos, Nume, linie jos, A doi, linie jos, L zero patru.
 
-Ce facem azi. La final ai două proiecte: Avertizorul de căldură, cu verde, galben, roșu și buzzer după temperatură, și un termostat cu histerezis, care pornește și oprește un ventilator fără să clipească la limită. Așa funcționează aerul condiționat, frigiderul și ventilatorul din calculator.
+Ce facem azi. La final ai două proiecte: Avertizorul de căldură, cu verde, galben, roșu și buzzer după temperatură, și un termostat cu histerezis, care pornește și oprește un ventilator fără să clipească la limită. Așa funcționează aerul condiționat, frigiderul și ventilatorul din calculator. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. If, else if și else aleg o singură treaptă de temperatură. Tone pornește sunetul pe buzzer, iar no Tone îl oprește. Bool ține minte dacă ventilatorul merge. Două praguri diferite dau histerezis: pornește la un prag și oprește la altul.
 

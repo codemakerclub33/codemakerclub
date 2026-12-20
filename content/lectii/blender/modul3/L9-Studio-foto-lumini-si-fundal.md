@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai o lanternă pe o masă, noaptea. Flacăra este portocalie și în **Material Preview**. În **Rendered**, masa de sub lanternă este luminoasă, iar restul scenei rămâne întunecat. Geamul este sticla de la lecția 7.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai o lanternă pe o masă, noaptea. Flacăra este portocalie și
 | 35–70 | Flacăra și lumina Point |
 | 70–95 | Geamul și toarta |
 | 95–110 | Creezi tu |
-| 110–120 | Recap, quiz, galerie |
+| 110–120 | Recap, quiz, verifici lucrarea singur |
 
 **Ce ai nevoie:** Blender 4.2 · fișier nou, General
 
@@ -82,7 +84,7 @@ La finalul orei ai o lanternă pe o masă, noaptea. Flacăra este portocalie și
 - [ ] Numele fișierului este `Prenume_Nume_B3_L09`  
 
 ### 4) Creează tu — flacăra ta
-Schimbă **Emission Strength** între **5** și **40**. Un coleg spune dacă flacăra pare un tăciune sau un foc. **Power** al becului îl lași pe valoarea la care masa se citește.
+Schimbă **Emission Strength** între **5** și **40**. Verifici pe ecran dacă flacăra pare un tăciune sau un foc. **Power** al becului îl lași pe valoarea la care masa se citește.
 
 ---
 
@@ -113,7 +115,7 @@ Schimbă **Emission Strength** între **5** și **40**. Un coleg spune dacă fla
 - [ ] `Flacara` are **Emission Strength** mare  
 - [ ] `Bec` aprinde masa în Rendered  
 
-**→ Minim când:** un coleg spune „lanternă”, fără explicații.
+**→ Minim când:** pe ecran se citește „lanternă”, fără explicații.
 
 ### Pasul 2 — Complet
 - [ ] `Geam` are IOR **1.5** și flacăra se vede prin el  
@@ -157,6 +159,6 @@ Stinge becul din ochiul lui și lasă doar Emission. Spune ce se vede la flacăr
 
 ## Temă
 Alege o lumânare din casă și **aprinde cu ea un obiect mic**, în Blender.
-- Desenează pe foaie lumânarea, obiectul și unde cade lumina. Marchează și umbra.  
+- În Blender faci mai întâi o machetă simplă: lumânarea, obiectul și unde cade lumina. Marchezi și umbra, în Rendered.  
 - Flacăra are **Emission**. Un **Point** portocaliu stă lângă ea. World rămâne întunecat. În **Rendered**, obiectul are o parte luminată și o parte în umbră.  
 - Dă fiecărei piese un nume (`F2`) și salvează fișierul `Prenume_Nume_B3_L09_Tema.blend`.

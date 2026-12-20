@@ -1,8 +1,8 @@
 Lecția zece din Modulul patru. Expoziția.
 
-Aceasta este ultima oră din cursul de Python. Îți prezinți jocul, vezi jocurile colegilor și faci verificarea finală. Proiectul se numește Expoziția. Fișierul se numește: Prenume, linie jos, Nume, linie jos, P patru, linie jos, L zece, punct P Y.
+Aceasta este ultima oră din cursul de Python. Îți verifici jocul singur, pe ecran, și faci verificarea finală. Proiectul se numește Expoziția. Fișierul se numește: Prenume, linie jos, Nume, linie jos, P patru, linie jos, L zece, punct P Y.
 
-Ce facem azi. La final ai un joc finisat, cu ecran de reguli, credite și tranziții, l-ai prezentat colegilor, ai primit și ai dat păreri, iar apoi ai rezolvat testul final al modulului și al cursului. Un joc bun este terminat și arătat altora. Când îl prezinți, înveți să explici ce ai făcut, să asculți păreri și să îți îmbunătățești munca. Exact așa lucrează și programatorii adevărați.
+Ce facem azi. La final ai un joc finisat, cu ecran de reguli, credite și tranziții, l-ai verificat singur, pe ecran, iar apoi ai rezolvat testul final al modulului și al cursului. Un joc bun este terminat și verificat. Când îl rulezi de la început până la final, vezi ce merge, ce lipsește și ce poți îmbunătăți. Exact așa lucrează și programatorii adevărați. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. O singură funcție, schimbă stare, schimbă ecranul, cu tranziție. Set alpha face o suprafață mai mult sau mai puțin transparentă, iar așa se face tranziția fade. Pygame punct image punct save salvează o captură de ecran. Get fps spune câte cadre pe secundă rulează jocul. Textul din credite urcă dacă îl muți în sus la fiecare cadru. Iar o constantă cu nume, de exemplu viteza navei, înlocuiește un număr magic.
 
@@ -10,21 +10,21 @@ Primul pas. Retușurile care fac diferența. Un ecran de reguli. O tranziție cu
 
 Al doilea pas. Cadrul expoziției. Este un cadru în care pui jocul tău: meniu cu butoane, Joacă, Reguli, Credite și Ieșire, tranziții, captură de ecran cu F douăsprezece și contor de cadre cu F trei. Înlocuiești mini-jocul cu jocul tău.
 
-Al treilea pas. Expoziția de jocuri. Pregătești jocul pentru prezentare: îl testezi, îl exersezi și îl prezinți în două minute. Spui cum se numește, ce face, ce ai inventat tu și ce a fost greu. Apoi te uiți la jocurile colegilor și dai feedback concret.
+Al treilea pas. Verificarea jocului tău. Pregătești jocul: îl testezi, îl joci de la meniu până la final și îl verifici singur, pe ecran, în două minute. Spui, pentru tine, cum se numește, ce face, ce ai inventat tu și ce a fost greu. Apoi completezi fișa de verificare, în comentarii.
 
 Al patrulea pas. Verificarea finală. Rezolvi testul, fără să ghicești, gândindu-te la fiecare răspuns.
 
 Greșeli frecvente. Jocul se oprește la meniu: starea nu se schimbă. Fade-ul îngheață jocul: îl folosești doar la schimbarea stării. Eroare la captură: salvezi programul într-un folder al tău. Eroare de cheie lipsă: folosești get cu o valoare implicită. Textul cu diacritice apare ca pătrățele: scrii textele din joc fără diacritice.
 
-Proiectul de azi. Expoziția. Minim înseamnă un joc care funcționează și o prezentare de două minute. Complet înseamnă și ecran de reguli, credite, record salvat, captură de ecran, fișa jocului, prezentare și feedback pentru colegi.
+Proiectul de azi. Expoziția. Minim înseamnă un joc care funcționează și o verificare de două minute, singur, pe ecran. Complet înseamnă și ecran de reguli, credite, record salvat, captură de ecran, fișa jocului și verificarea singur, pe ecran.
 
 Provocare, trei stele. Expoziția, versiunea completă. Doar dacă ai terminat varianta completă. Salvezi recordul într-un fișier, cu try și except. Steaua devine mai mică la fiecare cinci puncte, dar nu sub o limită. Tasta F, din meniu, deschide un ecran cu fișa jocului, iar escape te întoarce. Și pe fundalul meniului curg stele.
 
-Recapitulare. Un joc finisat are meniu, reguli, credite, tranziții și record salvat. Constantele cu nume fac codul mai clar. Capturile de ecran și fișa jocului ajută la prezentare. Când arăți jocul altora, afli ce merge bine și ce poate fi îmbunătățit.
+Recapitulare. Un joc finisat are meniu, reguli, credite, tranziții și record salvat. Constantele cu nume fac codul mai clar. Capturile de ecran și fișa jocului ajută la verificare. Când rulezi jocul de la început până la final, vezi ce merge bine și ce poate fi îmbunătățit.
 
-Verificare Modul patru. Răspunde pe foaie la cele opt întrebări: ce face flip, la ce folosește tick, diferența dintre evenimentul de tastă și tastele ținute apăsate, ce întoarce colliderect, ce face clamp, ce înseamnă self, diferența dintre w și a la fișiere și de ce parcurgem o copie a listei. Apoi bifează în autoevaluare ce poți face singur.
+Verificare Modul patru. Răspunzi pe ecran, în lecție, la cele opt întrebări: ce face flip, la ce folosește tick, diferența dintre evenimentul de tastă și tastele ținute apăsate, ce întoarce colliderect, ce face clamp, ce înseamnă self, diferența dintre w și a la fișiere și de ce parcurgem o copie a listei. Apoi bifează în autoevaluare ce poți face singur.
 
-Verificare finală, cursul de Python. Răspunde pe foaie la cele zece întrebări, din toate cele patru module: operațiile cu numere și texte, lista și dicționarul, range, diferența dintre print și return, o funcție care dublează, unghiul triunghiului, clasa și obiectul, try și except și pașii buclei unui joc. Apoi bifează autoevaluarea cursului.
+Verificare finală, cursul de Python. Răspunzi pe ecran, în lecție, la cele zece întrebări, din toate cele patru module: operațiile cu numere și texte, lista și dicționarul, range, diferența dintre print și return, o funcție care dublează, unghiul triunghiului, clasa și obiectul, try și except și pașii buclei unui joc. Apoi bifează autoevaluarea cursului.
 
 Ce urmează. Felicitări, ai terminat cele patru module ale cursului de Python. Poți continua să-ți îmbunătățești jocurile, să înveți despre sunete, imagini și animații în Pygame, să încerci alte cursuri din Code Maker Club, de exemplu Blender, și să-ți ții un portofoliu.
 

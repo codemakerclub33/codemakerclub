@@ -2,7 +2,7 @@ Lecția șase. Laboratorul de cuvinte.
 
 Textul este peste tot: nume, mesaje, parole, scoruri. Azi înveți să construiești propoziții cu f-string, să schimbi literele mari și mici, să tai și să înlocuiești bucăți de text. Proiectul se numește Laboratorul de cuvinte. Fișierul se numește: Prenume, linie jos, Nume, linie jos, P unu, linie jos, L șase, punct P Y.
 
-Ce facem azi. La final folosești f-string pentru mesaje cu variabile, formatezi numere cu zecimale, folosești metodele upper, lower, title, replace, strip, count și find, alegi litere cu paranteze pătrate și tai bucăți de text. Jocurile afișează mesaje, de exemplu Ai trei vieți. Aplicațiile curăță textul scris de utilizatori, iar parolele se verifică litera cu litera.
+Ce facem azi. La final folosești f-string pentru mesaje cu variabile, formatezi numere cu zecimale, folosești metodele upper, lower, title, replace, strip, count și find, alegi litere cu paranteze pătrate și tai bucăți de text. Jocurile afișează mesaje, de exemplu Ai trei vieți. Aplicațiile curăță textul scris de utilizatori, iar parolele se verifică litera cu litera. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. F-string construiește un text cu variabile între acolade. După număr, două puncte, punct, doi, f dau două zecimale. Upper, lower și title schimbă literele mari și mici. Replace înlocuiește un text cu altul. Cu paranteze pătrate alegi o literă sau tai o bucată de text. In, count și find caută în text.
 

@@ -2,7 +2,7 @@ Lecția trei. Turnul de castel. Extrude.
 
 Extrude, cu tasta E, este cea mai folosită unealtă din modelare: trage o piesă din model ca pe plastilină. Cu ea construiești turnuri, brațe și copaci. Astăzi ridici un turn de castel dintr-un simplu cilindru. Proiectul se numește Turnul de castel. Fișierul se numește: Prenume, linie jos, Nume, linie jos, B doi, linie jos, L trei, punct blend.
 
-Ce facem azi. La final ai un turn cu trunchi, balcon, gol în vârf și creneluri. Fără Extrude ai nevoie de zeci de obiecte. Cu Extrude, dintr-o singură formă faci turnuri, copaci, mâini și tuburi. Înveți și Inset, cu tasta I, care desenează un chenar pe o față.
+Ce facem azi. La final ai un turn cu trunchi, balcon, gol în vârf și creneluri. Fără Extrude ai nevoie de zeci de obiecte. Cu Extrude, dintr-o singură formă faci turnuri, copaci, mâini și tuburi. Înveți și Inset, cu tasta I, care desenează un chenar pe o față. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. E trage piesa selectată din model, de exemplu E, Z, trei, Enter. I desenează un chenar în interiorul feței, de exemplu I, zero virgulă trei, Enter. E cu număr negativ extrudează în jos și face un gol. Le știi deja: S scalează, iar Shift plus click adaugă piese la selecție.
 
@@ -20,7 +20,7 @@ Al șaselea pas. Crenelurile. Crenelurile sunt zidurile joase de sus, din loc î
 
 Al șaptelea pas, varianta completă. Turnul final. De jos în sus ai baza, trunchiul făcut din trei extrudări, balconul mai lat, golul făcut cu Inset și Extrude în jos și crenelurile din fețe alternate. Ieși cu Tab și îi dai numele Turn cu F doi.
 
-Pasul de creație. Schimbi ceva la turn, ca să fie al tău: altă înălțime sau alt număr de niveluri, alt număr de creneluri sau alt număr de laturi la cilindrul de pornire. Un coleg trebuie să ghicească ce ai schimbat.
+Pasul de creație. Schimbi ceva la turn, ca să fie al tău: altă înălțime sau alt număr de niveluri, alt număr de creneluri sau alt număr de laturi la cilindrul de pornire. Verifici pe ecran ce ai schimbat.
 
 Greșeli frecvente. Extrude, dar nu se mișcă: ai apăsat Escape după E, deci Control plus Z și reiei. Turnul are coaste duble: ai dat E de două ori fără să muți. Fața de sus lipsește: ai șters fața în loc să o extrudezi. Crenelurile sunt un bloc lat: ai selectat fețe vecine. Crenelurile sunt prea mici: mărește distanța. Piesele nu sunt drepte: scrie distanța cu număr, nu o muta cu mouse-ul.
 
@@ -30,4 +30,4 @@ Provocare, trei stele. Castelul întreg. Doar dacă ai terminat varianta complet
 
 Recapitulare. E trage piesa din model. E, Z, trei, Enter extrudează cu distanță exactă. E împreună cu S dă o treaptă mai lată sau mai îngustă. I desenează un chenar, iar E cu minus face un gol. Fețele alese pentru creneluri nu se ating pe lateral.
 
-Tema. Alegi o clădire din cartierul tău, un bloc, un turn de apă sau o biserică, și o refaci în Blender cu Extrude. Notezi pe foaie câte niveluri are și ce formă are fiecare. O construiești cu E și numere exacte și adaugi un detaliu cu I și E, ferestre sau ușă. Dai nume pieselor și salvezi fișierul cu numele din lecție, plus Tema. Succes!
+Tema. Alegi o clădire din cartierul tău, un bloc, un turn de apă sau o biserică, și o refaci în Blender cu Extrude. Numeri pe ecran câte niveluri are și ce formă are fiecare, după ce le modelezi. O construiești cu E și numere exacte și adaugi un detaliu cu I și E, ferestre sau ușă. Dai nume pieselor și salvezi fișierul cu numele din lecție, plus Tema. Succes!

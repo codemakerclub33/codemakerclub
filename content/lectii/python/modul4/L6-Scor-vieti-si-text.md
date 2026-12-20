@@ -16,6 +16,8 @@ Un joc bun îți spune mereu **cum stai**: câte puncte ai, câte vieți îți m
 
 La final ai **„Ploaia de stele”**: un joc complet, cu meniu, scor, vieți, niveluri și final.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -697,7 +699,7 @@ Pornește de la Exemplul 8 și fă jocul **al tău**:
 1. Refă **4 exemple la alegere** din cele 8, scrise de tine (nu copiate).  
 2. **Meniu cu butoane.** Fă un **meniu** cu trei butoane („Joaca”, „Reguli”, „Iesire”), în care **mouse-ul** schimbă culoarea butoanelor (L5) și **click-ul** schimbă starea jocului.  
 3. Fă o **a doua variantă a jocului**, cu altă temă și alte culori.  
-4. **Explică pe foaie:** Ce este starea jocului și cum o folosim? De ce un joc are nevoie de meniu și de ecran de final? Cum funcționează pauza?  
+4. **Explică în comentarii, în Thonny:** Ce este starea jocului și cum o folosim? De ce un joc are nevoie de meniu și de ecran de final? Cum funcționează pauza?  
 5. **Bonus:** fă un joc în care prinzi doar **obiecte de culoarea aleasă** la început.  
 6. Salvează totul ca `Tema_P4_L6_Prenume_Nume.py`.
 

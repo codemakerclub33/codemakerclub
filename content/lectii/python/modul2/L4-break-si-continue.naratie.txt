@@ -2,7 +2,7 @@ Lecția patru. Păzitorul tezaurului.
 
 Astăzi înveți să ieși dintr-o buclă sau să sari peste un pas. Proiectul se numește Păzitorul tezaurului. Fișierul se numește: Prenume, linie jos, Nume, linie jos, P doi, linie jos, L patru, punct P Y.
 
-Ce facem azi. La final folosești break ca să ieși dintr-o buclă, continue ca să sari peste un pas, cauți un lucru într-un șir de numere și verifici dacă un număr este prim. Când cauți o piesă într-o cutie cu o mie de piese, te oprești când o găsești. La fel, un program nu trebuie să mai verifice restul numerelor după ce a găsit răspunsul. Break și continue fac programele mai rapide și mai ușor de scris.
+Ce facem azi. La final folosești break ca să ieși dintr-o buclă, continue ca să sari peste un pas, cauți un lucru într-un șir de numere și verifici dacă un număr este prim. Când cauți o piesă într-o cutie cu o mie de piese, te oprești când o găsești. La fel, un program nu trebuie să mai verifice restul numerelor după ce a găsit răspunsul. Break și continue fac programele mai rapide și mai ușor de scris. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Break iese imediat din buclă. Continue sare peste restul pasului și trece la următorul. While True cu break este o buclă care se oprește la comandă. Un număr este prim dacă nu se împarte exact la niciun alt număr, în afară de unu și de el însuși. Cu in verifici dacă o literă se află într-un text.
 

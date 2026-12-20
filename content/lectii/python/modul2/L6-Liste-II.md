@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei sortezi liste cu `sort()` și `sorted()`, folosești `split()` și `join()`, lucrezi cu liste de liste și copiezi corect o listă. Clasamentele din jocuri, listele de scoruri și tabelele cu date sunt liste sortate sau liste de liste. Capcana cu copierea listelor îi încurcă și pe programatorii cu experiență, așa că e bine s-o înveți acum.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

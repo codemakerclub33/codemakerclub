@@ -2,7 +2,7 @@
 
 **4 module × 10 lecții = 40 lecții**  
 **Vârstă orientativă:** 10+ (cod C++ minim, citit și modificat; nu scris de la zero)  
-**Durată oră CKP:** ~**2 ore** (Minim = 45–60 min; restul = Complet + prezentare)  
+**Durată oră CKP:** ~**2 ore** (Minim = 45–60 min; restul = Complet + verificare singur)  
 **Platformă:** **Tinkercad Circuits** (simulator Arduino Uno, gratuit, în browser) — fără kit obligatoriu  
 **Pe placa reală (opțional):** fiecare lecție are o notă „Pe placa reală” pentru copiii care au kit
 
@@ -24,10 +24,10 @@ Circuit Starter → Sensor Scout → Display Maker → Arduino Creator
 ### Format lecție (~120 min)
 
 1. Warm-up / recap (10–15)  
-2. Demo scurt (10–15)  
+2. Recitești pașii lecției (10–15)  
 3. **Minim** — circuitul lecției, rulat în simulator (45–55)  
 4. **Complet / Bonus** (25–35)  
-5. Prezentare scurtă + salvare (10–15)  
+5. Verificare singur + salvare (10–15)  
 
 Fiecare lecție se închide cu un **circuit funcțional salvat**.  
 Salvare sugerată: `Prenume_Nume_A1_L01` … `A4_L10`.

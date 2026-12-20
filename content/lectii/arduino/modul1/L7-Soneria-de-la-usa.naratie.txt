@@ -2,7 +2,7 @@ Lecția șapte. Soneria de la ușă.
 
 Astăzi faci Arduino să sune: conectezi un buzzer, numit și piezo, și programezi o sonerie cu butonul de la ușă. Proiectul se numește Soneria de la ușă. Numele circuitului este: Prenume, linie jos, Nume, linie jos, A unu, linie jos, L zero șapte.
 
-Ce facem azi. La final ai o sonerie care scoate un sunet când apeși un buton. Sunetul este cel mai bun mod prin care un aparat atrage atenția: alarme, jocuri, aparate de bucătărie. Cu tone poți face note muzicale.
+Ce facem azi. La final ai o sonerie care scoate un sunet când apeși un buton. Sunetul este cel mai bun mod prin care un aparat atrage atenția: alarme, jocuri, aparate de bucătărie. Cu tone poți face note muzicale. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Tone pornește un sunet, cu pinul și frecvența. Poți adăuga și durata, în milisecunde. No Tone oprește sunetul. Cu cât frecvența este mai mare, cu atât sunetul este mai ascuțit.
 

@@ -2,7 +2,7 @@ Lecția cinci din Modulul trei. Bariera automată.
 
 Astăzi combini senzorul de distanță cu servo-ul și construiești o barieră de parcare care se ridică singură. Proiectul se numește Bariera automată. Numele circuitului este: Prenume, linie jos, Nume, linie jos, A trei, linie jos, L zero cinci.
 
-Ce facem azi. La final ai două proiecte: Bariera automată, care se ridică singură când se apropie o mașină și se închide după trei secunde, fără delay, și o parcare cu locuri limitate, care numără mașinile și nu mai lasă pe nimeni să intre când este plină. Barierele, ușile automate și porțile de garaj au aceeași logică: detectez, deschid, aștept, închid. Aceasta se numește mașină de stări.
+Ce facem azi. La final ai două proiecte: Bariera automată, care se ridică singură când se apropie o mașină și se închide după trei secunde, fără delay, și o parcare cu locuri limitate, care numără mașinile și nu mai lasă pe nimeni să intre când este plină. Barierele, ușile automate și porțile de garaj au aceeași logică: detectez, deschid, aștept, închid. Aceasta se numește mașină de stări. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Enum creează un tip propriu, cu trei valori posibile, iar o variabilă ține starea curentă. Schimbi starea cu un egal. Millis verifică dacă au trecut trei secunde, fără delay. O funcție de tip bool răspunde da sau nu. O constantă ține numărul maxim de locuri. Plus plus și minus minus cresc sau scad numărul de mașini.
 

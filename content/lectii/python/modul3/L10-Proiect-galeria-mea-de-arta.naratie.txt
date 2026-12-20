@@ -2,7 +2,7 @@ Lecția zece din Modulul trei. Galeria mea de artă.
 
 Ai învățat să desenezi forme, culori, spirale, mandale, să folosești funcții, tastatura și mouse-ul. Azi le strângem pe toate într-o galerie de artă: apeși o tastă și apare o altă operă. Fiecare operă este o funcție, iar galeria este semnată de tine. Fișierul se numește: Prenume, linie jos, Nume, linie jos, P trei, linie jos, L zece, punct P Y.
 
-Ce facem azi. La final ai o galerie interactivă cu cel puțin cinci opere, un meniu pe ecran, taste pentru fiecare operă, ștergerea ecranului și semnătura ta pe fiecare desen. Un proiect mare nu este o singură bucată de cod, ci piese mici care se potrivesc: funcții pentru desen, un dicționar care le leagă de taste și un meniu. Poți adăuga oricând o piesă nouă.
+Ce facem azi. La final ai o galerie interactivă cu cel puțin cinci opere, un meniu pe ecran, taste pentru fiecare operă, ștergerea ecranului și semnătura ta pe fiecare desen. Un proiect mare nu este o singură bucată de cod, ci piese mici care se potrivesc: funcții pentru desen, un dicționar care le leagă de taste și un meniu. Poți adăuga oricând o piesă nouă. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Funcția curăță este piesa de ajutor cu care începe fiecare operă. Un dicționar în care valorile sunt funcții, scrise fără paranteze, leagă tastele de opere. For tasta in opere parcurge cheile dicționarului. Opere de tastă, cu paranteze la final, apelează funcția găsită în dicționar. Screen punct text input cere un text într-o căsuță de dialog, de exemplu numele artistului.
 
@@ -24,7 +24,7 @@ Provocare, trei stele. Galeria se extinde. Doar dacă ai terminat varianta compl
 
 Recapitulare. O operă este o funcție, iar fiecare începe cu curăță. Funcțiile mici de ajutor fac codul scurt. Un dicționar poate lega taste de funcții. O țestoasă separată păstrează meniul. Un proiect mare se construiește din piese mici.
 
-Verificare Modul trei. Răspunde pe foaie la cele opt întrebări: ce face turtle punct done, unghiul hexagonului, diferența dintre penup și pendown, umplerea unei forme, funcțiile legate de taste fără paranteze, ce primește un click, tracer cu update și atingerea a două țestoase. Apoi bifează în autoevaluare ce poți face singur.
+Verificare Modul trei. Răspunzi pe ecran, în lecție, la cele opt întrebări: ce face turtle punct done, unghiul hexagonului, diferența dintre penup și pendown, umplerea unei forme, funcțiile legate de taste fără paranteze, ce primește un click, tracer cu update și atingerea a două țestoase. Apoi bifează în autoevaluare ce poți face singur.
 
 Ce urmează. În Modulul patru trecem de la țestoasă la jocuri adevărate, cu Pygame: ferestre, imagini, mișcare, coliziuni și clase.
 

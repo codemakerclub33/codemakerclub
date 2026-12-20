@@ -2,7 +2,7 @@ Lecția trei din Modulul trei. Lansarea rachetei.
 
 Astăzi legi un afișaj cu șapte segmente și construiești o numărătoare inversă de rachetă. Proiectul se numește Lansarea rachetei. Numele circuitului este: Prenume, linie jos, Nume, linie jos, A trei, linie jos, L zero trei.
 
-Ce facem azi. La final ai două proiecte: Lansarea rachetei, o numărătoare inversă de la nouă la zero, pornită cu un buton, cu bip la fiecare cifră și LED la decolare, și un zar electronic, care se rotește tot mai încet și se oprește la un număr de la unu la șase. Cifrele de pe cuptoare, ceasuri și aparate digitale sunt făcute din segmente: șapte LED-uri puse în forma lui opt.
+Ce facem azi. La final ai două proiecte: Lansarea rachetei, o numărătoare inversă de la nouă la zero, pornită cu un buton, cu bip la fiecare cifră și LED la decolare, și un zar electronic, care se rotește tot mai încet și se oprește la un număr de la unu la șase. Cifrele de pe cuptoare, ceasuri și aparate digitale sunt făcute din segmente: șapte LED-uri puse în forma lui opt. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Un tablou cu două dimensiuni ține zece cifre a câte șapte segmente. O funcție afișează segmentele unei cifre. Un for numără înapoi, cu minus minus. Random dă un număr aleatoriu, iar limita de sus nu intră. Random Seed amestecă generatorul. Tone dă un bip scurt.
 

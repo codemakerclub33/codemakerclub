@@ -2,7 +2,7 @@ Lecția opt din Modulul doi. Nivela digitală.
 
 Astăzi folosești senzori de înclinare, numiți tilt, ca să construiești o nivelă: LED-urile îți arată încotro este înclinat obiectul. Proiectul se numește Nivela digitală. Numele circuitului este: Prenume, linie jos, Nume, linie jos, A doi, linie jos, L zero opt.
 
-Ce facem azi. La final ai două proiecte: Nivela digitală, cu doi senzori de înclinare, trei LED-uri și un bip când obiectul este drept, și un pedometru care numără pașii și are buton de resetare. Telefoanele și brățările de fitness numără pașii în același fel: detectează o schimbare.
+Ce facem azi. La final ai două proiecte: Nivela digitală, cu doi senzori de înclinare, trei LED-uri și un bip când obiectul este drept, și un pedometru care numără pașii și are buton de resetare. Telefoanele și brățările de fitness numără pașii în același fel: detectează o schimbare. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Stare și nu stare anterioară detectează schimbarea din deschis în închis. Pași plus plus crește contorul cu unu. Restul împărțirii la zece, egal cu zero, înseamnă din zece în zece pași. Input pull up pentru butonul de resetare, ca în lecțiile trecute.
 

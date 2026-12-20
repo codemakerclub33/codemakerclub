@@ -2,7 +2,7 @@ Lecția trei din Modulul doi. Termometrul camerei.
 
 Astăzi citești temperatura cu senzorul T M P treizeci și șase și o transformi în grade Celsius. Proiectul se numește Termometrul camerei. Numele circuitului este: Prenume, linie jos, Nume, linie jos, A doi, linie jos, L zero trei.
 
-Ce facem azi. La final ai două proiecte: Termometrul camerei, cu temperatura în Serial Monitor, în grade Celsius și Fahrenheit, și Termostatul de seră, cu trei LED-uri care arată dacă e prea frig, bine sau prea cald. Temperatura este cea mai folosită măsurătoare: termostate, frigidere, sere, vreme. Azi vezi cum o tensiune devine grade, pas cu pas.
+Ce facem azi. La final ai două proiecte: Termometrul camerei, cu temperatura în Serial Monitor, în grade Celsius și Fahrenheit, și Termostatul de seră, cu trei LED-uri care arată dacă e prea frig, bine sau prea cald. Temperatura este cea mai folosită măsurătoare: termostate, frigidere, sere, vreme. Azi vezi cum o tensiune devine grade, pas cu pas. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Formula grade egal volți minus zero virgulă cinci, înmulțit cu o sută, transformă tensiunea în grade Celsius. O funcție float poate da înapoi un rezultat, cu return. For repetă de zece ori, ca să aduni zece citiri. If, else if și else aleg o singură ramură, după temperatură.
 

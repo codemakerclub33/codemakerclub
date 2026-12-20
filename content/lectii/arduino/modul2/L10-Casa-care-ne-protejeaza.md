@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai **două proiecte** în aceeași casă: **Casa protejată** (lampă automată, alarmă armabilă, alertă de căldură și raport) și o **casă cu timp de plecare**: alarma are **întârziere de ieșire** de 5 secunde, iar un LED verde îți spune că „totul e în regulă”.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai **două proiecte** în aceeași casă: **Casa protejată** (l
 | 25–65 | **Proiectul 1** · Casa protejată (lampă, alarmă, termostat, raport) |
 | 65–100 | **Proiectul 2** · întârziere de ieșire și LED verde |
 | 100–110 | Scenarii de test |
-| 110–120 | Verificare finală Modul 2, galerie · **Bonus ★★★** |
+| 110–120 | Verificare finală Modul 2, verifici circuitul singur · **Bonus ★★★** |
 
 **Componente azi:** Arduino Uno · Breadboard · Photoresistor · Resistor 10 kΩ · PIR · TMP36 · Pushbutton · 3 × LED · **LED verde** · 4 × Resistor 220 Ω · Piezo · Potentiometer (doar la Bonus) · fire
 
@@ -180,7 +182,7 @@ void loop() {
 | Incendiu | TMP36 peste 35 °C | LED roșu + bip |
 | Dezarmare | apeși butonul | LED alarmă stins |
 
-Bifează fiecare scenariu în caiet.
+În simulator, încearcă fiecare scenariu și bifează-l în lista de mai jos.
 
 **Gata când:**  
 - [ ] Am încercat fiecare situație din listă  

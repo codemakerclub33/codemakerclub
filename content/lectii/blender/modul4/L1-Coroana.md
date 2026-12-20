@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai o coroană de aur, cu o bandă rotunjită și opt pietre verzi, așezate egal. Pietrele sunt un singur con, copiat de modificator. Rotiți Empty-ul și se mișcă toate.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai o coroană de aur, cu o bandă rotunjită și opt pietre verz
 | 35–70 | O piatră și Empty-ul |
 | 70–95 | Array în cerc |
 | 95–110 | Aur, pietre, nume |
-| 110–120 | Recap, quiz, galerie |
+| 110–120 | Recap, quiz, verifici lucrarea singur |
 
 **Ce ai nevoie:** Blender 4.2 · fișier nou, General
 
@@ -93,7 +95,7 @@ Cu `Piatra` selectată, în modificatori:
 - [ ] Numele din fișier este `Prenume_Nume_B4_L01`  
 
 ### 5) Creează tu — coroana ta
-Schimbă **Count** la **6** sau **10** și rotește Empty-ul cu **360 ÷ numărul de pietre**. La 6 pietre: **R Z 60**. Un coleg spune câte pietre sunt.
+Schimbă **Count** la **6** sau **10** și rotește Empty-ul cu **360 ÷ numărul de pietre**. La 6 pietre: **R Z 60**. Numeri pe ecran câte pietre sunt.
 
 ---
 
@@ -123,7 +125,7 @@ Schimbă **Count** la **6** sau **10** și rotește Empty-ul cu **360 ÷ număru
 - [ ] Pietrele sunt 8 și stau pe cerc  
 - [ ] Relative Offset este oprit  
 
-**→ Minim când:** un coleg spune „coroană”, fără explicații.
+**→ Minim când:** pe ecran se citește „coroană”, fără explicații.
 
 ### Pasul 2 — Complet
 - [ ] Muchiile benzii au Bevel  

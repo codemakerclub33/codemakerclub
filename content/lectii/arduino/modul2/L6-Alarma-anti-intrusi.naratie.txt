@@ -2,7 +2,7 @@ Lecția șase din Modulul doi. Santinela.
 
 Astăzi construiești o alarmă cu senzor de mișcare P I R, un buton de armare și o sirenă. Proiectul se numește Santinela. Numele circuitului este: Prenume, linie jos, Nume, linie jos, A doi, linie jos, L zero șase.
 
-Ce facem azi. La final ai două proiecte: Santinela, o alarmă care se armează cu un buton și sună la mișcare, și o santinelă cu întârziere de ieșire, care îți dă cinci secunde să pleci și numără alarmele. Alarmele din case și din magazine funcționează exact așa.
+Ce facem azi. La final ai două proiecte: Santinela, o alarmă care se armează cu un buton și sună la mișcare, și o santinelă cu întârziere de ieșire, care îți dă cinci secunde să pleci și numără alarmele. Alarmele din case și din magazine funcționează exact așa. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Millis dă milisecundele de la pornire. Unsigned long este un număr mare, fără minus, bun pentru timp. Millis împărțit la două sute cincizeci, rest la doi, alternează între zero și unu și face LED-ul să clipească fără delay. Detectarea frontului numără schimbarea din fără mișcare în mișcare.
 

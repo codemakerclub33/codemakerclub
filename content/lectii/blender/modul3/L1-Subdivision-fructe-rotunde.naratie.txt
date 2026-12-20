@@ -2,7 +2,7 @@ Lecția unu. Gogoașa. Subdivision Surface.
 
 Astăzi înveți Subdivision Surface: rotunjește o formă făcută din puține fețe. Pornești de la un inel colțuros și îl transformi într-o gogoașă netedă, cu glazură deasupra. Proiectul se numește Gogoașa. Fișierul se numește: Prenume, linie jos, Nume, linie jos, B trei, linie jos, L zero unu, punct blend.
 
-Ce facem azi. La final ai o gogoașă pe o farfurie. Inelul pornește cu puține segmente, ca să vezi colțurile. Control plus doi îl rotunjește. Glazura este același inel, tăiat pe jumătate și pus deasupra. Modificatorul rămâne în listă. Nu apeși Apply, ca să poți reveni la forma simplă.
+Ce facem azi. La final ai o gogoașă pe o farfurie. Inelul pornește cu puține segmente, ca să vezi colțurile. Control plus doi îl rotunjește. Glazura este același inel, tăiat pe jumătate și pus deasupra. Modificatorul rămâne în listă. Nu apeși Apply, ca să poți reveni la forma simplă. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Shift plus A, Mesh, Torus adaugă un inel. Major Segments și Minor Segments spun câte bucăți are inelul: doisprezece și opt, ca să se vadă colțurile. Control plus doi pune Subdivision Surface la nivelul doi. Shade Smooth ascunde trecerea dintre fețe. Din lecțiile trecute reții Shift plus D, care copiază obiectul.
 
@@ -14,7 +14,7 @@ Al treilea pas. Glazura. În Object Mode apeși Shift plus D și click dreapta, 
 
 Al patrulea pas. Farfuria și culorile. Adaugi un Plane, îl scalezi cu S, trei, și îl numești Farfurie. Gogoasa primește un material nou, maro, cu Roughness zero virgulă cinci. Glazura primește roz, cu Roughness zero virgulă cincisprezece. Farfuria este aproape albă, cu Roughness zero virgulă patru.
 
-Pasul de creație. Schimbi grosimea inelului sau culoarea glazurii. Un coleg trebuie să spună ce ai schimbat.
+Pasul de creație. Schimbi grosimea inelului sau culoarea glazurii. Verifici pe ecran ce ai schimbat.
 
 Greșeli frecvente. Inelul e deja neted înainte de Control plus doi: segmentele sunt prea multe. Control plus doi nu schimbă nimic: ești în Edit Mode. Forma rămâne colțuroasă: lipsește Shade Smooth. Glazura e o gogoașă întreagă: nu ai șters jumătatea de jos. Glazura plutește: o cobori cu G, Z. Fișierul se mișcă greu: ai apăsat Apply, deci anulezi cu Control plus Z.
 

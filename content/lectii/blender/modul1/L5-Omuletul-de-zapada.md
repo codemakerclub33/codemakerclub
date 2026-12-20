@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai un omuleț complet, cu **corp, cap, nas, ochi, pălărie și nasturi**. Personajele se construiesc din piese simple, așezate cu grijă. Aici înveți și 2 trucuri importante: **netezirea** suprafeței și **legarea** pieselor.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -21,7 +23,7 @@ La finalul orei ai un omuleț complet, cu **corp, cap, nas, ochi, pălărie și 
 | 10–50 | Corp, cap, nas, ochi |
 | 50–75 | Shade Smooth |
 | 75–100 | Pălărie, nasturi, brațe |
-| 100–120 | Legare, recap, quiz, galerie |
+| 100–120 | Legare, recap, quiz, verifici lucrarea singur |
 
 **Ce ai nevoie:** Blender 4.2 · scena de start (cubul de start îl ștergi)
 
@@ -137,7 +139,7 @@ Vrei să muți omulețul întreg dintr-o mișcare. Soluția: **părinte și copi
 - [ ] Corp din 3 sfere  
 - [ ] Nas și ochi  
 
-**→ Minim când:** un coleg recunoaște ce ai făcut, fără explicații.  
+**→ Minim când:** recunoști pe ecran ce ai făcut, fără explicații.  
 
 ### Pasul 2 — Complet
 - [ ] Toate sferele netezite  

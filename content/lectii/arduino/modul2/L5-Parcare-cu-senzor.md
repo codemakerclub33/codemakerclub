@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai **două proiecte**: **Parcarea inteligentă** (distanța în Serial Monitor, trei LED-uri și bipuri) și un **bip proporțional**, care sună tot mai des pe măsură ce te apropii. Așa funcționează senzorii de parcare de la mașini.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai **două proiecte**: **Parcarea inteligentă** (distanța în 
 | 25–50 | Circuitul și măsurarea distanței |
 | 50–75 | **Proiectul 1** · funcție pentru distanță + lumini și bipuri |
 | 75–110 | **Proiectul 2** · bip proporțional cu distanța |
-| 110–120 | Recap, quiz, galerie · **Bonus ★★★** pentru cine termină devreme |
+| 110–120 | Recap, quiz, verifici circuitul singur · **Bonus ★★★** pentru cine termină devreme |
 
 **Componente azi:** Arduino Uno · Breadboard · **Ultrasonic Distance Sensor (HC-SR04)** · Piezo · 3 × LED · 3 × Resistor 220 Ω · Pushbutton (doar la Bonus) · fire
 
@@ -345,7 +347,7 @@ HC-SR04 fizic are 4 pini: VCC, TRIG, ECHO, GND. Măsoară între ~2 cm și ~400 
 - Ce face `constrain(pauza, 50, 600)` când obiectul e foarte aproape?
 
 ## Temă
-Gândește-te la 3 locuri unde un senzor de distanță ar ajuta (ex. cutie de gunoi care se deschide) și desenează unul.
+Gândește-te la 3 locuri unde un senzor de distanță ar ajuta (ex. cutie de gunoi care se deschide). Unul dintre ele îl construiești ca machetă în **Tinkercad Circuits**.
 
 ---
 

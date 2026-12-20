@@ -2,7 +2,7 @@ Lecția cinci din Modulul trei. Mandala mea.
 
 Astăzi desenezi stele cu orice număr de colțuri, un cer înstelat și mandale: desene rotunde, simetrice, făcute din forme care se repetă în cerc. Proiectul se numește Mandala mea. Fișierul se numește: Prenume, linie jos, Nume, linie jos, P trei, linie jos, L cinci, punct P Y.
 
-Ce facem azi. La final desenezi o stea cu cinci colțuri, o generalizezi pentru orice număr impar de colțuri, pui desenul într-o funcție, aranjezi forme în cerc în jurul unui centru și construiești o mandală cu mai multe inele. Simetria este peste tot: în flori, în fulgi de zăpadă, în desenele de pe covoare. Un model simetric se obține repetând aceeași formă și rotind țestoasa cu trei sute șaizeci împărțit la numărul de repetări.
+Ce facem azi. La final desenezi o stea cu cinci colțuri, o generalizezi pentru orice număr impar de colțuri, pui desenul într-o funcție, aranjezi forme în cerc în jurul unui centru și construiești o mandală cu mai multe inele. Simetria este peste tot: în flori, în fulgi de zăpadă, în desenele de pe covoare. Un model simetric se obține repetând aceeași formă și rotind țestoasa cu trei sute șaizeci împărțit la numărul de repetări. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Right o sută patruzeci și patru: o rotire mare, care taie colțurile, așa că din cinci linii iese o stea. Una sută optzeci minus una sută optzeci împărțit la n este unghiul pentru o stea cu n colțuri, când n este impar. Right trei sute șaizeci împărțit la număr este rotirea dintre formele așezate în cerc. Forward distanță și backward distanță: mergi de la centru la locul formei, desenezi, apoi te întorci.
 

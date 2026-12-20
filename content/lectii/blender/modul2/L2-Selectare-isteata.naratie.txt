@@ -2,7 +2,7 @@ Lecția doi. Peisajul din grilă. Selectare isteață.
 
 Cine selectează repede, modelează repede. Astăzi înveți șase metode de selectare care îți economisesc zeci de click-uri, iar cu ele ridici dealuri, munți și văi dintr-o simplă grilă. Proiectul se numește Peisajul din grilă. Fișierul se numește: Prenume, linie jos, Nume, linie jos, B doi, linie jos, L doi, punct blend.
 
-Ce facem azi. La final ai un peisaj trei D cu dealuri, un munte, o vale și un lac, făcut dintr-o singură grilă. Un model are sute de piese. Dacă le selectezi pe rând, pierzi mult timp. Metodele isteațe fac același lucru dintr-o singură mișcare.
+Ce facem azi. La final ai un peisaj trei D cu dealuri, un munte, o vale și un lac, făcut dintr-o singură grilă. Un model are sute de piese. Dacă le selectezi pe rând, pierzi mult timp. Metodele isteațe fac același lucru dintr-o singură mișcare. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Box select înseamnă să tragi un dreptunghi și să selectezi un grup de piese. Alt plus click pe o muchie selectează o buclă întreagă, adică un rând de pe grilă. L, cu mouse-ul peste o piesă, selectează tot ce este legat de ea. Control plus I inversează selecția. Le știi deja: Alt plus Z pornește X-ray, iar A și Alt plus A selectează tot sau nimic.
 
@@ -30,4 +30,4 @@ Provocare, trei stele. Insula. Doar dacă ai terminat varianta completă. Transf
 
 Recapitulare. Box pentru grupuri, Shift plus click pentru ajustări. Alt plus click pe muchie este buclă, L este piese legate, Control plus I este invers. Alt plus Z vede și prin obiect. A și Alt plus A sunt tot și nimic.
 
-Tema. Alegi un loc cunoscut, o curte, un parc sau o piață, și îl refaci ca relief în Blender, pe o grilă. Schițezi pe foaie unde sunt dealurile, apa și zonele plate. Folosești cel puțin două metode de selectare din lecție și le notezi pe foaie. Dai nume pieselor și salvezi fișierul cu numele din lecție, plus Tema. Succes!
+Tema. Alegi un loc cunoscut, o curte, un parc sau o piață, și îl refaci ca relief în Blender, pe o grilă. În Blender așezi pe grilă dealurile, apa și zonele plate. Folosești cel puțin două metode de selectare din lecție și le verifici pe ecran. Dai nume pieselor și salvezi fișierul cu numele din lecție, plus Tema. Succes!

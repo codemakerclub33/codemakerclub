@@ -11,6 +11,8 @@
 ## Ce facem azi
 La finalul orei ai **două proiecte**: **Seiful cu cod** (tastatură, LCD cu stelute, servo care deschide „ușa” și blocare după 3 încercări greșite) și un **seif cu cod schimbabil**: cine știe codul vechi poate alege unul nou. Parolele, PIN-urile și lacătele electronice funcționează așa: **compari ce a tastat cineva cu ce știi tu** și decizi. Azi pui laolaltă tot ce ai învățat: LCD, servo, LED-uri, funcții și stări.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -22,7 +24,7 @@ La finalul orei ai **două proiecte**: **Seiful cu cod** (tastatură, LCD cu ste
 | 30–50 | **Proiectul 1** · citirea tastelor și cod de 4 cifre |
 | 50–75 | **Proiectul 1** · LCD, servo și încercări |
 | 75–110 | **Proiectul 2** · schimbarea codului |
-| 110–120 | Recap, quiz, galerie · **Bonus ★★★** pentru cine termină devreme |
+| 110–120 | Recap, quiz, verifici circuitul singur · **Bonus ★★★** pentru cine termină devreme |
 
 **Componente azi:** Arduino Uno · Breadboard · **Keypad 4 x 4** · LCD 16 x 2 · Micro Servo · LED verde · LED roșu · 3 × Resistor 220 Ω · Piezo · LED galben + Resistor 220 Ω (doar la Bonus) · fire
 

@@ -2,7 +2,7 @@ Lecția doi din Modulul doi. Veioza automată.
 
 Astăzi folosești un fotorezistor, adică un senzor de lumină, ca să aprinzi singur un LED când se face întuneric. Proiectul se numește Veioza automată. Numele circuitului este: Prenume, linie jos, Nume, linie jos, A doi, linie jos, L zero doi.
 
-Ce facem azi. La final ai două proiecte: Veioza automată, un LED care se aprinde singur când se face întuneric, și Lumina de noapte cu trei stări: zi, amurg și noapte. Lămpile de stradă, luminile din telefon și farurile automate folosesc același lucru: un senzor de lumină și un prag.
+Ce facem azi. La final ai două proiecte: Veioza automată, un LED care se aprinde singur când se face întuneric, și Lumina de noapte cu trei stări: zi, amurg și noapte. Lămpile de stradă, luminile din telefon și farurile automate folosesc același lucru: un senzor de lumină și un prag. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Const int dă un nume unei valori pe care o poți schimba ușor. If compară valoarea senzorului cu un prag. Map cu intervalul inversat face lumina mai puternică pe măsură ce se face mai întuneric. Constrain taie valorile care ies din interval. Bool ține minte starea LED-ului și ajută la histerezis.
 
