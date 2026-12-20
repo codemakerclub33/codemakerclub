@@ -2,7 +2,7 @@ Lecția unu din Modulul trei. Semaforul virtual. Funcții fără parametri.
 
 Astăzi înveți să împarți programul în bucăți cu nume, numite funcții. Scrii o bucată o singură dată și o chemi de câte ori ai nevoie. La final faci un semafor: alegi culoarea, iar programul îți spune ce ai de făcut. Fișierul tău este Prenume, linie jos, Nume, linie jos, M trei, L unu.
 
-Ce facem azi. La final scrii o funcție cu void, o chemi din main cu numele și parantezele, pui funcțiile înainte de main sau le anunți cu un prototip, știi că o variabilă dintr-o funcție nu se vede în alta și oprești o funcție mai devreme cu return. Până acum tot programul stătea în main. Dacă voiai același mesaj de trei ori, îl scriai de trei ori. De azi îl scrii o dată, îi dai un nume și îl chemi. Fiecare culoare a semaforului are bucata ei.
+Ce facem azi. La final scrii o funcție cu void, o chemi din main cu numele și parantezele, pui funcțiile înainte de main sau le anunți cu un prototip, știi că o variabilă dintr-o funcție nu se vede în alta și oprești o funcție mai devreme cu return. Până acum tot programul stătea în main. Dacă voiai același mesaj de trei ori, îl scriai de trei ori. De azi îl scrii o dată, îi dai un nume și îl chemi. Fiecare culoare a semaforului are bucata ei. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Void, numele funcției și acolade definesc o funcție care nu dă o valoare înapoi. Numele urmat de paranteze o cheamă. Același rând, dar cu punct și virgulă și fără acolade, este prototipul: anunță funcția înainte să o scrii. Return, singur, oprește funcția pe loc și se întoarce acolo de unde a fost chemată.
 

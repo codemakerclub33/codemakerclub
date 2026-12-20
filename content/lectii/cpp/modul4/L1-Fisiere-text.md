@@ -14,6 +14,8 @@ La final întrebi ce ai făcut azi, scrii răspunsul în `jurnal.txt` și îl af
 
 Nu ținem note și nu facem două fișiere. Azi jurnalul are linii de text.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

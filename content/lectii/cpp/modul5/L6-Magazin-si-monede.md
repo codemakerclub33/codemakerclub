@@ -14,6 +14,8 @@ La final sunt două hărți. Cu `1` și `1`, apoi `5` și `5`, lovești ambele n
 
 `srand(1)` se cheamă o singură dată, înainte de buclă.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

@@ -2,7 +2,7 @@ Lecția trei din Modulul cinci. Două nave. Flota e gata când nu mai rămâne n
 
 Ieri era o navă, ascunsă. Azi sunt două: rândul doi, coloana trei, și rândul patru, coloana cinci. Desenul le arată tot ca puncte. Jocul se oprește când ambele au devenit X. Fișierul programului este Prenume, linie jos, Nume, linie jos, M cinci, L trei. Este un fișier nou. Nava ascunsă din lecția doi rămâne salvată.
 
-Ce facem azi. La final numeri câte N mai sunt în memorie. O lovitură schimbă un N în X și spune că mai ai o navă. Când nu mai rămâne niciun N, mesajul este că flota e scufundată. O ratare pune o mic și nu schimbă numărul de nave. Nu trage calculatorul. Navele stau pe locurile scrise în cod.
+Ce facem azi. La final numeri câte N mai sunt în memorie. O lovitură schimbă un N în X și spune că mai ai o navă. Când nu mai rămâne niciun N, mesajul este că flota e scufundată. O ratare pune o mic și nu schimbă numărul de nave. Nu trage calculatorul. Navele stau pe locurile scrise în cod. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Prima navă este în memorie pe rândul unu, poziția doi. A doua este pe rândul trei, poziția patru. Funcția care numără primește o copie și numără doar litera N. După ce ai pus X, dacă numărătoarea este zero, flota e scufundată. Altfel spui că mai ai o navă. Bucla întreabă cât timp mai există o navă. Numărătoarea se face după X, altfel nava lovită încă se numără.
 

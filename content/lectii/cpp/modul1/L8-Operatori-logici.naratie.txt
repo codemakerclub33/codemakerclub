@@ -1,12 +1,12 @@
 Lecția opt din Modulul unu. Poarta jocului. Operatori logici.
 
-Astăzi înveți să combini mai multe condiții într-una singură: și, sau, nu. Așa verifici intervale, reguli de acces și parole. Fișierul tău este Prenume, linie jos, Nume, linie jos, L opt.
+Astăzi înveți să combini mai multe condiții într-una singură: și, sau, nu. Așa verifici intervale, reguli de acces și parole. Fișierul tău este Prenume, linie jos, Nume, linie jos, L opt. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Două semne și comercial înseamnă și: condiția este adevărată doar dacă amândouă părțile sunt adevărate. Două bare verticale înseamnă sau: este adevărată dacă măcar una e adevărată. Semnul exclamării înseamnă nu și inversează condiția. Parantezele stabilesc ordinea în care se verifică condițiile.
 
 Cei trei operatori. Un tabel de adevăr arată rezultatul pentru toate combinațiile. La și, rezultatul este adevărat doar dacă ambele sunt adevărate. La sau, rezultatul este fals doar dacă ambele sunt false. Nu răstoarnă valoarea. Bara verticală se află pe locuri diferite pe tastaturi, așa că găsește-o înainte să începi.
 
-Exemplele unu, doi și trei. Și, sau și nu în acțiune. Citește condiția în română înainte să o scrii în cod. Atenție: nu se scrie un singur semn și comercial sau o singură bară. Încearcă tu: desenează pe foaie tabelul de adevăr pentru și, respectiv sau, fără să te uiți în lecție, apoi verifică dacă un număr este între douăzeci și cincizeci.
+Exemplele unu, doi și trei. Și, sau și nu în acțiune. Citește condiția în română înainte să o scrii în cod. Atenție: nu se scrie un singur semn și comercial sau o singură bară. Încearcă tu: refaci în program tabelul de adevăr pentru și, respectiv sau, fără să te uiți în lecție, apoi verifică dacă un număr este între douăzeci și cincizeci.
 
 Exemplele patru și cinci. Intervale. În C plus plus nu poți scrie unu mai mic sau egal cu x mai mic sau egal cu zece. Scrii două comparații legate cu și. Pentru valori în afara intervalului folosești sau. Încearcă tu: verifică un număr în afara intervalului unu, zece și testează valorile de la capete.
 
@@ -16,11 +16,11 @@ Exemplul șapte. Anul bisect. Un an este bisect dacă se împarte la patru, dar 
 
 Exemplul opt. Poarta jocului. Este un proiect model: intri dacă ai codul corect și vârsta potrivită, sau dacă ești membru V-I-P. Încearcă tu: schimbă codurile și vârsta minimă și rulează cu un cod bun și vârstă mică, cu un cod V-I-P și cu un cod greșit.
 
-De făcut azi. Poarta jocului. Minim: un program cu o condiție cu și și una cu sau sau cu nu, testat pe trei cazuri. Complet: minim, plus o condiție compusă cu paranteze, regula scrisă în cuvinte și tabelul de adevăr al unui operator desenat pe foaie. Inventezi propria poartă: un club, un cinema, un joc sau o tabără.
+De făcut azi. Poarta jocului. Minim: un program cu o condiție cu și și una cu sau sau cu nu, testat pe trei cazuri. Complet: minim, plus o condiție compusă cu paranteze, regula scrisă în cuvinte, ca un comentariu, și tabelul de adevăr al unui operator verificat în program. Inventezi propria poartă: un club, un cinema, un joc sau o tabără.
 
-Bonus, trei stele. Zarurile norocoase. Doar dacă ai terminat varianta completă. Citești valorile a două zaruri, fiecare între unu și șase. Dacă un zar nu este între unu și șase, afișezi Zar invalid. Suma șapte sau unsprezece înseamnă Ai câștigat. Suma doi sau doisprezece înseamnă Ai pierdut. Orice altă sumă înseamnă Mai încearcă. Testezi cu trei și patru, șase și cinci, unu și unu, șase și șase, doi și trei, zero și patru, și scrii rezultatele pe foaie.
+Bonus, trei stele. Zarurile norocoase. Doar dacă ai terminat varianta completă. Citești valorile a două zaruri, fiecare între unu și șase. Dacă un zar nu este între unu și șase, afișezi Zar invalid. Suma șapte sau unsprezece înseamnă Ai câștigat. Suma doi sau doisprezece înseamnă Ai pierdut. Orice altă sumă înseamnă Mai încearcă. Testezi cu trei și patru, șase și cinci, unu și unu, șase și șase, doi și trei, zero și patru, și verifici rezultatele pe ecran.
 
-Greșeli frecvente. Ai scris x egal unu sau doi, în loc de x egal unu sau x egal doi. Ai încercat să înlănțui comparațiile. Ai scris un singur semn și comercial sau o singură bară. Ai amestecat și cu sau fără paranteze. Ai exclus capătul intervalului, pentru că ai scris mai mic în loc de mai mic sau egal. Ai confundat și cu sau, așa că citește condiția în română, cu voce tare.
+Greșeli frecvente. Ai scris x egal unu sau doi, în loc de x egal unu sau x egal doi. Ai încercat să înlănțui comparațiile. Ai scris un singur semn și comercial sau o singură bară. Ai amestecat și cu sau fără paranteze. Ai exclus capătul intervalului, pentru că ai scris mai mic în loc de mai mic sau egal. Ai confundat și cu sau, așa că citești condiția în română și verifici în program.
 
 Tema. Refaci exemplele din lecție și le testezi pe mai multe valori. Citești un caracter și spui dacă este literă mare, literă mică, cifră sau alt simbol. Citești trei numere și afli dacă sunt toate pozitive, dacă măcar unul este negativ sau dacă niciunul nu este zero. Faci programul Alegerea echipei, cu vârsta și nivelul. Salvezi ca Tema, linie jos, L opt. Găsești în lecție și exemple pentru acasă.
 

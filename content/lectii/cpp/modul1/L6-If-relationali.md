@@ -13,6 +13,8 @@ La final compari valori cu `<`, `>`, `<=`, `>=`, `==` și `!=`, scrii instrucți
 
 Până acum, programele tale au făcut mereu aceiași pași, de sus în jos. Programele reale **aleg**: dacă ai mai multe vieți, jocul continuă; dacă parola este corectă, intri în cont; dacă nota este peste 5, ești admis. Instrucțiunea `if` este primul pas spre programe care par „inteligente”, exact ca blocul „dacă” din Scratch.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -89,7 +91,7 @@ a != b : 1
 Rezultatul unei comparații este o valoare `bool`: `1` pentru adevărat, `0` pentru fals (am învățat asta în L5). Comparația se pune între paranteze când o afișezi cu `cout`.
 
 **Încearcă tu (5 min)**  
-- [ ] Prevezi pe foaie rezultatul lui `7 > 3`, `4 == 5` și `9 != 9`  
+- [ ] Prevezi rezultatul lui `7 > 3`, `4 == 5` și `9 != 9`, apoi verifici în program  
 - [ ] Verifici în program cu două variabile `int` și `cout`  
 
 ### Instrucțiunea `if`
@@ -249,7 +251,7 @@ Două reguli de siguranță:
 
 **Încearcă tu (5 min)**  
 - [ ] Scrii intenționat `if (x = 5)` și vezi ce se întâmplă  
-- [ ] Pui un `;` după condiție și explici pe foaie de ce mesajul apare mereu  
+- [ ] Pui un `;` după condiție și verifici pe ecran de ce mesajul apare mereu  
 
 ### `if` cu alte tipuri de date
 
@@ -392,16 +394,16 @@ Observă două lucruri: pentru `32`, **două** condiții sunt adevărate în ace
 | | Ce trebuie să ai |
 |---|---|
 | **Minim** | Un program care citește o notă și afișează „Admis!” dacă este cel puțin 5, testat cu o notă pentru care condiția e adevărată și una pentru care e falsă |
-| **Complet** | Minim + minimum 3 instrucțiuni `if` (de exemplu „Felicitări!” pentru nota 10 și „Mai încearcă” pentru nota sub 5), date citite cu `cin` și condițiile spuse în cuvinte pe foaie |
+| **Complet** | Minim + minimum 3 instrucțiuni `if` (de exemplu „Felicitări!” pentru nota 10 și „Mai încearcă” pentru nota sub 5), date citite cu `cin` și condițiile scrise în cuvinte, ca un comentariu |
 
-**Pe foaie:** înainte de cod, scrie fiecare condiție **în cuvinte**, de exemplu: „nota este mai mare sau egală cu 5”.
+**Înainte de cod:** scrie fiecare condiție **în cuvinte**, ca un comentariu, de exemplu: „nota este mai mare sau egală cu 5”.
 
 **Gata când:**
 - [ ] Programul compilează fără erori  
 - [ ] Are minimum un `if` cu o condiție reală  
 - [ ] Citește datele cu `cin`  
 - [ ] Ai testat ambele cazuri: adevărat și fals  
-- [ ] (Complet) Are 3 instrucțiuni `if` și condițiile scrise pe foaie  
+- [ ] (Complet) Are 3 instrucțiuni `if` și condițiile scrise în comentarii  
 - [ ] Fișierul se numește `Prenume_Nume_L6.cpp`
 
 ---
@@ -414,7 +416,7 @@ Citește un număr și afișează **trei mesaje independente**, fiecare cu propr
 - [ ] `Fizz` dacă numărul este divizibil cu 3  
 - [ ] `Buzz` dacă numărul este divizibil cu 5  
 - [ ] `Sapte la final` dacă ultima cifră este 7  
-- [ ] Testezi cu `15` (apar două mesaje), `7`, `8` și `27` și scrii rezultatele pe foaie
+- [ ] Testezi cu `15` (apar două mesaje), `7`, `8` și `27` și verifici rezultatele pe ecran
 
 ---
 
@@ -423,7 +425,7 @@ Citește un număr și afișează **trei mesaje independente**, fiecare cu propr
 |---------|-------|--------|
 | Mesajul apare mereu, indiferent de valoare | `=` în loc de `==`, sau `;` după `if (…)` | `if (x == 5) {` |
 | `expected '(' before …` | Ai uitat parantezele condiției | `if (x > 0) {` |
-| Condiția nu se potrivește cu textul | Ai greșit sensul (`<` în loc de `>`) | Citește condiția cu voce tare |
+| Condiția nu se potrivește cu textul | Ai greșit sensul (`<` în loc de `>`) | Citește condiția în română și verifică în program |
 | O instrucțiune după `if` apare mereu | Ai uitat acoladele | Pune `{ }` pentru fiecare `if` |
 | `if (5 < x < 10)` nu merge cum vrei | În C++ nu se înlănțuie comparațiile | Se rezolvă cu `&&` (lecția 8) |
 | `if (parola = "abc")` | `=` pune în loc să compare | `if (parola == "abc")` |

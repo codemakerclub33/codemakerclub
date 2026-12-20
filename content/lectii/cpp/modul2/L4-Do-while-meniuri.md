@@ -13,6 +13,8 @@ La final folosești `do-while` pentru programe care trebuie să ruleze măcar o 
 
 Un automat de dulciuri îți arată meniul **înainte** să știe ce vrei. Apoi îl arată din nou după fiecare cumpărare, până spui că ai terminat. Exact asta face `do-while`: **mai întâi execută, apoi verifică** dacă mai repetă. Meniurile din aplicații, ATM-uri și jocuri funcționează la fel.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -290,7 +292,7 @@ Cele trei bucle dau același rezultat. Diferența apare când condiția este fal
 
 **Încearcă tu (10 min)**  
 - [ ] Alegi bucla potrivită pentru: afișarea numerelor de la 1 la 50, citirea numerelor până la `0`, un meniu și o parolă cerută până e corectă  
-- [ ] Scrii pe foaie de ce ai ales fiecare  
+- [ ] Scrii ca un comentariu de ce ai ales fiecare  
 - [ ] Rescrii numărătoarea de la 1 la 10 cu fiecare dintre cele trei bucle  
 
 ### Exemplul 6 — Automatul de dulciuri (proiectul orei)

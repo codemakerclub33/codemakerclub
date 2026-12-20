@@ -1,6 +1,6 @@
 Lecția doi din Modulul doi. Pușculița mea. For: sumă, produs, numărare și medie.
 
-Astăzi bucla for începe să calculeze: adună banii cheltuiți într-o săptămână, numără zilele în care ai cheltuit mult și află media pe zi. Fișierul tău este Prenume, linie jos, Nume, linie jos, M doi, L doi.
+Astăzi bucla for începe să calculeze: adună banii cheltuiți într-o săptămână, numără zilele în care ai cheltuit mult și află media pe zi. Fișierul tău este Prenume, linie jos, Nume, linie jos, M doi, L doi. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Suma plus egal x adaugă x la sumă. Contor plus plus mărește contorul cu unu. Produs steluță egal x înmulțește produsul cu x. Total împărțit la șapte virgulă zero face o împărțire cu zecimale, pentru că unul dintre numere are punct.
 

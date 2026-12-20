@@ -11,7 +11,9 @@
 ## Ce facem azi
 La final știi ce rol are fiecare parte a unui program C++, scrii comentarii cu `//` și `/* */`, oprești temporar o linie de cod cu un comentariu și îți formatezi programele ca să poată fi citite ușor.
 
-Un program nu este citit doar de calculator. Îl citești tu peste două săptămâni, când ai uitat ce ai vrut să faci, îl citește colegul de echipă și îl citește profesorul la olimpiadă. Comentariile și ordinea din cod fac diferența dintre un program pe care îl poți continua și unul pe care îl rescrii de la zero.
+Un program nu este citit doar de calculator. Îl citești tu peste două săptămâni, când ai uitat ce ai vrut să faci. Comentariile și ordinea din cod fac diferența dintre un program pe care îl poți continua și unul pe care îl rescrii de la zero.
+
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
 
 ---
 
@@ -71,7 +73,7 @@ Regula care se aplică peste tot: **fiecare instrucțiune se termină cu `;`**. 
 
 **Încearcă tu (5 min)**  
 - [ ] Adaugi încă două `cout` în Exemplul 1 și apoi inversezi două linii. Ce se schimbă?  
-- [ ] Explici pe foaie, cu cuvintele tale, rolul lui `main`  
+- [ ] Scrii ca un comentariu, cu cuvintele tale, rolul lui `main`  
 - [ ] Știi să spui pe de rost cele 4 părți ale scheletului  
 
 ### Comentariile
@@ -252,14 +254,14 @@ Linia 2 nu a dispărut din cod, dar nu mai este executată. Ca să o repornești
 | | Ce trebuie să ai |
 |---|---|
 | **Minim** | Un program din L1, îmbunătățit: antet cu numele tău, data și scopul programului, plus minimum 3 comentarii utile |
-| **Complet** | Minim + comentarii pe secțiuni, indentare corectă, o linie dezactivată cu `//` pentru test, un comentariu cu `/* */` și o foaie în care scrii ce rol are fiecare parte a scheletului (`#include`, `using namespace std;`, `main`, `return 0`) |
+| **Complet** | Minim + comentarii pe secțiuni, indentare corectă, o linie dezactivată cu `//` pentru test, un comentariu cu `/* */` și comentarii în care scrii ce rol are fiecare parte a scheletului (`#include`, `using namespace std;`, `main`, `return 0`) |
 
 **Gata când:**
 - [ ] Programul compilează și rulează  
 - [ ] Are antet și minimum 3 comentarii utile  
 - [ ] Indentarea este corectă  
 - [ ] (Complet) Ai folosit și `//`, și `/* */`  
-- [ ] (Complet) Ai explicat pe foaie ce face fiecare parte a scheletului  
+- [ ] (Complet) Ai scris în comentarii ce face fiecare parte a scheletului  
 - [ ] Fișierul se numește `Prenume_Nume_L2.cpp`
 
 ---
@@ -272,7 +274,7 @@ Scrie un program care desenează un **robot** din caractere (minimum 5 rânduri)
 - [ ] Fiecare rând al desenului are un comentariu care spune ce reprezintă (antenă, ochi, gură…)  
 - [ ] Programul are antet și o linie dezactivată cu `//`, care ar adăuga un buton pe robot  
 - [ ] Un comentariu `/* */` pe mai multe linii conține o listă cu 3 idei pentru L3  
-- [ ] Un coleg citește doar comentariile și ghicește ce desen e
+- [ ] Citești doar comentariile, fără să te uiți la `cout`, și verifici dacă se înțelege ce desen e
 
 ---
 

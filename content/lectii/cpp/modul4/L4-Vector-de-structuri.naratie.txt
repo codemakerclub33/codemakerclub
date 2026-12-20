@@ -2,7 +2,7 @@ Lecția patru din Modulul patru. Biblioteca. Mai multe fișe într-un vector.
 
 Un contact era o fișă. O carte este și ea o fișă: titlu și autor. Raftul ține mai multe cărți într-un vector. Fișierul programului este Prenume, linie jos, Nume, linie jos, M patru, L patru. Este un fișier nou. Agenda din lecția trei rămâne salvată.
 
-Ce facem azi. La final citești cărți până scrii cuvântul gata și le afișezi numerotate. Fiecare element are titlu și autor. Nu facem meniu și nu salvăm raftul pe disc. Azi lista trăiește cât rulează programul.
+Ce facem azi. La final citești cărți până scrii cuvântul gata și le afișezi numerotate. Fiecare element are titlu și autor. Nu facem meniu și nu salvăm raftul pe disc. Azi lista trăiește cât rulează programul. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Struct Carte are titlu și autor. După acoladă stă punct și virgulă. Vector de Carte, cu numele carti, este raftul gol. Push back copiază o fișă la sfârșit. Poziția alege cartea. Punctul alege câmpul: titlul sau autorul. Întâi cartea, apoi câmpul.
 

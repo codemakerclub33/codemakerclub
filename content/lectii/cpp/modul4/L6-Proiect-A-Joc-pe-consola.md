@@ -14,6 +14,8 @@ La final îi pui numele, apoi alegi: îl hrănești, te joci cu el, îl culci sa
 
 Funcția primește o copie, o modifică și o dă înapoi cu `return`. În `main` scrii `a = hraneste(a);`. Fără egal, fișa din `main` rămâne cea veche. Asta ai văzut la raft: `push_back` pe o copie nu umplea raftul adevărat.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

@@ -1,6 +1,6 @@
 Lecția cinci din Modulul unu. Cartea mea de identitate. Tipuri de date: double, char, bool și string.
 
-Astăzi afli că nu tot ce păstrezi în memorie este un număr întreg: există numere cu zecimale, litere, valori de adevăr și texte întregi. Fișierul tău este Prenume, linie jos, Nume, linie jos, L cinci.
+Astăzi afli că nu tot ce păstrezi în memorie este un număr întreg: există numere cu zecimale, litere, valori de adevăr și texte întregi. Fișierul tău este Prenume, linie jos, Nume, linie jos, L cinci. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Double ține un număr cu zecimale, scris cu punct, nu cu virgulă. Char ține un singur caracter, între apostrofuri. Bool ține adevărat sau fals. String ține un text, între ghilimele, și are nevoie de include string. Pentru a afișa un număr cu exact două zecimale scrii c-out, fixed și set precision de doi, cu biblioteca i-o-manip.
 
@@ -18,7 +18,7 @@ Exemplele șapte și opt. Cardul de prezentare și bonul cu T-V-A. În card, fie
 
 De făcut azi. Cartea mea de identitate. Minim: un program care folosește cel puțin patru tipuri diferite și afișează totul într-un card. Complet: minim, plus citirea de la tastatură a unui double și a unui string, un calcul cu zecimale și un char tratat ca număr.
 
-Bonus, trei stele. Litera secretă. Doar dacă ai terminat varianta completă. Citești o literă mică și o codifici: afișezi litera aflată cu trei poziții mai departe în alfabet, deci a devine d. Afișezi și majuscula literei codificate, apoi codurile ASCII ale literei citite și ale celei codificate. Testezi cu b, m și t, nu cu x, y sau z, și scrii rezultatele pe foaie.
+Bonus, trei stele. Litera secretă. Doar dacă ai terminat varianta completă. Citești o literă mică și o codifici: afișezi litera aflată cu trei poziții mai departe în alfabet, deci a devine d. Afișezi și majuscula literei codificate, apoi codurile ASCII ale literei citite și ale celei codificate. Testezi cu b, m și t, nu cu x, y sau z, și verifici rezultatele pe ecran.
 
 Greșeli frecvente. Ai scris trei virgulă paisprezece în loc de trei punct paisprezece. Ai pus ghilimele la un char sau apostrofuri la un string. Ai scris String cu literă mare. Ai ieșit din text, cu un număr prea mare între parantezele pătrate. Ai împărțit două numere întregi și ai pierdut zecimalele.
 

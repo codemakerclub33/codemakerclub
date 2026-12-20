@@ -2,13 +2,13 @@ Lecția șapte din Modulul trei. Verificator de numere prime. Divizori și numer
 
 Un număr este prim dacă are exact doi divizori: unu și el însuși. Doi, trei și șapte sunt prime. Unu nu este, pentru că are un singur divizor. Nouă nu este, pentru că se împarte și la trei. Fișierul tău este Prenume, linie jos, Nume, linie jos, M trei, L șapte. Este un fișier nou. Cifrele din lecția șase rămân salvate.
 
-Ce facem azi. La final știi că restul împărțirii lui n la d este zero când d îl împarte pe n. Scrii o funcție care returnează da sau nu: este prim. Unu, zero și numerele negative nu sunt prime. Te oprești la primul divizor găsit, nu verifici până la n. Nu căutăm toți factorii primi și nu calculăm cel mai mare divizor comun. Azi ajunge întrebarea: prim sau nu.
+Ce facem azi. La final știi că restul împărțirii lui n la d este zero când d îl împarte pe n. Scrii o funcție care returnează da sau nu: este prim. Unu, zero și numerele negative nu sunt prime. Te oprești la primul divizor găsit, nu verifici până la n. Nu căutăm toți factorii primi și nu calculăm cel mai mare divizor comun. Azi ajunge întrebarea: prim sau nu. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Restul zero înseamnă că d este divizor. O buclă încearcă fiecare candidat, de la unu la n, când vrei lista. Înainte de bucla de prim, dacă n este mai mic decât doi, returnezi fals. Cauți divizori doar până la jumătate din n. Doi este singurul număr prim par. Orice alt par se împarte la doi.
 
 Exemplul unu. Se împarte sau nu. Funcția divide returnează adevărat când restul este zero. Doisprezece la trei dă unu, adică da. Doisprezece la cinci dă zero, adică nu. Nu chema funcția cu d egal cu zero. Împărțirea la zero nu are sens și programul se oprește cu eroare. Încearcă tu: doisprezece la patru și la șapte, apoi șapte la unu și șapte la șapte. Spune ce rest are doisprezece împărțit la cinci.
 
-Exemplul doi. Toți divizorii. Funcția este void, pentru că afișează o listă, nu un singur număr. Șase se împarte la unu, doi, trei și șase. Șapte se împarte doar la unu și la șapte. Încearcă tu: divizorii lui doisprezece, ai lui unu și ai lui nouă. Pe foaie, câți divizori are zece.
+Exemplul doi. Toți divizorii. Funcția este void, pentru că afișează o listă, nu un singur număr. Șase se împarte la unu, doi, trei și șase. Șapte se împarte doar la unu și la șapte. Încearcă tu: divizorii lui doisprezece, ai lui unu și ai lui nouă. În program, câți divizori are zece.
 
 Exemplul trei. Câți divizori sunt. Șase are patru. Șapte are doi. Unu are unul singur, pe el însuși. Un număr prim are exact doi divizori. De aceea unu nu este prim. Încearcă tu: câți divizori au zece, nouă și doi. Spune care are exact doi. Salvează rezultatul lui opt într-o variabilă.
 
@@ -24,6 +24,6 @@ Bonus, trei stele. Arată și divizorii. Doar dacă ai terminat varianta complet
 
 Greșeli frecvente. Crezi că unu este prim. Bucla sare peste doi și patru pare prim. Doi nu iese prim, pentru că l-ai testat pe el însuși ca divizor. Împărțire la zero. Numerele negative par prime, pentru că bucla nu pornește și returnezi adevărat la sfârșit. Nouă pare prim, pentru că nu ai ajuns la trei. Lista de divizori nu începe de la unu. Ai afișare în bucla lui este prim și mesajul apare de multe ori.
 
-Tema. Refaci exemplele din lecție. Scrii pe foaie divizorii lui optsprezece și spui dacă este prim, apoi verifici. Afișezi numerele prime dintre douăzeci și patruzeci. Salvezi ca Tema, linie jos, M trei, L șapte. Găsești în lecție și exemple pentru acasă.
+Tema. Refaci exemplele din lecție. Afișezi în program divizorii lui optsprezece și verifici dacă este prim. Afișezi numerele prime dintre douăzeci și patruzeci. Salvezi ca Tema, linie jos, M trei, L șapte. Găsești în lecție și exemple pentru acasă.
 
 Recapitulare. Restul zero înseamnă divizor. Un prim are exact doi divizori, unu și el însuși. Unu nu este prim. Doi este prim. Zero și numerele negative nu sunt prime. Cauți de la doi până la jumătate. La primul divizor returnezi fals. Dacă bucla se termină, returnezi adevărat. Succes!

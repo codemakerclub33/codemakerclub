@@ -2,7 +2,7 @@ Lecția doi din Modulul trei. Tabla înmulțirii. Funcții cu parametri.
 
 Astăzi aceeași funcție poate lucra cu numere diferite. Îi trimiți o valoare între paranteze, iar ea o folosește. La final afișezi tabla înmulțirii pentru numărul ales de tine. Fișierul tău este Prenume, linie jos, Nume, linie jos, M trei, L doi. Semaforul rămâne salvat. Astăzi deschizi un fișier nou.
 
-Ce facem azi. La final scrii o funcție cu unul sau doi parametri, o chemi cu argumente, știi că ordinea argumentelor contează și că funcția primește o copie. Dacă o modifică, variabila din main rămâne la fel. La semafor, funcția roșu făcea mereu același lucru. Parametrul este valoarea pe care o trimiți la apel. Așa o singură funcție afișează tabla lui doi, a lui șapte sau a oricărui număr citit de la tastatură.
+Ce facem azi. La final scrii o funcție cu unul sau doi parametri, o chemi cu argumente, știi că ordinea argumentelor contează și că funcția primește o copie. Dacă o modifică, variabila din main rămâne la fel. La semafor, funcția roșu făcea mereu același lucru. Parametrul este valoarea pe care o trimiți la apel. Așa o singură funcție afișează tabla lui doi, a lui șapte sau a oricărui număr citit de la tastatură. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. La definiție, numele dintre paranteze se numește parametru. La apel, valoarea trimisă se numește argument. Tabla cu un int n primește numărul. Apelul cu șapte, sau cu variabila ta, copiază valoarea în n. Doi parametri se despart prin virgulă și fiecare are tipul lui. Dacă în funcție mărești n cu unu, se schimbă doar copia.
 

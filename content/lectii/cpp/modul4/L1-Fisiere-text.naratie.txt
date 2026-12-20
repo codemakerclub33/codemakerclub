@@ -2,7 +2,7 @@ Lecția unu din Modulul patru. Jurnalul. Scriem și citim un fișier text.
 
 Până acum, textul dispărea când închideai programul. Azi îl pui într-un fișier pe disc. Jurnalul rămâne acolo și data viitoare îl poți citi. Fișierul programului este Prenume, linie jos, Nume, linie jos, M patru, L unu. Este un fișier nou. Generatorul de parole din Modulul trei rămâne salvat.
 
-Ce facem azi. La final întrebi ce ai făcut azi, scrii răspunsul în jurnal, punct txt, și îl afișezi înapoi din fișier. Ofstream scrie, ca cout. Ifstream citește, ca cin. Închizi scrierea înainte să citești. Nu ținem note și nu facem două fișiere. Azi jurnalul are linii de text.
+Ce facem azi. La final întrebi ce ai făcut azi, scrii răspunsul în jurnal, punct txt, și îl afișezi înapoi din fișier. Ofstream scrie, ca cout. Ifstream citește, ca cin. Închizi scrierea înainte să citești. Nu ținem note și nu facem două fișiere. Azi jurnalul are linii de text. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Include fstream aduce ofstream și ifstream. Ofstream cu numele jurnalului deschide fișierul pentru scriere. Dacă există, îl golește. Ifstream îl deschide pentru citire. Dacă fin este fals, fișierul nu s-a deschis: spui un mesaj și te oprești. Close pune pe disc tot ce ai scris și stă înainte de citire. Fișierul apare în folderul din care rulezi programul. Dacă nu îl vezi lângă cod, îl cauți după nume.
 

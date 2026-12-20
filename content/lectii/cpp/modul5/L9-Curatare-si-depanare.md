@@ -14,6 +14,8 @@ La final același joc pornește din funcții. Prima rulare: `1`, apoi `1` și `1
 
 Navele stau pe aceleași locuri. `srand(1)` se cheamă o singură dată, în `main`, după `deschide`.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -1190,4 +1192,4 @@ Gata.
 ---
 
 ## Ce urmează — Lecția 10
-Azi jocul este gata de arătat. Data viitoare îl prezinți: o tură, salvare, a doua pornire, și spui ce face fiecare funcție.
+Azi jocul este gata de verificat. Data viitoare îl rulezi singur: o tură, salvare, a doua pornire, și verifici ce face fiecare funcție.

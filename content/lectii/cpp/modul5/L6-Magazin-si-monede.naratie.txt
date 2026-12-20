@@ -2,7 +2,7 @@ Lecția șase din Modulul cinci. Două hărți. Tu tragi la el, el trage la tine
 
 Navele tale rămân pe rândul doi, coloana trei, și pe rândul patru, coloana cinci. Calculatorul are două nave, pe o a doua hartă: rândul unu, coloana unu, și rândul cinci, coloana cinci. Tu tragi pe harta lui. El trage pe harta ta. Fișierul programului este Prenume, linie jos, Nume, linie jos, M cinci, L șase. Este un fișier nou. Jocul de pe rând din lecția cinci rămâne salvat.
 
-Ce facem azi. La final sunt două hărți. Cu unu și unu, apoi cinci și cinci, lovești ambele nave ale lui. El apucă o singură tragere, la trei și cinci, pe harta ta, și ratează. Mesajul spune că ai câștigat. Navele tale rămân două. N este ascuns pe ambele desene. Srand cu unu se cheamă o singură dată, înainte de buclă.
+Ce facem azi. La final sunt două hărți. Cu unu și unu, apoi cinci și cinci, lovești ambele nave ale lui. El apucă o singură tragere, la trei și cinci, pe harta ta, și ratează. Mesajul spune că ai câștigat. Navele tale rămân două. N este ascuns pe ambele desene. Srand cu unu se cheamă o singură dată, înainte de buclă. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Al doilea vector este harta lui. Semnul tău, X sau o mic, se scrie acolo. Semnul lui se scrie pe harta ta. While ține o tură cât timp ambele flote mai au N. Dacă tu îi golești flota, spui că ai câștigat, înainte de următoarea lui tragere. Dacă el îți golește flota, spui că a scufundat-o. Prima lui pereche este tot rândul trei și coloana cinci, pe harta ta. Acolo nu ai navă.
 

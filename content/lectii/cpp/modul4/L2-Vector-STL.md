@@ -14,6 +14,8 @@ La final citești sarcini până scrii `gata`, le ții într-un `vector<string>`
 
 Nu sortăm și nu salvăm încă în fișier. Azi lista trăiește cât rulează programul.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

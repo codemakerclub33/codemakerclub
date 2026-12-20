@@ -14,6 +14,8 @@ La final ai un program care citește un fișier de 20 de rânduri, păstrează u
 
 Navele stau pe aceleași locuri: la tine rândul 2 coloana 3 și rândul 4 coloana 5, la el rândul 1 coloana 1 și rândul 5 coloana 5.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

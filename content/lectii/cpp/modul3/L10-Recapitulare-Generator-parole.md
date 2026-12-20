@@ -14,6 +14,8 @@ La final, programul citește o lungime între 4 și 12, pornește `srand` o sing
 
 `rand` îl știi de la zaruri. `string` îl știi de la vocale și de la oglindă. Azi le pui în aceleași funcții.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

@@ -1,6 +1,6 @@
 Lecția opt din Modulul doi. Colecția mea. Căutarea într-un vector: există, unde este, de câte ori apare.
 
-Ai o colecție de cartonașe cu numere și vrei să afli repede: îl am pe cel cu șapte? Unde este? De câte ori îl am? Astăzi înveți să cauți într-un vector, pas cu pas. Fișierul tău este Prenume, linie jos, Nume, linie jos, M doi, L opt.
+Ai o colecție de cartonașe cu numere și vrei să afli repede: îl am pe cel cu șapte? Unde este? De câte ori îl am? Astăzi înveți să cauți într-un vector, pas cu pas. Fișierul tău este Prenume, linie jos, Nume, linie jos, M doi, L opt. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Metoda se numește căutare liniară: te uiți la rând, element cu element, până găsești ce cauți sau până se termină vectorul. Cauți un contact în telefon sau un obiect într-un joc? Programul face la fel.
 
@@ -8,7 +8,7 @@ Instrucțiuni noi azi. Un semnal, gasit, care pornește pe fals și devine adev�
 
 Exemplul unu. Există sau nu? Semnalul gasit pornește pe fals. Parcurgi tot vectorul și, dacă vreun element este egal cu x, ridici semnalul pe adevărat. Abia după buclă știi răspunsul. Dacă ai spune că nu îl ai chiar în buclă, programul ar spune asta pentru fiecare element diferit. Încearcă tu: caută un cartonaș pe care îl ai și unul pe care nu-l ai, schimbă vectorul cu alte cinci numere și caută primul și ultimul element, ca să verifici că bucla ajunge la capete.
 
-Exemplul doi. Pe ce poziție este? Aici folosim while. Bucla merge înainte cât timp nu am ajuns la capăt și elementul nu este cel căutat. Se oprește când găsește valoarea sau când vectorul se termină. După buclă, i îți spune ce s-a întâmplat: dacă i este mai mic decât n, ai găsit valoarea, iar poziția este i plus unu pentru oameni. Dacă i este egal cu n, valoarea nu există. Atenție la ordine: scrie întâi i mai mic decât n și abia apoi comparația cu elementul. Cu și, când prima condiție este falsă, a doua nici nu se mai verifică, deci nu citim în afara vectorului. Încearcă tu: caută primul element, ultimul și unul care nu există, fă un tabel pe foaie pentru căutarea lui nouă și compară poziția de la zero cu cea de la unu.
+Exemplul doi. Pe ce poziție este? Aici folosim while. Bucla merge înainte cât timp nu am ajuns la capăt și elementul nu este cel căutat. Se oprește când găsește valoarea sau când vectorul se termină. După buclă, i îți spune ce s-a întâmplat: dacă i este mai mic decât n, ai găsit valoarea, iar poziția este i plus unu pentru oameni. Dacă i este egal cu n, valoarea nu există. Atenție la ordine: scrie întâi i mai mic decât n și abia apoi comparația cu elementul. Cu și, când prima condiție este falsă, a doua nici nu se mai verifică, deci nu citim în afara vectorului. Încearcă tu: caută primul element, ultimul și unul care nu există, afișezi pașii pentru căutarea lui nouă și compară poziția de la zero cu cea de la unu.
 
 Exemplul trei. De câte ori apare? Este contorul din lecția șapte, cu condiția element egal cu x. Dacă numărul rămâne zero, valoarea nu există. Așa afli și dacă ai dubluri în colecție. Încearcă tu: caută paisprezece, nouă și o sută, apoi fă programul să scrie că nu apare, când numărul este zero.
 

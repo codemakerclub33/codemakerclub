@@ -1,12 +1,12 @@
 Lecția șapte din Modulul unu. Calificativul tău. If-else și else if.
 
-Astăzi înveți să alegi exact un drum din două sau mai multe: dacă ceva este adevărat faci un lucru, altfel faci altul. Fișierul tău este Prenume, linie jos, Nume, linie jos, L șapte.
+Astăzi înveți să alegi exact un drum din două sau mai multe: dacă ceva este adevărat faci un lucru, altfel faci altul. Fișierul tău este Prenume, linie jos, Nume, linie jos, L șapte. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Else execută blocul când condiția din if este falsă, și nu are condiție proprie. Else if adaugă încă un caz, verificat doar dacă cele de sus au fost false. Poți pune un if în interiorul altui if, atunci când a doua întrebare are sens doar după primul răspuns.
 
 Exemplele unu și doi. If-else. Exact una dintre cele două ramuri se execută, niciodată amândouă și niciodată niciuna. Else înseamnă în caz contrar. Încearcă tu: citește un număr și afișează pozitiv sau nu este pozitiv, apoi citește vârsta și afișează major sau minor.
 
-Exemplele trei și patru. Else if. Când ai mai mult de două cazuri, le înlănțuiești cu else if. Programul verifică condițiile de sus în jos și execută blocul primei condiții adevărate, apoi sare peste restul. Blocul else de la final acoperă orice altceva. Încearcă tu: rescrie calificativele cu alte praguri și urmărește pe foaie, pas cu pas, ce se întâmplă pentru nota patru.
+Exemplele trei și patru. Else if. Când ai mai mult de două cazuri, le înlănțuiești cu else if. Programul verifică condițiile de sus în jos și execută blocul primei condiții adevărate, apoi sare peste restul. Blocul else de la final acoperă orice altceva. Încearcă tu: rescrie calificativele cu alte praguri și urmărești în program, pas cu pas, ce se întâmplă pentru nota patru.
 
 Exemplul cinci. Ordinea contează. Dacă pui cazul cel mai larg primul, programul nu mai ajunge la celelalte. Regula este să pui primele cazurile cele mai restrictive, adică cele mai greu de îndeplinit. Încearcă tu: scrie un lanț cu pragurile în ordine greșită și găsește o valoare care dă un rezultat greșit.
 

@@ -2,7 +2,7 @@ Lecția patru din Modulul cinci. Calculatorul trage. O căsuță la întâmplare
 
 Flota ta are tot două nave ascunse. După tragerea ta, calculatorul alege un rând și o coloană. Cu pornirea șirului pe unu, prima lui alegere este mereu rândul trei, coloana cinci. Așa putem verifica jocul. Fișierul programului este Prenume, linie jos, Nume, linie jos, M cinci, L patru. Este un fișier nou. Cele două nave din lecția trei rămân salvate.
 
-Ce facem azi. La final tu tragi o dată, apoi calculatorul trage o dată într-o căsuță liberă. Dacă nimerește nava, pune X și spune că a lovit. Dacă nimerește un punct, pune o mic și spune că a ratat. N rămâne ascuns în desen. Nu jucăm până la capăt. Azi este un schimb: tu, apoi calculatorul.
+Ce facem azi. La final tu tragi o dată, apoi calculatorul trage o dată într-o căsuță liberă. Dacă nimerește nava, pune X și spune că a lovit. Dacă nimerește un punct, pune o mic și spune că a ratat. N rămâne ascuns în desen. Nu jucăm până la capăt. Azi este un schimb: tu, apoi calculatorul. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Biblioteca cstdlib aduce rand și srand. Srand cu unu pornește șirul. Se cheamă o singură dată, în main, înainte de prima tragere. Rand, restul la împărțirea cu cinci, plus unu, dă un număr de la unu la cinci. Dacă locul este X sau o mic, mai alege o dată. Lovitura lui spune Calculatorul, Lovit. Ratarea spune Calculatorul, Rata. Prima pereche este rândul trei și coloana cinci. A doua pereche este rândul patru și coloana patru. Navele rămân pe rândul doi coloana trei și pe rândul patru coloana cinci.
 

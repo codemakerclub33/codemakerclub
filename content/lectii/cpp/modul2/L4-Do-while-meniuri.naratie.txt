@@ -1,6 +1,6 @@
 Lecția patru din Modulul doi. Automatul de dulciuri. Do-while și alegerea buclei.
 
-Astăzi înveți bucla do-while, care se execută cel puțin o dată, și o folosești la un meniu care se repetă până alegi ieșirea. La final construiești un automat de dulciuri cu bani, produse și rest. Fișierul tău este Prenume, linie jos, Nume, linie jos, M doi, L patru.
+Astăzi înveți bucla do-while, care se execută cel puțin o dată, și o folosești la un meniu care se repetă până alegi ieșirea. La final construiești un automat de dulciuri cu bani, produse și rest. Fișierul tău este Prenume, linie jos, Nume, linie jos, M doi, L patru. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Do, urmat de acolade și de while cu condiția, execută corpul o dată, apoi repetă cât timp condiția este adevărată. La do-while se pune punct și virgulă după paranteza lui while. Sold minus egal preț scade prețul din sold.
 
@@ -12,7 +12,7 @@ Exemplul trei. Un meniu care se repetă. Do-while repetă meniul, switch alege c
 
 Exemplul patru. Verificăm banii înainte de cumpărare. Un if verifică dacă soldul ajunge. Dacă da, scazi prețul din sold. Dacă nu, afișezi un mesaj și soldul rămâne neschimbat. Nu scazi niciodată banii fără să verifici înainte, altfel soldul ar putea deveni negativ. Încearcă tu: rulează cu zece lei și cumpără până nu mai ai bani, schimbă prețul sucului și numără câte sucuri ai cumpărat.
 
-Exemplul cinci. Alegem bucla potrivită. For, while și do-while pot da același rezultat. Diferența apare când condiția este falsă de la început: do-while rulează o dată, while nu rulează deloc. Folosești for când știi de câte ori repeți. Folosești while când nu știi și s-ar putea să nu ruleze deloc. Folosești do-while când nu știi și trebuie să ruleze măcar o dată, de exemplu la un meniu sau la o validare. Încearcă tu: alege bucla potrivită pentru patru situații, explică pe foaie alegerea și rescrie numărătoarea cu fiecare dintre cele trei bucle.
+Exemplul cinci. Alegem bucla potrivită. For, while și do-while pot da același rezultat. Diferența apare când condiția este falsă de la început: do-while rulează o dată, while nu rulează deloc. Folosești for când știi de câte ori repeți. Folosești while când nu știi și s-ar putea să nu ruleze deloc. Folosești do-while când nu știi și trebuie să ruleze măcar o dată, de exemplu la un meniu sau la o validare. Încearcă tu: alege bucla potrivită pentru patru situații, scrii alegerea ca un comentariu și rescrie numărătoarea cu fiecare dintre cele trei bucle.
 
 Exemplul șase. Automatul de dulciuri. Programul citește soldul, apoi arată meniul până alegi zero. Switch stabilește prețul produsului ales. Un if verifică dacă ai ales un produs real, iar altul verifică dacă ai destui bani. Doi acumulatori și un contor țin evidența: cheltuit, sold și produse. La final se afișează rezumatul. Dacă ai trei lei și alegi ciocolata de cinci lei, automatul spune că nu ai destui bani și soldul rămâne trei. Încearcă tu: cumpără trei produse și ieși, încearcă să cumperi ceva mai scump decât soldul și adaugă un produs al tău.
 

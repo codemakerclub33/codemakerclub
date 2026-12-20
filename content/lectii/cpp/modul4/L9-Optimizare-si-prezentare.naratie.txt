@@ -2,7 +2,7 @@ Lecția nouă din Modulul patru. Biblioteca salvată. Raftul rămâne într-un f
 
 Agenda ține prieteni. Biblioteca ține cărți: titlu și autor, fiecare pe rândul lui. Închizi programul, îl pornești din nou, iar cărțile sunt tot pe raft. Fișierul programului este Prenume, linie jos, Nume, linie jos, M patru, L nouă. Este un fișier nou. Agenda din lecția opt rămâne salvată.
 
-Ce facem azi. La final încarci raftul de pe disc, adaugi cărți până scrii gata și salvezi lista întreagă. Titlul poate avea mai multe cuvinte. Amintiri din copilărie rămâne o singură carte, nu trei. Dacă fișierul lipsește, pornești cu raftul gol și mesajul Raft nou. Nu punem meniul cu cifre din lecția cinci. Azi scrii un titlu, apoi un autor, iar gata închide raftul.
+Ce facem azi. La final încarci raftul de pe disc, adaugi cărți până scrii gata și salvezi lista întreagă. Titlul poate avea mai multe cuvinte. Amintiri din copilărie rămâne o singură carte, nu trei. Dacă fișierul lipsește, pornești cu raftul gol și mesajul Raft nou. Nu punem meniul cu cifre din lecția cinci. Azi scrii un titlu, apoi un autor, iar gata închide raftul. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Struct Carte are titlu și autor. După acoladă stă punct și virgulă. Vector de Carte pornește gol. În fișier, o carte ocupă două rânduri: titlul, apoi autorul. Dacă fișierul nu se deschide, spui Raft nou și raftul rămâne gol. La salvare rescrii tot raftul, după ce l-ai încărcat. Închizi scrierea înainte de o citire nouă. Fișierul apare în folderul din care rulezi programul.
 

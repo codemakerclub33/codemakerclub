@@ -14,6 +14,8 @@ La final jucați pe rând, pe aceeași tablă, până câștigă cineva sau nu m
 
 0 de aici este cifra zero, nu litera O. În cod se scrie `'0'`.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

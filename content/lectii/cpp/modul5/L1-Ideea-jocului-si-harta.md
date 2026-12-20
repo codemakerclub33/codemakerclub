@@ -14,6 +14,8 @@ La final harta are 25 de puncte. Nava este litera `N`, pe rândul 2 și coloana 
 
 Nu trage calculatorul și nu punem mai multe nave. Azi este harta ta și o singură tragere.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

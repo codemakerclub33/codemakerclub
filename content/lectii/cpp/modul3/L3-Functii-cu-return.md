@@ -14,6 +14,8 @@ La final scrii o funcție cu tip (`int` sau `bool`) în loc de `void`, trimiți 
 
 O funcție care doar afișează își pierde rezultatul pe ecran. Nu îl mai poți aduna cu altceva. `return` îl aduce înapoi la locul apelului. `dublu(5)` se comportă ca numărul 10.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

@@ -2,7 +2,7 @@ Lecția opt din Modulul trei. Zaruri virtuale. Numere la întâmplare, de la unu
 
 Astăzi calculatorul alege un număr pe care nu îl scrii tu. Rand dă un număr mare, la întâmplare. Cu restul împărțirii îl aduci pe un zar, de la unu la șase. La final arunci două zaruri și afli suma. Fișierul tău este Prenume, linie jos, Nume, linie jos, M trei, L opt. Este un fișier nou. Verificatorul din lecția șapte rămâne salvat.
 
-Ce facem azi. La final pornești generatorul o singură dată, cu srand și time, și scrii o funcție zar care returnează un număr de la unu la șase. Arunci două zaruri, afișezi fețele și suma. Fiecare rulare poate da alte numere. Asta este corect. Nu ghicim un număr secret și nu amestecăm liste. Azi zarul trebuie doar să stea între unu și șase, iar pornirea să nu se repete în buclă.
+Ce facem azi. La final pornești generatorul o singură dată, cu srand și time, și scrii o funcție zar care returnează un număr de la unu la șase. Arunci două zaruri, afișezi fețele și suma. Fiecare rulare poate da alte numere. Asta este corect. Nu ghicim un număr secret și nu amestecăm liste. Azi zarul trebuie doar să stea între unu și șase, iar pornirea să nu se repete în buclă. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Include cstdlib aduce rand și srand. Include ctime aduce time, ca să pornești generatorul din ora curentă. Srand cu time se cheamă o singură dată, la începutul lui main, înainte de orice rand. Restul împărțirii la șase dă de la zero la cinci. Plus unu îl aduce de la unu la șase. Rand nu este cu adevărat la întâmplare. Este un șir calculat. Fără srand, șirul pornește din același loc la fiecare rulare. Cu srand, pornește din secunda curentă.
 

@@ -13,6 +13,8 @@ La final scrii programe cu `if … else`, înlănțui mai multe cazuri cu `else 
 
 În L6, fiecare `if` era independent: uneori apăreau două mesaje, alteori niciunul. De cele mai multe ori vrem altceva: **exact un răspuns** pentru fiecare situație. Un joc care îți spune „Ai câștigat” sau „Ai pierdut”, o notă care primește un singur calificativ: toate folosesc `else`.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -222,7 +224,7 @@ Fiecare condiție se bazează pe faptul că cele de mai sus au fost deja respins
 **Încearcă tu (10 min)**  
 - [ ] Rescrii calificativele pentru note cu alte praguri (de exemplu, 10 = Excelent)  
 - [ ] Faci un program care citește un număr de la 1 la 3 și afișează „unu”, „doi” sau „trei”, iar pentru alt număr „necunoscut”  
-- [ ] Trasezi pe foaie, pas cu pas, ce se întâmplă în Exemplul 3 pentru nota `4`  
+- [ ] Urmărești în program, pas cu pas, ce se întâmplă în Exemplul 3 pentru nota `4`  
 
 ### Ordinea contează
 
@@ -325,7 +327,7 @@ PIN-ul este cerut doar dacă utilizatorul a fost găsit. Observă cum indentarea
 **Încearcă tu (8 min)**  
 - [ ] Faci un program care cere un nume de utilizator și, doar dacă e corect, cere un cod  
 - [ ] Pui un mesaj diferit pentru fiecare situație de eșec  
-- [ ] Desenezi pe foaie ramurile programului, ca un arbore  
+- [ ] Urmărești în program ramurile, cu date pentru fiecare caz  
 
 ### Un proiect complet
 

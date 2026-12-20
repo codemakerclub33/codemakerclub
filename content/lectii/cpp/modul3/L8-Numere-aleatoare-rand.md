@@ -14,6 +14,8 @@ La final pornești generatorul o singură dată, cu `srand(time(0))`, și scrii 
 
 Nu ghicim un număr secret și nu amestecăm liste. Azi zarul trebuie doar să stea între 1 și 6, iar pornirea să nu se repete în buclă.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

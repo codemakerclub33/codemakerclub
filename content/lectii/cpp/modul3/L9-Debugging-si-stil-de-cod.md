@@ -14,6 +14,8 @@ La final ai un singur fișier, clinica. Funcția `zar` dă de la 1 la 6, cu `sra
 
 Nu înveți o unealtă nouă. Folosești zarul din L8 și primii din L7. Schimbi doar liniile care mint.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

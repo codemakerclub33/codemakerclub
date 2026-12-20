@@ -13,6 +13,8 @@ La final folosești bucla `while` ca să repeți instrucțiuni cât timp o condi
 
 La `for` știi, de obicei, de câte ori repeți: de 5 ori, de 30 de ori, de `n` ori. Dar uneori nu știi: câte încercări îi trebuie cuiva să ghicească un cod? Cât timp tastează cineva numere? Pentru astea folosești `while`: **repetă cât timp condiția este adevărată**.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

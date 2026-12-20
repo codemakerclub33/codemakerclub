@@ -2,7 +2,7 @@ Lecția doi din Modulul cinci. Nava ascunsă. Pe hartă se vede punct, în memor
 
 Ieri nava se vedea înainte să tragi. Azi desenul transformă N în punct. Nava rămâne în memorie, pe rândul doi și coloana trei. O vezi pe hartă abia când devine X. Fișierul programului este Prenume, linie jos, Nume, linie jos, M cinci, L doi. Este un fișier nou. Harta din lecția unu rămâne salvată.
 
-Ce facem azi. La final harta de pe ecran are doar puncte, un o mic sau un X. Litera N nu apare în desen. Dacă afișezi rândul direct, secretul se vede. De aceea desenul trece mereu prin funcția care ascunde nava. Nu adăugăm a doua navă și nu trage calculatorul.
+Ce facem azi. La final harta de pe ecran are doar puncte, un o mic sau un X. Litera N nu apare în desen. Dacă afișezi rândul direct, secretul se vede. De aceea desenul trece mereu prin funcția care ascunde nava. Nu adăugăm a doua navă și nu trage calculatorul. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. În desen, dacă litera este N, o înlocuiești cu punct. Asta se întâmplă doar la afișare, nu în hartă. Afișarea rândului întreg arată N. Întrebarea de lovitură se uită în memorie. X rămâne vizibil, la fel o mic. O căsuță care este deja X sau o mic spune că ai tras deja. Funcția de desen primește o copie. Schimbarea literei din desen nu șterge nava din main.
 

@@ -2,7 +2,7 @@ Lecția șapte din Modulul patru. X și zero. Doi jucători, o tablă de nouă c
 
 Tabla are nouă locuri, numerotate de la unu la nouă. Un jucător pune X, celălalt pune cifra zero. Câștigă cine face trei semne la rând. Fișierul programului este Prenume, linie jos, Nume, linie jos, M patru, L șapte. Este un fișier nou. Animalul din lecția șase rămâne salvat.
 
-Ce facem azi. La final jucați pe rând, pe aceeași tablă, până câștigă cineva sau nu mai este loc. Tabla este un string de nouă caractere. La început sunt cifrele de la unu la nouă. Când pui un semn, cifra dispare și apare X sau zero. Zero din joc este cifra zero, nu litera o.
+Ce facem azi. La final jucați pe rând, pe aceeași tablă, până câștigă cineva sau nu mai este loc. Tabla este un string de nouă caractere. La început sunt cifrele de la unu la nouă. Când pui un semn, cifra dispare și apare X sau zero. Zero din joc este cifra zero, nu litera o. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Stringul pornește cu cifrele de la unu la nouă. Poziția unu este indicele zero. Ca să pui X, scrii în poz minus unu. Căsuța este ocupată dacă acolo stă X sau cifra zero. Funcția trei este adevărată când trei poziții au același semn. După o mutare bună, jucătorul se schimbă: de la X la zero, sau de la zero la X.
 

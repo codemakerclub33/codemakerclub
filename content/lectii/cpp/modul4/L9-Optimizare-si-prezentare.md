@@ -14,6 +14,8 @@ La final încarci raftul de pe disc, adaugi cărți până scrii `gata` și salv
 
 Nu punem meniul cu cifre din lecția 5. Azi scrii un titlu, apoi un autor, iar `gata` închide raftul.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

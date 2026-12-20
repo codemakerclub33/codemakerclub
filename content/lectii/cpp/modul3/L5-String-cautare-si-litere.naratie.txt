@@ -2,7 +2,7 @@ Lecția cinci din Modulul trei. Oglinda cuvintelor. Același text, citit din dou
 
 Astăzi compari un cuvânt cu el însuși, de la capete spre mijloc. Dacă toate perechile se potrivesc, cuvântul se citește la fel și invers. Se numește oglindă. Capac este o oglindă. Masa nu este. Fișierul tău este Prenume, linie jos, Nume, linie jos, M trei, L cinci. Este un fișier nou. Numărătorul din lecția patru rămâne salvat.
 
-Ce facem azi. La final iei două poziții din același string: una de la început, una de la sfârșit. Le apropii până la mijloc. Funcția returnează da sau nu. O literă și textul gol sunt oglinzi. Literele mari și mici nu se confundă. Nu sărim peste spații și nu transformăm literele. Ce este în text, aia comparăm.
+Ce facem azi. La final iei două poziții din același string: una de la început, una de la sfârșit. Le apropii până la mijloc. Funcția returnează da sau nu. O literă și textul gol sunt oglinzi. Literele mari și mici nu se confundă. Nu sărim peste spații și nu transformăm literele. Ce este în text, aia comparăm. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Litera de pe poziția i și litera de pe poziția lungime minus unu minus i formează o pereche. La poziția zero, perechea este prima cu ultima. Bucla merge cât i este mai mic decât jumătate din lungime. La numere întregi, cinci împărțit la doi dă doi. Litera din mijloc nu se verifică. Return fals iese la prima pereche diferită. Return adevărat vine după buclă, dacă toate s-au potrivit.
 

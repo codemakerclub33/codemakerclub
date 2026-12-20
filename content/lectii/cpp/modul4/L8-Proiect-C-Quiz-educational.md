@@ -14,6 +14,8 @@ La final încarci agenda de pe disc, adaugi prieteni până scrii `gata` și sal
 
 Nu căutăm după nume și nu punem un meniu cu cifre. Azi scrii un nume, apoi un telefon, iar `gata` închide lista.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

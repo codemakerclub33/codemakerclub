@@ -14,6 +14,8 @@ La final parola este un `string` comparat cu `secret`. Literele mari și mici di
 
 Nu generăm o parolă nouă la fiecare rulare. Parola este cuvântul scris în program. Fișierul de azi este `jurnal-secret.txt`, nu `jurnal.txt` din lecția 1.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

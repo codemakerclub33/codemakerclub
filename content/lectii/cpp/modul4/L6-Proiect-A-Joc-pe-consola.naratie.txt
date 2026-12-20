@@ -2,7 +2,7 @@ Lecția șase din Modulul patru. Animalul virtual. Foame, joacă și somn.
 
 Animalul are un nume, o foame și o energie. Meniul rămâne deschis, ca la bibliotecă. Fiecare alegere îi schimbă starea și îți dă fișa înapoi. Fișierul programului este Prenume, linie jos, Nume, linie jos, M patru, L șase. Este un fișier nou. Meniul bibliotecii din lecția cinci rămâne salvat.
 
-Ce facem azi. La final îi pui numele, apoi alegi: îl hrănești, te joci cu el, îl culci sau îi vezi starea. Foamea scade când mănâncă și crește când se joacă. Energia scade la joacă și crește la somn. Ambele rămân între zero și zece. Funcția primește o copie, o modifică și o dă înapoi cu return. În main pui rezultatul înapoi în fișă, cu egal. Fără egal, fișa din main rămâne cea veche.
+Ce facem azi. La final îi pui numele, apoi alegi: îl hrănești, te joci cu el, îl culci sau îi vezi starea. Foamea scade când mănâncă și crește când se joacă. Energia scade la joacă și crește la somn. Ambele rămân între zero și zece. Funcția primește o copie, o modifică și o dă înapoi cu return. În main pui rezultatul înapoi în fișă, cu egal. Fără egal, fișa din main rămâne cea veche. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Struct Animal are nume, foame și energie. După acoladă stă punct și virgulă. Hraneste primește o copie și returnează fișa. Joaca, la fel. Culca, la fel. Dacă foamea trece de zece, o oprești la zece. La fel energia. Dacă energia este zero, joaca se oprește și dă fișa înapoi neschimbată. La început foamea este patru și energia este șase. Zero înseamnă sătul sau fără energie. Zece este maximul.
 

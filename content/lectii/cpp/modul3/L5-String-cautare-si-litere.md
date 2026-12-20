@@ -14,6 +14,8 @@ La final iei două poziții din același `string`: una de la început, una de la
 
 Nu sărim peste spații și nu transformăm literele. Ce este în text, aia comparăm.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

@@ -2,7 +2,7 @@ Lecția nouă din Modulul trei. Clinica de cod. Programul pornește, dar răspun
 
 Astăzi programele se compilează. Nu apare o eroare roșie. Răspunsul este totuși greșit: zarul poate arăta zero, iar unu este anunțat prim. Găsești locul și îl repari. Fișierul tău este Prenume, linie jos, Nume, linie jos, M trei, L nouă. Este un fișier nou. Zarurile din lecția opt rămân salvate.
 
-Ce facem azi. La final ai un singur fișier, clinica. Funcția zar dă de la unu la șase, cu srand o singură dată, în main. Funcția estePrim spune nu pentru unu și da pentru doi. Ambele stau în același program. Nu înveți o unealtă nouă. Folosești zarul din lecția opt și primii din lecția șapte. Schimbi doar liniile care mint.
+Ce facem azi. La final ai un singur fișier, clinica. Funcția zar dă de la unu la șase, cu srand o singură dată, în main. Funcția estePrim spune nu pentru unu și da pentru doi. Ambele stau în același program. Nu înveți o unealtă nouă. Folosești zarul din lecția opt și primii din lecția șapte. Schimbi doar liniile care mint. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Dacă programul compilează și rezultatul este fals, greșeala este în regulă. Fețe de la zero la cinci înseamnă că lipsește plus unu. Aceeași față, în aceeași secundă, înseamnă că srand este chemat prea des. Unu anunțat prim înseamnă că lipsește oprirea de la început. Niciun număr prim înseamnă că bucla începe la unu sau ajunge până la numărul însuși. Testezi cazuri pe care le știi: unu nu este prim, doi este prim, un zar nu arată zero.
 

@@ -13,13 +13,15 @@ Azi aduni tot ce ai învățat în Modulul 1 într-un singur program: un **quiz*
 
 Un modul se încheie cu un proiect pentru că programarea se învață **construind**. În această oră nu mai înveți o regulă nouă: folosești regulile pe care le știi deja ca să rezolvi o problemă întreagă, de la început până la sfârșit. Așa se lucrează și la olimpiade, și în meseria de programator.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–25 | Recapitulare pe foaie și în cod (**Exemplele 1–5**) |
+| 0–25 | Recapitulare în cod (**Exemplele 1–5**) |
 | 25–40 | Depanare: găsim greșelile (**Exemplul 6**) |
 | 40–50 | Alegem proiectul și parcurgem lista de verificare |
 | 50–100 | Construim proiectul (**Exemplele 7–8** ca model) |
@@ -45,7 +47,7 @@ Azi nu înveți nicio instrucțiune nouă. Folosești:
 
 ### Recapitulare: cinci programe din lecțiile Modulului 1
 
-Fiecare program mic de mai jos rezumă una sau mai multe lecții. Citește programul, spune cu voce tare ce face și ce lecție ilustrează.
+Fiecare program mic de mai jos rezumă una sau mai multe lecții. Citește programul și verifică ce face și ce lecție ilustrează.
 
 ### Exemplul 1 — L4: `cin`, câtul și restul
 
@@ -207,8 +209,8 @@ Joc in pauza.
 
 **Încearcă tu (10 min)**  
 - [ ] Alegi 3 dintre cele 5 programe și le rescrii **fără să te uiți**  
-- [ ] Spui cu voce tare, pentru fiecare, ce lecție ilustrează  
-- [ ] Notezi pe foaie ce ți se pare mai greu din tot Modulul 1  
+- [ ] Verifici, pentru fiecare, ce lecție ilustrează  
+- [ ] Scrii ca un comentariu ce ți se pare mai greu din tot Modulul 1  
 
 ### Depanare: găsește greșelile
 
@@ -278,7 +280,7 @@ Alegi **unul** dintre cele două proiecte. Ambele folosesc ce ai învățat în 
 | **A. Quiz** | pune întrebări, numără punctele, spune rezultatul | `cout`, `cin`, `if`, `else if`, variabile |
 | **B. Calculator cu meniu** | oferă un meniu de operații și calculează | `cout`, `cin`, `switch`, `if`, tipuri de date |
 
-### Lista de verificare (o completezi înainte de demo)
+### Lista de verificare (o completezi înainte să rulezi proiectul)
 - [ ] Are **antet** (nume, dată, scop) și minimum 3 comentarii utile  
 - [ ] Folosește `cin` și `cout`, cu mesaje clare înainte de fiecare citire  
 - [ ] Folosește `if` / `else if` **sau** `switch` (ideal, ambele)  
@@ -438,17 +440,17 @@ Al doilea numar: 2
 
 Numerele sunt `double`, deci împărțirea păstrează zecimalele. Dar ce se întâmplă dacă împarți la 0? Rezolvăm în exemplul următor.
 
-### Prezentarea proiectului (demo)
+### Verificarea proiectului
 
-Prezinți programul colegilor, în 30–60 de secunde:
-1. **Ce face** programul (o propoziție).
+Verifici programul singur, pe calculatorul tău:
+1. **Ce face** programul (o propoziție, ca un comentariu).
 2. **Rulezi** programul cu un set de date.
-3. **Arăți** o secvență din cod și spui ce lecție ilustrează (de exemplu: „aici folosesc `switch`”).
-4. **Răspunzi** la o întrebare a colegilor sau a profesorului.
+3. **Găsești** o secvență din cod și verifici ce lecție ilustrează (de exemplu: „aici folosesc `switch`”).
+4. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**.
 
 ### Mini-test de verificare
 
-Fără să rulezi nimic, scrie pe foaie ce afișează fiecare secvență. Apoi verifică răspunsurile de la final.
+Fără să rulezi nimic, prevezi ce afișează fiecare secvență. Apoi rulezi și verifici răspunsurile de la final.
 
 ```
 1)  int a = 7, b = 2;
@@ -512,7 +514,7 @@ Alegi **unul** dintre proiecte: **Quiz** sau **Calculator cu meniu**. Modelele s
 | | Ce trebuie să ai |
 |---|---|
 | **Minim** | Proiectul ales funcționează și folosește `cin`, `cout` și `if` sau `switch` |
-| **Complet** | Minim + antet și comentarii, mesaje clare înainte de fiecare citire, o ramură `else` / `default` pentru date greșite, test cu minimum două seturi de date și prezentare |
+| **Complet** | Minim + antet și comentarii, mesaje clare înainte de fiecare citire, o ramură `else` / `default` pentru date greșite, test cu minimum două seturi de date și verificarea programului |
 
 **Gata când:**
 - [ ] Proiectul ales funcționează și poate fi rulat fără erori  
@@ -520,7 +522,7 @@ Alegi **unul** dintre proiecte: **Quiz** sau **Calculator cu meniu**. Modelele s
 - [ ] (Complet) Are antet, comentarii, indentare corectă și mesaje clare  
 - [ ] (Complet) Reacționează corect la date greșite (`else` / `default`)  
 - [ ] (Complet) Ai testat programul cu minimum 2 seturi de date  
-- [ ] Ai prezentat programul și ai explicat ce face în 30 de secunde  
+- [ ] Ai rulat programul și ai verificat ce face  
 - [ ] Ai primit insigna **Junior Coder**
 
 ---
@@ -562,7 +564,7 @@ Fă un quiz în care jucătorul are **3 vieți**.
 - **L7:** `else`, `else if`, `if` imbricat.
 - **L8:** `&&`, `||`, `!`, intervale.
 - **L9:** `switch`, `break`, `default`, grupări de cazuri.
-- **L10:** un program complet, de la idee la demo.
+- **L10:** un program complet, de la idee la rulare.
 
 ---
 
@@ -576,13 +578,13 @@ Felicitări! Dacă ai bifat toată lista de verificare, ai primit insigna **Juni
 - Care e diferența dintre `/` și `%`?  
 - Când alegi `if` și când `switch`?  
 - Ce tipuri de date ai folosit în programul tău?  
-- Cum arăți programul altora, de la idee la demo?  
+- Cum verifici programul, de la idee la rulare?  
 
 ---
 
 ## Temă
 1. Îmbunătățește proiectul cu **o singură** idee mică: un mesaj în plus, o opțiune nouă sau o verificare suplimentară.  
-2. Pe foaie, scrie 3 lucruri învățate în Modulul 1 și 1 lucru pe care vrei să îl înțelegi mai bine.  
+2. Într-un comentariu, scrie 3 lucruri învățate în Modulul 1 și 1 lucru pe care vrei să îl înțelegi mai bine.  
 3. Repetă cele 5 programe de recapitulare (Exemplele 1–5) și rescrie programele din memorie.  
 4. Salvează tot ca `Tema_L10_Prenume_Nume.cpp`.
 

@@ -13,13 +13,15 @@ Azi aduni tot ce ai învățat în Modulul 2 într-un singur program: o **arcad�
 
 Nu mai înveți o regulă nouă. Folosești buclele și vectorii pe care îi știi deja ca să construiești un program întreg, de la meniu până la ieșire. Așa arată un joc sau o aplicație adevărată: un meniu care se repetă până alegi să ieși, și date păstrate într-un vector.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
 
 | Minute | Ce facem |
 |--------|----------|
-| 0–25 | Recapitulare pe foaie și în cod (**Exemplele 1–5**) |
+| 0–25 | Recapitulare în cod (**Exemplele 1–5**) |
 | 25–40 | Depanare: găsim greșelile (**Exemplul 6**) |
 | 40–50 | Planificăm proiectul și parcurgem lista de verificare |
 | 50–100 | Construim proiectul (**Exemplul 7**) |
@@ -46,7 +48,7 @@ Azi nu înveți nicio instrucțiune nouă. Folosești:
 
 ### Recapitulare: cinci programe din lecțiile Modulului 2
 
-Fiecare program mic de mai jos rezumă una sau mai multe lecții. Citește programul, spune cu voce tare ce face și ce lecție ilustrează.
+Fiecare program mic de mai jos rezumă una sau mai multe lecții. Citește programul și verifică ce face și ce lecție ilustrează.
 
 ### Exemplul 1 — L1–L2: `for` cu pas, suma
 
@@ -210,8 +212,8 @@ Gasit pe pozitia 4
 
 **Încearcă tu (10 min)**  
 - [ ] Alegi 3 dintre cele 5 programe și le rescrii **fără să te uiți**  
-- [ ] Spui cu voce tare, pentru fiecare, ce lecție ilustrează  
-- [ ] Notezi pe foaie ce ți se pare mai greu din tot Modulul 2  
+- [ ] Verifici, pentru fiecare, ce lecție ilustrează  
+- [ ] Scrii ca un comentariu ce ți se pare mai greu din tot Modulul 2  
 
 ### Depanare: găsește greșelile
 
@@ -249,7 +251,7 @@ int main() {
 }
 ```
 
-**Cum lucrezi:** rulează programul, compară rezultatul cu ce ai calcula pe foaie și caută diferențele. Pentru temperaturile `18 25 31 22 15`, rezultatul corect este media `22.2` și ziua `3`.
+**Cum lucrezi:** rulează programul, compară rezultatul cu ce calculezi cu aplicația **Calculator** și cauți diferențele. Pentru temperaturile `18 25 31 22 15`, rezultatul corect este media `22.2` și ziua `3`.
 
 #### Soluția
 
@@ -301,7 +303,7 @@ Proiectul este **Arcada de jocuri**: un program cu meniu, care se repetă până
 | 5 | Sortează scorurile descrescător | L9 |
 | 0 | Ieșire | L4 |
 
-### Lista de verificare (o completezi înainte de demo)
+### Lista de verificare (o completezi înainte să rulezi proiectul)
 - [ ] Are **antet** (nume, dată, scop) și minimum 3 comentarii utile  
 - [ ] Meniul se repetă cu `do-while` până alegi `0`  
 - [ ] Folosește un `switch` pentru opțiuni, cu `default` pentru opțiuni greșite  
@@ -479,15 +481,15 @@ Ideile importante:
 - fiecare opțiune se ocupă de situațiile limită înainte să facă ceva (lista goală sau plină);
 - sortarea, căutarea și statisticile sunt blocurile din lecțiile 7, 8 și 9, puse în cazuri de `switch`.
 
-### Prezentarea proiectului (demo)
-1. Spui într-o propoziție ce face programul.  
+### Verificarea proiectului
+1. Scrii într-o propoziție, ca un comentariu, ce face programul.  
 2. Îl rulezi cu un set de date: adaugi scoruri, apoi încerci afișarea, statisticile și căutarea.  
-3. Arăți o secvență din cod și spui ce lecție ilustrează.  
-4. Răspunzi la o întrebare a colegilor sau a mentorului.  
+3. Găsești o secvență din cod și verifici ce lecție ilustrează.  
+4. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**.  
 
 ### Mini-test de verificare
 
-Fără să rulezi nimic, scrii pe foaie ce afișează fiecare secvență. Apoi verifici răspunsurile.
+Fără să rulezi nimic, prevezi ce afișează fiecare secvență. Apoi rulezi și verifici răspunsurile.
 
 **Test 1**
 ```cpp
@@ -577,7 +579,7 @@ Adaugă în meniu opțiunea **Șterge un scor**: utilizatorul alege poziția, ia
 - **L7:** sumă, medie, minim, maxim, poziția maximului.
 - **L8:** căutare, poziție, apariții, dubluri.
 - **L9:** schimbarea a două valori, sortare, top 3.
-- **L10:** un program complet, cu meniu, de la idee la demo.
+- **L10:** un program complet, cu meniu, de la idee la rulare.
 
 ---
 
@@ -597,7 +599,7 @@ Felicitări! Dacă ai bifat toată lista de verificare, ai primit insigna **Loop
 
 ## Temă
 1. Îmbunătățește proiectul cu **o singură** idee mică: o opțiune nouă, un mesaj în plus sau o verificare suplimentară.  
-2. Pe foaie, scrie 3 lucruri învățate în Modulul 2 și 1 lucru pe care vrei să îl înțelegi mai bine.  
+2. Într-un comentariu, scrie 3 lucruri învățate în Modulul 2 și 1 lucru pe care vrei să îl înțelegi mai bine.  
 3. Repetă cele 5 programe de recapitulare (Exemplele 1–5) și rescrie-le din memorie.  
 4. Salvează tot ca `Tema_M2L10_Prenume_Nume.cpp`.
 

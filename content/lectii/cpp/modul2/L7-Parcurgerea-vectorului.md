@@ -13,6 +13,8 @@ La final calculezi **suma** și **media** unui vector, găsești **minimul** și
 
 În lecția 2 ai adunat și ai numărat valori citite pe loc. Acum valorile stau într-un vector și poți trece prin ele de câte ori vrei: o dată pentru sumă, o dată pentru maxim și așa mai departe. Așa funcționează aplicațiile de vreme, de sport sau de jocuri, care iau o listă de numere și scot din ea cifre care spun ceva: media, recordul, numărul de zile bune.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -133,7 +135,7 @@ Ideea este ca la concursul „cine e cel mai înalt”: începi cu primul și î
 
 **Încearcă tu (10 min)**  
 - [ ] Rulezi cu alte 7 temperaturi, inclusiv negative  
-- [ ] Faci un tabel ca cel de mai sus pe foaie, pentru `5 9 2 8 3`  
+- [ ] Afișezi pașii cu `cout` pentru `5 9 2 8 3` și verifici pe ecran  
 - [ ] Cauți cea mai mică temperatură, schimbând `>` în `<`  
 
 ### Exemplul 3 — Minim, maxim și diferența

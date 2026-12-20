@@ -13,6 +13,8 @@ La final folosești două bucle una în alta (bucle **imbricate**), înțelegi c
 
 Un desen din caractere are **rânduri** și, pe fiecare rând, **coloane**. O buclă se ocupă de rânduri, iar o a doua buclă, din interiorul ei, se ocupă de coloanele de pe fiecare rând. Aceeași idee stă în spatele unui tabel, al unei table de joc sau al pixelilor de pe ecran: pentru fiecare rând, parcurgi toate coloanele.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -79,7 +81,7 @@ Citește ieșirea cu atenție. Cât timp `i` este `1`, bucla cu `j` rulează de 
 
 **Încearcă tu (10 min)**  
 - [ ] Schimbi limitele în `i <= 2` și `j <= 4` și prevezi câte rânduri se afișează (8)  
-- [ ] Faci același tabel pe foaie pentru `i <= 3` și `j <= 3`  
+- [ ] Afișezi valorile lui `i` și `j` cu `cout` pentru `i <= 3` și `j <= 3` și verifici pe ecran  
 - [ ] Afișezi doar `i * j` pe fiecare rând, în loc de text  
 
 ### Exemplul 2 — Un dreptunghi de steluțe

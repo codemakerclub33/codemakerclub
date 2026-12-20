@@ -13,6 +13,8 @@ La final scrii un `switch` cu `case`, `break` și `default`, știi ce se întâm
 
 Aproape orice aplicație are un meniu: „1. Joc nou, 2. Continuă, 3. Setări, 4. Ieșire”. Cu `else if` se poate, dar codul devine lung și greu de urmărit. `switch` este creat tocmai pentru situația în care o valoare poate fi **1, 2, 3 sau altceva**, și pentru fiecare avem o acțiune.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -222,7 +224,7 @@ Weekend!
 Mai multe `case`-uri puse unul sub altul, **fără instrucțiuni între ele**, se comportă ca un „sau”: `case 1`, `case 2`, … `case 5` duc toate la același mesaj. Este varianta compactă a unei condiții de tipul `zi == 1 || zi == 2 || …`.
 
 **Încearcă tu (8 min)**  
-- [ ] Scoți intenționat un `break` dintr-un program și explici pe foaie ce apare în plus  
+- [ ] Scoți intenționat un `break` dintr-un program și verifici pe ecran ce apare în plus  
 - [ ] Grupezi lunile pe anotimpuri, cu mai multe `case`-uri puse unul sub altul  
 
 ### `switch` cu `char` și mici probleme

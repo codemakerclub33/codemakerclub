@@ -2,7 +2,7 @@ Lecția trei din Modulul trei. Factorialul. Funcții cu return.
 
 Până acum funcțiile afișau un mesaj. Astăzi calculează un răspuns și îl trimit înapoi, cu return. Poți pune răspunsul într-o variabilă, îl poți compara sau îl poți folosi într-un alt calcul. La final afli factorialul unui număr. Fișierul tău este Prenume, linie jos, Nume, linie jos, M trei, L trei. Este un fișier nou. Tabla din lecția doi rămâne salvată.
 
-Ce facem azi. La final scrii o funcție cu tipul int sau bool, în loc de void, trimiți rezultatul cu return, îl salvezi într-o variabilă și calculezi factorialul: produsul numerelor de la unu până la n. O funcție care doar afișează își pierde rezultatul pe ecran. Return îl aduce înapoi la locul apelului. Dublul lui cinci se comportă ca numărul zece.
+Ce facem azi. La final scrii o funcție cu tipul int sau bool, în loc de void, trimiți rezultatul cu return, îl salvezi într-o variabilă și calculezi factorialul: produsul numerelor de la unu până la n. O funcție care doar afișează își pierde rezultatul pe ecran. Return îl aduce înapoi la locul apelului. Dublul lui cinci se comportă ca numărul zece. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Int înaintea funcției spune că ea dă înapoi un număr întreg. Return trimite valoarea și oprește funcția. Poți salva apelul într-o variabilă sau îl poți pune direct în afișare. Bool dă înapoi adevărat sau fals. Return din main, cu zero, închide programul. Într-o funcție void, return fără valoare doar o oprește.
 

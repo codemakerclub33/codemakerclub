@@ -1,6 +1,6 @@
 Lecția trei din Modulul unu. Fișa jucătorului. Variabile de tip int.
 
-Astăzi înveți să păstrezi numere în memoria calculatorului, să le dai un nume, să le schimbi și să calculezi cu ele. Fișierul tău este Prenume, linie jos, Nume, linie jos, L trei.
+Astăzi înveți să păstrezi numere în memoria calculatorului, să le dai un nume, să le schimbi și să calculezi cu ele. Fișierul tău este Prenume, linie jos, Nume, linie jos, L trei. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Int, apoi un nume, egal și o valoare creează o variabilă cu un număr întreg. Plus, minus și steluță adună, scad și înmulțesc. Const înaintea unei variabile blochează valoarea, ca să nu se mai schimbe. Plus egal, minus egal, plus plus și minus minus sunt scurtături pentru schimbarea unei valori.
 
@@ -16,7 +16,7 @@ Exemplul opt. Fișa jucătorului. Este un proiect model, cu constantă, variabil
 
 De făcut azi. Fișa jucătorului. Minim: un program cu cel puțin trei variabile int, cu nume clare, valorile afișate și o sumă afișată. Complet: minim, plus un produs, o valoare schimbată pe parcurs și cel puțin un const. Alegi tu jocul sau personajul.
 
-Bonus, trei stele. Rotația în trei. Doar dacă ai terminat varianta completă. Trei jucători au scorurile a, b și c. La finalul rundei scorurile se rotesc în cerc: a ia valoarea lui b, b ia valoarea lui c, iar c ia valoarea veche a lui a. Afișezi scorurile înainte și după rotație, fără să pierzi niciun scor. Apoi rotești încă o dată și verifici că după trei rotații ajungi la valorile de început. Pe foaie explici de ce nu merge fără variabila ajutătoare.
+Bonus, trei stele. Rotația în trei. Doar dacă ai terminat varianta completă. Trei jucători au scorurile a, b și c. La finalul rundei scorurile se rotesc în cerc: a ia valoarea lui b, b ia valoarea lui c, iar c ia valoarea veche a lui a. Afișezi scorurile înainte și după rotație, fără să pierzi niciun scor. Apoi rotești încă o dată și verifici că după trei rotații ajungi la valorile de început. Scrii ca un comentariu de ce nu merge fără variabila ajutătoare.
 
 Greșeli frecvente. Ai folosit o variabilă fără să o declari. Ai scris int de două ori pentru aceeași variabilă. Ai folosit o variabilă fără valoare și a apărut un număr ciudat, așa că pune de la început o valoare, de exemplu zero. Ai încercat să schimbi un const.
 

@@ -2,7 +2,7 @@ Lecția trei din Modulul patru. Agenda de contacte. Struct: mai multe date cu un
 
 O sarcină era un singur text. Un contact are două lucruri care stau împreună: numele și telefonul. Azi le pui într-un struct și completezi o fișă. Fișierul programului este Prenume, linie jos, Nume, linie jos, M patru, L trei. Este un fișier nou. Lista de făcut din lecția doi rămâne salvată.
 
-Ce facem azi. La final întrebi numele și telefonul unui prieten, le păstrezi într-un Contact și le afișezi. Numele poate avea spații. Telefonul este tot un text, ca să rămână cum l-ai scris. Nu facem încă o listă de contacte. Azi există una sau două variabile de tip Contact.
+Ce facem azi. La final întrebi numele și telefonul unui prieten, le păstrezi într-un Contact și le afișezi. Numele poate avea spații. Telefonul este tot un text, ca să rămână cum l-ai scris. Nu facem încă o listă de contacte. Azi există una sau două variabile de tip Contact. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Struct Contact are două câmpuri, nume și telefon. După acoladă stă punct și virgulă. Contact c este o variabilă de tipul acesta. Punctul alege câmpul: c, punct, nume primește textul. Telefonul este string, nu int. Funcția arata primește o copie a fișei. Nu poți afișa toată fișa dintr-o dată. Afișezi numele și telefonul, fiecare pe rândul lui.
 

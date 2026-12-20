@@ -1,6 +1,6 @@
 Lecția doi din Modulul unu. Programul meu comentat. Comentarii și structura programului.
 
-Astăzi înveți să scrii un program ordonat: cu structură clară, cu indentare corectă și cu comentarii care explică ce face codul. Fișierul tău este Prenume, linie jos, Nume, linie jos, L doi.
+Astăzi înveți să scrii un program ordonat: cu structură clară, cu indentare corectă și cu comentarii care explică ce face codul. Fișierul tău este Prenume, linie jos, Nume, linie jos, L doi. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Două bare oblice și un text fac un comentariu pe o linie, pe care compilatorul îl ignoră. Bară oblică și steluță la început, apoi steluță și bară oblică la final fac un comentariu pe mai multe rânduri. Indentarea înseamnă patru spații în interiorul acoladelor, ca să se citească ușor codul. Două bare oblice în fața unei linii de cod o opresc temporar, fără să o ștergi.
 
@@ -14,9 +14,9 @@ Exemplul șase. Indentarea. În interiorul acoladelor lași patru spații, iar r
 
 Exemplul șapte. Comentariile ca instrument de test. Dacă vrei să vezi ce se întâmplă fără o linie, pui două bare oblice în fața ei. Încearcă tu: scrie cinci linii de c-out, comentează pe rând câte una și vezi ce dispare de pe ecran. Atenție, return zero încheie programul, deci tot ce scrii după el nu se mai execută.
 
-De făcut azi. Programul meu comentat. Minim: un program din lecția unu, cu antet cu numele tău, data și scopul programului, plus cel puțin trei comentarii utile. Complet: minim, plus comentarii pe secțiuni, indentare corectă, o linie dezactivată pentru test, un comentariu pe mai multe rânduri și o foaie în care scrii ce rol are fiecare parte a scheletului.
+De făcut azi. Programul meu comentat. Minim: un program din lecția unu, cu antet cu numele tău, data și scopul programului, plus cel puțin trei comentarii utile. Complet: minim, plus comentarii pe secțiuni, indentare corectă, o linie dezactivată pentru test, un comentariu pe mai multe rânduri și comentarii în care scrii ce rol are fiecare parte a scheletului.
 
-Bonus, trei stele. Robotul explicat. Doar dacă ai terminat varianta completă. Desenezi un robot din cel puțin cinci rânduri de caractere, iar fiecare rând are un comentariu care spune ce reprezintă: antenă, ochi, gură. Pui un antet și o linie dezactivată, care ar adăuga un buton pe robot. Într-un comentariu pe mai multe rânduri scrii trei idei pentru lecția trei. La final, un coleg citește doar comentariile și ghicește ce desen este.
+Bonus, trei stele. Robotul explicat. Doar dacă ai terminat varianta completă. Desenezi un robot din cel puțin cinci rânduri de caractere, iar fiecare rând are un comentariu care spune ce reprezintă: antenă, ochi, gură. Pui un antet și o linie dezactivată, care ar adăuga un buton pe robot. Într-un comentariu pe mai multe rânduri scrii trei idei pentru lecția trei. La final, citești doar comentariile și verifici dacă se înțelege ce desen este.
 
 Greșeli frecvente. Ai deschis un comentariu lung și ai uitat să îl închizi, iar tot programul dispare. Ai pus un comentariu lung în interiorul altui comentariu lung. Ai lăsat din greșeală două bare oblice în fața unei linii și codul nu mai face nimic. Ai uitat punct și virgulă. Ai uitat să închizi acolada de la main. Ai pus punct și virgulă după include sau după int main.
 

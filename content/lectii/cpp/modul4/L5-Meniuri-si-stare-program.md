@@ -14,6 +14,8 @@ La final ai un meniu cu trei opțiuni. `1` adaugă o carte, `2` arată raftul, `
 
 Nu salvăm raftul în fișier. Când programul se termină, cărțile dispar, ca la L4.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

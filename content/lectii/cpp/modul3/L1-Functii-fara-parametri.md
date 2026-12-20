@@ -13,6 +13,8 @@ La final scrii o funcție cu `void`, o chemi din `main` cu numele și parantezel
 
 Până acum, tot programul stătea în `main`. Dacă voiai același mesaj de trei ori, îl scriai de trei ori. Dacă îl schimbai, îl schimbai în toate locurile. De azi îl scrii o dată, îi dai un nume și îl chemi. Așa se construiesc programele mari: fiecare culoare a semaforului are bucata ei.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

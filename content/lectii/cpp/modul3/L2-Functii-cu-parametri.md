@@ -14,6 +14,8 @@ La final scrii o funcție cu unul sau doi parametri, o chemi cu argumente, știi
 
 La semafor, `rosu()` făcea mereu același lucru. Nu îi puteai spune „linie de 5” sau „linie de 20”. Parametrul este valoarea pe care o trimiți la apel. Așa o singură funcție afișează tabla lui 2, a lui 7 sau a oricărui număr citit de la tastatură.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

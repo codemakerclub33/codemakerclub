@@ -15,6 +15,8 @@ Aproape tot ce face un program începe cu **afișarea** unui rezultat: un scor �
 
 > Dacă ai învățat deja Scratch: acolo trăgeai blocuri, aici le **scrii** cu tastatura. Ideile (instrucțiuni, ordine) sunt aceleași.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -188,7 +190,7 @@ Ion     7B      9
 using namespace std;
 
 int main() {
-    cout << "Profesorul a spus: \"Bravo!\"" << endl;
+    cout << "Calculatorul a spus: \"Bravo!\"" << endl;
     cout << "Fisierul meu: C:\\CodeMaker\\L1.cpp" << endl;
     return 0;
 }
@@ -196,7 +198,7 @@ int main() {
 
 **Ieșire:**
 ```
-Profesorul a spus: "Bravo!"
+Calculatorul a spus: "Bravo!"
 Fisierul meu: C:\CodeMaker\L1.cpp
 ```
 

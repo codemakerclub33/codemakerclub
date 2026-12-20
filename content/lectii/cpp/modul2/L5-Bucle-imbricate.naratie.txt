@@ -1,10 +1,10 @@
 Lecția cinci din Modulul doi. Constructorul de forme. Bucle imbricate: o buclă în altă buclă.
 
-Astăzi pui o buclă în interiorul altei bucle și desenezi din caractere dreptunghiuri, triunghiuri și piramide. La final construiești un program care desenează forma pe care o alegi. Fișierul tău este Prenume, linie jos, Nume, linie jos, M doi, L cinci.
+Astăzi pui o buclă în interiorul altei bucle și desenezi din caractere dreptunghiuri, triunghiuri și piramide. La final construiești un program care desenează forma pe care o alegi. Fișierul tău este Prenume, linie jos, Nume, linie jos, M doi, L cinci. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Un for în interiorul altui for se numește buclă imbricată: bucla din interior se repetă complet la fiecare rotire a celei din exterior. Folosești i pentru rânduri și j pentru coloane. După bucla interioară pui endl, ca să treci la rândul următor. Pentru o piramidă, rândul i are n minus i spații și două ori i minus unu steluțe.
 
-Exemplul unu. Cum se învârt două bucle. Cât timp i este unu, j merge de la unu la doi. Apoi i devine doi, iar j o ia de la capăt. Bucla din interior face o tură întreagă la fiecare pas al celei din exterior, la fel cum acul minutelor face o tură la fiecare oră. Corpul buclei interioare se execută de trei ori doi, adică de șase ori. Încearcă tu: schimbă limitele în doi și patru și prevezi câte rânduri se afișează, fă același tabel pe foaie pentru trei și trei și afișează produsul lui i cu j.
+Exemplul unu. Cum se învârt două bucle. Cât timp i este unu, j merge de la unu la doi. Apoi i devine doi, iar j o ia de la capăt. Bucla din interior face o tură întreagă la fiecare pas al celei din exterior, la fel cum acul minutelor face o tură la fiecare oră. Corpul buclei interioare se execută de trei ori doi, adică de șase ori. Încearcă tu: schimbă limitele în doi și patru și prevezi câte rânduri se afișează, afișezi valorile lui i și j pentru trei și trei și afișează produsul lui i cu j.
 
 Exemplul doi. Un dreptunghi de steluțe. Bucla exterioară dă rândurile, iar cea interioară dă coloanele. După ce rândul este gata, endl trece la rândul următor. Atenție la locul lui endl: după bucla interioară, dar în bucla exterioară. Dacă îl pui în bucla interioară, fiecare steluță ajunge pe rândul ei, iar dacă îl uiți, tot desenul apare pe un singur rând. Încearcă tu: desenează cinci rânduri și trei coloane, un pătrat de patru pe patru și mută endl ca să vezi ce se întâmplă.
 

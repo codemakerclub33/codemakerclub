@@ -14,6 +14,8 @@ La final citești cărți până scrii `gata` și le afișezi numerotate. Fiecar
 
 Nu facem meniu și nu salvăm raftul pe disc. Azi lista trăiește cât rulează programul.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

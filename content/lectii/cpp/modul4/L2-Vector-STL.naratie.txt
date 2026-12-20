@@ -2,7 +2,7 @@ Lecția doi din Modulul patru. Lista de făcut. Vector, lista care crește singu
 
 În Modulul doi, o listă avea lungimea aleasă de la început. Azi lista de sarcini crește când adaugi una și știe singură câte are. Fișierul programului este Prenume, linie jos, Nume, linie jos, M patru, L doi. Este un fișier nou. Jurnalul din lecția unu rămâne salvat.
 
-Ce facem azi. La final citești sarcini până scrii cuvântul gata, le ții într-un vector de string și le afișezi numerotate. Push back adaugă la sfârșit. Size spune câte sunt. Prima sarcină stă pe poziția zero. Nu sortăm și nu salvăm încă în fișier. Azi lista trăiește cât rulează programul.
+Ce facem azi. La final citești sarcini până scrii cuvântul gata, le ții într-un vector de string și le afișezi numerotate. Push back adaugă la sfârșit. Size spune câte sunt. Prima sarcină stă pe poziția zero. Nu sortăm și nu salvăm încă în fișier. Azi lista trăiește cât rulează programul. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Include vector aduce vector. Vector de string, cu numele sarcini, este o listă goală de texte. Lungimea ei este zero. Push back pune un text la sfârșit și lista crește cu unu. Size spune câte elemente sunt. Îl transformi în int când îl compari la buclă. Paranteza dreaptă zero este primul element. Ultimul este size minus unu. Pop back șterge ultimul element, doar dacă lista nu este goală. Vector de string înseamnă listă de texte. Pentru numere ai scrie vector de int.
 

@@ -1,10 +1,10 @@
 Lecția șase din Modulul unu. Ești admis? Operatori de comparare și instrucțiunea if.
 
-Astăzi programul tău învață să ia decizii: face anumite lucruri doar dacă o condiție este adevărată, exact ca blocul dacă din Scratch. Fișierul tău este Prenume, linie jos, Nume, linie jos, L șase.
+Astăzi programul tău învață să ia decizii: face anumite lucruri doar dacă o condiție este adevărată, exact ca blocul dacă din Scratch. Fișierul tău este Prenume, linie jos, Nume, linie jos, L șase. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Semnele mai mic, mai mare, mai mic sau egal și mai mare sau egal compară două valori. Două semne egal verifică dacă două valori sunt egale, iar semnul exclamării cu egal verifică dacă sunt diferite. If, apoi condiția între paranteze și blocul între acolade, execută blocul doar dacă condiția este adevărată.
 
-Exemplul unu. Operatorii de comparare. Rezultatul unei comparații este adevărat, adică unu, sau fals, adică zero. Încearcă tu: prevezi pe foaie rezultatul câtorva comparații și le verifici în program.
+Exemplul unu. Operatorii de comparare. Rezultatul unei comparații este adevărat, adică unu, sau fals, adică zero. Încearcă tu: prevezi rezultatul câtorva comparații și le verifici în program.
 
 Exemplele doi și trei. If. Scrii if, apoi condiția între paranteze, apoi blocul între acolade. Blocul se execută doar când condiția este adevărată, iar dacă este falsă, programul îl sare. Cu restul împărțirii la doi afli dacă un număr este par. Încearcă tu: citește o vârstă și afișează Poți intra la film doar dacă vârsta este cel puțin doisprezece, apoi rulează programul cu valori pentru ambele cazuri.
 
@@ -14,11 +14,11 @@ Exemplele șase și șapte. Poți compara și caractere, între apostrofuri, și
 
 Exemplul opt. Temperatura. Este un proiect model, cu trei if-uri independente. Pentru o temperatură mare pot fi adevărate două condiții în același timp, iar pentru una mijlocie niciuna. În lecția următoare înveți să alegi exact un singur drum. Încearcă tu: rulează programul cu trei valori diferite.
 
-De făcut azi. Ești admis. Minim: un program care citește o notă și afișează Admis dacă este cel puțin cinci, testat cu o notă pentru care condiția este adevărată și una pentru care este falsă. Complet: minim, plus cel puțin trei if-uri, de exemplu Felicitări pentru nota zece și Mai încearcă pentru nota sub cinci, cu date citite de la tastatură. Pe foaie scrii fiecare condiție în cuvinte, înainte de cod.
+De făcut azi. Ești admis. Minim: un program care citește o notă și afișează Admis dacă este cel puțin cinci, testat cu o notă pentru care condiția este adevărată și una pentru care este falsă. Complet: minim, plus cel puțin trei if-uri, de exemplu Felicitări pentru nota zece și Mai încearcă pentru nota sub cinci, cu date citite de la tastatură. Scrii fiecare condiție în cuvinte, ca un comentariu, înainte de cod.
 
-Bonus, trei stele. Fizz și Buzz. Doar dacă ai terminat varianta completă. Citești un număr și afișezi trei mesaje independente, fiecare cu propriul if. Fizz, dacă numărul se împarte la trei. Buzz, dacă se împarte la cinci. Șapte la final, dacă ultima cifră este șapte. Testezi cu cincisprezece, când apar două mesaje, apoi cu șapte, opt și douăzeci și șapte, și scrii rezultatele pe foaie.
+Bonus, trei stele. Fizz și Buzz. Doar dacă ai terminat varianta completă. Citești un număr și afișezi trei mesaje independente, fiecare cu propriul if. Fizz, dacă numărul se împarte la trei. Buzz, dacă se împarte la cinci. Șapte la final, dacă ultima cifră este șapte. Testezi cu cincisprezece, când apar două mesaje, apoi cu șapte, opt și douăzeci și șapte, și verifici rezultatele pe ecran.
 
-Greșeli frecvente. Mesajul apare mereu, pentru că ai scris un singur egal sau ai pus punct și virgulă după if. Ai uitat parantezele condiției. Ai greșit sensul, mai mic în loc de mai mare, așa că citește condiția cu voce tare. Ai uitat acoladele și a doua instrucțiune apare mereu. Ai încercat să înlănțui comparațiile, de exemplu cinci mai mic ca x mai mic ca zece: asta se rezolvă în lecția opt.
+Greșeli frecvente. Mesajul apare mereu, pentru că ai scris un singur egal sau ai pus punct și virgulă după if. Ai uitat parantezele condiției. Ai greșit sensul, mai mic în loc de mai mare, așa că citești condiția în română și verifici în program. Ai uitat acoladele și a doua instrucțiune apare mereu. Ai încercat să înlănțui comparațiile, de exemplu cinci mai mic ca x mai mic ca zece: asta se rezolvă în lecția opt.
 
 Tema. Refaci exemplele din lecție și le testezi în ambele cazuri. Citești temperatura corpului și afișezi Ai febră peste treizeci și șapte virgulă cinci. Citești un număr și afli dacă este par, dacă se împarte la trei și dacă este mai mare decât o sută. Citești două numere și afișezi dacă unul dintre ele este zero. Salvezi ca Tema, linie jos, L șase. Găsești în lecție și exemple pentru acasă.
 

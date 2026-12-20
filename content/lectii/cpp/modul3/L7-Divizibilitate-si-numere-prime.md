@@ -14,6 +14,8 @@ La final știi că `n % d` este 0 când `d` îl împarte pe `n`. Scrii o funcți
 
 Nu căutăm toți factorii primi și nu calculăm cel mai mare divizor comun. Azi ajunge întrebarea: prim sau nu.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -106,7 +108,7 @@ int main() {
 **Încearcă tu (8 min)**  
 - [ ] Afișezi divizorii lui `12` și ai lui `1`  
 - [ ] Afișezi divizorii lui `9`  
-- [ ] Numeri pe foaie câți divizori are `10`  
+- [ ] Numeri în program câți divizori are `10` și verifici pe ecran  
 
 ### Exemplul 3 — Câți divizori sunt
 
@@ -357,7 +359,7 @@ Adaugi `void divizori(int n)`. Afișează toți divizorii de la 1 la `n`, despă
 
 ## Temă
 1. Refă **Exemplele 1–6** pe calculatorul tău.  
-2. Scrie pe foaie divizorii lui `18` și spune dacă este prim. Apoi verifică în program.  
+2. Afișezi în program divizorii lui `18` și verifici dacă este prim.  
 3. Afișează numerele prime dintre 20 și 40.  
 4. Salvează tot ca `Tema_M3L7_Prenume_Nume.cpp`.
 

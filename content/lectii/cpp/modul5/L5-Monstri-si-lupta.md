@@ -14,6 +14,8 @@ La final jocul ține mai multe ture. Tu alegi o căsuță, apoi el alege una lib
 
 `srand(1)` rămâne o singură dată, înainte de buclă. `N` rămâne ascuns în desen.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

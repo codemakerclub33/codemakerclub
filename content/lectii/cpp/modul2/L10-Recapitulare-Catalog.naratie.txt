@@ -1,22 +1,22 @@
 Lecția zece din Modulul doi. Arcada de jocuri. Recapitulare și proiect final.
 
-Astăzi aduni tot ce ai învățat în Modulul doi într-un singur program: o arcadă cu meniu, în care ții scorurile tale, le afișezi, le cauți și le sortezi. La final primești insigna Loop Master. Fișierul tău este Prenume, linie jos, Nume, linie jos, M doi, linie jos, Proiect, punct c p p.
+Astăzi aduni tot ce ai învățat în Modulul doi într-un singur program: o arcadă cu meniu, în care ții scorurile tale, le afișezi, le cauți și le sortezi. La final primești insigna Loop Master. Fișierul tău este Prenume, linie jos, Nume, linie jos, M doi, linie jos, Proiect, punct c p p. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Ce folosești azi. Nu înveți nicio instrucțiune nouă. Folosești for, contorul și acumulatorul din primele două lecții, while cu santinelă din lecția trei, do-while și meniul cu switch din lecția patru, buclele imbricate din lecția cinci, vectorii, suma, media, minimul și maximul din lecțiile șase și șapte, iar din lecțiile opt și nouă căutarea, schimbarea a două valori și sortarea.
 
-Recapitulare. Cinci programe din lecțiile modulului. Primul folosește for cu pas și o sumă. Al doilea folosește while cu santinelă. Al treilea combină do-while cu bucle imbricate. Al patrulea citește un vector și găsește maximul și poziția lui. Al cincilea caută o valoare într-un vector. Citește fiecare program, spune cu voce tare ce face și ce lecție ilustrează. Încearcă tu: alege trei dintre cele cinci programe și rescrie-le fără să te uiți.
+Recapitulare. Cinci programe din lecțiile modulului. Primul folosește for cu pas și o sumă. Al doilea folosește while cu santinelă. Al treilea combină do-while cu bucle imbricate. Al patrulea citește un vector și găsește maximul și poziția lui. Al cincilea caută o valoare într-un vector. Citești fiecare program și verifici ce face și ce lecție ilustrează. Încearcă tu: alege trei dintre cele cinci programe și rescrie-le fără să te uiți.
 
 Depanare. Primești un program cu șase greșeli de logică. Se compilează, dar rezultatele sunt greșite sau imprevizibile. Suma nu a pornit de la zero, bucla merge cu un element prea departe, media taie zecimalele, maximul nu pornește de la primul element, după if este un punct și virgulă care face blocul să se execute mereu, iar la afișare apare indicele în loc de zi. Le cauți singur, înainte să te uiți la soluție. Compilatorul nu prinde nicio greșeală aici, de aceea testarea cu valori este atât de importantă.
 
 Planul proiectului. Arcada de jocuri este un program cu meniu, care se repetă până alegi zero. Scorurile se păstrează într-un vector de cel mult douăzeci de locuri. Opțiunea unu adaugă un scor, dacă mai este loc. Opțiunea doi afișează scorurile. Opțiunea trei calculează media, minimul și maximul. Opțiunea patru caută un scor și spune pe ce poziție este. Opțiunea cinci sortează scorurile descrescător. Opțiunea zero închide programul.
 
-Înainte de demo, verifici lista: ai un antet și cel puțin trei comentarii utile, meniul se repetă cu do-while, folosești switch cu default, scorurile sunt într-un vector, verifici lista plină și lista goală, programul rulează fără erori cu două seturi de date, indentarea este corectă și poți explica programul în treizeci de secunde.
+Înainte să rulezi proiectul, verifici lista: ai un antet și cel puțin trei comentarii utile, meniul se repetă cu do-while, folosești switch cu default, scorurile sunt într-un vector, verifici lista plină și lista goală, programul rulează fără erori cu două seturi de date, indentarea este corectă și poți verifica singur ce face programul.
 
 Modelul. Este doar o idee: nu îl copia, ci construiește programul tău, cu opțiuni sau mesaje alese de tine. Do-while ține meniul în funcțiune. Variabila n este numărul de scoruri folosite, vectorul are douăzeci de locuri, dar folosim doar primele n. Fiecare opțiune verifică întâi situațiile limită, lista goală sau plină. Sortarea, căutarea și statisticile sunt blocurile din lecțiile șapte, opt și nouă, puse în cazuri de switch.
 
-Prezentarea. Spui într-o propoziție ce face programul, îl rulezi cu un set de date, arăți o secvență din cod și spui ce lecție ilustrează, apoi răspunzi la o întrebare.
+Verificarea. Scrii într-o propoziție ce face programul, îl rulezi cu un set de date, găsești o secvență din cod și verifici ce lecție ilustrează. Dacă ceva nu merge, cauți cauza în Greșeli frecvente.
 
-Mini-testul. Fără să rulezi nimic, scrii pe foaie ce afișează fiecare dintre cele patru secvențe, apoi verifici răspunsurile.
+Mini-testul. Fără să rulezi nimic, prevezi ce afișează fiecare dintre cele patru secvențe, apoi rulezi și verifici răspunsurile.
 
 De făcut azi. Arcada de jocuri. Minim: meniu cu do-while și switch, cu opțiunile adaugă un scor, afișează scorurile și ieșire. Complet: minim, plus statistici, căutare, sortare, verificări pentru lista plină sau goală, antet și comentarii și test cu cel puțin două seturi de date.
 
@@ -28,4 +28,4 @@ Recapitularea modulului. Lecția unu: for și contor. Lecția doi: sumă, produs
 
 Insigna Loop Master. Felicitări! Dacă ai bifat toată lista de verificare, ai primit insigna Loop Master. Ai învățat să repeți acțiuni cu bucle și să lucrezi cu mai multe valori deodată, în vectori. Programele tale pot acum să proceseze sute de date cu aceleași câteva linii de cod.
 
-Tema. Îmbunătățești proiectul cu o singură idee mică. Scrii pe foaie trei lucruri învățate în Modulul doi și unul pe care vrei să îl înțelegi mai bine. Repeți cele cinci programe de recapitulare și le rescrii din memorie. Găsești în lecție și exemple pentru acasă. Bravo, ai terminat Modulul doi!
+Tema. Îmbunătățești proiectul cu o singură idee mică. Scrii ca un comentariu trei lucruri învățate în Modulul doi și unul pe care vrei să îl înțelegi mai bine. Repeți cele cinci programe de recapitulare și le rescrii din memorie. Găsești în lecție și exemple pentru acasă. Bravo, ai terminat Modulul doi!

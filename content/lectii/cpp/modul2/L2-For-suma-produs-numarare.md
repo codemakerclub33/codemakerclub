@@ -13,6 +13,8 @@ La final folosești un **acumulator** ca să aduni valori într-o buclă, un **c
 
 În lecția trecută bucla doar afișa numere. Azi ea ține minte un rezultat care crește de la o rotire la alta: o sumă, o numărătoare sau un produs. Așa calculează un joc scorul total, o aplicație de bani cât ai cheltuit și un program de sport media timpilor.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

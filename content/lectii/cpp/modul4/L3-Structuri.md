@@ -14,6 +14,8 @@ La final întrebi numele și telefonul unui prieten, le păstrezi într-un `Cont
 
 Nu facem încă o listă de contacte. Azi există una sau două variabile de tip `Contact`.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

@@ -14,6 +14,8 @@ La final scoți ultima cifră cu `n % 10`, o tai cu `n / 10` și repeți cât `n
 
 `0` are suma cifrelor 0. Oglinditul lui `120` este `21`, nu `021`: un număr nu începe cu zero.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -70,7 +72,7 @@ Cifrele: 7 2 8 4
 `4827` dă cifra 7 și rămâne `482`. Apoi 2 și rămâne `48`. Apoi 8 și rămâne `4`. Apoi 4 și rămâne `0`. Bucla se oprește. Cifrele ies de la coadă spre cap. După buclă, `n` este 0. Numărul inițial s-a pierdut.
 
 **Încearcă tu (8 min)**  
-- [ ] Pornești de la `305` și scrii cifrele pe foaie înainte să rulezi  
+- [ ] Pornești de la `305` și prevezi cifrele, apoi rulezi și verifici pe ecran  
 - [ ] Salvezi numărul într-o variabilă `copie` înainte de buclă și o afișezi la final  
 - [ ] Pornești de la `7` și spui câte ture face bucla  
 
@@ -107,7 +109,7 @@ int main() {
 `4 + 8 + 2 + 7` este 21. La `100`, zerourile adună 0, deci suma este 1. La `0`, bucla nu pornește și suma rămâne 0. Funcția returnează numărul. Nu îl afișează din interior.
 
 **Încearcă tu (8 min)**  
-- [ ] Calculezi pe foaie suma cifrelor lui `12345`, apoi o verifici în program  
+- [ ] Calculezi cu aplicația **Calculator** suma cifrelor lui `12345`, apoi o verifici în program  
 - [ ] Afișezi `sumaCifrelor(9)` și `sumaCifrelor(10)`  
 - [ ] Salvezi rezultatul într-o variabilă și îl mai aduni cu 1  
 
@@ -355,7 +357,7 @@ Adaugi `numarCifre`, cu `do-while`, ca să numeri și pe `0`. În `main`, după 
 
 ## Temă
 1. Refă **Exemplele 1–6** pe calculatorul tău.  
-2. Calculează pe foaie suma și oglinditul lui `907`, apoi verifică în program.  
+2. Calculează cu aplicația **Calculator** suma și oglinditul lui `907`, apoi verifică în program.  
 3. Scrie `ultimaCifra(int n)`, care returnează `n % 10`.  
 4. Salvează tot ca `Tema_M3L6_Prenume_Nume.cpp`.
 

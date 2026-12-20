@@ -14,6 +14,8 @@ La final harta de pe ecran are doar puncte, un `o` sau un `X`. Litera `N` nu apa
 
 Nu adăugăm a doua navă și nu trage calculatorul. Azi ascundem nava pe care o știi deja.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

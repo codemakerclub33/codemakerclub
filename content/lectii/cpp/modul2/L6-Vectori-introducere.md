@@ -13,6 +13,8 @@ La final declari un vector, știi că primul element are indicele `0`, citești 
 
 Până acum, fiecare valoare avea variabila ei. Pentru 5 piese ai fi scris 5 variabile, pentru 100 de piese, 100. Un **vector** (numit și **tablou**) rezolvă problema: ai **un singur nume** și mai multe valori, fiecare cu **numărul ei de ordine**. Iar cu bucla `for`, pe care o știi deja, treci prin toate valorile cu trei rânduri.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -82,7 +84,7 @@ Acum `g` este o „cutie” cu 5 sertare. Sertarul de la poziția `0` conține `
 **Încearcă tu (5 min)**  
 - [ ] Rulezi programul cu cinci variabile  
 - [ ] Schimbi o greutate și rulezi din nou  
-- [ ] Spui pe foaie de ce nu putem folosi un `for` cu variabilele `g0`, `g1`, `g2`  
+- [ ] Scrii ca un comentariu de ce nu putem folosi un `for` cu variabilele `g0`, `g1`, `g2`  
 
 ### Exemplul 2 — Indicii încep de la 0
 
@@ -118,7 +120,7 @@ Ultimul element are indicele `4`, adică **dimensiunea minus 1**. La un vector c
 **Încearcă tu (10 min)**  
 - [ ] Afișezi elementul de pe poziția `1` și pe cel de pe poziția `3`  
 - [ ] Prevezi ce afișează `g[0] + g[4]`, apoi verifici  
-- [ ] Faci tabelul indicilor pe foaie pentru un vector cu 7 valori  
+- [ ] Afișezi indicii cu `cout` pentru un vector cu 7 valori și verifici pe ecran  
 
 ### Exemplul 3 — Citim și afișăm cu `for`
 
@@ -359,7 +361,7 @@ Mută toate piesele **o poziție la dreapta**, iar ultima piesă ajunge pe prima
 - [ ] Păstrezi ultima valoare într-o variabilă, înainte de mutare  
 - [ ] Mută elementele cu un `for` care merge **de la sfârșit spre început**  
 - [ ] Pui valoarea păstrată pe poziția `0`  
-- [ ] Explici pe foaie de ce nu merge dacă bucla ar merge de la început spre sfârșit  
+- [ ] Rulezi bucla de la început spre sfârșit și verifici pe ecran de ce nu merge  
 
 ---
 

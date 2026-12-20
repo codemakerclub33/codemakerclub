@@ -14,6 +14,8 @@ La final tu tragi o dată, apoi calculatorul trage o dată într-o căsuță lib
 
 Nu jucăm până la capăt. Azi este un schimb: tu, apoi calculatorul.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

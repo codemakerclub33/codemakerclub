@@ -1,6 +1,6 @@
 Lecția nouă din Modulul doi. Recordurile mele. Schimbarea a două valori și sortarea unui vector.
 
-Ai jucat de mai multe ori un joc și ai o listă de scoruri. Cum afli rapid recordul, al doilea scor, al treilea? Pui scorurile în ordine. Astăzi înveți să sortezi un vector, ca un clasament de joc. Fișierul tău este Prenume, linie jos, Nume, linie jos, M doi, L nouă.
+Ai jucat de mai multe ori un joc și ai o listă de scoruri. Cum afli rapid recordul, al doilea scor, al treilea? Pui scorurile în ordine. Astăzi înveți să sortezi un vector, ca un clasament de joc. Fișierul tău este Prenume, linie jos, Nume, linie jos, M doi, L nouă. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Sortarea este peste tot: clasamentul din jocuri, melodiile ordonate după câte ori au fost ascultate, produsele de la cel mai ieftin la cel mai scump. Noi învățăm metoda cea mai ușor de înțeles, sortarea prin selecție: de fiecare dată alegem cea mai mică valoare rămasă și o punem la locul ei.
 
@@ -10,7 +10,7 @@ Exemplul unu. Schimbăm două valori. Gândește-te la două pahare, unul cu suc
 
 Exemplul doi. Un singur pas: cel mai mic ajunge pe primul loc. Cauți poziția celui mai mic element, ca la minim în lecția șapte, dar reții poziția, nu valoarea. Apoi îl schimbi cu primul element. Un singur pas pune un element la locul lui. Repetând pasul pentru pozițiile următoare, tot vectorul se ordonează. Încearcă tu: rulează cu alt vector, adu maximul pe primul loc, schimbând semnul de comparare, și pune cel mai mic element pe ultimul loc.
 
-Exemplul trei. Sortare crescătoare. Repetăm pasul din exemplul doi pentru i egal zero, unu, doi și așa mai departe. La fiecare pas cauți cel mai mic element din partea nesortată, de la i încolo, și îl pui pe poziția i. Este o buclă în altă buclă, ca în lecția cinci. Pentru patruzeci, cincisprezece, șaizeci, douăzeci și cinci, treizeci, rezultatul este cincisprezece, douăzeci și cinci, treizeci, patruzeci, șaizeci. Încearcă tu: sortează șase numere ale tale, fă pe foaie un tabel al pașilor pentru cinci, doi, opt, unu, nouă și sortează un vector care este deja în ordine.
+Exemplul trei. Sortare crescătoare. Repetăm pasul din exemplul doi pentru i egal zero, unu, doi și așa mai departe. La fiecare pas cauți cel mai mic element din partea nesortată, de la i încolo, și îl pui pe poziția i. Este o buclă în altă buclă, ca în lecția cinci. Pentru patruzeci, cincisprezece, șaizeci, douăzeci și cinci, treizeci, rezultatul este cincisprezece, douăzeci și cinci, treizeci, patruzeci, șaizeci. Încearcă tu: sortează șase numere ale tale, afișezi pașii pentru cinci, doi, opt, unu, nouă și sortează un vector care este deja în ordine.
 
 Exemplul patru. Sortare descrescătoare. Singura schimbare față de exemplul trei este semnul comparației. Acum alegi cea mai mare valoare rămasă și o pui înainte. Ordinea se hotărăște dintr-un singur semn. Încearcă tu: sortează șapte numere descrescător, fă programul să citească vectorul de la tastatură și lasă utilizatorul să aleagă ordinea, cu un if.
 

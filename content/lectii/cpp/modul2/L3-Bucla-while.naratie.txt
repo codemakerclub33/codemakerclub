@@ -1,6 +1,6 @@
 Lecția trei din Modulul doi. Codul de la ușă. Bucla while.
 
-Astăzi înveți să repeți ceva atâta timp cât o condiție este adevărată, chiar dacă nu știi dinainte de câte ori. La final construiești o ușă care se deschide doar cu codul corect. Fișierul tău este Prenume, linie jos, Nume, linie jos, M doi, L trei.
+Astăzi înveți să repeți ceva atâta timp cât o condiție este adevărată, chiar dacă nu știi dinainte de câte ori. La final construiești o ușă care se deschide doar cu codul corect. Fișierul tău este Prenume, linie jos, Nume, linie jos, M doi, L trei. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. While, urmat de condiția între paranteze, repetă instrucțiunile cât timp condiția este adevărată. N slash egal zece împarte pe n la zece și păstrează câtul. Semnul și și semnul sau leagă două condiții: și cere ca amândouă să fie adevărate, iar sau cere ca măcar una să fie adevărată.
 

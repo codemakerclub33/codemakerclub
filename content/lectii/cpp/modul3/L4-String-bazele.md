@@ -14,6 +14,8 @@ La final declari un `string`, afli câte caractere are, citești o propoziție c
 
 Numărăm `a`, `e`, `i`, `o`, `u`, mici și mari. Literele `ă`, `â`, `î` nu intră în acest numărător: programul de azi lucrează cu alfabetul simplu, fără diacritice.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

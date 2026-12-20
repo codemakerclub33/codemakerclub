@@ -2,7 +2,7 @@ Lecția unu din Modulul cinci. Harta spațială. O grilă de cinci pe cinci și 
 
 Bătălia spațială se joacă pe o hartă de cinci rânduri și cinci coloane. Azi o desenezi, pui o navă și tragi o dată. Nava se vede, ca să înțelegi harta. De la lecția următoare se ascunde. Fișierul programului este Prenume, linie jos, Nume, linie jos, M cinci, L unu. Este un fișier nou. Jurnalul secret din Modulul patru rămâne salvat.
 
-Ce facem azi. La final harta are douăzeci și cinci de puncte. Nava este litera N, pe rândul doi și coloana trei. Alegi un rând și o coloană. Dacă nimerești nava, punctul devine X și apare Lovit. Dacă nu, devine o literă o mică și apare Rata. Nu trage calculatorul și nu punem mai multe nave. Azi este harta ta și o singură tragere.
+Ce facem azi. La final harta are douăzeci și cinci de puncte. Nava este litera N, pe rândul doi și coloana trei. Alegi un rând și o coloană. Dacă nimerești nava, punctul devine X și apare Lovit. Dacă nu, devine o literă o mică și apare Rata. Nu trage calculatorul și nu punem mai multe nave. Azi este harta ta și o singură tragere. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Push back cu cinci puncte adaugă un rând gol. De cinci ori, harta are cinci rânduri. Rândul doi, coloana trei, este în memorie rândul unu și poziția doi, pentru că numărătoarea pornește de la zero. Arata desenează harta și primește o copie. Tragerea se scrie în main: X dacă ai lovit, o mic dacă ai ratat. Dacă rândul este sub unu sau peste cinci, spui să aleagă între unu și cinci. Arata doar desenează. Dacă schimbi harta în interiorul ei, copia dispare la ieșire.
 

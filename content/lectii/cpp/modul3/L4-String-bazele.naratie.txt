@@ -2,7 +2,7 @@ Lecția patru din Modulul trei. Numărător de vocale și consoane. Primele text
 
 Până acum ai lucrat cu numere. Astăzi un string ține un cuvânt sau o propoziție. Îl citești întreg, treci literă cu literă și numeri vocalele și consoanele. Fișierul tău este Prenume, linie jos, Nume, linie jos, M trei, L patru. Este un fișier nou. Factorialul din lecția trei rămâne salvat.
 
-Ce facem azi. La final declari un string, afli câte caractere are, citești o propoziție cu spații, iei o literă după poziția ei și scrii o funcție care returnează câte vocale sunt. Consoanele sunt literele care nu sunt vocale. Numărăm a, e, i, o, u, mici și mari. Literele ă, â și î nu intră în acest numărător. Programul de azi lucrează cu alfabetul simplu, fără diacritice.
+Ce facem azi. La final declari un string, afli câte caractere are, citești o propoziție cu spații, iei o literă după poziția ei și scrii o funcție care returnează câte vocale sunt. Consoanele sunt literele care nu sunt vocale. Numărăm a, e, i, o, u, mici și mari. Literele ă, â și î nu intră în acest numărător. Programul de azi lucrează cu alfabetul simplu, fără diacritice. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Include string aduce tipul string. Poți scrie un text direct sau îl citești. Lungimea îți spune câte caractere are, inclusiv spațiile. Prima literă este pe poziția zero. Ultima este lungimea minus unu. Getline cu cin citește toată linia, până la Enter.
 

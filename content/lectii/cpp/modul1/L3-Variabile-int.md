@@ -13,6 +13,8 @@ La final știi să declari variabile de tip `int`, să le dai valori, să le afi
 
 Într-un joc, scorul crește, viața scade, nivelul se schimbă. Toate aceste valori sunt păstrate în **variabile**. Fără variabile, un program ar putea doar să afișeze text fix. Cu ele, programul poate să țină minte și să calculeze.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -403,7 +405,7 @@ Trei jucători au scorurile `a`, `b` și `c`. La finalul rundei scorurile se rot
 - [ ] Afișezi cele trei scoruri înainte și după rotație  
 - [ ] Nu se pierde niciun scor (ai nevoie de o variabilă ajutătoare)  
 - [ ] Rotești încă o dată și verifici că după 3 rotații ajungi la valorile de început  
-- [ ] Explici pe foaie, cu o săgeată pentru fiecare pas, de ce nu merge fără variabila ajutătoare
+- [ ] Scrii ca un comentariu, pas cu pas, de ce nu merge fără variabila ajutătoare
 
 ---
 

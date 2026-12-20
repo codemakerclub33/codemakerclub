@@ -2,7 +2,7 @@ Lecția cinci din Modulul cinci. Pe rând. Trageți până nu mai ai nave.
 
 Flota ta are tot două nave ascunse: rândul doi, coloana trei, și rândul patru, coloana cinci. Azi trageți pe rând, tu și calculatorul, până când nu mai rămâne niciun N. Dacă tu le lovești pe amândouă, jocul se oprește înainte de următoarea lui tragere. Fișierul programului este Prenume, linie jos, Nume, linie jos, M cinci, L cinci. Este un fișier nou. Calculatorul din lecția patru rămâne salvat.
 
-Ce facem azi. La final jocul ține mai multe ture. Tu alegi o căsuță, apoi el alege una liberă. Când numărul de nave ajunge la zero, se scrie că flota e scufundată. Cu doi și trei, apoi patru și cinci, el trage o singură dată, la trei și cinci, și tu termini. Srand cu unu rămâne o singură dată, înainte de buclă. N rămâne ascuns în desen.
+Ce facem azi. La final jocul ține mai multe ture. Tu alegi o căsuță, apoi el alege una liberă. Când numărul de nave ajunge la zero, se scrie că flota e scufundată. Cu doi și trei, apoi patru și cinci, el trage o singură dată, la trei și cinci, și tu termini. Srand cu unu rămâne o singură dată, înainte de buclă. N rămâne ascuns în desen. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. While ține o tură cât timp mai există N. Break iese din while după ultima navă, înainte de el. Continue urcă la începutul buclei: la număr greșit sau la căsuță folosită, el nu trage. Mesajul de final spune că flota e scufundată, după ce X a fost pus pe ultimul N. Prima lui pereche, cu srand pe unu, este tot rândul trei și coloana cinci, dacă tu nu ai ocupat-o deja.
 

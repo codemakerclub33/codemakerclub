@@ -13,6 +13,8 @@ La final citești valori cu `cin`, folosești toți cei cinci operatori aritmeti
 
 Până acum, valorile erau scrise în cod, iar la fiecare schimbare trebuia să recompilezi programul. De azi, programul primește datele **de la utilizator** și poate rezolva aceeași problemă pentru orice numere. Așa funcționează și problemele de pe platformele de olimpiadă: programul citește datele și calculează răspunsul.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -223,7 +225,7 @@ La matematică, `7 / 2` este `3,5`. În C++, între două numere `int`, rezultat
 
 **Încearcă tu (10 min)**  
 - [ ] Citești două numere și afișezi cât și rest, în forma `a = b * cat + rest`  
-- [ ] Verifici pe foaie că `29 / 6` și `29 % 6` sunt corecte  
+- [ ] Calculezi cu aplicația **Calculator** `29 / 6` și `29 % 6`, apoi verifici în program  
 - [ ] Prevezi ce afișează `5 + 6 * 2 - 8 / 4`, apoi verifici în program  
 
 ### Probleme cu `/` și `%`
@@ -314,7 +316,7 @@ Citește un număr de **4 cifre** și afișează-l cu cifrele **în ordine inver
 - [ ] Programul afișează cele patru cifre, fiecare pe linia ei  
 - [ ] Afișează apoi numărul inversat: `4321`  
 - [ ] Testezi cu trei numere, de exemplu `1234`, `9080` și `5001`  
-- [ ] Explici pe foaie ce face `n % 10` și ce face `n / 10`
+- [ ] Scrii ca un comentariu ce face `n % 10` și ce face `n / 10`
 
 ---
 

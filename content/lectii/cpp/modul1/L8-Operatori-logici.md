@@ -13,6 +13,8 @@ La final folosești `&&` (și), `||` (sau) și `!` (nu), verifici dacă o valoar
 
 Regulile din viața reală rareori au o singură condiție. „Poți urca în roller coaster dacă ai cel puțin 120 cm **și** ai cel puțin 8 ani.” „Școala e închisă sâmbăta **sau** duminica.” Operatorii logici sunt cleiul care leagă condițiile simple în reguli complete.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -179,7 +181,7 @@ Impar? 1
 Atenție la paranteze: `!(n > 10)` neagă toată comparația. Dacă ai scrie `!n > 10`, ai nega mai întâi pe `n`, ceea ce nu are sens aici. De obicei e mai simplu să scrii direct `n <= 10`, dar `!` este util pe valori `bool` (`if (!major)`).
 
 **Încearcă tu (10 min)**  
-- [ ] Desenezi pe foaie tabelul de adevăr pentru `&&` și `||`, fără să te uiți în lecție  
+- [ ] Refaci în program tabelul de adevăr pentru `&&` și `||`, fără să te uiți în lecție  
 - [ ] Verifici dacă un număr citit este cuprins între 20 și 50  
 - [ ] Verifici dacă o literă citită este `'a'` sau `'A'`  
 
@@ -355,7 +357,7 @@ Anul `1900` se împarte la 4 și la 100, dar nu la 400, deci nu este bisect. Anu
 
 **Încearcă tu (8 min)**  
 - [ ] Testezi anii `2024`, `2100`, `1900` și `2000`  
-- [ ] Scrii regula bisectului în cuvinte, pe foaie, înainte să o scrii în cod  
+- [ ] Scrii regula bisectului în cuvinte, ca un comentariu, înainte să o scrii în cod  
 
 ### Exemplul 8 — Poarta jocului (mini-proiect)
 
@@ -412,17 +414,17 @@ Codul e bun, dar esti prea mic (minim 10 ani).
 | | Ce trebuie să ai |
 |---|---|
 | **Minim** | Un program cu o condiție `&&` și una cu `||` (sau `!`), testat pe 3 cazuri |
-| **Complet** | Minim + o condiție compusă cu paranteze, regula scrisă în cuvinte și tabelul de adevăr al unui operator desenat pe foaie |
+| **Complet** | Minim + o condiție compusă cu paranteze, regula scrisă în cuvinte, ca un comentariu, și tabelul de adevăr al unui operator verificat în program |
 
-Inventează-ți **propria poartă**: un club, un cinema, un joc sau o tabără. Scrie regula în cuvinte pe foaie, apoi în cod. Exemplul 8 este doar un model.
+Inventează-ți **propria poartă**: un club, un cinema, un joc sau o tabără. Scrie regula în cuvinte, ca un comentariu, apoi în cod. Exemplul 8 este doar un model.
 
 **Gata când:**
 - [ ] Programul compilează fără erori  
 - [ ] Are minimum o condiție cu `&&`  
 - [ ] Are minimum o condiție cu `||` sau `!`  
 - [ ] Ai testat pe minimum 3 cazuri (adevărat, fals și unul mixt, la graniță)  
-- [ ] (Complet) Ai o condiție cu paranteze și regula scrisă în cuvinte pe foaie  
-- [ ] (Complet) Ai desenat pe foaie tabelul de adevăr pentru `&&` sau `||`  
+- [ ] (Complet) Ai o condiție cu paranteze și regula scrisă în cuvinte, ca un comentariu  
+- [ ] (Complet) Ai verificat în program tabelul de adevăr pentru `&&` sau `||`  
 - [ ] Fișierul se numește `Prenume_Nume_L8.cpp`
 
 ---
@@ -436,7 +438,7 @@ Citește valorile a **două zaruri** (fiecare între 1 și 6) și decide rezulta
 - [ ] Suma 7 sau 11: „Ai câștigat!”  
 - [ ] Suma 2 sau 12: „Ai pierdut!”  
 - [ ] Orice altă sumă: „Mai încearcă!”  
-- [ ] Testezi cu `3 4`, `6 5`, `1 1`, `6 6`, `2 3` și `0 4` și scrii rezultatele pe foaie
+- [ ] Testezi cu `3 4`, `6 5`, `1 1`, `6 6`, `2 3` și `0 4` și verifici rezultatele pe ecran
 
 ---
 
@@ -450,7 +452,7 @@ Citește valorile a **două zaruri** (fiecare între 1 și 6) și decide rezulta
 | Condiția pare corectă, dar nu merge | `&&` și `||` amestecate fără paranteze | Pune paranteze |
 | Intervalul exclude capătul | `<` în loc de `<=` | Testează valorile de la graniță |
 | `if (!n > 10)` | `!` se aplică lui `n`, nu comparației | `if (!(n > 10))` sau `n <= 10` |
-| Nu se potrivește cu regula din enunț | Ai confundat „și” cu „sau” | Citește condiția în română, cu voce tare |
+| Nu se potrivește cu regula din enunț | Ai confundat „și” cu „sau” | Citește condiția în română și verifică în program |
 | Regula pare greu de citit | Prea multe condiții într-un singur `if` | Împarte în variabile `bool` cu nume clare |
 
 ---

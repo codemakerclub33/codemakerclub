@@ -2,7 +2,7 @@ Lecția cinci din Modulul patru. Meniul bibliotecii. Raftul rămâne deschis.
 
 La biblioteca din lecția patru, cărțile se citeau o dată și programul se închidea. Azi meniul rămâne pe ecran: adaugi o carte, te uiți la raft, mai adaugi una și ieși când vrei. Fișierul programului este Prenume, linie jos, Nume, linie jos, M patru, L cinci. Este un fișier nou. Biblioteca din lecția patru rămâne salvată.
 
-Ce facem azi. La final ai un meniu cu trei opțiuni. Unu adaugă o carte, doi arată raftul, zero închide programul. Vectorul de cărți stă în main, în afara buclei, ca să nu se golească la fiecare alegere. Nu salvăm raftul în fișier. Când programul se termină, cărțile dispar.
+Ce facem azi. La final ai un meniu cu trei opțiuni. Unu adaugă o carte, doi arată raftul, zero închide programul. Vectorul de cărți stă în main, în afara buclei, ca să nu se golească la fiecare alegere. Nu salvăm raftul în fișier. Când programul se termină, cărțile dispar. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Do while arată meniul cel puțin o dată și se oprește la zero. Raftul este declarat înainte de do. Cin cu săgeata citește numărul opțiunii. Cin ignore aruncă Enter-ul lăsat de citirea numărului și stă imediat după ea. Cin clear pornește din nou citirea, dacă ai scris litere în loc de număr. Arata primește o copie și doar afișează. Push back stă în main. Dacă stă într-o funcție care a primit raftul copiat, în main nu apare nimic.
 

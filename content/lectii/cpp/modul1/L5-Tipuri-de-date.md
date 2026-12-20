@@ -13,6 +13,8 @@ La final alegi tipul potrivit pentru fiecare informație, folosești `double`, `
 
 Până acum, toate variabilele au fost `int`. Dar un preț poate fi `7,99` lei, o înălțime poate fi `1,52` m, un nume este text, iar răspunsul la întrebarea „ai terminat tema?” este doar „da” sau „nu”. Alegerea tipului potrivit face programul corect și ușor de înțeles.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -126,7 +128,7 @@ Prima variantă este o greșeală frecventă: variabila e `double`, dar împăr�
 **Încearcă tu (10 min)**  
 - [ ] Citești două numere cu zecimale și afișezi suma și media lor  
 - [ ] Calculezi prețul pentru 3 kg de mere, dacă un kilogram costă 4.5 lei  
-- [ ] Compari `10 / 4` cu `10 / 4.0` și explici pe foaie diferența  
+- [ ] Compari `10 / 4` cu `10 / 4.0` și scrii diferența ca un comentariu  
 
 ### `char`: un singur caracter
 
@@ -399,7 +401,7 @@ Citește o literă mică și codific-o: afișează litera aflată cu **3 poziți
 - [ ] Programul citește un `char` și afișează litera codificată  
 - [ ] Afișează și **majuscula** literei codificate  
 - [ ] Afișează codul ASCII al literei citite și al celei codificate  
-- [ ] Testezi cu `b`, `m` și `t` (nu folosi `x`, `y`, `z`) și scrii rezultatele pe foaie
+- [ ] Testezi cu `b`, `m` și `t` (nu folosi `x`, `y`, `z`) și verifici rezultatele pe ecran
 
 ---
 
@@ -444,7 +446,7 @@ Citește o literă mică și codific-o: afișează litera aflată cu **3 poziți
 2. Scrie un program care citește prețul unui produs (`double`), cantitatea (`int`) și afișează totalul cu 2 zecimale.  
 3. Scrie un program care citește numele tău și afișează fiecare literă din el pe câte un rând, folosind `nume[0]`, `nume[1]`… (pentru un nume de 5 litere).  
 4. Convertește o distanță din kilometri în mile (1 km = 0.621371 mile), citind kilometrii ca `double`.  
-5. Pe foaie: ce tip alegi pentru vârstă, preț, inițială, „e elev?” și numele clasei? Explică alegerea.  
+5. Într-un comentariu: ce tip alegi pentru vârstă, preț, inițială, „e elev?” și numele clasei? Explică alegerea.  
 6. Salvează tot ca `Tema_L5_Prenume_Nume.cpp`.
 
 ### Exemple pentru acasă

@@ -13,6 +13,8 @@ La final știi să verifici dacă o valoare **există** într-un vector, să afl
 
 Căutarea este una dintre cele mai folosite operații: când cauți un contact în telefon, o melodie într-o listă sau un obiect într-un joc, programul trece prin elemente până îl găsește. Metoda se numește **căutare liniară**: te uiți la rând, element cu element.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -128,7 +130,7 @@ Aici folosim `while`, nu `for`. Bucla merge înainte **cât timp** nu am ajuns l
 
 **Încearcă tu (10 min)**  
 - [ ] Cauți primul element, apoi ultimul, apoi unul care nu există  
-- [ ] Faci pe foaie un tabel cu `i` și `c[i]` pentru căutarea lui `9`  
+- [ ] Afișezi `i` și `c[i]` cu `cout` pentru căutarea lui `9` și verifici pe ecran  
 - [ ] Afișezi poziția cu indice de la `0`, apoi cu `+ 1`, și spui care este mai firească  
 
 ### Exemplul 3 — De câte ori apare?

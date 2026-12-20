@@ -13,6 +13,8 @@ La final știi să **schimbi între ele** două valori, să **sortezi** un vecto
 
 Sortarea este peste tot: clasamentul din jocuri, melodiile ordonate după câte ori au fost ascultate, produsele de la cel mai ieftin la cel mai scump. Există mai multe metode, iar noi o învățăm pe cea mai ușor de înțeles: de fiecare dată **alegem cea mai mică valoare** rămasă și o punem la locul ei.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -163,7 +165,7 @@ Bucla exterioară merge până la `n - 1`, pentru că, după ce ultimele două e
 
 **Încearcă tu (15 min)**  
 - [ ] Sortezi un vector de 6 numere ale tale  
-- [ ] Faci pe foaie un tabel ca cel de mai sus pentru `5 2 8 1 9`  
+- [ ] Afișezi pașii cu `cout` pentru `5 2 8 1 9` și verifici pe ecran  
 - [ ] Sortezi un vector care este deja în ordine și vezi că rămâne la fel  
 
 ### Exemplul 4 — Sortare descrescătoare

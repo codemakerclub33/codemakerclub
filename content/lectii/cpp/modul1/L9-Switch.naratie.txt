@@ -1,12 +1,12 @@
 Lecția nouă din Modulul unu. Meniul cafenelei. Instrucțiunea switch.
 
-Astăzi înveți instrucțiunea potrivită pentru meniuri: alegi o opțiune numerotată, iar programul execută exact acțiunea ei. Fișierul tău este Prenume, linie jos, Nume, linie jos, L nouă.
+Astăzi înveți instrucțiunea potrivită pentru meniuri: alegi o opțiune numerotată, iar programul execută exact acțiunea ei. Fișierul tău este Prenume, linie jos, Nume, linie jos, L nouă. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Switch, cu o variabilă între paranteze, alege o acțiune după valoarea ei. Case, urmat de o valoare și de două puncte, marchează acțiunea pentru valoarea respectivă. Break oprește switch-ul după acțiune. Default este acțiunea pentru orice altă valoare.
 
 Exemplul unu. Structura switch. Programul calculează valoarea dintre paranteze și sare la case-ul potrivit. Executăm instrucțiunile până la break. Dacă niciun case nu se potrivește, se execută default. Încearcă tu: fă un meniu cu trei opțiuni, testează o opțiune invalidă și adaugă un case nou.
 
-Exemplele doi și trei. Break și grupări. Dacă uiți break, programul continuă în case-ul următor, ca o cascadă. Se numește fall-through și este cea mai frecventă greșeală la switch. Regula este să pui break la finalul fiecărui case. Mai multe case-uri puse unul sub altul, fără instrucțiuni între ele, duc la aceeași acțiune și se comportă ca un sau. Încearcă tu: scoate intenționat un break și explică pe foaie ce apare în plus, apoi grupează lunile pe anotimpuri.
+Exemplele doi și trei. Break și grupări. Dacă uiți break, programul continuă în case-ul următor, ca o cascadă. Se numește fall-through și este cea mai frecventă greșeală la switch. Regula este să pui break la finalul fiecărui case. Mai multe case-uri puse unul sub altul, fără instrucțiuni între ele, duc la aceeași acțiune și se comportă ca un sau. Încearcă tu: scoți intenționat un break și verifici pe ecran ce apare în plus, apoi grupează lunile pe anotimpuri.
 
 Exemplele patru și cinci. Switch cu char. Pentru un caracter, valoarea din case se scrie între apostrofuri. Poți grupa litera mică și litera mare, ca meniul să răspundă la amândouă. Încearcă tu: fă un meniu cu litere, cu s pentru start, p pentru pauză și x pentru ieșire, și verifică dacă o literă citită este vocală.
 

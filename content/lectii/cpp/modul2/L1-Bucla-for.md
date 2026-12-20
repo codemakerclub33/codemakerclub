@@ -13,6 +13,8 @@ La final folosești bucla `for` ca să repeți o instrucțiune de câte ori vrei
 
 Până acum, programele tale făceau fiecare lucru o singură dată. Dacă voiai 5 rânduri la fel, scriai 5 linii. Dacă voiai 100, scriai 100. De azi folosești o **buclă**: scrii instrucțiunea o dată și îi spui câte repetări vrei. Așa funcționează numărătoarea unui joc, cele 60 de cadre pe secundă ale unui film sau scorul care crește la fiecare nivel.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -159,7 +161,7 @@ Pas cu pas:
 Rândul „Gata, bucla s-a terminat.” este după acolade, deci se afișează o singură dată, după buclă.
 
 **Încearcă tu (10 min)**  
-- [ ] Faci același tabel pe foaie pentru `for (int i = 2; i <= 6; i++)`  
+- [ ] Afișezi valorile lui `i` cu `cout` pentru `for (int i = 2; i <= 6; i++)` și verifici pe ecran  
 - [ ] Scrii programul și verifici dacă ai prevăzut bine ieșirea  
 - [ ] Muți linia „Gata” în interiorul acoladelor și observi ce se întâmplă  
 

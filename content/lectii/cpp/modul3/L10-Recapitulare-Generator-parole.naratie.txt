@@ -2,7 +2,7 @@ Lecția zece din Modulul trei. Generator de parole. Funcții, text și un număr
 
 Astăzi legi ce ai învățat în modul. O funcție întoarce o literă, alta o cifră, iar a treia le adună într-un string. La final ai o parolă de lungimea aleasă de tine. Fișierul tău este Prenume, linie jos, Nume, linie jos, M trei, L zece. Este un fișier nou. Clinica din lecția nouă rămâne salvată.
 
-Ce facem azi. La final, programul citește o lungime între patru și doisprezece, pornește srand o singură dată și afișează o parolă din litere mici și cifre. Parola este un text, nu un număr. Rand îl știi de la zaruri. String îl știi de la vocale și de la oglindă. Azi le pui în aceleași funcții.
+Ce facem azi. La final, programul citește o lungime între patru și doisprezece, pornește srand o singură dată și afișează o parolă din litere mici și cifre. Parola este un text, nu un număr. Rand îl știi de la zaruri. String îl știi de la vocale și de la oglindă. Azi le pui în aceleași funcții. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în Greșeli frecvente, la finalul lecției.
 
 Instrucțiuni noi azi. Litera mică se face din a, plus restul împărțirii la douăzeci și șase. Cifra, ca semn, se face din caracterul zero, plus restul împărțirii la zece. Textul pornește gol și crește prin lipire. Restul se calculează înainte de adunare, deci rezultatul este litera. Dacă pui litera într-un int și o afișezi, pe ecran apare codul, nu litera.
 

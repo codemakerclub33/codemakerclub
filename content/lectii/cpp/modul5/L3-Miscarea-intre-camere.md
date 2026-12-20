@@ -14,6 +14,8 @@ La final numeri câte `N` mai sunt în memorie. O lovitură schimbă un `N` în 
 
 Nu trage calculatorul. Navele stau pe locurile scrise în cod.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

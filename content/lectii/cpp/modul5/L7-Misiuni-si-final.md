@@ -14,6 +14,8 @@ La final pornești bătălia, tragi o dată și alegi `0`. Programul scrie ambel
 
 `srand(1)` se cheamă o singură dată, după ce hărțile sunt în memorie. La fiecare pornire șirul o ia de la capăt. Căsuța deja scrisă în fișier se sare.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)

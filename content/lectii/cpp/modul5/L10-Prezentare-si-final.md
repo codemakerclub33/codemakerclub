@@ -14,6 +14,8 @@ La final prezentarea are două porniri. Prima scrie `2` și `2`, apoi după `1` 
 
 `prezinta` primește o copie. Nu schimbă hărțile și nu arată `N`.
 
+Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+
 ---
 
 ## Planul orei (120 minute)
@@ -33,10 +35,10 @@ La final prezentarea are două porniri. Prima scrie `2` și `2`, apoi după `1` 
 | Ce scriem | Ce face | Exemplu |
 |-----------|---------|---------|
 | `void prezinta(Batalie b)` | Titlul și cele două numere | primește o copie |
-| `Batalia spatiala` | Prima linie pe care o citești tare | fără locul navelor |
-| `cateNave(b.hartaTa)` | Navele tale, spuse publicului | `cateNave(b.hartaLui)` sunt ale lui |
-| desenul cu puncte | Ce vede sala | în fișier, pe același rând, stă `N` |
-| ordinea vorbirii | `noua`, `deschide`, `puneSemn`, `alege`, `salveaza` | la urmă `gata`, când o flotă e 0 |
+| `Batalia spatiala` | Prima linie de pe ecran | fără locul navelor |
+| `cateNave(b.hartaTa)` | Navele tale, afișate pe ecran | `cateNave(b.hartaLui)` sunt ale lui |
+| desenul cu puncte | Ce vezi pe ecran | în fișier, pe același rând, stă `N` |
+| ordinea funcțiilor | `noua`, `deschide`, `puneSemn`, `alege`, `salveaza` | la urmă `gata`, când o flotă e 0 |
 
 ---
 
@@ -112,11 +114,11 @@ Batalia spatiala
 ..N..
 ```
 
-Primele trei linii sunt pentru sală: titlul și cele două flote. Rândul desenat este numai puncte. Ultima linie este memoria, `..N..`, și o arăți doar dacă deschizi fișierul. `prezinta` a primit o copie: după ea, `b` tot are `N`.
+Primele trei linii sunt pe ecran: titlul și cele două flote. Rândul desenat este numai puncte. Ultima linie este memoria, `..N..`, și o arăți doar dacă deschizi fișierul. `prezinta` a primit o copie: după ea, `b` tot are `N`.
 
 **Încearcă tu (8 min)**  
 - [ ] Schimbi un `N` în `X` înainte de `prezinta` și vezi cifra  
-- [ ] Spui de ce sala nu aude rândul și coloana  
+- [ ] Verifici pe ecran de ce nu apare rândul și coloana  
 - [ ] Afișezi `b.hartaTa[1]` și după `prezinta`, tot `..N..`  
 
 ### Exemplul 2 — După o lovitură
@@ -183,7 +185,7 @@ Batalia spatiala
 1
 ```
 
-Ai lovit nava lui de pe rândul 1. `prezinta` spune 2 nave ale tale și 1 a lui. Nu scrie `X` și nu scrie căsuța. Publicul află că mai are o navă, nu unde este.
+Ai lovit nava lui de pe rândul 1. `prezinta` spune 2 nave ale tale și 1 a lui. Nu scrie `X` și nu scrie căsuța. Pe ecran vezi că mai are o navă, nu unde este.
 
 **Încearcă tu (8 min)**  
 - [ ] Pui `X` și pe rândul 5 și citești 2 și 0  
@@ -368,7 +370,7 @@ Batalia spatiala
 1
 ```
 
-Asta este tura din fața sălii: tu lovești rândul 1 coloana 1, el ratează la 3 și 5. Apoi `prezinta` închide turul cu 2 și 1. `alege` nu spune unde sunt navele tale.
+Asta este tura de pe ecran: tu lovești rândul 1 coloana 1, el ratează la 3 și 5. Apoi `prezinta` închide turul cu 2 și 1. `alege` nu spune unde sunt navele tale.
 
 **Încearcă tu (8 min)**  
 - [ ] Pui `o` pe rândul 3 coloana 5 înainte de `alege` și vezi 4 și 4  
@@ -800,9 +802,9 @@ A doua oară cifrele sunt 2 și 1. Închizi la 5 și 5. El nu mai trage.
 | `gata` | Este adevărat când o flotă are 0 nave. |
 
 **Încearcă tu (12 min)**  
-- [ ] Ții prezentarea de două ori, cu aceleași taste  
+- [ ] Rulezi programul de două ori, cu aceleași taste  
 - [ ] La a doua pornire arăți rândul `..N..` din fișier  
-- [ ] Spui cele șapte funcții fără să te uiți în cod  
+- [ ] Verifici cele șapte funcții fără să te uiți în cod  
 
 ---
 
@@ -811,7 +813,7 @@ A doua oară cifrele sunt 2 și 1. Închizi la 5 și 5. El nu mai trage.
 | | Ce trebuie să ai |
 |---|---|
 | **Minim** | `prezinta` scrie titlul și cele două numere. Nu scrie rândul și coloana navelor |
-| **Complet** | Minim + o tură, `0`, a doua pornire și închiderea la `5` și `5`. Spui funcțiile în ordine |
+| **Complet** | Minim + o tură, `0`, a doua pornire și închiderea la `5` și `5`. Verifici funcțiile în ordine |
 
 **Gata când:**
 - [ ] Programul compilează fără erori  
@@ -921,11 +923,11 @@ Numele sunt fișa pe care o citești. Loviturile sunt doar pe harta lui, deci ul
 
 | Ce vezi | Cauza | Corect |
 |---------|-------|--------|
-| Sala vede `N` pe hartă | Ai scris rândul din memorie, nu desenul | `prezinta` scrie doar numere. Desenul înlocuiește `N` cu punct |
+| Pe ecran apare `N` pe hartă | Ai scris rândul din memorie, nu desenul | `prezinta` scrie doar numere. Desenul înlocuiește `N` cu punct |
 | Cifrele sunt 2 și 2 și după lovitură | `prezinta` a fost chemată înainte de `puneSemn` | Întâi semnul, apoi `prezinta` |
 | La a doua pornire tot 2 și 2 | Fișierul nu a fost citit | `Batalie incarcata.` și `X` rămas pe harta lui |
 | `Gata.` apare din prima | O flotă e deja 0, sau ai chemat `gata` pe o copie golită | `gata` după lovituri, pe bătălia din `main` |
-| Vorbești funcțiile în altă ordine | Fișa nu e cea din bonus | `noua`, `deschide`, `puneSemn`, `alege`, `salveaza` |
+| Verifici funcțiile în altă ordine | Fișa nu e cea din bonus | `noua`, `deschide`, `puneSemn`, `alege`, `salveaza` |
 | Ultima cifră este 0 | Ai numărat flota lui | După `Gata.`, cifra este `cateNave` pe harta ta |
 
 ---
@@ -951,8 +953,8 @@ Numele sunt fișa pe care o citești. Loviturile sunt doar pe harta lui, deci ul
 
 ## Temă
 1. Refă **Exemplele 1–6** pe calculatorul tău.  
-2. Ține prezentarea o dată, cu cele două porniri.  
-3. Rulează bonusul și citește fișa tare.  
+2. Rulezi programul o dată, cu cele două porniri.  
+3. Rulează bonusul și verifici fișa pe ecran.  
 4. Salvează tot ca `Tema_M5L10_Prenume_Nume.cpp`.
 
 ### Exemple pentru acasă
@@ -1161,4 +1163,4 @@ Gata.
 ---
 
 ## Ce urmează
-Modulul 5 se încheie aici. Cu programul de azi prezinți bătălia: o tură, salvare, a doua pornire, și spui ce face fiecare funcție.
+Modulul 5 se încheie aici. Cu programul de azi verifici bătălia singur: o tură, salvare, a doua pornire, și verifici ce face fiecare funcție.
