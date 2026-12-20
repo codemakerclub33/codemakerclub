@@ -69,6 +69,8 @@ După **E**, mișcă mouse-ul și dai click, sau scrii o distanță: **E Z 2 Ent
 - [ ] Ai extrudat fața de sus cu **E Z 1 Enter** și apoi ai anulat cu **Ctrl + Z**  
 - [ ] Ai încercat **Esc** după **E** și ai văzut că nu rămâne totul ca la început  
 
+![Schița turnului de castel, văzută din față: bază, trunchi, balcon, gol și creneluri](/blender/turn-castel-m2-l3-schita.png)
+
 ### 3) Turnul în trei pași
 Cu fața de sus selectată:
 1. **E Z 3 Enter**: turnul crește.  

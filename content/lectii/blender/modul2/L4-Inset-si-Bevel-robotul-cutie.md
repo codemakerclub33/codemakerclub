@@ -75,6 +75,8 @@ Pentru colțuri (vârfuri) există **Ctrl + Shift + B**.
 - [ ] Pe un cub nou, cu **A** selectezi toate muchiile și faci **Ctrl + B**  
 - [ ] Cu rotița schimbi segmentele de la 1 la 3 și vezi diferența  
 
+![Schița robotului cutie, văzută din față: corp, cap, ochi, gură, antenă, brațe și butoane](/blender/robot-cutie-m2-l4-schita.png)
+
 ### 3) Corpul și capul
 Șterge cubul de start și adaugă un **Cube**. Valorile sunt pentru panoul **N** (Scale și Location):
 
