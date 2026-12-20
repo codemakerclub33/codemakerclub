@@ -11,7 +11,7 @@ import {
 } from '@/lib/accesScoala'
 import { idsPlatiAutodidact, platiVizibileScolii } from '@/lib/platiAutodidact'
 import { MOD_ATELIER, MOD_PLAN, type ModFacturare } from '@/lib/planScoala'
-import { asiguraInghetToateScolile, ingheataLunaCurentaManual, mesajPlanLipsa, planDinAzi } from '@/lib/planScoalaDb'
+import { asiguraInghetToateScolile, mesajPlanLipsa, planDinAzi } from '@/lib/planScoalaDb'
 import { aziRomania } from '@/lib/planScoala'
 
 const UUID = /^[0-9a-f-]{36}$/i
@@ -206,7 +206,6 @@ export async function listScoliAction(): Promise<
 export async function adaugaScoalaAction(
   numeBrut: string,
   modBrut: string = MOD_ATELIER,
-  ingheataLunaCurenta = false,
 ): Promise<{ ok: true; id: string } | { ok: false; error: string }> {
   const gate = await requireAdmin()
   if (!gate.ok) return gate
@@ -223,10 +222,6 @@ export async function adaugaScoalaAction(
   if (error || !data) {
     if (error?.message.includes('scoli_nume_idx')) return { ok: false, error: 'Există deja o școală cu acest nume.' }
     return { ok: false, error: mesajPlanLipsa(error?.message ?? '') ?? mesajDb(error?.message ?? 'Nu am putut salva școala.') }
-  }
-  if (mod === MOD_PLAN && ingheataLunaCurenta) {
-    const inghet = await ingheataLunaCurentaManual(admin, data.id, azi)
-    if (!inghet.ok) return inghet
   }
   return { ok: true, id: data.id }
 }
