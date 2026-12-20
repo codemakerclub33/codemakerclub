@@ -273,6 +273,7 @@ export default function LoginForm() {
                 <label className="block text-sm font-medium text-slate-700 mb-1.5">PIN</label>
                 <input
                   required
+                  type="password"
                   inputMode="numeric"
                   pattern="[0-9]{4,6}"
                   maxLength={6}

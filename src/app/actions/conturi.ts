@@ -4,8 +4,9 @@ import { listeazaTotiUtilizatorii, gasesteUtilizatorDupaEmail } from '@/lib/supa
 import { createAdminClient } from '@/lib/supabase/admin'
 import { createClient } from '@/lib/supabase/server'
 import { elevAuthEmail, elevAuthPassword, isSupabaseAdminConfigured, isSupabaseConfigured } from '@/lib/supabase/env'
-import { genereazaParola, genereazaPin, mesajWhatsAppLogin } from '@/lib/authHelpers'
+import { genereazaParola, genereazaPin, genereazaSecretAuthElev, mesajWhatsAppLogin } from '@/lib/authHelpers'
 import { sincronizeazaContParinte } from '@/lib/contParinte'
+import { mesajResetParinteAltuia, profesorPoateFolosiParinte } from '@/lib/parinteAcces'
 
 function isUuid(id: string): boolean {
   return /^[0-9a-f-]{36}$/i.test(id)
@@ -33,7 +34,7 @@ async function verificaAcces(cursantId: string) {
       .maybeSingle()
     if (!link) return { ok: false as const, error: 'Nu ai acces la acest cursant.' }
   }
-  return { ok: true as const, admin }
+  return { ok: true as const, admin, rol: profile.rol, userId: auth.user.id }
 }
 
 export type ConturiCursantResult =
@@ -83,14 +84,21 @@ export async function resetPinElevAction(cursantId: string): Promise<ResetPinRes
   const elevUser = await gasesteUtilizatorDupaEmail(admin, elevEmail)
   if (!elevUser) return { ok: false, error: 'Contul elevului nu a fost găsit în Auth.' }
 
-  const pin = genereazaPin(4)
+  const pin = genereazaPin(6)
+  const authParola = genereazaSecretAuthElev()
   const { error: updErr } = await admin.auth.admin.updateUserById(elevUser.id, {
-    password: elevAuthPassword(pin),
+    password: authParola,
   })
   if (updErr) return { ok: false, error: updErr.message }
-  await admin
+  const { error: pinErr } = await admin
     .from('cursanti_pin')
-    .upsert({ cursant_id: cursantId, pin, actualizat_la: new Date().toISOString() })
+    .upsert({ cursant_id: cursantId, pin, auth_parola: authParola, actualizat_la: new Date().toISOString() })
+  if (pinErr && /auth_parola/i.test(pinErr.message)) {
+    await admin
+      .from('cursanti_pin')
+      .upsert({ cursant_id: cursantId, pin, actualizat_la: new Date().toISOString() })
+    await admin.auth.admin.updateUserById(elevUser.id, { password: elevAuthPassword(pin) })
+  }
 
   const mesaj = mesajWhatsAppLogin({
     prenume: cursant.prenume,
@@ -117,13 +125,37 @@ export async function resetParolaParinteAction(cursantId: string): Promise<Reset
     .maybeSingle()
   if (error || !cursant) return { ok: false, error: error?.message ?? 'Cursant inexistent.' }
 
-  let parinteId = (await gasesteUtilizatorDupaEmail(admin, cursant.email_parinte))?.id ?? null
+  const { data: legatura } = await admin
+    .from('parinte_cursanti')
+    .select('parinte_id')
+    .eq('cursant_id', cursantId)
+    .maybeSingle()
+  let parinteId = legatura?.parinte_id ?? (await gasesteUtilizatorDupaEmail(admin, cursant.email_parinte))?.id ?? null
+
+  if (parinteId && acces.rol === 'profesor') {
+    const { data: copiiParinte } = await admin.from('parinte_cursanti').select('cursant_id').eq('parinte_id', parinteId)
+    const { data: copiiProfesor } = await admin
+      .from('profesor_cursanti')
+      .select('cursant_id')
+      .eq('profesor_id', acces.userId)
+    if (
+      !profesorPoateFolosiParinte({
+        rol: 'profesor',
+        copiiParinteIds: (copiiParinte ?? []).map(c => c.cursant_id),
+        copiiProfesorIds: (copiiProfesor ?? []).map(c => c.cursant_id),
+      })
+    ) {
+      return { ok: false, error: mesajResetParinteAltuia() }
+    }
+  }
 
   if (!parinteId) {
     // Emailul din fișă nu are încă cont (de exemplu a fost schimbat): îl legăm/creăm acum.
     const sync = await sincronizeazaContParinte(admin, cursantId, cursant.email_parinte, {
       creeaza: true,
       numeCursant: cursant.nume,
+      rolActor: acces.rol,
+      profesorId: acces.rol === 'profesor' ? acces.userId : undefined,
     })
     if (!sync.ok) return { ok: false, error: sync.error }
     if (sync.actiune === 'creat' && sync.parola) return { ok: true, parola: sync.parola }

@@ -106,8 +106,8 @@ export default function AdaugaCursantForm() {
       setError('Username-ul copilului e obligatoriu.')
       return
     }
-    if (!/^\d{4}$/.test(pin.trim())) {
-      setError('PIN-ul copilului trebuie să aibă exact 4 cifre.')
+    if (!/^\d{6}$/.test(pin.trim())) {
+      setError('PIN-ul copilului trebuie să aibă exact 6 cifre.')
       return
     }
     if (parolaParinte.trim().length < 6) {
@@ -308,14 +308,15 @@ export default function AdaugaCursantForm() {
               />
             </label>
             <label className="block">
-              <span className="text-sm font-medium text-slate-700 mb-1.5 block">PIN (4 cifre) *</span>
+              <span className="text-sm font-medium text-slate-700 mb-1.5 block">PIN (6 cifre) *</span>
               <input
+                type="password"
                 value={pin}
-                onChange={e => setPin(e.target.value.replace(/\D/g, '').slice(0, 4))}
+                onChange={e => setPin(e.target.value.replace(/\D/g, '').slice(0, 6))}
                 className="w-full rounded-xl border border-slate-200 bg-white px-4 py-2.5 font-mono text-slate-900 outline-none focus:border-blue-500 tracking-widest"
-                placeholder="1234"
+                placeholder="123456"
                 inputMode="numeric"
-                maxLength={4}
+                maxLength={6}
                 autoComplete="off"
                 required
               />
@@ -340,7 +341,7 @@ export default function AdaugaCursantForm() {
             <span className="text-sm font-medium text-slate-700 mb-1.5 block">Parolă *</span>
             <div className="flex gap-2">
               <input
-                type="text"
+                type="password"
                 value={parolaParinte}
                 onChange={e => setParolaParinte(e.target.value)}
                 className="flex-1 rounded-xl border border-slate-200 bg-white px-4 py-2.5 font-mono text-slate-900 outline-none focus:border-blue-500"

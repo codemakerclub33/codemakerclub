@@ -444,7 +444,7 @@ export default function ScoalaDetaliu({ scoalaId }: { scoalaId: string }) {
                   <span className="text-sm font-medium text-slate-700 mb-1.5 block">Parolă nouă</span>
                   <div className="flex gap-2">
                     <input
-                      type="text"
+                      type="password"
                       value={parolaNoua}
                       onChange={e => setParolaNoua(e.target.value)}
                       className="flex-1 rounded-xl border border-slate-200 px-4 py-2.5 font-mono text-sm"
@@ -521,7 +521,7 @@ export default function ScoalaDetaliu({ scoalaId }: { scoalaId: string }) {
                 <span className="text-sm font-medium text-slate-700 mb-1.5 block">Parolă</span>
                 <div className="flex gap-2">
                   <input
-                    type="text"
+                    type="password"
                     value={contParola}
                     onChange={e => setContParola(e.target.value)}
                     className="flex-1 rounded-xl border border-slate-200 px-4 py-2.5 font-mono text-sm"

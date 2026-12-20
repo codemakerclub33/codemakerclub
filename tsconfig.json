@@ -30,5 +30,5 @@
     ".next/dev/types/**/*.ts",
     "**/*.mts"
   ],
-  "exclude": ["node_modules", "src/lib/accesScoala.test.ts", "src/lib/platiAutodidact.test.ts", "src/lib/planScoala.test.ts", "src/lib/incasariDashboard.test.ts"]
+  "exclude": ["node_modules", "src/lib/accesScoala.test.ts", "src/lib/platiAutodidact.test.ts", "src/lib/planScoala.test.ts", "src/lib/incasariDashboard.test.ts", "src/lib/parinteAcces.test.ts", "src/lib/planCopil.test.ts", "src/lib/pauzaCopil.test.ts"]
 }

@@ -7,6 +7,7 @@ import {
   aziRomania,
   MOD_ATELIER,
   MOD_PLAN,
+  lunaDinZi,
   poatePunePauzaCursuri,
   scoalaPoateInregistraPlataPlan,
   sumaPlataValida,
@@ -20,10 +21,10 @@ import {
   citesteScoalaPlan,
   mesajPlanLipsa,
   planDinAzi,
-  scoalaPlanPentruCopil,
-  scoalaPlanPentruProfesor,
+  citesteScoalaPlanPentruCopil,
+  profesorBlocatDePauza,
 } from '@/lib/planScoalaDb'
-import { lunaDinZi } from '@/lib/planScoala'
+import { pauzaSeRidicaDupaPlata } from '@/lib/pauzaCopil'
 
 const UUID = /^[0-9a-f-]{36}$/i
 const DATA_ISO = /^\d{4}-\d{2}-\d{2}$/
@@ -226,11 +227,15 @@ export async function inregistreazaPlataPlanAction(input: {
     .eq('stare', 'scadenta')
   if (error) return { ok: false, error: mesajPlanLipsa(error.message) ?? error.message }
 
-  const { error: pauzaErr } = await admin
-    .from('scoli')
-    .update({ pauza_cursuri: false, pauza_cursuri_la: null })
-    .eq('id', input.scoalaId)
-  if (pauzaErr) return { ok: false, error: mesajPlanLipsa(pauzaErr.message) ?? pauzaErr.message }
+  const dupa = await citesteLuniPlan(admin, input.scoalaId)
+  if (!dupa.ok) return dupa
+  if (pauzaSeRidicaDupaPlata(dupa.luni)) {
+    const { error: pauzaErr } = await admin
+      .from('scoli')
+      .update({ pauza_cursuri: false, pauza_cursuri_la: null })
+      .eq('id', input.scoalaId)
+    if (pauzaErr) return { ok: false, error: mesajPlanLipsa(pauzaErr.message) ?? pauzaErr.message }
+  }
   return { ok: true }
 }
 
@@ -262,18 +267,22 @@ export async function starePauzaCursuriAction(): Promise<
   if (!cine.ok) return cine
   const admin = createAdminClient()
   if (cine.rol === 'profesor') {
-    const scoala = await scoalaPlanPentruProfesor(admin, cine.userId)
-    const pauza = Boolean(scoala && scoala.mod_facturare === MOD_PLAN && scoala.pauza_cursuri)
+    const pauza = await profesorBlocatDePauza(admin, cine.userId)
+    if (!pauza.ok) return { ok: true, pauza: true, mesaj: 'Cursurile școlii sunt în pauză până la înregistrarea plății. Datele, grupele și istoricul rămân.' }
     return {
       ok: true,
-      pauza,
-      mesaj: pauza
+      pauza: pauza.blocat,
+      mesaj: pauza.blocat
         ? 'Cursurile școlii sunt în pauză până la înregistrarea plății. Datele, grupele și istoricul rămân.'
         : null,
     }
   }
   if (cine.rol === 'elev' && cine.cursantId) {
-    const scoala = await scoalaPlanPentruCopil(admin, cine.cursantId)
+    const citita = await citesteScoalaPlanPentruCopil(admin, cine.cursantId)
+    if (!citita.ok) {
+      return { ok: true, pauza: true, mesaj: 'Lecțiile sunt în pauză. Contul rămâne deschis.' }
+    }
+    const scoala = citita.scoala
     const pauza = Boolean(scoala && scoala.mod_facturare === MOD_PLAN && scoala.pauza_cursuri)
     return {
       ok: true,

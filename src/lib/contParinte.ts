@@ -1,7 +1,8 @@
 import type { SupabaseClient } from '@supabase/supabase-js'
-import { listeazaTotiUtilizatorii, gasesteUtilizatorDupaEmail } from '@/lib/supabase/authUsers'
+import { listeazaTotiUtilizatorii } from '@/lib/supabase/authUsers'
 import type { Database } from '@/lib/supabase/types'
 import { genereazaParola } from '@/lib/authHelpers'
+import { mesajParinteAltuia, profesorPoateFolosiParinte } from '@/lib/parinteAcces'
 
 type Admin = SupabaseClient<Database>
 
@@ -15,11 +16,27 @@ export type SincronizareParinte =
  * - altfel, dacă părintele vechi are doar acest copil → îi schimbă emailul (își păstrează parola);
  * - altfel, dacă `creeaza` e true → creează un cont nou cu parolă generată (returnată în `parola`).
  */
+async function copiiAiParintelui(admin: Admin, parinteId: string, email: string): Promise<string[]> {
+  const { data: legaturi } = await admin.from('parinte_cursanti').select('cursant_id').eq('parinte_id', parinteId)
+  const ids = new Set((legaturi ?? []).map(l => l.cursant_id as string))
+  const { data: dupaEmail } = await admin
+    .from('cursanti')
+    .select('id')
+    .ilike('email_parinte', email.replace(/[\\%_]/g, '\\$&'))
+  for (const c of dupaEmail ?? []) ids.add(c.id as string)
+  return [...ids]
+}
+
+async function copiiAiProfesorului(admin: Admin, profesorId: string): Promise<string[]> {
+  const { data } = await admin.from('profesor_cursanti').select('cursant_id').eq('profesor_id', profesorId)
+  return (data ?? []).map(l => l.cursant_id as string)
+}
+
 export async function sincronizeazaContParinte(
   admin: Admin,
   cursantId: string,
   emailNou: string,
-  opts: { creeaza: boolean; numeCursant: string },
+  opts: { creeaza: boolean; numeCursant: string; rolActor?: string; profesorId?: string },
 ): Promise<SincronizareParinte> {
   const email = emailNou.trim().toLowerCase()
   const useri = await listeazaTotiUtilizatorii(admin)
@@ -42,6 +59,19 @@ export async function sincronizeazaContParinte(
     const { data: rol } = await admin.from('profile').select('rol').eq('id', existent.id).maybeSingle()
     if (rol && rol.rol !== 'parinte') {
       return { ok: false, error: 'Emailul acesta aparține unui cont de personal. Folosește emailul părintelui.' }
+    }
+    if (opts.rolActor === 'profesor' && opts.profesorId) {
+      const copiiParinte = (await copiiAiParintelui(admin, existent.id, email)).filter(id => id !== cursantId)
+      const copiiProfesor = await copiiAiProfesorului(admin, opts.profesorId)
+      if (
+        !profesorPoateFolosiParinte({
+          rol: 'profesor',
+          copiiParinteIds: copiiParinte,
+          copiiProfesorIds: copiiProfesor,
+        })
+      ) {
+        return { ok: false, error: mesajParinteAltuia() }
+      }
     }
     if (legati.includes(existent.id) && legati.length === 1) {
       return { ok: true, userId: existent.id, actiune: 'neschimbat' }

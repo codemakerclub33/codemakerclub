@@ -398,6 +398,17 @@ export async function puneProfesorInScoalaAction(
   }
   const { error } = await admin.from('profile').update({ scoala_id: scoalaId }).eq('id', profesorId)
   if (error) return { ok: false, error: mesajDb(error.message) }
+  // Copiii creați de profesor înainte să intre în școală: îi mută adminul, odată cu asignarea.
+  const { data: mele } = await admin.from('profesor_cursanti').select('cursant_id').eq('profesor_id', profesorId)
+  const meleIds = (mele ?? []).map(l => l.cursant_id)
+  if (meleIds.length > 0) {
+    await admin
+      .from('cursanti')
+      .update({ scoala_id: scoalaId })
+      .eq('creat_de', profesorId)
+      .is('scoala_id', null)
+      .in('id', meleIds)
+  }
   return { ok: true }
 }
 
@@ -713,18 +724,6 @@ export async function grupeleMeleAction(): Promise<
   const gate = await requireProfesorCuScoala()
   if (!gate.ok) return { ok: true, data: null }
   const admin = createAdminClient()
-  const { data: mele } = await admin.from('profesor_cursanti').select('cursant_id').eq('profesor_id', gate.userId)
-  const meleIds = (mele ?? []).map(l => l.cursant_id)
-  if (meleIds.length > 0) {
-    // Copiii adăugați de el înainte să fie pus în școală intră acum în școală.
-    await admin
-      .from('cursanti')
-      .update({ scoala_id: gate.scoalaId })
-      .eq('creat_de', gate.userId)
-      .is('scoala_id', null)
-      .in('id', meleIds)
-  }
-
   const [{ data: scoala }, { data: grupe }, { data: legaturi }] = await Promise.all([
     admin.from('scoli').select('nume').eq('id', gate.scoalaId).maybeSingle(),
     admin.from('grupe').select('id, nume').eq('scoala_id', gate.scoalaId).eq('profesor_id', gate.userId).order('nume'),
@@ -825,6 +824,9 @@ export async function profesorPuneCopilAction(
   if (copil.scoala_id && copil.scoala_id !== gate.scoalaId) {
     return { ok: false, error: 'Copilul este la altă școală.' }
   }
+  if (!copil.scoala_id) {
+    return { ok: false, error: 'Copilul de atelier se mută în școală doar de admin.' }
+  }
 
   if (grupaId) {
     const { data: grupa } = await admin
@@ -839,7 +841,7 @@ export async function profesorPuneCopilAction(
 
   const { error } = await admin
     .from('cursanti')
-    .update({ grupa_id: grupaId, scoala_id: gate.scoalaId })
+    .update({ grupa_id: grupaId })
     .eq('id', cursantId)
   if (error) return { ok: false, error: mesajDb(error.message) }
   return { ok: true }

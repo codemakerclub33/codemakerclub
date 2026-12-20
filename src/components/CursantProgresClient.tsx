@@ -15,7 +15,6 @@ import InscrieriCursuriPanel from '@/components/InscrieriCursuriPanel'
 import { getProgresCursantAction, type ProgresCursantData } from '@/app/actions/progres'
 import { isSupabaseConfiguredClient } from '@/lib/supabase/publicFlag'
 import { getSession } from '@/lib/auth'
-import { starePauzaCursuriAction } from '@/app/actions/planScoala'
 
 interface Cursant {
   id: string
@@ -50,7 +49,7 @@ export default function CursantProgresClient({ cursant }: { cursant: Cursant }) 
   const [remoteLoading, setRemoteLoading] = useState(useSupabase)
   const ani = varstaAni(cursant.data_nastere)
   const doarCitire = getSession()?.rol === 'scoala'
-  const [pauzaCursuri, setPauzaCursuri] = useState(false)
+  const pauzaCursuri = Boolean(remote?.pauza_scoala) && getSession()?.rol === 'profesor'
 
   const refreshRemote = useCallback(async () => {
     if (!useSupabase) return
@@ -62,13 +61,6 @@ export default function CursantProgresClient({ cursant }: { cursant: Cursant }) 
   useEffect(() => {
     void refreshRemote()
   }, [refreshRemote])
-
-  useEffect(() => {
-    if (!useSupabase || getSession()?.rol !== 'profesor') return
-    void starePauzaCursuriAction().then(r => {
-      if (r.ok) setPauzaCursuri(r.pauza)
-    })
-  }, [useSupabase])
 
   // Profesorii asignați (doar cursanți reali)
   const [profesori, setProfesori] = useState<string[] | null>(null)
@@ -266,6 +258,7 @@ export default function CursantProgresClient({ cursant }: { cursant: Cursant }) 
                   : null
                 : undefined
             }
+            ascundeAlerteSold={Boolean(remote?.plan_scoala) || doarCitire}
           />
         </div>
       </div>
@@ -277,6 +270,7 @@ export default function CursantProgresClient({ cursant }: { cursant: Cursant }) 
           cursantId={cursant.id}
           onChange={refreshAll}
           inscrieriActive={useSupabase ? inscrieriActiveSet : undefined}
+          readOnly={pauzaCursuri}
         />
       )}
 
@@ -342,6 +336,7 @@ export default function CursantProgresClient({ cursant }: { cursant: Cursant }) 
                       module={curs.module.map(m => ({ id: m.id, nume: m.nume }))}
                       value={modulActivId}
                       onChange={refreshAll}
+                      disabled={pauzaCursuri}
                     />
 
                   {curs.module.map(modul => {

@@ -9,8 +9,13 @@ import { mesajSedinteEpuizate } from '@/lib/notificari'
 import { trimiteEmailSedinteEpuizateReal } from '@/lib/emailResend'
 import { calculeazaSoldCursant } from '@/lib/soldSedinte'
 import { ziBucurestiISO } from '@/lib/ziBucuresti'
-import { copilPoateDeschideLectii, profesorPoateBifaProgres } from '@/lib/planScoala'
-import { scoalaPlanPentruCopil, scoalaPlanPentruProfesor } from '@/lib/planScoalaDb'
+import { copilPoateDeschideLectii } from '@/lib/planScoala'
+import { citesteScoalaPlanPentruCopil } from '@/lib/planScoalaDb'
+import {
+  alertaSedinteEpuizatePlan,
+  soldAfisatPlan,
+  trebuieConsumSedintaPlan,
+} from '@/lib/planCopil'
 
 function isUuid(id: string): boolean {
   return /^[0-9a-f-]{36}$/i.test(id)
@@ -54,8 +59,9 @@ async function verificaAcces(
       .maybeSingle()
     if (!link) return { ok: false, error: 'Nu ai acces la acest cursant.' }
     if (mode === 'write') {
-      const scoala = await scoalaPlanPentruProfesor(client, auth.user.id)
-      if (!profesorPoateBifaProgres({ rol: 'profesor', scoala })) {
+      const citita = await citesteScoalaPlanPentruCopil(client, cursantId)
+      if (!citita.ok) return { ok: false, error: 'Cursurile școlii sunt în pauză. Nu poți bifa progresul.' }
+      if (!copilPoateDeschideLectii(citita.scoala)) {
         return { ok: false, error: 'Cursurile școlii sunt în pauză. Nu poți bifa progresul.' }
       }
     }
@@ -138,6 +144,8 @@ export type ProgresCursantData = {
   procente_cursuri?: Record<string, number>
   /** Copilul nu deschide lecțiile cât școala pe plan e în pauză. Părintele tot vede progresul. */
   pauza_scoala?: boolean
+  /** Copilul e într-o școală pe plan: pachetul părintelui e opțional. */
+  plan_scoala?: boolean
 }
 
 function procenteCursuri(
@@ -205,6 +213,10 @@ export async function getProgresCursantAction(
     autodidactRows = data ?? []
   }
 
+  const cititaScoala = await citesteScoalaPlanPentruCopil(client, cursantId)
+  const scoalaCopil = cititaScoala.ok ? cititaScoala.scoala : null
+  const planScoala = Boolean(scoalaCopil && scoalaCopil.mod_facturare === 'plan')
+
   let ab: ProgresCursantData['abonament'] = null
   const aboActiv = (abonamente ?? []).find(a => a.activ) ?? null
   const areConsum = (sedinte ?? []).some(s => s.consuma_sedinta)
@@ -215,14 +227,15 @@ export async function getProgresCursantAction(
       id: aboActiv?.id ?? oarecare?.id ?? '',
       tip: aboActiv?.tip ?? oarecare?.tip ?? 'lunar',
       sedinte_incluse: sold.sedintePlate,
-      sedinte_ramase: sold.sold,
+      sedinte_ramase: soldAfisatPlan({ scoala: scoalaCopil, sold: sold.sold }) ?? sold.sold,
     }
   }
 
   const esteScoala = acces.rol === 'scoala'
   const procente = esteScoala ? procenteCursuri(inscrieri ?? [], progres ?? []) : null
-  const scoalaCopil = acces.rol === 'elev' ? await scoalaPlanPentruCopil(client, cursantId) : null
-  const pauzaScoala = acces.rol === 'elev' && !copilPoateDeschideLectii(scoalaCopil)
+  const pauzaScoala =
+    (acces.rol === 'elev' || acces.rol === 'parinte' || acces.rol === 'profesor') &&
+    (!cititaScoala.ok || !copilPoateDeschideLectii(scoalaCopil))
 
   return {
     ok: true,
@@ -234,7 +247,8 @@ export async function getProgresCursantAction(
       sedinte: esteScoala ? [] : (sedinte ?? []),
       autodidact: autodidactRows,
       ...(procente ?? {}),
-      ...(acces.rol === 'elev' ? { pauza_scoala: pauzaScoala } : {}),
+      pauza_scoala: pauzaScoala,
+      plan_scoala: planScoala,
     },
   }
 }
@@ -329,6 +343,10 @@ export async function bifareLectieAction(cursantId: string, lectieId: string): P
     .maybeSingle()
   if (!cursant) return empty({ error: 'Cursant inexistent.' })
 
+  const cititaScoala = await citesteScoalaPlanPentruCopil(client, cursantId)
+  if (!cititaScoala.ok) return empty({ error: 'Cursurile școlii sunt în pauză. Nu poți bifa progresul.' })
+  const scoalaCopil = cititaScoala.scoala
+
   const { data: existing } = await client
     .from('progres')
     .select('id, bifat, sedinta_id, consum_sedinta_aplicat')
@@ -358,7 +376,8 @@ export async function bifareLectieAction(cursantId: string, lectieId: string): P
         .eq('consuma_sedinta', true),
     ])
     if (!(toateAbo ?? []).length && !(toateSedinte ?? []).length) return null
-    return calculeazaSoldCursant(cursantId, toateAbo ?? [], toateSedinte ?? []).sold
+    const sold = calculeazaSoldCursant(cursantId, toateAbo ?? [], toateSedinte ?? []).sold
+    return soldAfisatPlan({ scoala: scoalaCopil, sold })
   }
 
   if (currentlyBifat) {
@@ -414,6 +433,13 @@ export async function bifareLectieAction(cursantId: string, lectieId: string): P
       if (existentAzi) {
         sedintaId = existentAzi.id
         consumNou = false
+      } else if (
+        !trebuieConsumSedintaPlan({
+          scoala: scoalaCopil,
+          soldInainte: await soldCursantFn(),
+        })
+      ) {
+        consumNou = false
       } else {
         // Consumul se înregistrează MEREU (chiar fără abonament activ → sold negativ)
         const { data: noua, error: sedErr } = await client
@@ -456,7 +482,7 @@ export async function bifareLectieAction(cursantId: string, lectieId: string): P
     }
 
     ramase = await soldCursantFn()
-    alertaSold = ramase !== null && ramase <= 0
+    alertaSold = alertaSedinteEpuizatePlan({ scoala: scoalaCopil, sold: ramase })
 
     if (alertaSold && consumNou) {
       whatsappMesaj = mesajSedinteEpuizate(cursant.prenume, ramase)

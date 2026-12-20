@@ -203,6 +203,7 @@ export default function AbonamenteLista({
                 an,
                 plati: platiPerioada,
                 cursanti,
+                pentru: getSession()?.rol === 'scoala' ? getSession()?.nume : undefined,
               })
             }
             className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900 text-white text-sm font-medium hover:bg-slate-800 transition-colors"

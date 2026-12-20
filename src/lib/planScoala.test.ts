@@ -153,6 +153,11 @@ describe('plată și pauză', () => {
   it('părintele vede progresul deja făcut și în pauză', () => {
     assert.equal(parintePoateVedeaProgres(), true)
   })
+
+  it('plata ridică pauza doar când nu mai e nicio lună scadentă', () => {
+    assert.equal(lunaArePlataRestanta([{ stare: 'platita' }, { stare: 'scadenta' }]), true)
+    assert.equal(lunaArePlataRestanta([{ stare: 'platita' }]), false)
+  })
 })
 
 describe('card datorie pe dashboard-ul școlii', () => {

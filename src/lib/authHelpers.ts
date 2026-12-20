@@ -39,6 +39,18 @@ export function genereazaParola(len = 8): string {
   return s
 }
 
+/** Parolă Auth a elevului, independentă de PIN (min. 6 caractere). */
+export function genereazaSecretAuthElev(): string {
+  return `ckp-${genereazaParola(24)}`
+}
+
+export function pinEgal(a: string, b: string): boolean {
+  if (a.length !== b.length) return false
+  let diff = 0
+  for (let i = 0; i < a.length; i++) diff |= a.charCodeAt(i) ^ b.charCodeAt(i)
+  return diff === 0
+}
+
 /** Număr românesc pentru wa.me: doar cifre, cu prefix 40 (07xx, +407xx, 00407xx, 7xx). */
 export function numarWhatsApp(telefon: string | null | undefined): string {
   let cifre = (telefon ?? '').replace(/\D/g, '')

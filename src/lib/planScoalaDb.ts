@@ -11,6 +11,7 @@ import {
   type ModFacturare,
   type ScoalaPlanStare,
 } from '@/lib/planScoala'
+import { profesorBlocatDePauzaCopiilor } from '@/lib/pauzaCopil'
 
 type Admin = ReturnType<typeof createAdminClient>
 
@@ -175,9 +176,7 @@ export async function scoalaPlanPentruProfesor(
   admin: Admin,
   profesorId: string,
 ): Promise<ScoalaPlanStare | null> {
-  const { data: profil } = await admin.from('profile').select('scoala_id').eq('id', profesorId).maybeSingle()
-  if (!profil?.scoala_id) return null
-  const citita = await citesteScoalaPlan(admin, profil.scoala_id)
+  const citita = await citesteScoalaPlanPentruProfesor(admin, profesorId)
   return citita.ok ? citita.scoala : null
 }
 
@@ -185,10 +184,60 @@ export async function scoalaPlanPentruCopil(
   admin: Admin,
   cursantId: string,
 ): Promise<ScoalaPlanStare | null> {
-  const { data: copil } = await admin.from('cursanti').select('scoala_id').eq('id', cursantId).maybeSingle()
-  if (!copil?.scoala_id) return null
-  const citita = await citesteScoalaPlan(admin, copil.scoala_id)
+  const citita = await citesteScoalaPlanPentruCopil(admin, cursantId)
   return citita.ok ? citita.scoala : null
+}
+
+export async function citesteScoalaPlanPentruProfesor(
+  admin: Admin,
+  profesorId: string,
+): Promise<{ ok: true; scoala: ScoalaPlanStare | null } | { ok: false; error: string }> {
+  const { data: profil, error } = await admin.from('profile').select('scoala_id').eq('id', profesorId).maybeSingle()
+  if (error) return { ok: false, error: error.message }
+  if (!profil?.scoala_id) return { ok: true, scoala: null }
+  const citita = await citesteScoalaPlan(admin, profil.scoala_id)
+  if (!citita.ok) return citita
+  return { ok: true, scoala: citita.scoala }
+}
+
+export async function citesteScoalaPlanPentruCopil(
+  admin: Admin,
+  cursantId: string,
+): Promise<{ ok: true; scoala: ScoalaPlanStare | null } | { ok: false; error: string }> {
+  const { data: copil, error } = await admin.from('cursanti').select('scoala_id').eq('id', cursantId).maybeSingle()
+  if (error) return { ok: false, error: error.message }
+  if (!copil) return { ok: false, error: 'Copilul nu a fost găsit.' }
+  if (!copil.scoala_id) return { ok: true, scoala: null }
+  const citita = await citesteScoalaPlan(admin, copil.scoala_id)
+  if (!citita.ok) return citita
+  return { ok: true, scoala: citita.scoala }
+}
+
+export async function profesorBlocatDePauza(
+  admin: Admin,
+  profesorId: string,
+): Promise<{ ok: true; blocat: boolean } | { ok: false; error: string }> {
+  const { data: links, error } = await admin
+    .from('profesor_cursanti')
+    .select('cursant_id')
+    .eq('profesor_id', profesorId)
+  if (error) return { ok: false, error: error.message }
+  const ids = (links ?? []).map(l => l.cursant_id)
+  const scoalaProfesor = await citesteScoalaPlanPentruProfesor(admin, profesorId)
+  if (!scoalaProfesor.ok) return scoalaProfesor
+  if (ids.length === 0) {
+    return { ok: true, blocat: profesorBlocatDePauzaCopiilor({ scoliCopii: [], scoalaProfesor: scoalaProfesor.scoala }) }
+  }
+  const scoliCopii: Array<ScoalaPlanStare | null> = []
+  for (const id of ids) {
+    const citita = await citesteScoalaPlanPentruCopil(admin, id)
+    if (!citita.ok) return citita
+    scoliCopii.push(citita.scoala)
+  }
+  return {
+    ok: true,
+    blocat: profesorBlocatDePauzaCopiilor({ scoliCopii, scoalaProfesor: scoalaProfesor.scoala }),
+  }
 }
 
 export function planDinAzi(mod: ModFacturare, azi: string = aziRomania()): {

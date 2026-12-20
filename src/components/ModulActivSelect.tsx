@@ -12,6 +12,7 @@ interface Props {
   value: string | null
   onChange: () => void
   cursNume: string
+  disabled?: boolean
 }
 
 function isUuid(id: string): boolean {
@@ -25,12 +26,14 @@ export default function ModulActivSelect({
   value,
   onChange,
   cursNume,
+  disabled = false,
 }: Props) {
   const useSupabase = isSupabaseConfiguredClient() && isUuid(cursantId)
   const [error, setError] = useState<string | null>(null)
   const selected = module.find(m => m.id === value)
 
   const onSelect = async (modulId: string) => {
+    if (disabled) return
     setError(null)
     if (useSupabase) {
       const result = await setModulActivAction(cursantId, inscriereId, modulId)
@@ -58,6 +61,7 @@ export default function ModulActivSelect({
           className="w-full border border-sky-200 rounded-xl px-3 py-2.5 text-sm font-medium bg-white text-slate-800 focus:outline-none focus:ring-2 focus:ring-sky-300"
           value={value ?? ''}
           onChange={e => void onSelect(e.target.value)}
+          disabled={disabled}
         >
           <option value="" disabled>
             — Alege modulul —

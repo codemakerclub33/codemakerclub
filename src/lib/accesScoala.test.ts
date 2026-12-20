@@ -50,6 +50,12 @@ describe('acces școală', () => {
     assert.equal(poateVedeaCursant(scoalaA, copilA), true)
   })
 
+  it('profesorul nu mută un copil de atelier în grupa școlii', () => {
+    const copilAtelier = { id: 'copil-atelier', scoalaId: null }
+    assert.equal(poateMutaCopilIntreGrupe(profesorA, copilAtelier, grupaA), false)
+    assert.equal(poateMutaCopilIntreGrupe(profesorA, copilA, grupaA), false)
+  })
+
   it('școala mută un copil doar între grupele ei', () => {
     assert.equal(poateMutaCopilIntreGrupe(scoalaA, copilA, grupaA), true)
     assert.equal(poateMutaCopilIntreGrupe(scoalaA, copilA, grupaB), false)

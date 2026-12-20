@@ -14,6 +14,7 @@ import { defaultModulPentruCurs } from '@/lib/curriculum'
 import {
   genereazaParola,
   genereazaPin,
+  genereazaSecretAuthElev,
   genereazaUsername,
 } from '@/lib/authHelpers'
 import { TERMENI_VERSIUNE } from '@/lib/termeni'
@@ -120,10 +121,10 @@ export async function adaugaCursantAction(
     return { ok: false, error: 'Username invalid (2–32 caractere: a-z, 0-9, . _ -).' }
   }
 
-  const pin =
-    input.pin && /^\d{4,6}$/.test(input.pin.trim())
-      ? input.pin.trim()
-      : genereazaPin(4)
+  if (input.pin && input.pin.trim() && !/^\d{6}$/.test(input.pin.trim())) {
+    return { ok: false, error: 'PIN-ul copilului trebuie să aibă exact 6 cifre.' }
+  }
+  const pin = input.pin && /^\d{6}$/.test(input.pin.trim()) ? input.pin.trim() : genereazaPin(6)
 
   const admin = createAdminClient()
 
@@ -178,9 +179,10 @@ export async function adaugaCursantAction(
 
   // Cont elev (email intern + PIN ca parolă derivată)
   const elevEmail = elevAuthEmail(username)
+  const authParola = genereazaSecretAuthElev()
   const { data: elevAuth, error: elevAuthErr } = await admin.auth.admin.createUser({
     email: elevEmail,
-    password: elevAuthPassword(pin),
+    password: authParola,
     email_confirm: true,
     app_metadata: { rol: 'elev', cursant_id: cursant.id },
     user_metadata: { username, prenume, nume },
@@ -208,7 +210,13 @@ export async function adaugaCursantAction(
   }
 
   // PIN vizibil pentru staff (tabel separat, fără acces pentru elev/părinte)
-  await admin.from('cursanti_pin').upsert({ cursant_id: cursant.id, pin })
+  const { error: pinErr } = await admin
+    .from('cursanti_pin')
+    .upsert({ cursant_id: cursant.id, pin, auth_parola: authParola })
+  if (pinErr && /auth_parola/i.test(pinErr.message)) {
+    await admin.from('cursanti_pin').upsert({ cursant_id: cursant.id, pin })
+    await admin.auth.admin.updateUserById(elevAuth.user.id, { password: elevAuthPassword(pin) })
+  }
 
   // Cont părinte: reutilizează dacă există deja
   let parolaParinte = input.parola_parinte?.trim() || ''
@@ -359,6 +367,8 @@ export async function usernameDisponibilAction(username: string): Promise<boolea
   const { data: authUser } = await supabaseAuth.auth.getUser()
   if (!authUser.user) return false
   const admin = createAdminClient()
+  const { data: profil } = await admin.from('profile').select('rol').eq('id', authUser.user.id).maybeSingle()
+  if (profil?.rol !== 'admin' && profil?.rol !== 'profesor') return false
   const { data } = await admin.from('cursanti').select('id').eq('username', u).maybeSingle()
   return !data
 }
@@ -645,6 +655,8 @@ export async function updateCursantAction(
     const sync = await sincronizeazaContParinte(admin, cursantId, email, {
       creeaza: false,
       numeCursant: nume,
+      rolActor: profile.rol,
+      profesorId: profile.rol === 'profesor' ? auth.user.id : undefined,
     })
     if (!sync.ok) return { ok: false, error: sync.error }
   }
@@ -752,8 +764,25 @@ export async function setProfesoriCursantAction(
   const { data: me } = await admin.from('profile').select('rol').eq('id', auth.user.id).maybeSingle()
   if (me?.rol !== 'admin') return { ok: false, error: 'Doar adminul poate asigna profesori.' }
 
+  const ids = [...new Set(profesorIds.filter(Boolean))]
+  if (ids.length > 0) {
+    const { data: profesori } = await admin.from('profile').select('id, rol, scoala_id').in('id', ids)
+    if ((profesori ?? []).length !== ids.length || (profesori ?? []).some(p => p.rol !== 'profesor')) {
+      return { ok: false, error: 'Alege doar profesori existenți.' }
+    }
+    const { data: copil } = await admin.from('cursanti').select('scoala_id').eq('id', cursantId).maybeSingle()
+    if (!copil) return { ok: false, error: 'Cursantul nu a fost găsit.' }
+    if (copil.scoala_id) {
+      if ((profesori ?? []).some(p => p.scoala_id !== copil.scoala_id)) {
+        return { ok: false, error: 'Profesorul trebuie să fie din școala copilului.' }
+      }
+    } else if ((profesori ?? []).some(p => p.scoala_id)) {
+      return { ok: false, error: 'Un profesor de școală nu poate fi legat de un copil de atelier.' }
+    }
+  }
+
   await admin.from('profesor_cursanti').delete().eq('cursant_id', cursantId)
-  const rows = profesorIds.filter(Boolean).map(profesor_id => ({
+  const rows = ids.map(profesor_id => ({
     profesor_id,
     cursant_id: cursantId,
   }))
