@@ -42,6 +42,8 @@ Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Gr
 
 ## Pas cu pas
 
+![Schița căsuței, văzută din față: acoperiș, corp, ușă, ferestre, coș de fum și pământ](/blender/casuta-l6-schita.png)
+
 ### 1) Corpul casei
 Cubul de start e mare de **2×2×2**. Îl transformi într-o căsuță mai lată:
 
