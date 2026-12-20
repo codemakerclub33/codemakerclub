@@ -2,11 +2,9 @@ import { createAdminClient } from '@/lib/supabase/admin'
 import {
   aziRomania,
   calculeazaPlanScoala,
-  cheieLuna,
   lunaDinZi,
   MOD_ATELIER,
   MOD_PLAN,
-  poateInghetaLunaCurenta,
   scoalaEstePePlan,
   trebuieInghetAutomat,
   type LunaPlan,
@@ -173,30 +171,6 @@ export async function asiguraInghetToateScolile(
   return { ok: true, inghetate }
 }
 
-export async function ingheataLunaCurentaManual(
-  admin: Admin,
-  scoalaId: string,
-  azi: string = aziRomania(),
-): Promise<{ ok: true } | { ok: false; error: string }> {
-  const citita = await citesteScoalaPlan(admin, scoalaId)
-  if (!citita.ok) return citita
-  const { an, luna } = lunaDinZi(azi)
-  let deja = false
-  try {
-    deja = await lunaInghetata(admin, scoalaId, an, luna)
-  } catch (e) {
-    return { ok: false, error: e instanceof Error ? e.message : 'Nu am putut citi luna.' }
-  }
-  if (!poateInghetaLunaCurenta({ scoala: citita.scoala, azi, lunaDejaInghetata: deja })) {
-    return { ok: false, error: 'Luna curentă nu mai poate fi înghețată acum.' }
-  }
-  const scris = await scrieInghet(admin, scoalaId, azi)
-  if (!scris.ok) return scris
-  const { error } = await admin.from('scoli').update({ inghet_manual_luna: null }).eq('id', scoalaId)
-  if (error) return { ok: false, error: mesajPlanLipsa(error.message) ?? error.message }
-  return { ok: true }
-}
-
 export async function scoalaPlanPentruProfesor(
   admin: Admin,
   profesorId: string,
@@ -224,6 +198,5 @@ export function planDinAzi(mod: ModFacturare, azi: string = aziRomania()): {
   if (!scoalaEstePePlan({ mod_facturare: mod })) {
     return { plan_din: null, inghet_manual_luna: null }
   }
-  const { an, luna } = lunaDinZi(azi)
-  return { plan_din: azi, inghet_manual_luna: cheieLuna(an, luna) }
+  return { plan_din: azi, inghet_manual_luna: null }
 }

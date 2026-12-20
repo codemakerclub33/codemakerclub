@@ -10,7 +10,6 @@ import {
 import { LUNI_RO } from '@/lib/incasari'
 import type { PlanScoalaEcran } from '@/app/actions/planScoala'
 import {
-  ingheataLunaCurentaAction,
   inregistreazaPlataPlanAction,
   punePauzaCursuriAction,
   schimbaModFacturareAction,
@@ -131,7 +130,6 @@ export default function PlanScoalaBloc({
   onDone: () => Promise<void>
 }) {
   const [mod, setMod] = useState<ModFacturare>(plan.mod_facturare)
-  const [ingheata, setIngheata] = useState(false)
   const [error, setError] = useState<string | null>(null)
   const restante = plan.luni.filter(l => l.stare === 'scadenta')
   const neplatit = restante.reduce((s, l) => s + l.total, 0)
@@ -152,7 +150,6 @@ export default function PlanScoalaBloc({
             void schimbaModFacturareAction({
               scoalaId: plan.scoalaId,
               mod,
-              ingheataLunaCurenta: mod === 'plan' && ingheata,
             }).then(async r => {
               if (!r.ok) setError(r.error)
               else await onDone()
@@ -171,10 +168,7 @@ export default function PlanScoalaBloc({
             </select>
           </label>
           {mod === 'plan' && plan.mod_facturare !== 'plan' ? (
-            <label className="text-sm text-slate-600 flex items-center gap-2 pb-2">
-              <input type="checkbox" checked={ingheata} onChange={e => setIngheata(e.target.checked)} />
-              Îngheață luna curentă o dată
-            </label>
+            <p className="text-sm text-slate-500 pb-2">Prima sumă apare pe 1 ale lunii următoare.</p>
           ) : null}
           <button type="submit" className="text-sm font-semibold bg-slate-900 text-white rounded-xl px-4 py-2">
             Salvează modul
@@ -194,10 +188,7 @@ export default function PlanScoalaBloc({
       {plan.mod_facturare === 'plan' ? (
         <>
           {plan.prima_luna_asteapta_inghet ? (
-            <p className="text-sm text-slate-600 mb-4">
-              Prima sumă apare după îngheț. Fără înghețarea lunii curente, prima sumă apare pe 1 ale lunii
-              următoare.
-            </p>
+            <p className="text-sm text-slate-600 mb-4">Prima sumă apare pe 1 ale lunii următoare.</p>
           ) : null}
 
           {plan.luna_curenta ? (
@@ -219,21 +210,6 @@ export default function PlanScoalaBloc({
                 <p className="text-xl font-bold text-slate-900">{leiPlan(plan.luna_curenta.total)}</p>
               </div>
             </div>
-          ) : null}
-
-          {admin && plan.poate_ingheta_luna_curenta ? (
-            <button
-              type="button"
-              className="mb-4 text-sm font-semibold text-blue-600 hover:underline"
-              onClick={() => {
-                void ingheataLunaCurentaAction(plan.scoalaId).then(async r => {
-                  if (!r.ok) setError(r.error)
-                  else await onDone()
-                })
-              }}
-            >
-              Îngheață luna curentă
-            </button>
           ) : null}
 
           {admin && restante.length > 0 && !plan.pauza_cursuri ? (

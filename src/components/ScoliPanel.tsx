@@ -39,7 +39,6 @@ export default function ScoliPanel() {
   const [esteScoala, setEsteScoala] = useState<boolean | null>(null)
   const [nume, setNume] = useState('')
   const [mod, setMod] = useState<'atelier' | 'plan'>('atelier')
-  const [ingheata, setIngheata] = useState(false)
   const [error, setError] = useState<string | null>(null)
   const [saving, setSaving] = useState(false)
 
@@ -87,7 +86,7 @@ export default function ScoliPanel() {
     e.preventDefault()
     setError(null)
     setSaving(true)
-    const r = await adaugaScoalaAction(nume, mod, mod === 'plan' && ingheata)
+    const r = await adaugaScoalaAction(nume, mod)
     setSaving(false)
     if (!r.ok) {
       setError(r.error)
@@ -95,7 +94,6 @@ export default function ScoliPanel() {
     }
     setNume('')
     setMod('atelier')
-    setIngheata(false)
     await refresh()
   }
 
@@ -168,10 +166,7 @@ export default function ScoliPanel() {
               </select>
             </label>
             {mod === 'plan' ? (
-              <label className="flex items-center gap-2 text-sm text-slate-600">
-                <input type="checkbox" checked={ingheata} onChange={e => setIngheata(e.target.checked)} />
-                Îngheață luna curentă o dată. Altfel prima sumă apare pe 1 ale lunii următoare.
-              </label>
+              <p className="text-sm text-slate-500">Prima sumă apare pe 1 ale lunii următoare.</p>
             ) : null}
             <button
               type="submit"

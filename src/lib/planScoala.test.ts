@@ -7,7 +7,6 @@ import {
   numaraCopiiScolii,
   parintePoateVedeaProgres,
   pauzaPornesteLaScadenta,
-  poateInghetaLunaCurenta,
   poatePunePauzaCursuri,
   profesorPoateBifaProgres,
   profesorPoateDeschideLectii,
@@ -77,15 +76,15 @@ describe('îngheț lunar', () => {
     )
   })
 
-  it('școala trecută pe plan pe 20 decembrie nu primește suma lunii, fără îngheț manual', () => {
-    const noua = { ...plan, plan_din: '2026-12-20', inghet_manual_luna: '2026-12' }
+  it('școala pusă pe plan pe 20 decembrie primește prima sumă pe 1 ale lunii următoare', () => {
+    const noua = { ...plan, plan_din: '2026-12-20', inghet_manual_luna: null }
     assert.equal(
       trebuieInghetAutomat({ scoala: noua, azi: '2026-12-20', lunaDejaInghetata: false }),
       false,
     )
     assert.equal(
-      poateInghetaLunaCurenta({ scoala: noua, azi: '2026-12-20', lunaDejaInghetata: false }),
-      true,
+      trebuieInghetAutomat({ scoala: noua, azi: '2026-12-31', lunaDejaInghetata: false }),
+      false,
     )
     assert.equal(
       trebuieInghetAutomat({ scoala: noua, azi: '2027-01-01', lunaDejaInghetata: false }),

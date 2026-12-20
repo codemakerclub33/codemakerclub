@@ -65,10 +65,6 @@ export function primaZiLuna(an: number, luna: number): string {
   return `${an}-${String(luna).padStart(2, '0')}-01`
 }
 
-export function cheieLuna(an: number, luna: number): string {
-  return `${an}-${String(luna).padStart(2, '0')}`
-}
-
 export function estePrimaZiLuna(ziISO: string): boolean {
   return lunaDinZi(ziISO).zi === 1
 }
@@ -101,18 +97,6 @@ export function trebuieInghetAutomat(opts: {
   const prima = primaZiLuna(an, luna)
   if (!opts.scoala.plan_din || opts.scoala.plan_din > prima) return false
   return opts.azi >= prima
-}
-
-/** La trecerea pe plan, adminul poate îngheța luna curentă o singură dată. */
-export function poateInghetaLunaCurenta(opts: {
-  scoala: ScoalaPlanStare
-  azi: string
-  lunaDejaInghetata: boolean
-}): boolean {
-  if (!scoalaEstePePlan(opts.scoala)) return false
-  if (opts.lunaDejaInghetata) return false
-  const { an, luna } = lunaDinZi(opts.azi)
-  return opts.scoala.inghet_manual_luna === cheieLuna(an, luna)
 }
 
 export function sumaPlataValida(suma: number, totalInghetat: number): boolean {

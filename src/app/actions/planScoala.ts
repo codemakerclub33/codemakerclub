@@ -7,7 +7,6 @@ import {
   aziRomania,
   MOD_ATELIER,
   MOD_PLAN,
-  poateInghetaLunaCurenta,
   poatePunePauzaCursuri,
   scoalaPoateInregistraPlataPlan,
   sumaPlataValida,
@@ -19,7 +18,6 @@ import {
   asiguraInghetToateScolile,
   citesteLuniPlan,
   citesteScoalaPlan,
-  ingheataLunaCurentaManual,
   mesajPlanLipsa,
   planDinAzi,
   scoalaPlanPentruCopil,
@@ -35,7 +33,6 @@ export type PlanScoalaEcran = {
   nume: string
   mod_facturare: ModFacturare
   pauza_cursuri: boolean
-  poate_ingheta_luna_curenta: boolean
   luna_curenta: LunaPlan | null
   luni: LunaPlan[]
   prima_luna_asteapta_inghet: boolean
@@ -118,11 +115,6 @@ async function ecranPlan(
       nume: citita.scoala.nume || '',
       mod_facturare: citita.scoala.mod_facturare,
       pauza_cursuri: citita.scoala.mod_facturare === MOD_PLAN && citita.scoala.pauza_cursuri,
-      poate_ingheta_luna_curenta: poateInghetaLunaCurenta({
-        scoala: citita.scoala,
-        azi,
-        lunaDejaInghetata: Boolean(lunaCurenta),
-      }),
       luna_curenta: lunaCurenta,
       luni: luni.luni,
       prima_luna_asteapta_inghet:
@@ -161,7 +153,6 @@ export async function planScoalaMeaAction(): Promise<
 export async function schimbaModFacturareAction(input: {
   scoalaId: string
   mod: string
-  ingheataLunaCurenta?: boolean
 }): Promise<{ ok: true } | { ok: false; error: string }> {
   const gate = await requireAdmin()
   if (!gate.ok) return gate
@@ -188,20 +179,7 @@ export async function schimbaModFacturareAction(input: {
 
   const { error } = await admin.from('scoli').update(campuri).eq('id', input.scoalaId)
   if (error) return { ok: false, error: mesajPlanLipsa(error.message) ?? error.message }
-
-  if (mod === MOD_PLAN && input.ingheataLunaCurenta) {
-    return ingheataLunaCurentaManual(admin, input.scoalaId, azi)
-  }
   return { ok: true }
-}
-
-export async function ingheataLunaCurentaAction(
-  scoalaId: string,
-): Promise<{ ok: true } | { ok: false; error: string }> {
-  const gate = await requireAdmin()
-  if (!gate.ok) return gate
-  if (!UUID.test(scoalaId)) return { ok: false, error: 'Școală invalidă.' }
-  return ingheataLunaCurentaManual(createAdminClient(), scoalaId)
 }
 
 export async function inregistreazaPlataPlanAction(input: {
