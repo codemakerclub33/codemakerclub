@@ -41,7 +41,6 @@ export default function DashboardHome() {
   const [platiCopii, setPlatiCopii] = useState<PlataLike[]>([])
   const [copiiScoala, setCopiiScoala] = useState(0)
   const [faraGrupa, setFaraGrupa] = useState(0)
-  const [grupeScoala, setGrupeScoala] = useState(0)
   const [soldScazut, setSoldScazut] = useState(0)
 
   useEffect(() => {
@@ -57,7 +56,6 @@ export default function DashboardHome() {
         const idsAuto = idsPlatiAutodidactDemo()
         setCopiiScoala(demo.grupe.reduce((n, g) => n + g.copii.length, 0) + demo.faraGrupa.length)
         setFaraGrupa(demo.faraGrupa.length)
-        setGrupeScoala(demo.grupe.length)
         setPlatiCopii(
           demo.plati.filter(p => scoalaPoateVedeaPlata(p, idsAuto)).map(p => ({
             id: p.id,
@@ -149,7 +147,6 @@ export default function DashboardHome() {
             detaliu.data.grupe.reduce((n, g) => n + g.copii.length, 0) + detaliu.data.faraGrupa.length,
           )
           setFaraGrupa(detaliu.data.faraGrupa.length)
-          setGrupeScoala(detaliu.data.grupe.length)
         }
       }
       setSupabaseLoading(false)
@@ -243,17 +240,9 @@ export default function DashboardHome() {
         <DashboardScoalaCarduri
           plan={planScoala}
           plati={platiCopii}
-          profesori={!isSupabaseConfiguredClient() ? getDemoScoala().detaliu.profesori.length : totalProfesori}
-          cursantiActivi={
-            (isSupabaseConfiguredClient() ? (remoteCursanti ?? []) : copiiDemoScoala()).filter(c => c.activ)
-              .length
-          }
           cursuriDisponibile={cursuri.length}
-          inscrieri={insc.length}
-          sedinteLuna={sedinteLuna}
           copiiScoala={copiiScoala}
           faraGrupa={faraGrupa}
-          grupe={grupeScoala}
           soldScazut={soldScazut}
         />
       ) : (
