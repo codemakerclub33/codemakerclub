@@ -1,6 +1,6 @@
 'use client'
 
-import { AlertCircle, Banknote, BookOpen, School, UserRound, Users } from 'lucide-react'
+import { AlertCircle, Banknote, School, UserRound, Users, UsersRound } from 'lucide-react'
 import { cardDatoriePlanDashboard, leiPlan } from '@/lib/planScoala'
 import { LUNI_RO, type PlataLike, incasariCopiiLunaSiTotal } from '@/lib/incasari'
 import { aziRomania } from '@/lib/planScoala'
@@ -12,6 +12,10 @@ function lei(suma: number) {
 
 function faraGrupaText(n: number) {
   return n === 1 ? '1 fără grupă' : `${n} fără grupă`
+}
+
+function grupeText(n: number) {
+  return n === 1 ? '1 grupă' : `${n} grupe`
 }
 
 type CardScoala = {
@@ -28,16 +32,18 @@ type CardScoala = {
 export default function DashboardScoalaCarduri({
   plan,
   plati,
-  cursuriDisponibile,
   copiiScoala,
   faraGrupa,
+  profesori,
+  grupe,
   soldScazut,
 }: {
   plan: PlanScoalaEcran | null
   plati: PlataLike[]
-  cursuriDisponibile: number
   copiiScoala: number
   faraGrupa: number
+  profesori: number
+  grupe: number
   soldScazut: number
 }) {
   const datorie = cardDatoriePlanDashboard(plan)
@@ -111,12 +117,13 @@ export default function DashboardScoalaCarduri({
       card: soldScazut > 0 ? 'bg-amber-50 border-amber-200' : 'bg-white border-slate-100',
     },
     {
-      key: 'cursuri',
-      value: String(cursuriDisponibile),
-      label: 'Cursuri disponibile',
-      icon: BookOpen,
-      color: 'text-emerald-500',
-      bg: 'bg-emerald-50',
+      key: 'profesori-grupe',
+      value: String(profesori),
+      label: 'Profesori și grupe',
+      sub: grupeText(grupe),
+      icon: UsersRound,
+      color: 'text-indigo-500',
+      bg: 'bg-indigo-50',
       card: 'bg-white border-slate-100',
     },
   )
