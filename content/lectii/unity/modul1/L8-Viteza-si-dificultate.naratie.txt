@@ -1,0 +1,33 @@
+Lecția opt din Modulul unu. Viteză și dificultate.
+
+Azi jocul devine tot mai greu. Eroul accelerează, camera se deschide ca să se simtă viteza, iar viteza apare pe ecran. Apoi faci ce fac designerii de jocuri adevărați: testezi jocul tău, pe calculatorul tău, și reglezi numerele până când este corect.
+
+Schița arată viteza în timp. Pornește de la opt și crește cu zero virgulă cincisprezece pe secundă până la șaisprezece. Durează cincizeci și trei de secunde.
+
+Obiectivul. Minim: accelerația și viteza maximă în Jucător, viteza crește singură și se oprește la maxim, textul de viteză apare pe ecran, fără erori. Complet: minim, plus camera care își mărește câmpul vizual cu viteza, plus două serii de câte trei runde pe calculatorul tău, plus un reglaj, plus o alergare până la viteza maximă, plus o a treia serie cu valorile finale.
+
+Primul pas. Calcule înainte de cod. Timpul până la maxim este viteza maximă minus viteza de start, împărțit la accelerație. Calculezi cu aplicația Calculator timpul pentru două rânduri noi.
+
+Al doilea pas. Accelerația. Două variabile publice. În Update, imediat după blocul pentru eroul căzut, viteza devine cel mai mic număr dintre viteza plus accelerația înmulțită cu Time punct deltaTime și viteza maximă. Cu Mathf punct Min, viteza nu trece de maxim. Urmărești valoarea în Inspector în timpul jocului.
+
+Al treilea pas. Viteza pe ecran. Duplici textul de monede, îl numești Text Viteza și adaugi în Joc Manager o variabilă și o linie care îl rescrie, cu viteza rotunjită la un număr întreg.
+
+Al patrulea pas, partea Complet. Camera care se deschide. Procentul de viteză se calculează cu Mathf punct InverseLerp, apoi cu Mathf punct Lerp devine un câmp vizual între șaizeci și șaptezeci și cinci.
+
+Al cincilea pas. O limită de corectitudine. Înainte să testezi, afli până unde ai voie să urci viteza. Săritura durează opt zecimi de secundă. Cu rândurile de obstacole la paisprezece metri, viteza maximă nu trebuie să treacă de șaptesprezece. La douăzeci, distanța în aer ar fi șaisprezece metri, mai mult decât spațiul dintre rânduri, deci jocul ar fi nedrept.
+
+Al șaselea pas. Testele. Acum știi limita. Joci tu trei runde, pe calculatorul tău. După fiecare te uiți la cronometru și la scor. Dacă pierzi în mai puțin de cincisprezece secunde în toate cele trei runde, jocul e prea greu. Dacă nu pierzi deloc în șaizeci de secunde, e prea ușor. Schimbi un singur număr, fără să treci viteza maximă de șaptesprezece, apoi joci încă trei runde. Compari cu prima serie. Dacă a doua e mai rea, pui numărul înapoi.
+
+Al șaptelea pas. Lași în Inspector valorile finale și verifici la Play că se potrivesc cu testele.
+
+Al optulea pas. Pornești o alergare și aștepți până când viteza de pe ecran ajunge la maxim. Verifici că textul se oprește acolo și că imaginea se deschide pe măsură ce mergi mai repede.
+
+Al nouălea pas. Cu aceleași valori finale, mai joci trei runde. Verifici că jocul nu e nici prea greu, nici prea ușor.
+
+Greșeli frecvente. Ai uitat Mathf punct Min. Linia este înainte de blocul pentru eroul căzut. Un slot din Inspector este gol. Ai schimbat valorile în cod, dar Unity ține valorile din Inspector. Ai schimbat trei numere odată.
+
+Bonus, trei stele. Moneda care apare la timp. După douăzeci de secunde de alergare, o monedă albastră apare pe banda din mijloc, cu douăzeci și cinci de metri în fața eroului. Dacă o aduni, scorul crește cu cincizeci. Dacă nu o aduni în opt secunde, dispare. Viteza nu se schimbă. Timerul crește cu Time punct deltaTime. Instantiate pune moneda în joc. Destroy o șterge după opt secunde. Verifici cu cronometrul de pe calculator. Moneda rămâne în joc pentru lecțiile următoare.
+
+Al doilea bonus, trei stele. Trepte de viteză. La fiecare o sută de metri, viteza crește cu unu. Joci două runde cu trepte și te uiți la timp și la scor. Apoi pui la loc accelerația continuă, ca lecția următoare să pornească din jocul de azi, și mai joci o rundă. Alegi varianta care ți se pare mai bună.
+
+Recapitulare. Accelerația este cât crește viteza pe secundă. Mathf punct Min limitează o valoare. Dificultatea se măsoară și se reglează, un număr odată. Succes cu echilibrul jocului.

@@ -1,0 +1,27 @@
+Lecția șapte din Modulul unu. Drumul fără sfârșit.
+
+Până acum drumul avea două sute de metri și se termina. Azi îl transformi într-un drum fără sfârșit. Faci bucăți de drum, adică prefaburi, iar un script nou lipește bucăți aleatorii în fața eroului și le șterge pe cele rămase în urmă.
+
+Schița: bucăți de câte treizeci de metri, puse una după alta. Când eroul a trecut de prima cu cincizeci de metri de la începutul ei, aceasta este ștearsă, iar una nouă apare în față.
+
+Obiectivul. Minim: trei bucăți de drum, Gol, Monede și Obstacole, plus scriptul Generator Drum, care adaugă bucăți aleatorii în față și le șterge pe cele din spate, fără erori. Complet: minim, plus a patra bucată, Mix, plus decor în fiecare bucată, plus o rulare de șaizeci de secunde fără să se vadă sfârșitul drumului.
+
+Primul pas. O bucată este un prefab de treizeci de metri, cu originea la începutul ei. Generatorul le pune la zero, treizeci, șaizeci, nouăzeci.
+
+Al doilea pas. Drum Gol. Un obiect gol cu drumul, două linii și două turnuri, ca niște copii cu poziții locale. Îl faci prefab și ștergi din scenă drumul vechi, decorul și tot ce ai pus la mână.
+
+Al treilea pas. Drum Monede și Drum Obstacole. Copiezi Drum Gol în Project, deschizi copia cu dublu clic și tragi înăuntru liniile de monede sau obstacolele, la pozițiile din tabel. La Obstacole, primul rând blochează benzile zero și unu, iar al doilea blochează benzile unu și doi, deci mereu rămâne o bandă liberă.
+
+Al patrulea pas, partea Complet. Drum Mix. Regula de aur: între două rânduri de obstacole, cel puțin paisprezece metri. La viteza maximă, o săritură durează opt zecimi de secundă, adică doisprezece virgulă opt metri.
+
+Al cincilea pas. Scriptul Generator Drum. Are un tablou de segmente, o listă a celor active și numărul următoarei poziții. La început adaugă patru bucăți. Prima este mereu goală. Celelalte sunt alese la întâmplare cu Random punct Range, unde limita de sus nu se include, și sunt făcute cu Instantiate. La fiecare imagine verifică unde începe prima bucată. Când eroul a trecut de ea cu cincizeci de metri, o șterge cu Destroy și adaugă una nouă. În Inspector pui jucătorul și cele patru prefaburi.
+
+Al șaselea pas. Teste. Joci șaizeci de secunde și verifici în Hierarchy ce bucăți ai întâlnit. Încerci mai puține bucăți în față și vezi dacă se vede sfârșitul, apoi revii.
+
+Greșeli frecvente. Tabloul de segmente este gol. Bucata de drum nu acoperă de la zero la treizeci. Ai lăsat drumul vechi. Pozițiile sunt locale, deci le scrii cu prefabul deschis. Bucățile se adună în Hierarchy pentru că ștergerea nu rulează.
+
+Bonus, trei stele. Bucata ta. Una nouă, cu cel puțin două rânduri de obstacole și o linie de monede, cu regula de paisprezece metri. O joci de trei ori pe calculatorul tău și verifici dacă se poate trece.
+
+Recomandare, opțională. În bucata ta, în locul cutiei poți pune mașina, copacul sau trenul din lecția a cincea, cu dimensiunile de acolo și cu aceleași reguli.
+
+Recapitulare. Instantiate face o copie, Destroy o șterge. Random punct Range cu unu și patru dă unu, doi sau trei. Între rândurile de obstacole sunt minimum paisprezece metri. Succes cu drumul fără sfârșit.

@@ -1,0 +1,27 @@
+Lecția zece din Modulul unu. Alergătorul meu.
+
+Azi termini jocul. Adaugi alegerea personajului, sunete și muzică, un aspect mai frumos, apoi îl construiești ca program de sine stătător, pe care îl poate juca oricine, și îl verifici singur. La final primești insigna Unity Runner.
+
+Schița arată ecranul de start, cu titlul, recordul, trei butoane pentru erou și butonul START, și jocul, cu scor, monede, viteză, ceață în față, muzică și sunete.
+
+Obiectivul. Minim: alegerea personajului în ecranul de start, cu trei butoane, sunet de monedă și sunet de lovitură, iar jocul rulează de la început până la Game Over fără erori roșii. Complet: minim, plus muzică de fundal, plus ceață care ascunde apariția bucăților de drum, plus construcția, adică Build-ul, pornită și testată, plus verificarea finală a programului, făcută singur.
+
+Primul pas. Lista de verificare. Joci o rundă și bifezi: ecranul de start, săgețile, monedele, lovitura, butonul Joacă din nou și recordul. Dacă ai moneda bonus din lecția opt, verifici că apare după douăzeci de secunde. Ce nu merge, repari întâi.
+
+Al doilea pas. Personajul ales. Cei trei eroi sunt copii ai Jucătorului, iar doar unul este activ. În Jucător muți căutarea Animator-ului într-o metodă publică. În Joc Manager adaugi un tablou de personaje și o metodă care, într-un for, activează doar eroul cu numărul ales și salvează alegerea cu PlayerPrefs. La pornire aplici alegerea salvată. Creezi trei butoane în panoul Start. La fiecare, în On Click, alegi metoda Alege Personaj și scrii numărul zero, unu sau doi.
+
+Al treilea pas. Sunetele. În Jucător adaugi două variabile de tip AudioClip. La monedă și la lovitură redai sunetul cu AudioSource punct PlayClipAtPoint, la poziția camerei, ca să se audă tare. Un sunet tridimensional de la opt metri ar fi foarte slab. Cu diferit de null verifici că sunetul există, ca să nu apară erori.
+
+Al patrulea pas, partea Complet. Muzica. Pe camera principală adaugi un Audio Source cu piesa muzica, Play On Awake și Loop bifate, volum zero virgulă patru.
+
+Al cincilea pas. Aspectul. În Lighting, la Environment, bifezi ceața, modul Linear, start cincizeci și sfârșit o sută zece. Bucățile noi de drum apar din ceață, nu din senin. Alegi culori care se potrivesc.
+
+Al șaselea pas. Construcția. În Build Profiles alegi platforma, verifici scena în Scene List și apeși Build într-un folder nou. Deschizi programul și joci în el, fără Unity.
+
+Al șaptelea pas. Verificarea finală. Rămâi la calculatorul tău. Joci programul și verifici meniul, o alergare, Game Over, trei lucruri învățate, o problemă rezolvată, o îmbunătățire și un lucru care îți place.
+
+Greșeli frecvente. Slotul de personaje este gol. Butonul nu are numărul în parametru. Un erou nu are Animator Controller. Sloturile de sunet sunt goale. Camera nu are tagul MainCamera. Build-ul nu pornește pentru că scena nu e în listă.
+
+Bonus, trei stele. Eroul din cuburi. Cap, corp și două picioare, fiecare picior sub un pivot. Un script mișcă pivoturile cu Mathf punct Sin, cu faze opuse, ca picioarele să meargă înainte și înapoi.
+
+Recapitulare. Un joc terminat are meniu, sunete, Game Over, record și aspect îngrijit. Build face din proiect un program de sine stătător. Un joc terminat se verifică. Felicitări, ai primit insigna Unity Runner.

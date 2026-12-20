@@ -1,0 +1,33 @@
+Lecția trei din Modulul unu. Trei benzi.
+
+Azi eroul învață să schimbe banda cu săgețile. Înveți numerele întregi, instrucțiunea if și cum se mută lin un obiect spre o țintă. Camera te urmărește mai blând, iar drumul primește linii de bandă.
+
+Schița: trei benzi. Banda zero este în stânga, la minus doi. Banda unu este la mijloc, la zero. Banda doi este în dreapta, la plus doi. Formula este banda minus unu, înmulțit cu doi.
+
+Obiectivul. Minim: variabila banda, cu valori zero, unu sau doi. Săgețile o schimbă. Eroul trece lin pe banda nouă și nu poate ieși de pe drum, fără erori. Complet: minim, plus camera care urmărește pe jumătate mișcarea laterală, plus liniile de bandă, plus viteza de schimbare aleasă, plus un traseu cu șase semne, jucat la două viteze de schimbare, plus un al doilea traseu, plus trei runde pe calculatorul tău.
+
+Primul pas. O bandă este un număr. Calculezi x pentru fiecare bandă și compari cu tabelul.
+
+Al doilea pas. Schimbarea benzii, mai întâi sărit. Într-un if verifici dacă ai apăsat săgeata stânga și, în același timp, dacă banda este mai mare decât zero. Doi de și înseamnă și. Apoi la fel pentru săgeata dreapta, cu banda mai mică decât doi. GetKeyDown este adevărat o singură dată, când apeși tasta. Calculezi unde trebuie să fie eroul și cât mai are de mers, apoi dai un singur Move cu trei numere: lateral, în sus și înainte.
+
+Al treilea pas. Trecere lină. Adaugi variabila viteza de schimbare, de douăsprezece. Mathf punct MoveTowards apropie un număr de țintă cu cel mult un pas. Eroul alunecă pe banda nouă în circa o șesime de secundă.
+
+Al patrulea pas. Camera pe jumătate. Calculezi poziția dorită, îi schimbi doar x la jumătate din cât a mers eroul și o dai camerei. Jocul pare mai stabil.
+
+Al cincilea pas, partea Complet. Liniile de bandă. Două cuburi subțiri și albe, la minus unu și la plus unu, grupate într-un obiect numit Linii.
+
+Al șaselea pas. Reglaje. Încerci viteza de schimbare la opt, apoi la șaisprezece. Alegi o valoare și o lași în Inspector. Apoi salvezi.
+
+Pasul următor, partea Complet. Traseul de antrenament. Pui șase cuburi pe drum, pe benzile din tabel, și scoți de pe fiecare Box Collider, ca eroul să treacă prin ele. Treci pe lângă fiecare semn, pe banda lui.
+
+Apoi joci același traseu de două ori: o dată cu viteza de schimbare opt, o dată cu șaisprezece. La final pui înapoi valoarea aleasă.
+
+Apoi faci un al doilea traseu, cu șase semne în altă ordine a benzilor, după aceleași reguli. Îl parcurgi și lași în scenă traseul pe care vrei să-l păstrezi.
+
+Apoi joci trei runde de câte treizeci de secunde, pe calculatorul tău, și verifici dacă ai ieșit de pe drum.
+
+Greșeli frecvente. Ai uitat setarea Active Input Handling. Codul nou nu se vede pentru că Unity încă recompilează. Acolade nepotrivite. Banda ajunge la minus unu sau la trei pentru că ai uitat condiția. Stânga și dreapta sunt inversate. Ai pus Move în două locuri și eroul tremură.
+
+Bonus, trei stele. Tastele A și D. La fiecare if adaugi și tasta A sau D, cu două linii verticale, care înseamnă sau. Atenție la paranteze. Apoi calculezi cu aplicația Calculator valorile x pentru un drum cu patru benzi și verifici condițiile de la margini.
+
+Recapitulare. Banda este un număr întreg. If face ceva doar când condiția este adevărată. GetKeyDown este adevărat o singură dată. MoveTowards apropie lin un număr de țintă. Succes cu cele trei benzi.

@@ -1,0 +1,33 @@
+Lecția doi din Modulul unu. Personajul și camera.
+
+Azi aduci personajul clubului în scenă. Scrii scriptul care îl face să alerge singur înainte și un al doilea script pentru camera care rămâne în spatele lui, ca în jocurile de alergat.
+
+Schița: în Hierarchy ai un obiect numit Jucător, cu eroul ca obiect copil, camera principală, drumul, decorul și lumina. Camera stă patru unități sus și șapte în spate.
+
+Obiectivul. Minim: Jucător cu un Character Controller și eroul A ca obiect copil, scriptul Jucător care îl mișcă înainte, scriptul care urmărește camera, fără erori. Complet: minim, plus trei cadre de cameră încercate, plus trei viteze încercate, plus o tură întreagă pe drum, plus eroii B și C încercați, plus obiectele de test din prima lecție șterse.
+
+Primul pas. Importi pachetul clubului din meniul Assets, Import Package, Custom Package.
+
+Al doilea pas. Deschizi fereastra Animator. Vezi stările Aleargă, Sare, Alunecă și Căzut, și parametrii Sari, Alunecă și Căzut. Mai târziu scriptul tău va spune sări, iar Animator-ul va porni animația potrivită.
+
+Al treilea pas. Obiectul Jucător. Un obiect gol, la zero, zero virgulă unu, zero. Îi adaugi un Character Controller cu centrul la zero, unu, zero, raza zero virgulă cinci și înălțimea doi. Tragi eroul A peste el. Verifici că Animator-ul are Controller Erou Animator și că Apply Root Motion este debifat.
+
+Al patrulea pas. Scriptul Jucător. Are o variabilă publică, viteza, de opt metri pe secundă. La început ia controllerul cu GetComponent. În Update îl mută înainte, cu viteza înmulțită cu Time punct deltaTime. Time punct deltaTime este timpul dintre două imagini. La șaizeci de imagini pe secundă înseamnă aproape o șaizecime de secundă, iar pasul este mic. Pe un calculator mai lent pasul este mai mare, deci viteza rămâne aceeași. Pui scriptul pe Jucător, nu pe erou.
+
+Al cincilea pas. Scriptul camerei. Are o țintă și o deplasare. În LateUpdate, care rulează după Update, mută camera la poziția țintei plus deplasarea. Pui scriptul pe camera principală și tragi Jucătorul în slotul Tinta.
+
+Al șaselea pas, partea Complet. Camera urmărește deja eroul. Încerci trei cadre: cel din lecție, unul mai sus și mai departe, și unul mai jos și mai aproape. Te uiți în Game cum se vede drumul și lași cadrul ales.
+
+Al șaptelea pas. Cu cadrul ales, alergi cu trei viteze: patru, opt și doisprezece. Te uiți cum se simte fiecare. La final pui viteza înapoi la opt.
+
+Al optulea pas. Cu cadrul ales și viteza opt, alergi o tură întreagă, până la capătul drumului. Verifici în Game că eroul rămâne în cadru.
+
+Al nouălea pas. Cureți scena. Ștergi cubul de test și colțul de joacă din prima lecție și scoți scriptul Salut.
+
+Al zecelea pas. Încerci pe rând eroul B și eroul C. La final lași un singur erou activ.
+
+Greșeli frecvente. Scriptul pus pe erou, nu pe Jucător. Controllerul lipsește. Slotul Tinta este gol. Ai uitat Time punct deltaTime și eroul zboară. Apply Root Motion este bifat.
+
+Bonus, trei stele. Linia de sosire. Un cub de start, un cub de sosire la o sută nouăzeci de metri, un cronometru. Pentru trei viteze, opt, zece și șase, calculezi cu aplicația Calculator o sută nouăzeci împărțit la viteză, apoi măsori cu cronometrul și verifici dacă se potrivește. La final pui viteza înapoi la opt.
+
+Recapitulare. Jucătorul se mișcă, eroul e copilul lui. Character Controller și Move mută personajul. Time punct deltaTime dă pași egali pe orice calculator. Camera urmărește din LateUpdate. Succes cu eroul tău.

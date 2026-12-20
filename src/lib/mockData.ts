@@ -108,6 +108,7 @@ export const module = [
   { id: 'm44', curs_id: 'c5', nume: 'Modul 6 — Jocuri web', ordine: 6, badge: 'Web Game Maker', descriere: '10 lecții în care faci jocuri web: vânătoare de monștri, clicker, Simon spune, Cuvântul zilei pe tablă și la litere, mingea pe canvas, dinozaurul care sare și dinozaurul cu obstacole, și păsărica zburătoare. La final: Colecția mea de jocuri.' },
   { id: 'm45', curs_id: 'c13', nume: 'Modul 1 — AI pentru copii', ordine: 1, badge: 'AI Explorer', descriere: '10 lecții despre inteligența artificială: ce este, cum învață un calculator din exemple, datele ca hrană pentru AI, clasificarea pisică sau câine, predicțiile și de ce mai greșește, greșelile și prejudecățile, AI în viața de zi cu zi, cum vorbim cu un asistent și siguranța datelor personale. La final: Ghidul meu despre AI.' },
   { id: 'm46', curs_id: 'c13', nume: 'Modul 2 — Antrenăm modele AI', ordine: 2, badge: 'AI Maker', descriere: '10 lecții în care lucrezi cu AI pe calculator: laboratorul meu AI, primul meu model, mai multe exemple, testăm și măsurăm, trei categorii și „nu știu”, alt fel de date cu sunet sau mișcare, păcălim modelul, asistentul AI în practică și regulile mele de AI responsabil. La final: Aplicația mea cu AI.' },
+  { id: 'm47', curs_id: 'c11', nume: 'Modul 1 — Alergătorul pe pistă', ordine: 1, badge: 'Unity Runner', descriere: '10 lecții în care construiești un joc de alergat în Unity: primul proiect, personajul și camera, trei benzi, săritura și alunecarea, obstacolele și coliziunile, monedele și scorul, drumul fără sfârșit, viteza și dificultatea, meniul, Game Over și recordul. La final: Alergătorul meu.' },
   // Robotică WeDo 2.0
   { id: 'm12', curs_id: 'c6', nume: 'Modul 1 — Construcție și senzori (WeDo 2.0)', ordine: 1, badge: 'Robot Starter', descriere: '10 lecții în care construiești roboți LEGO WeDo 2.0 pas cu pas și îi programezi cu blocuri colorate: motor, viteză, timp, repetări, semnale și senzori. Pornești de la roverul Milo și ajungi la un rover lunar cu misiune. La final îți prezinți robotul și primești insigna Robot Starter.' },
   { id: 'm13', curs_id: 'c6', nume: 'Modul 2 — Proiecte avansate (WeDo 2.0)', ordine: 2, badge: 'Robot Inventor', descriere: '10 lecții în care continui cu Milo: brațul cu senzorul de mișcare și floarea, apoi cleștele care prinde, alarma vulcanului, o alarmă de paznic și un robot care sortează. La final îți prezinți proiectul și primești insigna Robot Inventor.' },
@@ -536,6 +537,19 @@ export const lectii = [
     'Asistentul AI în practică',
     'AI responsabil: regulile mele',
     'Proiect: Aplicația mea cu AI',
+  ]),
+  // Unity Modul 1 — Alergătorul pe pistă
+  ...genLectii('m47', [
+    'Primul meu proiect Unity',
+    'Personajul și camera',
+    'Trei benzi',
+    'Săritura și alunecarea',
+    'Obstacole și coliziuni',
+    'Monede și scor',
+    'Drumul fără sfârșit',
+    'Viteză și dificultate',
+    'Meniu, Game Over și record',
+    'Alergătorul meu + insignă Unity Runner',
   ]),
   ...genLectii('m12', [
     'Milo, roverul de știință',

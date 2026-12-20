@@ -14,6 +14,7 @@ import { webModulNumar, webTtsApiUrl, isWebLesson } from '@/lib/web'
 import { isBlenderLesson, blenderModulNumar, blenderTtsApiUrl } from '@/lib/blender'
 import { isMicrobitLesson, microbitModulNumar, microbitTtsApiUrl } from '@/lib/microbit'
 import { isTinkercadLesson, tinkercadModulNumar, tinkercadTtsApiUrl } from '@/lib/tinkercad'
+import { unityModulNumar, unityTtsApiUrl, isUnityLesson } from '@/lib/unity'
 import { module as moduleCurriculum } from '@/lib/mockData'
 
 /**
@@ -97,6 +98,10 @@ export function getAscultaConfig(modulId: string, ordine: number): AscultaConfig
   const ai = aiModulNumar(modulId)
   if (ai !== null && isAiLesson(ordine)) {
     return { apiUrl: o => aiTtsApiUrl(ai, o), logLabel: `AscultaAiM${ai}` }
+  }
+  const un = unityModulNumar(modulId)
+  if (un !== null && isUnityLesson(ordine)) {
+    return { apiUrl: o => unityTtsApiUrl(un, o), logLabel: `AscultaUnityM${un}` }
   }
   return null
 }

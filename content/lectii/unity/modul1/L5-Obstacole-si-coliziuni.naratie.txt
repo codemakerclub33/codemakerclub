@@ -1,0 +1,29 @@
+Lecția cinci din Modulul unu. Obstacole și coliziuni.
+
+Azi punem provocări pe drum: cutii joase pe care le sari și bare înalte pe sub care aluneci. Înveți tag-uri, triggere și funcția care se trezește când eroul atinge ceva. Dacă greșești, eroul cade, iar jocul se oprește.
+
+Schița: cutia are un metru înălțime și se sare. Bara începe la unu virgulă trei metri și se trece pe sub ea, alunecând. Săritura de unu virgulă șase metri depășește cutia. Capsula alunecării, de un metru, trece pe sub bară.
+
+Obiectivul. Minim: un obstacol de tip cutie, cu tag Obstacol și Is Trigger bifat, funcția OnTriggerEnter în Jucător, la atingere eroul se oprește și pornește animația Căzut, tasta R reia scena, fără erori. Complet: minim, plus bara pentru alunecare, plus toate cele opt obstacole, plus ambele tipuri făcute prefab.
+
+Primul pas. Ce este un trigger. Un colider solid oprește eroul ca un zid. Un trigger nu oprește pe nimeni, dar anunță scriptul că cineva a intrat în el.
+
+Al doilea pas. Cutia. Un cub numit Obstacol Cutie, la poziția zero, zero virgulă cinci, treizeci, cu mărimea unu virgulă șase, unu, unu. Material roșu. Bifezi Is Trigger. La Tag alegi Add Tag, creezi tagul Obstacol, apoi îl alegi pentru cutie.
+
+Al treilea pas. Atingerea. În scriptul Jucător adaugi using SceneManagement, o variabilă bool numită inViata și funcția OnTriggerEnter. Unity o apelează singur când controllerul intră într-un trigger. Cu CompareTag verifici eticheta. Dacă este Obstacol, inViata devine fals, pornește animația Căzut și scrii un mesaj în Console.
+
+Al patrulea pas. Eroul se oprește. La începutul lui Update, dacă nu mai ești în viață, lași doar gravitația să lucreze, ca eroul să cadă jos dacă a fost lovit în aer. Tasta R reîncarcă scena. Apoi return oprește restul funcției.
+
+Al cincilea pas. Bara. Duplici cutia și o faci o bară, la înălțimea unu virgulă opt și mărimea unu virgulă opt, unu, zero virgulă cinci. Tag Obstacol și Is Trigger bifat. Acoperă înălțimile de la unu virgulă trei la doi virgulă trei. Eroul în picioare are doi metri și o lovește. Alunecând are un metru și trece pe sub ea.
+
+Al șaselea pas. Prefaburi. Un prefab este un tipar. Tragi obiectele în folderul Prefabs, ștergi originalele din scenă și tragi copii în scenă de câte ori vrei.
+
+Al șaptelea pas, partea Complet. Opt obstacole, la treizeci, patruzeci și cinci, șaizeci, șaptezeci și cinci și nouăzeci de metri, cu cincisprezece metri între rânduri. La viteza opt ai aproape două secunde între două obstacole, destul pentru o săritură și o schimbare de bandă.
+
+Greșeli frecvente. Obstacolul nu are tagul sau Is Trigger nu e bifat. Tagul nu a fost creat. Scriptul OnTriggerEnter este pe alt obiect. Lipsește return. Scena nu este în Build Profiles și tasta R nu merge. Obstacolele sunt prea apropiate.
+
+Bonus, trei stele. Un obstacol care se mișcă de la stânga la dreapta cu PingPong. Verifici cum păstrezi jocul corect.
+
+Recomandare, opțională. În locul cutiei poți pune o mașină, un copac sau un tren, cu dimensiunile din lecție. Mașina are un metru și două zecimi și se sare, ca o cutie. Copacul și trenul sunt mai înalți decât săritura, deci schimbi banda. Trenul e lung de opt metri, iar cei paisprezece metri se măsoară de la capătul lui. Regulile rămân aceleași: tag Obstacol, Is Trigger și o bandă liberă.
+
+Recapitulare. Triggerul anunță atingerea, dar nu oprește. Tagul este o etichetă. OnTriggerEnter se apelează singură. Prefabul este un tipar reutilizabil. Succes cu obstacolele.

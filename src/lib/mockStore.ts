@@ -95,6 +95,7 @@ function defaultModulPentruCurs(cursId: string): string | null {
     cursId === 'c9' ? 'm29' :
     cursId === 'c12' ? 'm24' :
     cursId === 'c13' ? 'm45' :
+    cursId === 'c11' ? 'm47' :
     null
 }
 

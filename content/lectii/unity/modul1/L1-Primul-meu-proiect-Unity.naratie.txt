@@ -1,0 +1,29 @@
+Lecția unu din Modulul unu. Primul meu proiect Unity.
+
+Azi faci cunoștință cu Unity, programul cu care se fac jocuri tridimensionale adevărate. Înveți să te miști în scenă, ce sunt obiectele și componentele, apoi construiești drumul pe care va alerga personajul tău și scrii primul script în C diez.
+
+Schița arată cum va arăta jocul la final: un drum cu trei benzi, un personaj, monede și obstacole. Azi faci doar drumul, partea gri din mijloc.
+
+Obiectivul. Minim: proiect nou, turul editorului, un drum făcut dintr-un cub întins, cu culoare, scena salvată și un script numit Salut, care scrie în Console mesajul Salut, Unity, fără erori. Complet: minim, plus un colț de joacă cu obiecte de bază, o sferă care cade cu Rigidbody, un cub care se învârte din script și numele tău scris dintr-o variabilă.
+
+Primul pas. Ce este Unity. Unity este un motor de joc. Știe să deseneze lumi tridimensionale, să aplice fizica și să citească tastatura. Tu pui obiecte în scenă și le dai reguli prin cod. Among Us, Pokémon GO, Monument Valley și Fall Guys sunt făcute cu Unity. În acest modul construiești un joc de alergat, Alergătorul, în zece lecții. Te uiți la schiță și găsești ce se mișcă, ce se numără și ce se poate greși.
+
+Al doilea pas. Proiect nou. În Unity Hub alegi New project, șablonul Universal trei D, numele Alergător, linie jos, prenumele tău. O setare importantă, făcută o singură dată: în Project Settings, la Player, în Other Settings, pui Active Input Handling pe Both. Apoi alegi editorul de cod în External Tools: Visual Studio pe Windows sau Visual Studio Code pe Mac.
+
+Al treilea pas. Turul editorului. Scene arată lumea. Game arată jocul așa cum îl vede jucătorul. Hierarchy este lista obiectelor. Inspector arată detaliile obiectului ales. Project conține fișierele. Te miști în Scene cu roata mouse-ului pentru apropiere, cu clic dreapta pentru a te uita în jur, cu clic dreapta și tastele W, A, S, D pentru a zbura, cu Alt și clic stânga pentru a învârti scena în jurul unui obiect, iar cu tasta F te uiți exact la obiectul ales. Uneltele sunt Q, W, E și R. Un obiect este un suport gol, iar componentele îi dau ce poate face: unde stă, cum arată, ce sunet aude, ce cod rulează. Un script este tot o componentă. Butonul Play pornește jocul. Ce schimbi în timpul Play se pierde la Stop.
+
+Al patrulea pas. Obiecte de bază. Cube, Sphere, Capsule, Cylinder și Plane. Faci un colț de joacă, grupat într-un obiect numit Joaca. Pe sferă adaugi un Rigidbody, componenta care aduce gravitația. La Play, sfera cade pe podea. Mai târziu eroul nostru nu va avea Rigidbody, pentru că gravitația lui o scrii tu, în cod.
+
+Al cincilea pas. Drumul. Un cub numit Drum, la poziția zero, minus zero virgulă unu, o sută, și mărimea șase, zero virgulă doi, două sute. Îi pui un material gri. Camera stă la zero, patru, minus șapte, rotită douăzeci de grade.
+
+Al șaselea pas. Lumina și salvarea. Rotești lumina și vezi cum se schimbă umbrele. Salvezi scena cu numele Joc și o adaugi în Build Profiles, la Scene List, cu Add Open Scenes. Ai nevoie de asta mai târziu, la butonul Joacă din nou.
+
+Al șaptelea pas. Primul script. Creezi un MonoBehaviour Script cu numele Salut. Numele clasei trebuie să fie identic cu numele fișierului. În Start scrii Debug punct Log și mesajul. Tragi scriptul pe cameră și apeși Play. În Console citești mesajul.
+
+Al optulea pas, partea Complet. O variabilă publică apare în Inspector. Una este numele tău, alta este viteza de rotire. În Update rotești cubul, cu viteza înmulțită cu Time punct deltaTime. Schimbi viteza din Inspector chiar în timpul Play și vezi cum se schimbă.
+
+Greșeli frecvente. Numele clasei diferă de numele fișierului. Scriptul nu e pe niciun obiect. Ai uitat punct și virgulă. Ai scris Debug cu literă mică. Ai schimbat ceva în Play și s-a pierdut. Sfera nu cade pentru că lipsește Rigidbody. Te-ai pierdut în scenă: alegi un obiect și apeși F.
+
+Bonus, trei stele. Decor din șase cuburi colorate pe marginea drumului, apoi zi și noapte: lumina devine albastră și slabă, cerul se întunecă și adaugi o lumină punctuală lângă un turn.
+
+Recapitulare. Unity este un motor de joc. Un obiect este un suport, iar componentele îi dau ce poate face. Un script are numele clasei identic cu numele fișierului. Start rulează o dată, Update rulează la fiecare imagine. Succes cu primul proiect.

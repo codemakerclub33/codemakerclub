@@ -1,0 +1,31 @@
+Lecția șase din Modulul unu. Monede și scor.
+
+Azi eroul adună monede care se învârt, iar jocul le numără. Faci prima ta interfață, cu Scor și Monede pe ecran, și un al treilea script, Joc Manager, care ține scorul.
+
+Schița arată cine vorbește cu cine. Eroul atinge moneda. Scriptul Jucător cheamă metoda din Joc Manager, care adună o monedă. Apoi moneda este ștearsă, iar textele de pe ecran se actualizează.
+
+Obiectivul. Minim: o monedă făcută prefab, cu trigger și tag Moneda, care se învârte. Eroul o adună și ea dispare. Contorul Monede crește pe ecran, fără erori. Complet: minim, plus Scor, adică monedele înmulțite cu zece, plus metrii parcurși, plus textura clubului pe monedă și șase linii de monede.
+
+Primul pas. Moneda. Un obiect gol numit Moneda, cu un Sphere Collider cu Is Trigger bifat și tagul Moneda. În el, un cilindru numit Disc, rotit cu nouăzeci de grade pe X și mărime zero virgulă șase, zero virgulă zero cinci, zero virgulă șase. Scoți din Disc coliderul de capsulă, altfel monedele ar bloca eroul ca un zid.
+
+Al doilea pas. Scriptul Roteste învârte obiectul cu o viteză înmulțită cu Time punct deltaTime. Îl pui pe Moneda, nu pe Disc, pentru că Disc este deja culcat.
+
+Al treilea pas. Prefaburi. Moneda devine prefab. O linie de monede are cinci monede la doi metri una de alta.
+
+Al patrulea pas. Joc Manager. Un obiect gol cu un script care ține numărul de monede. Metoda Adaugă Moneda este publică, deci o pot chema alte scripturi.
+
+Al cincilea pas. Eroul adună moneda. În Jucător adaugi o variabilă publică pentru Joc Manager și, în OnTriggerEnter, un al doilea if pentru tagul Moneda. Chemi metoda și ștergi moneda cu Destroy. În Inspector tragi Joc Manager în slot.
+
+Al șaselea pas. Interfața. Un Canvas cu Canvas Scaler pe Scale With Screen Size, la o mie nouă sute douăzeci pe o mie optzeci. Două texte TextMeshPro, în colțul din stânga sus: Scor și Monede. La prima folosire imporți TMP Essentials.
+
+Al șaptelea pas. Conectezi interfața. Joc Manager primește Jucătorul și cele două texte. În Update rescrie textele. Scorul este numărul de monede înmulțit cu zece, plus metrii parcurși, tăiați la un număr întreg.
+
+Al optulea pas, partea Complet. Un material cu textura Logo Moneda, aplicat pe prefab.
+
+Al nouălea pas. Șase linii de monede pe drum, la locurile din tabel, ca să nu se suprapună cu obstacolele.
+
+Greșeli frecvente. Moneda blochează eroul pentru că mai are colider solid. Lipsește tagul. Un slot din Inspector este gol. Scriptul de rotire este pe Disc. Lipsește using TMPro.
+
+Bonus, trei stele. O monedă mare, roșie, care valorează cinci monede.
+
+Recapitulare. Moneda este un trigger cu tag, șters la atingere. O metodă publică poate fi chemată din alt script. Canvas și TextMeshPro arată text pe ecran. Succes cu monedele.

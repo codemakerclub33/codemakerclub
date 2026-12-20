@@ -1,0 +1,23 @@
+Lecția patru din Modulul unu. Săritura și alunecarea.
+
+Azi eroul învață două mișcări: sare peste ce e jos și alunecă pe sub ce e sus. Scrii singur gravitația, calculezi cât de sus sare și pornești animațiile din cod.
+
+Schița arată o săritură. Cu forța de săritură opt și gravitația minus douăzeci, eroul ajunge sus în patru zecimi de secundă. Înălțimea este de unu virgulă șase metri. Timpul în aer este opt zecimi de secundă, iar la opt metri pe secundă parcurge șase virgulă patru metri.
+
+Obiectivul. Minim: săritură cu gravitație, doar de pe pământ, cu animația Sari, fără erori. Complet: minim, plus alunecare de opt zecimi de secundă cu capsula micșorată, animația Alunecă și trei cuburi pentru măsurat înălțimea.
+
+Primul pas. Gravitația din cod. Ținem minte viteza pe verticală. În fiecare imagine îi adunăm gravitația înmulțită cu Time punct deltaTime. Pe sol o ținem la minus doi, ca eroul să rămână lipit de drum.
+
+Al doilea pas. Săritura. Dacă controllerul stă pe pământ și apeși săgeata în sus, viteza verticală devine forța de săritură și pornește animația Sari. Numele trebuie să fie identic cu parametrul din Animator. Mișcarea finală include acum și viteza pe verticală, înmulțită cu Time punct deltaTime.
+
+Al treilea pas. Alunecarea. Dacă apeși săgeata în jos, stai pe sol și nu aluneci deja, un timer pornește de la opt zecimi. Capsula scade de la doi la unu, centrul coboară la zero virgulă cinci și pornește animația Alunecă. Timerul scade în fiecare imagine. Când ajunge la zero, capsula revine la înălțimea doi.
+
+Al patrulea pas, partea Complet. Trei cuburi lângă drum, de un metru, un metru și jumătate și doi metri. Eroul sare mai sus de cele două mici, dar nu mai sus de cel de doi metri.
+
+Al cincilea pas. Reglaje. Încerci alte valori pentru forță și gravitație. Înălțimea o calculezi cu aplicația Calculator, apoi verifici săritura la Play. La final pui înapoi opt și minus douăzeci, pentru că obstacolele viitoare se bazează pe ele.
+
+Greșeli frecvente. Sari în aer pentru că ai uitat condiția de pe pământ. Eroul nu mai cade. Eroul tremură pe sol. Animatorul lipsește. Numele din SetTrigger diferă de cel din Animator. Eroul rămâne mic.
+
+Bonus, trei stele. Săritura dublă. Un număr de sărituri rămase, refăcut când stai pe pământ.
+
+Recapitulare. Viteza verticală plus gravitația dă căderea. Pe sol o ținem la minus doi. Un timer scade cu Time punct deltaTime. SetTrigger pornește animațiile. Succes cu săritura.

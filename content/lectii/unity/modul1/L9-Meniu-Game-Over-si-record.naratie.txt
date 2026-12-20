@@ -1,0 +1,27 @@
+Lecția a noua din Modulul unu. Meniu, Game Over și record.
+
+Până acum jocul pornea imediat și, după o lovitură, apăsai R. Azi îi dai o față de joc adevărat: un ecran de start, un ecran Game Over cu butonul Joacă din nou și un record pe care jocul îl ține minte chiar dacă îl închizi.
+
+Schița arată cele trei stări. La start timpul stă. Apeși START și jocul merge. Dacă lovești, apare Game Over. Cu Joacă din nou reîncarci scena.
+
+Obiectivul. Minim: ecranul Game Over cu scorul final și butonul Joacă din nou, cu metodele Joc Terminat și Joacă Din Nou în Joc Manager, fără erori. Complet: minim, plus ecranul Start cu butonul START, jocul stând pe loc până îl apeși, plus recordul păstrat cu PlayerPrefs și afișat pe ambele ecrane.
+
+Primul pas. Cele trei stări ale jocului. Fiecare are un panou, pe care îl arăți sau îl ascunzi cu SetActive.
+
+Al doilea pas. Panoul Game Over. Un Panel negru, semitransparent, cu trei texte, Game Over, scorul final și recordul, plus un buton. Toate sunt centrate.
+
+Al treilea pas. Joc Manager primește panoul și cele două texte. Joc Terminat arată panoul și scrie scorul. Joacă Din Nou reîncarcă scena. În Update, dacă eroul a căzut, nu mai actualizezi textele, deci scorul rămâne înghețat. Dacă ai făcut moneda bonus din lecția opt, o tragi din nou în slotul Moneda Bonus. Dacă nu, lași slotul gol.
+
+Al patrulea pas. Butonul. La On Click tragi obiectul Joc Manager și alegi metoda Joacă Din Nou. Metoda trebuie să fie publică și fără parametri. În Jucător, la lovitura cu un obstacol, chemi Joc Terminat și ștergi blocul cu tasta R.
+
+Al cincilea pas, partea Complet. Panoul Start, cu titlul, recordul și butonul START. La început, Time punct timeScale devine zero, adică timpul stă. Metoda Pornește îl readuce la unu și ascunde panoul. În Jucător, la începutul lui Update, dacă timpul este zero, ieși din funcție, ca tastele să nu schimbe banda în meniu.
+
+Al șaselea pas. Recordul. PlayerPrefs ține numere chiar și după închiderea jocului. GetInt citește recordul, cu valoarea zero dacă nu există. Dacă scorul nou e mai mare, SetInt îl salvează. La pornire afișezi recordul pe ecranul Start.
+
+Al șaptelea pas. Aspect. Verifici culorile și aspectele șaisprezece la nouă, șaisprezece la zece și liber.
+
+Greșeli frecvente. Butonul nu face nimic pentru că lipsește intrarea din On Click sau metoda nu e publică. Un slot este gol. Jocul rămâne înghețat. Scena nu este în Build Profiles. Cheia Record este scrisă diferit în două locuri.
+
+Bonus, trei stele. Un buton care șterge recordul. Gândește-te dacă un copil mic îl poate șterge din greșeală.
+
+Recapitulare. Un joc are trei stări. Time punct timeScale zero oprește timpul. Un buton cheamă o metodă publică. PlayerPrefs ține minte numerele. Succes cu meniul tău.
