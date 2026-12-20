@@ -38,6 +38,8 @@ export default function ScoliPanel() {
   const [loading, setLoading] = useState(true)
   const [esteScoala, setEsteScoala] = useState<boolean | null>(null)
   const [nume, setNume] = useState('')
+  const [mod, setMod] = useState<'atelier' | 'plan'>('atelier')
+  const [ingheata, setIngheata] = useState(false)
   const [error, setError] = useState<string | null>(null)
   const [saving, setSaving] = useState(false)
 
@@ -71,7 +73,7 @@ export default function ScoliPanel() {
     if (!isSupabaseConfiguredClient()) {
       const d = getDemoScoala().detaliu
       const copii = d.grupe.reduce((n, g) => n + g.copii.length, 0) + d.faraGrupa.length
-      setScoli([{ id: d.id, nume: d.nume, profesori: d.profesori.length, grupe: d.grupe.length, copii }])
+      setScoli([{ id: d.id, nume: d.nume, profesori: d.profesori.length, grupe: d.grupe.length, copii, mod_facturare: 'atelier' }])
       setLoading(false)
       return
     }
@@ -85,13 +87,15 @@ export default function ScoliPanel() {
     e.preventDefault()
     setError(null)
     setSaving(true)
-    const r = await adaugaScoalaAction(nume)
+    const r = await adaugaScoalaAction(nume, mod, mod === 'plan' && ingheata)
     setSaving(false)
     if (!r.ok) {
       setError(r.error)
       return
     }
     setNume('')
+    setMod('atelier')
+    setIngheata(false)
     await refresh()
   }
 
@@ -127,7 +131,7 @@ export default function ScoliPanel() {
                     <div className="min-w-0">
                       <p className="font-semibold text-slate-900 truncate">{s.nume}</p>
                       <p className="text-xs text-slate-400">
-                        {profesoriText(s.profesori)} · {grupeText(s.grupe)} · {copiiText(s.copii)}
+                        {s.mod_facturare === 'plan' ? 'Plan de școală' : 'Atelier'} · {profesoriText(s.profesori)} · {grupeText(s.grupe)} · {copiiText(s.copii)}
                       </p>
                     </div>
                   </Link>
@@ -140,7 +144,7 @@ export default function ScoliPanel() {
 
         <div className="bg-white rounded-2xl shadow-sm border border-slate-100 p-6">
           <h2 className="font-bold text-slate-900 text-lg mb-1">Adaugă școală</h2>
-          <p className="text-sm text-slate-400 mb-5">Doar numele. Profesorii și grupele se pun în pagina școlii.</p>
+          <p className="text-sm text-slate-400 mb-5">Numele și modul de facturare. Profesorii și grupele se pun în pagina școlii.</p>
           <form onSubmit={onSubmit} className="space-y-4">
             <label className="block">
               <span className="text-sm font-medium text-slate-700 mb-1.5 block">Nume *</span>
@@ -152,6 +156,23 @@ export default function ScoliPanel() {
                 required
               />
             </label>
+            <label className="block">
+              <span className="text-sm font-medium text-slate-700 mb-1.5 block">Mod de facturare</span>
+              <select
+                value={mod}
+                onChange={e => setMod(e.target.value as 'atelier' | 'plan')}
+                className="w-full rounded-xl border border-slate-200 px-4 py-2.5 outline-none focus:border-blue-500"
+              >
+                <option value="atelier">Atelier</option>
+                <option value="plan">Plan de școală</option>
+              </select>
+            </label>
+            {mod === 'plan' ? (
+              <label className="flex items-center gap-2 text-sm text-slate-600">
+                <input type="checkbox" checked={ingheata} onChange={e => setIngheata(e.target.checked)} />
+                Îngheață luna curentă o dată. Altfel prima sumă apare pe 1 ale lunii următoare.
+              </label>
+            ) : null}
             <button
               type="submit"
               disabled={saving}

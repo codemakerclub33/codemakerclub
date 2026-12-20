@@ -19,6 +19,17 @@ export default function InvataCursPage() {
   const curs = cursuri.find(c => c.id === cursId)
 
   if (!cursantId || loading) return <p className="text-slate-400">Se încarcă…</p>
+  if (data?.pauza_scoala) {
+    return (
+      <div className="text-center py-16">
+        <h1 className="text-xl font-bold text-slate-800 mb-2">Lecțiile sunt în pauză</h1>
+        <p className="text-slate-500 text-sm mb-6">Contul rămâne deschis. Lecțiile se redeschid după plată.</p>
+        <Link href="/invata" className="text-sky-600 text-sm font-medium">
+          ← Înapoi
+        </Link>
+      </div>
+    )
+  }
   if (!curs) notFound()
 
   const azi = new Date().toISOString().slice(0, 10)

@@ -23,7 +23,17 @@ export default async function ProfesorLectiePage({
 
   if (isSupabaseConfigured() && isSupabaseAdminConfigured()) {
     const acces = await verificaAccesLectie(modul.id, lectie.ordine)
-    if (!acces.ok) notFound()
+    if (!acces.ok) {
+      if (acces.error.includes('pauză')) {
+        return (
+          <div className="bg-white rounded-2xl border border-amber-100 p-8 text-center">
+            <h1 className="text-xl font-bold text-slate-900 mb-2">Cursurile sunt în pauză</h1>
+            <p className="text-sm text-slate-600">{acces.error}</p>
+          </div>
+        )
+      }
+      notFound()
+    }
   }
 
   const markdown = getLectieMarkdown(modul.id, lectie.ordine)

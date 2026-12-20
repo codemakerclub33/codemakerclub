@@ -9,6 +9,8 @@ import { mesajSedinteEpuizate } from '@/lib/notificari'
 import { trimiteEmailSedinteEpuizateReal } from '@/lib/emailResend'
 import { calculeazaSoldCursant } from '@/lib/soldSedinte'
 import { ziBucurestiISO } from '@/lib/ziBucuresti'
+import { copilPoateDeschideLectii, profesorPoateBifaProgres } from '@/lib/planScoala'
+import { scoalaPlanPentruCopil, scoalaPlanPentruProfesor } from '@/lib/planScoalaDb'
 
 function isUuid(id: string): boolean {
   return /^[0-9a-f-]{36}$/i.test(id)
@@ -51,6 +53,12 @@ async function verificaAcces(
       .eq('cursant_id', cursantId)
       .maybeSingle()
     if (!link) return { ok: false, error: 'Nu ai acces la acest cursant.' }
+    if (mode === 'write') {
+      const scoala = await scoalaPlanPentruProfesor(client, auth.user.id)
+      if (!profesorPoateBifaProgres({ rol: 'profesor', scoala })) {
+        return { ok: false, error: 'Cursurile școlii sunt în pauză. Nu poți bifa progresul.' }
+      }
+    }
     return { ok: true, userId: auth.user.id, client, rol: profile.rol }
   }
 
@@ -128,6 +136,8 @@ export type ProgresCursantData = {
   /** Doar pentru școală: procent pe curs, fără id-uri de lecție. */
   procent_global?: number
   procente_cursuri?: Record<string, number>
+  /** Copilul nu deschide lecțiile cât școala pe plan e în pauză. Părintele tot vede progresul. */
+  pauza_scoala?: boolean
 }
 
 function procenteCursuri(
@@ -211,6 +221,8 @@ export async function getProgresCursantAction(
 
   const esteScoala = acces.rol === 'scoala'
   const procente = esteScoala ? procenteCursuri(inscrieri ?? [], progres ?? []) : null
+  const scoalaCopil = acces.rol === 'elev' ? await scoalaPlanPentruCopil(client, cursantId) : null
+  const pauzaScoala = acces.rol === 'elev' && !copilPoateDeschideLectii(scoalaCopil)
 
   return {
     ok: true,
@@ -222,6 +234,7 @@ export async function getProgresCursantAction(
       sedinte: esteScoala ? [] : (sedinte ?? []),
       autodidact: autodidactRows,
       ...(procente ?? {}),
+      ...(acces.rol === 'elev' ? { pauza_scoala: pauzaScoala } : {}),
     },
   }
 }

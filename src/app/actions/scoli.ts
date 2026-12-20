@@ -10,6 +10,9 @@ import {
   type ActorAcces,
 } from '@/lib/accesScoala'
 import { idsPlatiAutodidact, platiVizibileScolii } from '@/lib/platiAutodidact'
+import { MOD_ATELIER, MOD_PLAN, type ModFacturare } from '@/lib/planScoala'
+import { asiguraInghetToateScolile, ingheataLunaCurentaManual, mesajPlanLipsa, planDinAzi } from '@/lib/planScoalaDb'
+import { aziRomania } from '@/lib/planScoala'
 
 const UUID = /^[0-9a-f-]{36}$/i
 
@@ -159,6 +162,7 @@ export type ScoalaLista = {
   profesori: number
   grupe: number
   copii: number
+  mod_facturare: ModFacturare
 }
 
 export async function listScoliAction(): Promise<
@@ -168,13 +172,20 @@ export async function listScoliAction(): Promise<
   if (!gate.ok) return { ok: false, error: gate.error, data: [] }
   const admin = createAdminClient()
 
+  const inghet = await asiguraInghetToateScolile(admin)
+  if (!inghet.ok) {
+    return { ok: false, error: inghet.error, data: [] }
+  }
+
   const [scoli, grupe, profesori, copii] = await Promise.all([
-    admin.from('scoli').select('id, nume').order('nume'),
+    admin.from('scoli').select('id, nume, mod_facturare').order('nume'),
     admin.from('grupe').select('scoala_id'),
     admin.from('profile').select('scoala_id').eq('rol', 'profesor').not('scoala_id', 'is', null),
     admin.from('cursanti').select('scoala_id').not('scoala_id', 'is', null),
   ])
-  if (scoli.error) return { ok: false, error: mesajDb(scoli.error.message), data: [] }
+  if (scoli.error) {
+    return { ok: false, error: mesajPlanLipsa(scoli.error.message) ?? mesajDb(scoli.error.message), data: [] }
+  }
 
   const numara = (rows: Array<{ scoala_id?: string | null }> | null, id: string) =>
     (rows ?? []).filter(r => r.scoala_id === id).length
@@ -187,22 +198,35 @@ export async function listScoliAction(): Promise<
       profesori: numara(profesori.data, s.id),
       grupe: numara(grupe.data, s.id),
       copii: numara(copii.data, s.id),
+      mod_facturare: s.mod_facturare === MOD_PLAN ? MOD_PLAN : MOD_ATELIER,
     })),
   }
 }
 
-export async function adaugaScoalaAction(numeBrut: string): Promise<
-  { ok: true; id: string } | { ok: false; error: string }
-> {
+export async function adaugaScoalaAction(
+  numeBrut: string,
+  modBrut: string = MOD_ATELIER,
+  ingheataLunaCurenta = false,
+): Promise<{ ok: true; id: string } | { ok: false; error: string }> {
   const gate = await requireAdmin()
   if (!gate.ok) return gate
   const nume = numeBrut.trim()
   if (nume.length < 2) return { ok: false, error: 'Scrie numele școlii.' }
+  const mod = modBrut === MOD_PLAN ? MOD_PLAN : MOD_ATELIER
   const admin = createAdminClient()
-  const { data, error } = await admin.from('scoli').insert({ nume }).select('id').single()
+  const azi = aziRomania()
+  const { data, error } = await admin
+    .from('scoli')
+    .insert({ nume, mod_facturare: mod, ...planDinAzi(mod, azi) })
+    .select('id')
+    .single()
   if (error || !data) {
     if (error?.message.includes('scoli_nume_idx')) return { ok: false, error: 'Există deja o școală cu acest nume.' }
-    return { ok: false, error: mesajDb(error?.message ?? 'Nu am putut salva școala.') }
+    return { ok: false, error: mesajPlanLipsa(error?.message ?? '') ?? mesajDb(error?.message ?? 'Nu am putut salva școala.') }
+  }
+  if (mod === MOD_PLAN && ingheataLunaCurenta) {
+    const inghet = await ingheataLunaCurentaManual(admin, data.id, azi)
+    if (!inghet.ok) return inghet
   }
   return { ok: true, id: data.id }
 }

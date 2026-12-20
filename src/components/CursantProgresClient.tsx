@@ -15,6 +15,7 @@ import InscrieriCursuriPanel from '@/components/InscrieriCursuriPanel'
 import { getProgresCursantAction, type ProgresCursantData } from '@/app/actions/progres'
 import { isSupabaseConfiguredClient } from '@/lib/supabase/publicFlag'
 import { getSession } from '@/lib/auth'
+import { starePauzaCursuriAction } from '@/app/actions/planScoala'
 
 interface Cursant {
   id: string
@@ -49,6 +50,7 @@ export default function CursantProgresClient({ cursant }: { cursant: Cursant }) 
   const [remoteLoading, setRemoteLoading] = useState(useSupabase)
   const ani = varstaAni(cursant.data_nastere)
   const doarCitire = getSession()?.rol === 'scoala'
+  const [pauzaCursuri, setPauzaCursuri] = useState(false)
 
   const refreshRemote = useCallback(async () => {
     if (!useSupabase) return
@@ -60,6 +62,13 @@ export default function CursantProgresClient({ cursant }: { cursant: Cursant }) 
   useEffect(() => {
     void refreshRemote()
   }, [refreshRemote])
+
+  useEffect(() => {
+    if (!useSupabase || getSession()?.rol !== 'profesor') return
+    void starePauzaCursuriAction().then(r => {
+      if (r.ok) setPauzaCursuri(r.pauza)
+    })
+  }, [useSupabase])
 
   // Profesorii asignați (doar cursanți reali)
   const [profesori, setProfesori] = useState<string[] | null>(null)
@@ -178,6 +187,11 @@ export default function CursantProgresClient({ cursant }: { cursant: Cursant }) 
 
   return (
     <div>
+      {pauzaCursuri ? (
+        <p className="mb-4 rounded-xl border border-amber-100 bg-amber-50 px-3.5 py-2 text-sm text-amber-900">
+          Cursurile școlii sunt în pauză. Nu poți bifa progresul până la înregistrarea plății.
+        </p>
+      ) : null}
       <div className="flex items-center gap-4 mb-8">
         <Link href="/cursanti" className="text-slate-400 hover:text-slate-600 transition-colors">
           <ArrowLeft size={22} />
@@ -355,7 +369,7 @@ export default function CursantProgresClient({ cursant }: { cursant: Cursant }) 
                           modulActivId={modulActivId}
                           culoareCurs={curs.culoare}
                           progresRemote={useSupabase ? progresRemoteMap : undefined}
-                          readOnly={doarCitire}
+                          readOnly={doarCitire || pauzaCursuri}
                           onBifare={r => {
                             setLastBifare(r)
                             refreshAll()

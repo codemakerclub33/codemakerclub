@@ -6,6 +6,8 @@ import { CreditCard, TrendingUp, AlertCircle, Search, X, Download, Banknote } fr
 import AdaugaPlataButton from '@/components/AdaugaPlataButton'
 import CursantAvatar from '@/components/CursantAvatar'
 import { listAbonamenteAction, type AbonamenteDate } from '@/app/actions/abonamente'
+import { planScoalaMeaAction, type PlanScoalaEcran } from '@/app/actions/planScoala'
+import PlanScoalaBloc from '@/components/PlanScoalaBloc'
 import { isSupabaseConfiguredClient } from '@/lib/supabase/publicFlag'
 import { getSession } from '@/lib/auth'
 import { copiiDemoScoala, getDemoScoala, idsPlatiAutodidactDemo } from '@/lib/demoScoala'
@@ -27,6 +29,7 @@ export default function AbonamenteLista() {
   const [date, setDate] = useState<AbonamenteDate>(DATE_GOALE)
   const [loading, setLoading] = useState(useSupabase)
   const [eroare, setEroare] = useState<string | null>(null)
+  const [plan, setPlan] = useState<PlanScoalaEcran | null>(null)
 
   const refresh = async () => {
     if (!useSupabase) {
@@ -72,6 +75,12 @@ export default function AbonamenteLista() {
       setEroare(null)
     } else {
       setEroare(r.error)
+    }
+    if (getSession()?.rol === 'scoala') {
+      const p = await planScoalaMeaAction()
+      if (p.ok) setPlan(p.data)
+    } else {
+      setPlan(null)
     }
     setLoading(false)
   }
@@ -208,6 +217,15 @@ export default function AbonamenteLista() {
           {eroare}
         </p>
       )}
+
+      {plan ? (
+        <PlanScoalaBloc
+          key={`${plan.scoalaId}-${plan.pauza_cursuri}-${plan.luni.length}`}
+          plan={plan}
+          admin={false}
+          onDone={refresh}
+        />
+      ) : null}
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
         <div className="bg-white rounded-xl p-4 shadow-sm border border-slate-100">

@@ -88,13 +88,59 @@ export type Database = {
           id: string
           nume: string
           created_at: string
+          mod_facturare: 'atelier' | 'plan'
+          plan_din: string | null
+          inghet_manual_luna: string | null
+          pauza_cursuri: boolean
+          pauza_cursuri_la: string | null
         }
         Insert: {
           id?: string
           nume: string
           created_at?: string
+          mod_facturare?: 'atelier' | 'plan'
+          plan_din?: string | null
+          inghet_manual_luna?: string | null
+          pauza_cursuri?: boolean
+          pauza_cursuri_la?: string | null
         }
         Update: Partial<Database['public']['Tables']['scoli']['Insert']>
+        Relationships: []
+      }
+      scoli_luni_plan: {
+        Row: {
+          id: string
+          scoala_id: string
+          an: number
+          luna: number
+          data_inghet: string
+          copii: number
+          net: number
+          tva: number
+          total: number
+          stare: 'scadenta' | 'platita'
+          plata_data: string | null
+          plata_suma: number | null
+          plata_metoda: 'cash' | 'transfer' | 'card' | null
+          created_at: string
+        }
+        Insert: {
+          id?: string
+          scoala_id: string
+          an: number
+          luna: number
+          data_inghet: string
+          copii: number
+          net: number
+          tva: number
+          total: number
+          stare?: 'scadenta' | 'platita'
+          plata_data?: string | null
+          plata_suma?: number | null
+          plata_metoda?: 'cash' | 'transfer' | 'card' | null
+          created_at?: string
+        }
+        Update: Partial<Database['public']['Tables']['scoli_luni_plan']['Insert']>
         Relationships: []
       }
       grupe: {

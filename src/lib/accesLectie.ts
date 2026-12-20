@@ -5,6 +5,8 @@ import { lectii, module as moduleCurriculum } from '@/lib/mockData'
 import { esteActiv } from '@/lib/autodidact'
 import { calculeazaSoldCursant, lectiiBlocateDeSold } from '@/lib/soldSedinte'
 import { lectiePentruTts } from '@/lib/ttsRegistry'
+import { copilPoateDeschideLectii, profesorPoateDeschideLectii } from '@/lib/planScoala'
+import { scoalaPlanPentruCopil, scoalaPlanPentruProfesor } from '@/lib/planScoalaDb'
 
 export type AccesLectie =
   | { ok: true }
@@ -28,16 +30,28 @@ export async function verificaAccesLectie(modulId: string, ordine: number): Prom
   const admin = createAdminClient()
   const { data: profil, error: profilErr } = await admin
     .from('profile')
-    .select('rol, cursant_id')
+    .select('rol, cursant_id, scoala_id')
     .eq('id', auth.user.id)
     .maybeSingle()
   if (profilErr) return { ok: false, status: 503, error: 'Serviciu indisponibil.' }
   if (!profil) return { ok: false, status: 403, error: 'Acces interzis.' }
 
-  if (profil.rol === 'admin' || profil.rol === 'profesor') return { ok: true }
+  if (profil.rol === 'admin') return { ok: true }
+  if (profil.rol === 'profesor') {
+    const scoala = await scoalaPlanPentruProfesor(admin, auth.user.id)
+    if (!profesorPoateDeschideLectii({ rol: 'profesor', scoala })) {
+      return { ok: false, status: 403, error: 'Cursurile școlii sunt în pauză până la înregistrarea plății.' }
+    }
+    return { ok: true }
+  }
   if (profil.rol === 'scoala') return { ok: false, status: 403, error: 'Acces interzis.' }
   if (profil.rol !== 'elev' || !profil.cursant_id) {
     return { ok: false, status: 403, error: 'Lecția nu este deblocată.' }
+  }
+
+  const scoalaCopil = await scoalaPlanPentruCopil(admin, profil.cursant_id)
+  if (!copilPoateDeschideLectii(scoalaCopil)) {
+    return { ok: false, status: 403, error: 'Lecțiile sunt în pauză.', motiv: 'sold' }
   }
 
   const modul = moduleCurriculum.find(m => m.id === modulId)

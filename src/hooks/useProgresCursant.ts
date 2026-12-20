@@ -63,6 +63,7 @@ export function lectiiAccesibile(data: ProgresCursantData | null): {
 } {
   const deschise = new Set<string>()
   if (!data) return { deschise, pauzaSold: false }
+  if (data.pauza_scoala) return { deschise, pauzaSold: false }
 
   const pauzaSold = lectiiBlocateDeSold(data.abonament?.sedinte_ramase)
   if (!pauzaSold) {
