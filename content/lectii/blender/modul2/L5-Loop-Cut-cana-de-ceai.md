@@ -73,6 +73,8 @@ După tăiere, **inelele noi rămân selectate**. Ai acum 3 benzi de fețe.
 - [ ] Inelele sunt portocalii, deci selectate  
 - [ ] Ai anulat cu **Ctrl + Z** și ai refăcut cu 1 inel, apoi cu 3 inele  
 
+![Schița cănii de ceai, văzută din față: cană, buză, interior, toartă și masă](/blender/cana-ceai-m2-l5-schita.png)
+
 ### 3) Forma cănii
 Cu cele 2 inele selectate (dacă nu mai sunt, selectează o muchie din fiecare inel, cu **Shift + click**, în modul **Edge**, apoi **Select → Select Loops → Edge Loops**):
 1. **S 1.15 Enter**: inelele se măresc, iar cana devine mai lată la mijloc.  
