@@ -44,7 +44,7 @@ function RandLuna({
             {lunaNume(luna.luna)} {luna.an}
           </p>
           <p className="text-xs text-slate-500 mt-0.5">
-            {luna.copii === 1 ? '1 copil' : `${luna.copii} copii`} · înghețată pe {luna.data_inghet}
+            {luna.copii === 1 ? '1 copil' : `${luna.copii} copii`} · stabilită pe {luna.data_inghet}
           </p>
           <p className="text-sm text-slate-700 mt-1">
             Net {leiPlan(luna.net)} · TVA {leiPlan(luna.tva)} · Total {leiPlan(luna.total)}
@@ -138,7 +138,7 @@ export default function PlanScoalaBloc({
     <section className="bg-white rounded-2xl shadow-sm border border-slate-100 p-6 mb-6">
       <h2 className="font-bold text-slate-900 text-lg mb-1">Plan de școală</h2>
       <p className="text-sm text-slate-400 mb-4">
-        10 lei/copil/lună + TVA 21%, minim 300 lei + TVA. Suma lunii se îngheață pe 1, ora României.
+        10 lei/copil/lună + TVA 21%, minim 300 lei + TVA. Suma școlii se stabilește pe 1 ale lunii următoare.
       </p>
 
       {admin ? (
@@ -194,7 +194,7 @@ export default function PlanScoalaBloc({
           {plan.luna_curenta ? (
             <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-4">
               <div className="rounded-xl bg-slate-50 p-3">
-                <p className="text-xs text-slate-400">Copii înghețați</p>
+                <p className="text-xs text-slate-400">Copii stabiliți</p>
                 <p className="text-xl font-bold text-slate-900">{plan.luna_curenta.copii}</p>
               </div>
               <div className="rounded-xl bg-slate-50 p-3">
@@ -244,7 +244,7 @@ export default function PlanScoalaBloc({
         </>
       ) : (
         <p className="text-sm text-slate-500">
-          Școala e pe atelier: pachete de ședințe pe copil. Lunile de plan deja înghețate rămân mai jos, dacă
+          Școala e pe atelier: pachete de ședințe pe copil. Lunile de plan deja stabilite rămân mai jos, dacă
           există.
         </p>
       )}

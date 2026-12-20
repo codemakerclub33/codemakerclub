@@ -206,10 +206,10 @@ export async function inregistreazaPlataPlanAction(input: {
   const luni = await citesteLuniPlan(admin, input.scoalaId)
   if (!luni.ok) return luni
   const luna = luni.luni.find(l => l.an === input.an && l.luna === input.luna)
-  if (!luna) return { ok: false, error: 'Luna nu a fost înghețată.' }
+  if (!luna) return { ok: false, error: 'Luna nu a fost stabilită.' }
   if (luna.stare === 'platita') return { ok: false, error: 'Luna este deja plătită.' }
   if (!sumaPlataValida(input.suma, luna.total)) {
-    return { ok: false, error: 'Plata școlii e o singură plată, pe totalul înghețat al lunii.' }
+    return { ok: false, error: 'Plata școlii e o singură plată, pe totalul stabilit al lunii.' }
   }
 
   const { error } = await admin

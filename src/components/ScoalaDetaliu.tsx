@@ -284,7 +284,7 @@ export default function ScoalaDetaliu({ scoalaId }: { scoalaId: string }) {
         {(
           [
             { icon: Users, fond: 'bg-blue-50 text-blue-600', val: String(totalCopii), label: 'Copii', sub: 'în școală acum' },
-            { icon: UserRound, fond: 'bg-amber-50 text-amber-600', val: String(data.faraGrupa.length), label: 'Fără grupă', sub: 'de așezat' },
+            { icon: UserRound, fond: 'bg-amber-50 text-amber-600', val: String(data.faraGrupa.length), label: 'Fără grupă', sub: 'de adăugat în grupă' },
             {
               icon: Banknote,
               fond: 'bg-emerald-50 text-emerald-600',
