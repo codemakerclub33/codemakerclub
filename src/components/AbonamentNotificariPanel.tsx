@@ -20,6 +20,8 @@ interface Props {
   lastBifare?: BifareResult | null
   /** Sold ședințe citit din Supabase, dacă e disponibil */
   abonamentRemote?: { sedinte_incluse: number; sedinte_ramase: number } | null
+  /** Plan de școală sau cont de școală: fără mesaj de pachet epuizat. */
+  ascundeAlerteSold?: boolean
 }
 
 function isUuid(id: string): boolean {
@@ -33,6 +35,7 @@ export default function AbonamentNotificariPanel({
   telefonParinte,
   lastBifare,
   abonamentRemote,
+  ascundeAlerteSold = false,
 }: Props) {
   const useSupabase = isSupabaseConfiguredClient() && isUuid(cursantId)
   const [ramase, setRamase] = useState<number | null>(null)
@@ -69,7 +72,7 @@ export default function AbonamentNotificariPanel({
   }, [lastBifare, emailParinte])
 
   const mesaj = mesajSedinteEpuizate(prenume, ramase)
-  const alerta = ramase !== null && ramase <= 0
+  const alerta = !ascundeAlerteSold && ramase !== null && ramase <= 0
   const soldPct =
     incluse != null && incluse > 0 && ramase != null
       ? Math.min(100, Math.max(0, Math.round((Math.max(ramase, 0) / incluse) * 100)))

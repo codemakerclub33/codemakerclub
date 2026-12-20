@@ -119,10 +119,12 @@ function ParinteCopilDetail() {
       ? 'Fără abonament activ'
       : r.sedinteRamase > 0
         ? `${r.sedinteRamase} din ${r.sedinteIncluse} ședințe rămase`
-        : `Sold epuizat (${r.sedinteRamase} din ${r.sedinteIncluse})`
+        : progres?.plan_scoala
+          ? 'Pachet opțional'
+          : `Sold epuizat (${r.sedinteRamase} din ${r.sedinteIncluse})`
 
   const soldClass =
-    r.sedinteRamase === null
+    r.sedinteRamase === null || (progres?.plan_scoala && (r.sedinteRamase ?? 0) <= 0)
       ? 'bg-slate-50 text-slate-600 border-slate-100'
       : r.sedinteRamase > 0
         ? 'bg-emerald-50 text-emerald-800 border-emerald-100'
@@ -152,12 +154,18 @@ function ParinteCopilDetail() {
           </div>
         </div>
 
+        {progres?.pauza_scoala ? (
+          <p className="mb-4 rounded-xl border border-amber-100 bg-amber-50 px-3.5 py-2 text-sm text-amber-900">
+            Lecțiile sunt în pauză. Progresul deja făcut rămâne vizibil.
+          </p>
+        ) : null}
+
         <div className={`rounded-2xl border px-5 py-4 mb-6 ${soldClass}`}>
           <p className="text-xs font-semibold uppercase tracking-wide opacity-70 mb-1">
             Abonament {r.tipAbonament ?? ''}
           </p>
           <p className="font-semibold text-lg">{soldLabel}</p>
-          {r.sedinteRamase !== null && r.sedinteRamase <= 0 && (
+          {r.sedinteRamase !== null && r.sedinteRamase <= 0 && !progres?.plan_scoala && (
             <p className="text-sm mt-1 opacity-80">Contactează profesorul pentru reînnoire.</p>
           )}
         </div>

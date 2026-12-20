@@ -37,6 +37,9 @@ const TABELE = [
   'cursanti_pin',
   'feedback',
   'notificari_email',
+  'scoli',
+  'grupe',
+  'scoli_luni_plan',
 ]
 
 const admin = createClient(url, key, { auth: { persistSession: false, autoRefreshToken: false } })

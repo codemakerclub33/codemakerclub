@@ -21,7 +21,16 @@ export default async function ProfesorLectiePage({
   const modul = module.find(m => m.id === lectie.modul_id)
   if (!modul || modul.curs_id !== cursId) notFound()
 
-  if (isSupabaseConfigured() && isSupabaseAdminConfigured()) {
+  if (!isSupabaseConfigured() || !isSupabaseAdminConfigured()) {
+    if (process.env.NODE_ENV === 'production') {
+      return (
+        <div className="bg-white rounded-2xl border border-amber-100 p-8 text-center">
+          <h1 className="text-xl font-bold text-slate-900 mb-2">Serviciu indisponibil</h1>
+          <p className="text-sm text-slate-600">Lecțiile nu pot fi deschise acum.</p>
+        </div>
+      )
+    }
+  } else {
     const acces = await verificaAccesLectie(modul.id, lectie.ordine)
     if (!acces.ok) {
       if (acces.error.includes('pauză')) {

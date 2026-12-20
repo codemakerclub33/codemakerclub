@@ -110,12 +110,15 @@ function ParinteHome() {
                       sedinteRamase: null as number | null,
                       cursuri: [] as Array<{ id: string }>,
                     }
-                const sold =
-                  r.sedinteRamase === null
+                const sold = c.progres?.pauza_scoala
+                  ? 'Lecțiile sunt în pauză'
+                  : r.sedinteRamase === null
                     ? 'Fără abonament activ'
                     : r.sedinteRamase > 0
                       ? `${r.sedinteRamase} ședințe rămase`
-                      : 'Ședințele s-au terminat'
+                      : c.progres?.plan_scoala
+                        ? 'Pachet opțional'
+                        : 'Ședințele s-au terminat'
 
                 return (
                   <Link

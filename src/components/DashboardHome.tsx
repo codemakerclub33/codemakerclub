@@ -43,6 +43,7 @@ export default function DashboardHome() {
   const [faraGrupa, setFaraGrupa] = useState(0)
   const [grupeScoala, setGrupeScoala] = useState(0)
   const [soldScazut, setSoldScazut] = useState(0)
+  const [planEroare, setPlanEroare] = useState<string | null>(null)
 
   useEffect(() => {
     setReady(true)
@@ -139,6 +140,7 @@ export default function DashboardHome() {
       if (sedinte.ok) setSedinteLuna(sedinte.count)
       if (scoala) {
         setPlanScoala(plan.ok ? plan.data : null)
+        setPlanEroare(plan.ok ? null : plan.error)
         const dateAbo: AbonamenteDate | null = abonamente.ok && abonamente.data ? abonamente.data : null
         setPlatiCopii(dateAbo?.plati ?? [])
         setSoldScazut(
@@ -240,6 +242,12 @@ export default function DashboardHome() {
       </div>
 
       {isScoala ? (
+        <>
+        {planEroare ? (
+          <p className="mb-4 rounded-xl border border-amber-100 bg-amber-50 px-3.5 py-2 text-sm text-amber-900">
+            Planul școlii nu s-a putut încărca: {planEroare}
+          </p>
+        ) : null}
         <DashboardScoalaCarduri
           plan={planScoala}
           plati={platiCopii}
@@ -249,6 +257,7 @@ export default function DashboardHome() {
           grupe={grupeScoala}
           soldScazut={soldScazut}
         />
+        </>
       ) : (
         <div
           className={`grid grid-cols-2 gap-4 mb-6 ${

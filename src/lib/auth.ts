@@ -323,14 +323,14 @@ export function asiguraConturiCursant(opts: {
     }
   }
 
-  if (opts.pin !== undefined && opts.pin !== '' && !/^\d{4}$/.test(opts.pin)) {
+  if (opts.pin !== undefined && opts.pin !== '' && !/^\d{4,6}$/.test(opts.pin)) {
     return {
       username: '',
       pin: '',
       email_parinte: opts.email_parinte,
       parola_parinte: '',
       parola_parinte_noua: false,
-      error: 'PIN-ul trebuie să aibă exact 4 cifre.',
+      error: 'PIN-ul trebuie să aibă 4–6 cifre.',
     }
   }
 
@@ -345,12 +345,12 @@ export function asiguraConturiCursant(opts: {
       tip: 'elev',
       cursant_id: opts.cursant_id,
       username,
-      pin: opts.pin && /^\d{4}$/.test(opts.pin) ? opts.pin : genereazaPin(4),
+      pin: opts.pin && /^\d{4,6}$/.test(opts.pin) ? opts.pin : genereazaPin(6),
     }
     store.elev.push(elev)
   } else {
     if (usernameDoriti) elev.username = usernameDoriti
-    if (opts.pin && /^\d{4}$/.test(opts.pin)) elev.pin = opts.pin
+    if (opts.pin && /^\d{4,6}$/.test(opts.pin)) elev.pin = opts.pin
   }
 
   let parinte = store.email.find(
@@ -385,7 +385,7 @@ export function resetPinElev(cursantId: string): string | null {
   const store = getCreds()
   const elev = store.elev.find(e => e.cursant_id === cursantId)
   if (!elev) return null
-  elev.pin = genereazaPin(4)
+  elev.pin = genereazaPin(6)
   saveCreds(store)
   return elev.pin
 }

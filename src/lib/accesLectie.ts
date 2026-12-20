@@ -3,10 +3,11 @@ import { createClient } from '@/lib/supabase/server'
 import { isSupabaseAdminConfigured, isSupabaseConfigured } from '@/lib/supabase/env'
 import { lectii, module as moduleCurriculum } from '@/lib/mockData'
 import { esteActiv } from '@/lib/autodidact'
-import { calculeazaSoldCursant, lectiiBlocateDeSold } from '@/lib/soldSedinte'
+import { calculeazaSoldCursant } from '@/lib/soldSedinte'
 import { lectiePentruTts } from '@/lib/ttsRegistry'
-import { copilPoateDeschideLectii, profesorPoateDeschideLectii } from '@/lib/planScoala'
-import { scoalaPlanPentruCopil, scoalaPlanPentruProfesor } from '@/lib/planScoalaDb'
+import { copilPoateDeschideLectii } from '@/lib/planScoala'
+import { citesteScoalaPlanPentruCopil, profesorBlocatDePauza } from '@/lib/planScoalaDb'
+import { soldBlocheazaLectiiCopil } from '@/lib/planCopil'
 
 export type AccesLectie =
   | { ok: true }
@@ -20,7 +21,10 @@ export type AccesLectie =
  */
 export async function verificaAccesLectie(modulId: string, ordine: number): Promise<AccesLectie> {
   if (!isSupabaseConfigured() || !isSupabaseAdminConfigured()) {
-    return { ok: false, status: 503, error: 'Serviciu indisponibil.' }
+    if (process.env.NODE_ENV === 'production') {
+      return { ok: false, status: 503, error: 'Serviciu indisponibil.' }
+    }
+    return { ok: true }
   }
 
   const supabase = await createClient()
@@ -38,8 +42,8 @@ export async function verificaAccesLectie(modulId: string, ordine: number): Prom
 
   if (profil.rol === 'admin') return { ok: true }
   if (profil.rol === 'profesor') {
-    const scoala = await scoalaPlanPentruProfesor(admin, auth.user.id)
-    if (!profesorPoateDeschideLectii({ rol: 'profesor', scoala })) {
+    const pauza = await profesorBlocatDePauza(admin, auth.user.id)
+    if (!pauza.ok || pauza.blocat) {
       return { ok: false, status: 403, error: 'Cursurile școlii sunt în pauză până la înregistrarea plății.' }
     }
     return { ok: true }
@@ -49,8 +53,8 @@ export async function verificaAccesLectie(modulId: string, ordine: number): Prom
     return { ok: false, status: 403, error: 'Lecția nu este deblocată.' }
   }
 
-  const scoalaCopil = await scoalaPlanPentruCopil(admin, profil.cursant_id)
-  if (!copilPoateDeschideLectii(scoalaCopil)) {
+  const citita = await citesteScoalaPlanPentruCopil(admin, profil.cursant_id)
+  if (!citita.ok || !copilPoateDeschideLectii(citita.scoala)) {
     return { ok: false, status: 403, error: 'Lecțiile sunt în pauză.', motiv: 'sold' }
   }
 
@@ -81,7 +85,7 @@ export async function verificaAccesLectie(modulId: string, ordine: number): Prom
         .eq('consuma_sedinta', true),
     ])
     const { sold } = calculeazaSoldCursant(profil.cursant_id, abonamente ?? [], sedinte ?? [])
-    if (!lectiiBlocateDeSold(sold)) return { ok: true }
+    if (!soldBlocheazaLectiiCopil({ sold, scoala: citita.scoala })) return { ok: true }
     blocatDeSold = true
   }
 

@@ -1,6 +1,9 @@
 'use server'
 
 import { esteBlocat, inregistreaza, ipClient, reseteaza } from '@/lib/rateLimit'
+import { esteBlocatDb, inregistreazaDb, reseteazaDb } from '@/lib/rateLimitDb'
+import { genereazaSecretAuthElev, pinEgal } from '@/lib/authHelpers'
+import { gasesteUtilizatorDupaEmail } from '@/lib/supabase/authUsers'
 import { createClient } from '@/lib/supabase/server'
 import { createAdminClient } from '@/lib/supabase/admin'
 import {
@@ -217,18 +220,89 @@ export async function loginElevAction(
     return { ok: false, error: EROARE_PREA_MULTE }
   }
 
+  const admin = isSupabaseAdminConfigured() ? createAdminClient() : null
+  if (admin) {
+    if (
+      (await esteBlocatDb(admin, cheieIp, 20, FEREASTRA_LOGIN)) ||
+      (await esteBlocatDb(admin, cheieCont, 5, FEREASTRA_LOGIN))
+    ) {
+      return { ok: false, error: EROARE_PREA_MULTE }
+    }
+  }
+
+  const pinCurat = pin.trim()
+  let parolaAuth = elevAuthPassword(pinCurat)
+
+  if (admin) {
+    const { data: cursant } = await admin.from('cursanti').select('id, username, activ').eq('username', u).maybeSingle()
+    if (!cursant || !cursant.activ) {
+      inregistreaza(cheieIp, FEREASTRA_LOGIN)
+      inregistreaza(cheieCont, FEREASTRA_LOGIN)
+      await inregistreazaDb(admin, cheieIp, FEREASTRA_LOGIN)
+      await inregistreazaDb(admin, cheieCont, FEREASTRA_LOGIN)
+      return { ok: false, error: 'Username sau PIN greșit.' }
+    }
+
+    const { data: pinCitit, error: pinErr } = await admin
+      .from('cursanti_pin')
+      .select('pin, auth_parola')
+      .eq('cursant_id', cursant.id)
+      .maybeSingle()
+    let pinRow = pinCitit
+    if (pinErr && /auth_parola/i.test(pinErr.message)) {
+      const fallback = await admin.from('cursanti_pin').select('pin').eq('cursant_id', cursant.id).maybeSingle()
+      pinRow = fallback.data ? { pin: fallback.data.pin, auth_parola: null } : null
+    }
+
+    if (pinRow?.pin && !pinEgal(pinRow.pin, pinCurat)) {
+      inregistreaza(cheieIp, FEREASTRA_LOGIN)
+      inregistreaza(cheieCont, FEREASTRA_LOGIN)
+      await inregistreazaDb(admin, cheieIp, FEREASTRA_LOGIN)
+      await inregistreazaDb(admin, cheieCont, FEREASTRA_LOGIN)
+      // Închide ghicirea directă pe Auth: parola nu mai e derivată din PIN.
+      if (!pinRow.auth_parola) {
+        const elevUser = await gasesteUtilizatorDupaEmail(admin, elevAuthEmail(u))
+        if (elevUser) {
+          const secret = genereazaSecretAuthElev()
+          await admin.auth.admin.updateUserById(elevUser.id, { password: secret })
+          await admin.from('cursanti_pin').update({ auth_parola: secret }).eq('cursant_id', cursant.id)
+        }
+      }
+      return { ok: false, error: 'Username sau PIN greșit.' }
+    }
+
+    if (pinRow?.auth_parola) {
+      parolaAuth = pinRow.auth_parola
+    } else if (pinRow?.pin && pinEgal(pinRow.pin, pinCurat)) {
+      const elevUser = await gasesteUtilizatorDupaEmail(admin, elevAuthEmail(u))
+      if (elevUser) {
+        const secret = genereazaSecretAuthElev()
+        const { error: rotErr } = await admin.auth.admin.updateUserById(elevUser.id, { password: secret })
+        if (!rotErr) {
+          await admin.from('cursanti_pin').update({ auth_parola: secret }).eq('cursant_id', cursant.id)
+          parolaAuth = secret
+        }
+      }
+    }
+  }
+
   const supabase = await createClient()
   const { data, error } = await supabase.auth.signInWithPassword({
     email: elevAuthEmail(u),
-    password: elevAuthPassword(pin.trim()),
+    password: parolaAuth,
   })
 
   if (error || !data.user) {
     inregistreaza(cheieIp, FEREASTRA_LOGIN)
     inregistreaza(cheieCont, FEREASTRA_LOGIN)
+    if (admin) {
+      await inregistreazaDb(admin, cheieIp, FEREASTRA_LOGIN)
+      await inregistreazaDb(admin, cheieCont, FEREASTRA_LOGIN)
+    }
     return { ok: false, error: 'Username sau PIN greșit.' }
   }
   reseteaza(cheieCont)
+  if (admin) await reseteazaDb(admin, cheieCont)
 
   return buildSession(data.user.id)
 }

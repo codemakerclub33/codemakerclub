@@ -232,13 +232,29 @@ export type Database = {
           cursant_id: string
           pin: string
           actualizat_la: string
+          auth_parola?: string | null
         }
         Insert: {
           cursant_id: string
           pin: string
           actualizat_la?: string
+          auth_parola?: string | null
         }
         Update: Partial<Database['public']['Tables']['cursanti_pin']['Insert']>
+        Relationships: []
+      }
+      login_incercari: {
+        Row: {
+          cheie: string
+          incercari: number
+          fereastra_inceput: string
+        }
+        Insert: {
+          cheie: string
+          incercari?: number
+          fereastra_inceput?: string
+        }
+        Update: Partial<Database['public']['Tables']['login_incercari']['Insert']>
         Relationships: []
       }
       profesor_cursanti: {
@@ -451,6 +467,7 @@ export type Database = {
         Args: { p_scoala_id: string; p_cursant_id: string; p_grupa_id: string }
         Returns: undefined
       }
+      profesor_vede_profil: { Args: { p_profile_id: string }; Returns: boolean }
     }
     Enums: Record<string, never>
     CompositeTypes: Record<string, never>

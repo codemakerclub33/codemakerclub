@@ -107,25 +107,31 @@ export async function listAbonamenteAction(): Promise<
   const filtru = <T extends { in: (col: string, vals: string[]) => T }>(q: T, col: string): T =>
     cursantIds === null ? q : q.in(col, cursantIds)
 
-  const [{ data: cursanti }, { data: abonamente }, { data: sedinte }, { data: plati }] =
-    await Promise.all([
-      filtru(
-        admin.from('cursanti').select('id, nume, prenume, email_parinte, activ'),
-        'id',
-      ).order('created_at', { ascending: false }),
-      filtru(
-        admin.from('abonamente').select('id, cursant_id, tip, sedinte_incluse, pret, data_start, activ'),
-        'cursant_id',
-      ),
-      filtru(
-        admin.from('sedinte').select('id, cursant_id, abonament_id, prezent, consuma_sedinta'),
-        'cursant_id',
-      ),
-      filtru(
-        admin.from('plati').select('id, cursant_id, abonament_id, suma, data_plata, metoda, nota'),
-        'cursant_id',
-      ).order('data_plata', { ascending: false }),
-    ])
+  const [
+    { data: cursanti, error: cursantiErr },
+    { data: abonamente, error: abonamenteErr },
+    { data: sedinte, error: sedinteErr },
+    { data: plati, error: platiErr },
+  ] = await Promise.all([
+    filtru(
+      admin.from('cursanti').select('id, nume, prenume, email_parinte, activ'),
+      'id',
+    ).order('created_at', { ascending: false }),
+    filtru(
+      admin.from('abonamente').select('id, cursant_id, tip, sedinte_incluse, pret, data_start, activ'),
+      'cursant_id',
+    ),
+    filtru(
+      admin.from('sedinte').select('id, cursant_id, abonament_id, prezent, consuma_sedinta'),
+      'cursant_id',
+    ),
+    filtru(
+      admin.from('plati').select('id, cursant_id, abonament_id, suma, data_plata, metoda, nota'),
+      'cursant_id',
+    ).order('data_plata', { ascending: false }),
+  ])
+  const eroareCitire = cursantiErr ?? abonamenteErr ?? sedinteErr ?? platiErr
+  if (eroareCitire) return { ok: false, error: eroareCitire.message }
 
   const platiScoala =
     acces.rol === 'scoala'

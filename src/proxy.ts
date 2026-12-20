@@ -26,6 +26,21 @@ export async function proxy(request: NextRequest) {
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL
   const key = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY
   if (!url || !key || url.includes('placeholder') || key.includes('placeholder')) {
+    // Demo local fără Supabase rămâne deschis. În producție, lipsa configurării nu lasă rutele private.
+    if (process.env.NODE_ENV === 'production') {
+      const { pathname } = request.nextUrl
+      const esteProtejat = PREFIXE_PROTEJATE.some(p => pathname === p || pathname.startsWith(`${p}/`))
+      const esteApiProtejat = PREFIXE_API_PROTEJATE.some(p => pathname === p || pathname.startsWith(`${p}/`))
+      if (esteApiProtejat) {
+        return NextResponse.json({ error: 'Serviciu indisponibil.' }, { status: 503 })
+      }
+      if (esteProtejat) {
+        const login = request.nextUrl.clone()
+        login.pathname = '/login'
+        login.search = ''
+        return NextResponse.redirect(login)
+      }
+    }
     return supabaseResponse
   }
 
