@@ -138,18 +138,6 @@ export async function planScoalaAction(
   return ecranPlan(scoalaId, { ingheata: true })
 }
 
-export async function planScoalaMeaAction(): Promise<
-  { ok: true; data: PlanScoalaEcran | null } | { ok: false; error: string }
-> {
-  const cine = await actorPlan()
-  if (!cine.ok) return cine
-  if (cine.rol !== 'scoala' || !cine.scoalaId) return { ok: true, data: null }
-  const ecran = await ecranPlan(cine.scoalaId, { ingheata: true })
-  if (!ecran.ok) return ecran
-  if (ecran.data.mod_facturare !== MOD_PLAN) return { ok: true, data: null }
-  return ecran
-}
-
 export async function schimbaModFacturareAction(input: {
   scoalaId: string
   mod: string
