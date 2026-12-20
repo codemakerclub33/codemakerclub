@@ -86,16 +86,6 @@ export default function DashboardScoalaCarduri({
 
   cards.push(
     {
-      key: 'incasat',
-      value: lei(incasari.luna),
-      label: 'Încasat de la copii',
-      sub: `${lunaNume} ${incasari.an} · ${lei(incasari.total)} în total · ${platiText(incasari.nrTotal)}`,
-      icon: Banknote,
-      color: 'text-emerald-600',
-      bg: 'bg-emerald-50',
-      card: 'bg-white border-slate-100',
-    },
-    {
       key: 'copii-scoala',
       value: String(copiiScoala),
       label: 'Copii în școală',
@@ -106,6 +96,25 @@ export default function DashboardScoalaCarduri({
       card: 'bg-white border-slate-100',
     },
     {
+      key: 'incasat',
+      value: lei(incasari.luna),
+      label: 'Încasat de la copii',
+      sub: `${lunaNume} ${incasari.an} · ${lei(incasari.total)} în total · ${platiText(incasari.nrTotal)}`,
+      icon: Banknote,
+      color: 'text-emerald-600',
+      bg: 'bg-emerald-50',
+      card: 'bg-white border-slate-100',
+    },
+    {
+      key: 'sold-scazut',
+      value: String(soldScazut),
+      label: 'Sold scăzut copii',
+      icon: AlertCircle,
+      color: soldScazut > 0 ? 'text-amber-500' : 'text-slate-400',
+      bg: soldScazut > 0 ? 'bg-amber-100' : 'bg-slate-50',
+      card: soldScazut > 0 ? 'bg-amber-50 border-amber-200' : 'bg-white border-slate-100',
+    },
+    {
       key: 'cursuri',
       value: String(cursuriDisponibile),
       label: 'Cursuri disponibile',
@@ -113,15 +122,6 @@ export default function DashboardScoalaCarduri({
       color: 'text-emerald-500',
       bg: 'bg-emerald-50',
       card: 'bg-white border-slate-100',
-    },
-    {
-      key: 'sold-scazut',
-      value: String(soldScazut),
-      label: 'Sold scăzut',
-      icon: AlertCircle,
-      color: soldScazut > 0 ? 'text-amber-500' : 'text-slate-400',
-      bg: soldScazut > 0 ? 'bg-amber-100' : 'bg-slate-50',
-      card: soldScazut > 0 ? 'bg-amber-50 border-amber-200' : 'bg-white border-slate-100',
     },
   )
 
