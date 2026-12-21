@@ -44,6 +44,8 @@ Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Gr
 
 ## Pas cu pas
 
+![Schița acvariului, văzut din față: acvariu, apă, nisip, pește, coadă și ochi](/blender/acvariu-m3-l8-schita.png)
+
 ### 1) Vasul
 1. **File → New → General**. Cubul rămâne.  
 2. **N**: **Dimensions X = 2**, **Y = 1**, **Z = 1.2**. **Location Z = 0.6**. **Ctrl + A → Scale**. **F2**: `Acvariu`.  

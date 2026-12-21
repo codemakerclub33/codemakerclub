@@ -46,6 +46,8 @@ Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Gr
 
 ## Pas cu pas
 
+![Schița bărcuței, văzută din față: carenă, catarg, pânză și apă](/blender/barcuta-m3-l6-schita.png)
+
 ### 1) Profilul în U
 Profilul stă în planul de sus. Doar **X** și **Y** contează. **Z** rămâne 0.
 

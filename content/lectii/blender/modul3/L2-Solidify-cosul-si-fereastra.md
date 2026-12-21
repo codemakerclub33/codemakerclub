@@ -44,6 +44,8 @@ Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Gr
 
 ## Pas cu pas
 
+![Schița ghiveciului cu cactus, văzut din față: ghiveci, pământ, cactus, braț și țep](/blender/ghiveci-m3-l2-schita.png)
+
 ### 1) Cilindrul deschis
 1. **File → New → General**. Selectează cubul și apasă **X**.  
 2. **Shift + A → Mesh → Cylinder**. În panoul din stânga-jos: **Vertices = 24**, **Radius = 1**, **Depth = 1.2**.  
