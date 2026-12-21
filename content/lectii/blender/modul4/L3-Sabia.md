@@ -43,6 +43,8 @@ Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Gr
 
 ## Pas cu pas
 
+![Schița sabiei, văzută din față: vârf, lamă, gardă, mâner și pom](/blender/sabia-m4-l3-schita.png)
+
 ### 1) Jumătatea
 1. **File → New → General**. Șterge cubul. **Shift + A → Mesh → Cube**. **F2**: `Lama`.  
 2. Vedere din față (**1**). **Tab**. **Ctrl + R**. Linia galbenă desparte stânga de dreapta. Click, apoi **Enter**, fără să o muți din mijloc.  

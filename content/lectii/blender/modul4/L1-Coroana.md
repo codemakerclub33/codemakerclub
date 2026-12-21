@@ -43,6 +43,8 @@ Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Gr
 
 ## Pas cu pas
 
+![Schița coroanei, văzută din față: bandă și piatră](/blender/coroana-m4-l1-schita.png)
+
 ### 1) Banda
 1. **File → New → General**. Selectează cubul și apasă **X**.  
 2. **Shift + A → Mesh → Cylinder**. **Vertices = 32**, **Radius = 1**, **Depth = 0.28**.  

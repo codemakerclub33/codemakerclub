@@ -43,6 +43,8 @@ Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Gr
 
 ## Pas cu pas
 
+![Schița scutului, văzut din față: scut, umflătură și cruce](/blender/scutul-m4-l2-schita.png)
+
 ### 1) Discul
 1. **File → New → General**. Șterge cubul.  
 2. **Shift + A → Mesh → Cylinder**. **Vertices = 32**, **Radius = 1**, **Depth = 0.08**.  

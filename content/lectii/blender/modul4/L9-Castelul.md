@@ -43,6 +43,8 @@ Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Gr
 
 ## Pas cu pas
 
+![Schița castelului, văzut din față: turn, crenel, zid, poartă și fereastră](/blender/castelul-m4-l9-schita.png)
+
 ### 1) Turnul
 1. **File → New → General**. Șterge cubul și lumina implicită.  
 2. **Cylinder**: **Vertices = 12**, **Radius = 0.6**, **Depth = 2.2**. **G Z 1.1**. **F2**: `Turn`.  
