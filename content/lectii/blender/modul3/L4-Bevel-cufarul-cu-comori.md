@@ -47,6 +47,8 @@ Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Gr
 
 ## Pas cu pas
 
+![Schița cufărului cu comori, văzut din față: cufăr, capac, bandă, lacăt și monedă](/blender/cufar-m3-l4-schita.png)
+
 ### 1) Corpul
 1. **File → New → General**. Cubul rămâne: el este corpul.  
 2. Apasă **N**. La **Dimensions**: **X = 2**, **Y = 1.2**, **Z = 1**. La **Location**, **Z = 0.5**: fundul stă pe grilă.  

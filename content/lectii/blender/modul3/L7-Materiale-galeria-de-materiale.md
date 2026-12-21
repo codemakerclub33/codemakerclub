@@ -46,6 +46,8 @@ Originea obiectului rămâne în centrul scenei. Forma se mută în **Edit Mode*
 
 ## Pas cu pas
 
+![Schița ochelarilor, văzuți din față: ramă, lentilă, pod și braț](/blender/ochelari-m3-l7-schita.png)
+
 ### 1) Ramele
 1. **File → New → General**. Șterge cubul cu **X**.  
 2. **Shift + A → Mesh → Torus**. **Major Radius = 0.45**, **Minor Radius = 0.04**. **R X 90 Enter**. **F2**: `Rama`.  

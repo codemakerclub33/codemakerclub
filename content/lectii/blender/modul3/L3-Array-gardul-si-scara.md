@@ -44,6 +44,8 @@ Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Gr
 
 ## Pas cu pas
 
+![Schița ceasului de perete, văzut din față: cadran, semn, oră, minut și capac](/blender/ceas-m3-l3-schita.png)
+
 ### 1) Cadranul
 1. **File → New → General**. Selectează cubul și apasă **X**.  
 2. **Shift + A → Mesh → Cylinder**. **Vertices = 32**, **Radius = 1**, **Depth = 0.12**.  

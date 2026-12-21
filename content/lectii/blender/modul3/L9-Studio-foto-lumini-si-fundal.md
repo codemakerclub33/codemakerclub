@@ -47,6 +47,8 @@ Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Gr
 
 ## Pas cu pas
 
+![Schița lanternei, văzută din față: masă, bază, geam, flacără, capac și mâner](/blender/lanterna-m3-l9-schita.png)
+
 ### 1) Noaptea și masa
 1. **File → New → General**. Șterge cubul și lumina din scenă.  
 2. La proprietățile **World** (iconița roșie): **Strength = 0.05**. Culoarea, albastru foarte închis.  
