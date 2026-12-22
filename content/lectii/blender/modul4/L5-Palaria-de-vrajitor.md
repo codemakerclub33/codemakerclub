@@ -43,6 +43,8 @@ Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Gr
 
 ## Pas cu pas
 
+![Schița pălăriei de vrăjitor, văzută din față: pălărie, bor, bandă, vârf și stea](/blender/palaria-m4-l5-schita.png)
+
 ### 1) Conul și borul
 1. **File → New → General**. Șterge cubul.  
 2. **Shift + A → Mesh → Cone**. **Vertices = 24**, **Radius 1 = 0.7**, **Radius 2 = 0.04**, **Depth = 1.8**.  

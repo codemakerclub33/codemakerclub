@@ -43,6 +43,8 @@ Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Gr
 
 ## Pas cu pas
 
+![Schița cavalerului, văzut din față: corp, cap, coif, braț, picior, sabie și gardă](/blender/cavalerul-m4-l4-schita.png)
+
 ### 1) Corpul
 1. **File → New → General**. Șterge cubul.  
 2. **Cube**. **F2**: `Corp`. Vedere din față (**1**). **Tab**. Ca la sabie: **Ctrl + R** pe mijloc, ștergi vârfurile din stânga. Fața din dreapta: **G X −0.85**. Mijlocul rămâne pe X = 0.  
