@@ -6,7 +6,7 @@ Schița: în Hierarchy ai un obiect numit Jucător, cu eroul ca obiect copil, ca
 
 Obiectivul. Minim: Jucător cu un Character Controller și eroul A ca obiect copil, scriptul Jucător care îl mișcă înainte, scriptul care urmărește camera, fără erori. Complet: minim, plus trei cadre de cameră încercate, plus trei viteze încercate, plus o tură întreagă pe drum, plus eroii B și C încercați, plus obiectele de test din prima lecție șterse.
 
-Primul pas. Importi pachetul clubului din meniul Assets, Import Package, Custom Package.
+Primul pas. Descarci pachetul clubului de pe site, apoi îl imporți din meniul Assets, Import Package, Custom Package.
 
 Al doilea pas. Deschizi fereastra Animator. Vezi stările Aleargă, Sare, Alunecă și Căzut, și parametrii Sari, Alunecă și Căzut. Mai târziu scriptul tău va spune sări, iar Animator-ul va porni animația potrivită.
 

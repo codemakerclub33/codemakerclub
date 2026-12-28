@@ -25,6 +25,16 @@ const nextConfig: NextConfig = {
           { key: "Strict-Transport-Security", value: "max-age=63072000; includeSubDomains" },
         ],
       },
+      {
+        source: "/unity/CodeMakerClub_Alergator.unitypackage",
+        headers: [
+          { key: "Content-Type", value: "application/octet-stream" },
+          {
+            key: "Content-Disposition",
+            value: 'attachment; filename="CodeMakerClub_Alergator.unitypackage"',
+          },
+        ],
+      },
     ];
   },
 };
