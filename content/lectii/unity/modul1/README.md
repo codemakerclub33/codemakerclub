@@ -9,7 +9,7 @@ Nu se afișează elevilor. Descrie ce trebuie pregătit înainte de **L1**.
 - Primul pas în L1: `Edit → Project Settings → Player → Other Settings → Active Input Handling = Both` (altfel `Input.GetKeyDown` dă eroare).
 
 ## Pachetul clubului — `CodeMakerClub_Alergator.unitypackage`
-Trebuie pregătit și pus pe fiecare calculator înainte de L2. Conținut cerut de lecții:
+Copilul și profesorul descarcă același fișier din lecția 2: `/unity/CodeMakerClub_Alergator.unitypackage`. Copilul îl descarcă, apoi îl importă în Unity. Conținut cerut de lecții:
 
 | Element | Nume exact | Folosit în |
 |---|---|---|

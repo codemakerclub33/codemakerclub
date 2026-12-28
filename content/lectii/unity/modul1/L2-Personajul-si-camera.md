@@ -59,11 +59,19 @@ Directional Light                    camera: 4 sus, 7 în spate
 ## Pas cu pas
 
 ### 1) Importă pachetul clubului
-1. **Assets → Import Package → Custom Package…**  
-2. Alegi `CodeMakerClub_Alergator.unitypackage`. Fișierul este deja pe calculatorul tău → **Import** → **Import**
-3. În Project apare folderul cu `Erou_A`, `Erou_B`, `Erou_C`, `Erou_Animator`, `Logo_Moneda`, sunete  
+Descarci pachetul clubului, apoi îl imporți în Unity.
+
+<p>
+<a href="/unity/CodeMakerClub_Alergator.unitypackage" download="CodeMakerClub_Alergator.unitypackage" style="display:inline-block;margin:8px 0 12px;padding:10px 16px;background:#0ea5e9;color:#ffffff;border-radius:12px;text-decoration:none;font-weight:700;">Descarcă CodeMakerClub_Alergator.unitypackage</a>
+</p>
+
+1. Apeși butonul de mai sus și salvezi `CodeMakerClub_Alergator.unitypackage` pe calculator  
+2. **Assets → Import Package → Custom Package…**  
+3. Alegi fișierul descărcat → **Import** → **Import**  
+4. În Project apare folderul cu `Erou_A`, `Erou_B`, `Erou_C`, `Erou_Animator`, `Logo_Moneda`, sunete  
 
 **Încearcă tu — pachetul (3 min)**  
+- [ ] Ai descărcat pachetul  
 - [ ] Vezi cei trei eroi în Project  
 - [ ] Pachetul nu dă erori roșii  
 
