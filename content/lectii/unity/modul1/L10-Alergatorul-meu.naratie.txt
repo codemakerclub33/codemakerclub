@@ -8,9 +8,9 @@ Obiectivul. Minim: alegerea personajului în ecranul de start, cu trei butoane, 
 
 Primul pas. Lista de verificare. Joci o rundă și bifezi: ecranul de start, săgețile, monedele, lovitura, butonul Joacă din nou și recordul. Dacă ai moneda bonus din lecția opt, verifici că apare după douăzeci de secunde. Ce nu merge, repari întâi.
 
-Al doilea pas. Personajul ales. Cei trei eroi sunt copii ai Jucătorului, iar doar unul este activ. În Jucător muți căutarea Animator-ului într-o metodă publică. În Joc Manager adaugi un tablou de personaje și o metodă care, într-un for, activează doar eroul cu numărul ales și salvează alegerea cu PlayerPrefs. La pornire aplici alegerea salvată. Creezi trei butoane în panoul Start. La fiecare, în On Click, alegi metoda Alege Personaj și scrii numărul zero, unu sau doi.
+Al doilea pas. Personajul ales. Cei trei eroi sunt copii ai Jucator, iar doar unul este activ. În Jucator muți căutarea Animator-ului într-o metodă publică. În JocManager adaugi un tablou de personaje și o metodă care, într-un for, activează doar eroul cu numărul ales și salvează alegerea cu PlayerPrefs. La pornire aplici alegerea salvată. Creezi trei butoane în panoul Start. La fiecare, în On Click, alegi metoda AlegePersonaj și scrii numărul zero, unu sau doi.
 
-Al treilea pas. Sunetele. În Jucător adaugi două variabile de tip AudioClip. La monedă și la lovitură redai sunetul cu AudioSource punct PlayClipAtPoint, la poziția camerei, ca să se audă tare. Un sunet tridimensional de la opt metri ar fi foarte slab. Cu diferit de null verifici că sunetul există, ca să nu apară erori.
+Al treilea pas. Sunetele. Dacă tagul MonedaBonus lipsește, îl creezi acum. În Jucator adaugi două variabile de tip AudioClip. La monedă și la lovitură redai sunetul cu AudioSource punct PlayClipAtPoint, la poziția camerei, ca să se audă tare. Un sunet tridimensional de la opt metri ar fi foarte slab. Cu diferit de null verifici că sunetul există, ca să nu apară erori. Pentru MonedaBonus verifici other punct tag, ca jocul să nu arunce eroare dacă tagul lipsește.
 
 Al patrulea pas, partea Complet. Muzica. Pe camera principală adaugi un Audio Source cu piesa muzica, Play On Awake și Loop bifate, volum zero virgulă patru.
 

@@ -116,7 +116,7 @@ Alege **Main Camera** în Hierarchy. În Inspector vezi o listă de „bucăți�
 Butonul **Play** (triunghiul de sus) pornește jocul. Cât timp rulează, vezi fereastra **Game**. **Oprești** cu același buton. Orice modifici **în timpul** Play se pierde la Stop.
 
 **Încearcă tu — turul (10 min)**  
-- [ ] Te miști în Scene cu toate cele patru moduri din tabel  
+- [ ] Te miști în Scene cu toate rândurile din tabel  
 - [ ] Alegi **Directional Light** și citești în Inspector din ce componente e făcută
 - [ ] Apeși Play, apoi Stop  
 - [ ] Explici cu cuvintele tale ce e un obiect și ce e o componentă  
@@ -160,6 +160,7 @@ Pune-le într-un obiect gol **`Joaca`** (Hierarchy → **Create Empty**, apoi tr
 *Drumul e lat de 6 (trei benzi de câte 2), gros de 0,2 și lung de 200. Fața de sus e exact la înălțimea 0.*
 
 3. Project → clic dreapta → **Create → Material** · numele `Mat_Drum` · culoarea (**Base Map**) gri închis  
+   Dacă nu vezi **Base Map**, culoarea se numește **Albedo**.
 4. Tragi `Mat_Drum` din Project peste `Drum`  
 5. Mută **Main Camera** la `0, 4, -7` și rotește-o la `20, 0, 0`  
 6. **Play** → în Game vezi drumul · **Stop**  
@@ -180,7 +181,8 @@ Pune-le într-un obiect gol **`Joaca`** (Hierarchy → **Create Empty**, apoi tr
 - [ ] Scena apare în **Scene List**
 
 ### 7) Primul script — Proiectul 2
-1. Project → clic dreapta → **Create → MonoBehaviour Script** *(în unele versiuni: C# Script)*  
+1. Project → clic dreapta → **Create → Scripting → MonoBehaviour Script**  
+   Dacă laboratorul arată altfel, profesorul spune varianta de pe ecran.  
 2. **Numele: `Salut`**, scris **imediat**, înainte să apeși Enter  
 3. Dublu-clic → se deschide editorul de cod  
 4. Șterge tot și scrie:

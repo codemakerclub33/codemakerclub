@@ -227,8 +227,8 @@ Salvat: `Alergator_Prenume`
 
 | | Ce trebuie |
 |--|------------|
-| **Minim („am reușit”)** | Săritură cu gravitație, doar de pe sol, cu animație · **0 erori** |
-| **Complet (ținta orei)** | Minim + alunecare 0,8 s cu animație + cele trei cuburi de măsurat + cele două înălțimi calculate cu Calculatorul |
+| **Minim („am reușit”)** | Săritură cu gravitație, doar de pe sol, cu animație · alunecare 0,8 s cu animație · **0 erori** |
+| **Complet (ținta orei)** | Minim + cele trei cuburi de măsurat + cele două înălțimi calculate cu Calculatorul |
 
 Dacă rămâi în urmă: salvează la **Minim**.  
 Cei rapizi: Complet, apoi Bonus.
@@ -237,14 +237,14 @@ Cei rapizi: Complet, apoi Bonus.
 - [ ] Variabilele noi · `isGrounded` · `SetTrigger("Sari")`  
 - [ ] Play: sari și aterizezi  
 
-### Pasul 2 — Alunecarea *(Complet)*
+### Pasul 2 — Alunecarea *(Minim)*
 - [ ] `timpAlunecare` · capsula mică · `SetTrigger("Aluneca")`  
 - [ ] Play: alunecă 0,8 s și se ridică  
 
 ### Pasul 3 — Măsurători *(Complet)*
 - [ ] Trei cuburi · două înălțimi calculate · valorile `8` și `-20` puse înapoi · scena salvată  
 
-**→ Minim când:** poți sări pe toate cele trei benzi fără erori roșii.  
+**→ Minim când:** poți sări și aluneca pe toate cele trei benzi fără erori roșii.  
 **Gata Complet când:** uitându-te la cuburi, vezi cât de sus sare eroul și de ce nu trece de cubul roșu.
 
 ---

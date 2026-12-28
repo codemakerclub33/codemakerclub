@@ -75,7 +75,7 @@ O bucată e un prefab de **30 de metri**: drum, linii și decor, plus obstacole 
 | `Turn2` | `6, 4, 22` | `3, 8, 3` | colorat |
 
 3. Tragi `Drum_Gol` în folderul **Prefabs**  
-4. **Șterge din scenă** vechile `Drum`, `Linii`, `Semne`, `Semne2`, `Decor`, `Masuratori`, toate obstacolele și toate liniile de monede puse la mână (prefaburile rămân în Project)  
+4. **Șterge din scenă** ce există din listă: vechile `Drum`, `Linii`, `Semne`, `Semne2`, `Decor`, `Masuratori`, toate obstacolele și toate liniile de monede puse la mână. Dacă un nume lipsește, treci mai departe. Prefaburile rămân în Project  
 
 **Încearcă tu — prima bucată (10 min)**  
 - [ ] `Drum_Gol` e în Prefabs și arată ca un drum de 30 m, cu linii și două turnuri  
@@ -101,7 +101,7 @@ O bucată e un prefab de **30 de metri**: drum, linii și decor, plus obstacole 
 | Bară | `2, 1.8, 22` |
 | Bară | `0, 1.8, 22` |
 
-*Primul rând blochează benzile 0 și 1, deci rămâne liberă banda 2. Al doilea blochează benzile 1 și 2, deci rămâne liberă banda 0.*
+*Primul rând blochează benzile 0 și 1, deci rămâne liberă banda 2. Al doilea blochează benzile 1 și 2, deci rămâne liberă banda 0. Bara se poate ocoli pe banda liberă.*
 
 **Încearcă tu — două bucăți (12 min)**  
 - [ ] `Drum_Monede` are 15 monede în zigzag (mijloc → dreapta → stânga)  
@@ -210,7 +210,7 @@ Salvat: `Alergator_Prenume`
 
 | | Ce trebuie |
 |--|------------|
-| **Minim („am reușit”)** | `Drum_Gol`, `Drum_Monede`, `Drum_Obstacole` · `GeneratorDrum` · drum fără sfârșit · max. 4 bucăți în Hierarchy · **0 erori** |
+| **Minim („am reușit”)** | `Drum_Gol`, `Drum_Monede`, `Drum_Obstacole` · `GeneratorDrum` · drum fără sfârșit · max. 4 bucăți în Hierarchy · **0 erori**. Bara din `Drum_Obstacole` se poate ocoli pe banda liberă |
 | **Complet (ținta orei)** | Minim + `Drum_Mix` + test de 60 s + cele două încercări din tabel (mai puține bucăți, ștergere mai rapidă) |
 
 Dacă rămâi în urmă: salvează la **Minim**.  

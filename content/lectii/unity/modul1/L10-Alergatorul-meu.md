@@ -129,6 +129,8 @@ Toți cei trei eroi stau ca **copii** ai lui `Jucator`; doar unul e activ. Meniu
 - [ ] Animațiile de săritură și alunecare merg la toți trei  
 
 ### 3) Sunetele de monedă și lovitură — Proiectul 2
+Dacă tagul `MonedaBonus` nu e încă în listă, creează-l acum: **Tag → Add Tag…** → `MonedaBonus`. Nu trebuie să pui moneda în joc.
+
 În `Jucator.cs`, adaugă variabilele:
 
 ```csharp
@@ -166,7 +168,7 @@ Toți cei trei eroi stau ca **copii** ai lui `Jucator`; doar unul e activ. Meniu
             Destroy(other.gameObject);
         }
 
-        if (other.CompareTag("MonedaBonus"))
+        if (other.tag == "MonedaBonus")
         {
             joc.AdaugaMonedaBonus();
 
@@ -180,7 +182,7 @@ Toți cei trei eroi stau ca **copii** ai lui `Jucator`; doar unul e activ. Meniu
     }
 ```
 
-În Inspector, la `Jucator`: **Sunet Moneda** ← `moneda`, **Sunet Lovitura** ← `lovitura` (din pachet). Dacă n-ai făcut Bonusul din L8, ramura `MonedaBonus` nu strică jocul: tagul acela nu există pe drum.
+În Inspector, la `Jucator`: **Sunet Moneda** ← `moneda`, **Sunet Lovitura** ← `lovitura` (din pachet). `CompareTag("MonedaBonus")` aruncă eroare dacă tagul lipsește din proiect. De aceea verificăm `other.tag`, care nu aruncă dacă tagul nu e creat. Tot creezi tagul `MonedaBonus`, chiar dacă n-ai făcut bonusul din L8.
 
 *Cum merge:* `!= null` înseamnă „nu e gol”, deci jocul nu dă eroare dacă ai uitat un sunet. Sunetul se redă **la camera**, nu la monedă, ca să se audă tare: un sunet 3D de la `8 m` ar fi foarte slab.
 
@@ -473,7 +475,7 @@ public class Jucator : MonoBehaviour
             Destroy(other.gameObject);
         }
 
-        if (other.CompareTag("MonedaBonus"))
+        if (other.tag == "MonedaBonus")
         {
             joc.AdaugaMonedaBonus();
 

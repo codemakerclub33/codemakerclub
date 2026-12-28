@@ -4,13 +4,13 @@ Azi punem provocări pe drum: cutii joase pe care le sari și bare înalte pe su
 
 Schița: cutia are un metru înălțime și se sare. Bara începe la unu virgulă trei metri și se trece pe sub ea, alunecând. Săritura de unu virgulă șase metri depășește cutia. Capsula alunecării, de un metru, trece pe sub bară.
 
-Obiectivul. Minim: un obstacol de tip cutie, cu tag Obstacol și Is Trigger bifat, funcția OnTriggerEnter în Jucător, la atingere eroul se oprește și pornește animația Căzut, tasta R reia scena, fără erori. Complet: minim, plus bara pentru alunecare, plus toate cele opt obstacole, plus ambele tipuri făcute prefab.
+Obiectivul. Minim: un obstacol de tip cutie, cu tag Obstacol și Is Trigger bifat, funcția OnTriggerEnter în Jucator, la atingere eroul se oprește și pornește animația Cazut, tasta R reia scena, fără erori. Minim merge și fără alunecare. Complet: minim, plus bara pentru alunecare, plus toate cele opt obstacole, plus ambele tipuri făcute prefab. Complet cere alunecarea din lecția patru.
 
 Primul pas. Ce este un trigger. Un colider solid oprește eroul ca un zid. Un trigger nu oprește pe nimeni, dar anunță scriptul că cineva a intrat în el.
 
-Al doilea pas. Cutia. Un cub numit Obstacol Cutie, la poziția zero, zero virgulă cinci, treizeci, cu mărimea unu virgulă șase, unu, unu. Material roșu. Bifezi Is Trigger. La Tag alegi Add Tag, creezi tagul Obstacol, apoi îl alegi pentru cutie.
+Al doilea pas. Cutia. Un cub numit Obstacol_Cutie, la poziția zero, zero virgulă cinci, treizeci, cu mărimea unu virgulă șase, unu, unu. Material roșu. Bifezi Is Trigger. La Tag alegi Add Tag, creezi tagul Obstacol, apoi îl alegi pentru cutie.
 
-Al treilea pas. Atingerea. În scriptul Jucător adaugi using SceneManagement, o variabilă bool numită inViata și funcția OnTriggerEnter. Unity o apelează singur când controllerul intră într-un trigger. Cu CompareTag verifici eticheta. Dacă este Obstacol, inViata devine fals, pornește animația Căzut și scrii un mesaj în Console.
+Al treilea pas. Atingerea. În scriptul Jucator adaugi using SceneManagement, o variabilă bool numită inViata și funcția OnTriggerEnter. Unity o apelează singur când controllerul intră într-un trigger. Cu CompareTag verifici eticheta. Dacă este Obstacol, inViata devine fals, pornește animația Cazut și scrii un mesaj în Console.
 
 Al patrulea pas. Eroul se oprește. La începutul lui Update, dacă nu mai ești în viață, lași doar gravitația să lucreze, ca eroul să cadă jos dacă a fost lovit în aer. Tasta R reîncarcă scena. Apoi return oprește restul funcției.
 
