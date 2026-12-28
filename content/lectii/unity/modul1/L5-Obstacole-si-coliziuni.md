@@ -9,7 +9,7 @@
 ---
 
 ## Ce facem azi
-La finalul orei pe drum sunt **8 obstacole**, iar dacă atingi unul eroul cade și poți relua jocul cu tasta **R**. Înveți tag-uri, triggere și funcția care se trezește când eroul atinge ceva. Un obstacol bun poate fi depășit: cutia se sare, bara se alunecă, așa că mișcările din L4 devin utile. Azi nu avem încă monede, scor sau meniu. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
+La finalul orei pe drum sunt **8 obstacole**, iar dacă atingi unul eroul cade și poți relua jocul cu tasta **R**. Înveți tag-uri, triggere și funcția care se trezește când eroul atinge ceva. Un obstacol bun poate fi depășit: cutia se sare, bara se alunecă, așa că mișcările din L4 devin utile. **Minim** merge și fără alunecare: cutia se sare sau se ocolește. **Complet** cere bara, deci și alunecarea din L4. Azi nu avem încă monede, scor sau meniu. Lucrezi singur, pe calculatorul tău. Dacă ceva nu merge, cauți cauza în **Greșeli frecvente**, la finalul lecției.
 
 ---
 
@@ -212,8 +212,8 @@ Salvat: `Alergator_Prenume`
 
 | | Ce trebuie |
 |--|------------|
-| **Minim („am reușit”)** | Cutie cu tag și trigger · `OnTriggerEnter` · eroul cade și se oprește · **R** reia · **0 erori** |
-| **Complet (ținta orei)** | Minim + bara + 8 obstacole din tabel + cele două prefaburi |
+| **Minim („am reușit”)** | Cutie cu tag și trigger · `OnTriggerEnter` · eroul cade și se oprește · **R** reia · **0 erori**. Minim merge și fără alunecare |
+| **Complet (ținta orei)** | Minim + bara + 8 obstacole din tabel + cele două prefaburi. Complet cere alunecarea din L4 |
 
 Dacă rămâi în urmă: salvează la **Minim**.  
 Cei rapizi: Complet, apoi Bonus.

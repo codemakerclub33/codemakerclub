@@ -46,12 +46,13 @@ La finalul orei personajul aleargă pe drum, cu animația de alergat, iar camera
 ```
 Hierarchy                         Scena (privită de sus)
 
-Jucator  (CharacterController      ───▶  z (înainte)
- └─ Erou_A   + script Jucator)       ┌──────────┐
-Main Camera (script CameraUrmareste)  │  Erou_A  │
-Drum                                  └──────────┘
-Decor                                     ▲
-Directional Light                    camera: 4 sus, 7 în spate
+Jucator (CharacterController       ───▶  z (înainte)
+ + script Jucator)                   ┌──────────┐
+ └─ Erou_A                           │  Erou_A  │
+Main Camera (script CameraUrmareste) └──────────┘
+Drum                                      ▲
+Decor                                camera: 4 sus, 7 în spate
+Directional Light
 ```
 
 ---
@@ -247,7 +248,7 @@ Salvat: `Alergator_Prenume`
 | | Ce trebuie |
 |--|------------|
 | **Minim („am reușit”)** | `Jucator` cu CharacterController și `Erou_A` · script `Jucator` care înaintează · script `CameraUrmareste` · **0 erori** |
-| **Complet (ținta orei)** | Minim + trei cadre + trei viteze + tura pe drum + `Erou_B` și `Erou_C` încercați + `CubTest` șters |
+| **Complet (ținta orei)** | Minim + trei cadre + trei viteze + tura pe drum + `Erou_B` și `Erou_C` încercați + `CubTest` și `Joaca` șterse |
 
 Dacă rămâi în urmă: salvează la **Minim**.  
 Cei rapizi: Complet, apoi Bonus.

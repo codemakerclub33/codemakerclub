@@ -4,17 +4,17 @@ Până acum drumul avea două sute de metri și se termina. Azi îl transformi �
 
 Schița: bucăți de câte treizeci de metri, puse una după alta. Când eroul a trecut de prima cu cincizeci de metri de la începutul ei, aceasta este ștearsă, iar una nouă apare în față.
 
-Obiectivul. Minim: trei bucăți de drum, Gol, Monede și Obstacole, plus scriptul Generator Drum, care adaugă bucăți aleatorii în față și le șterge pe cele din spate, fără erori. Complet: minim, plus a patra bucată, Mix, plus decor în fiecare bucată, plus o rulare de șaizeci de secunde fără să se vadă sfârșitul drumului.
+Obiectivul. Minim: trei bucăți de drum, Drum_Gol, Drum_Monede și Drum_Obstacole, plus scriptul GeneratorDrum, care adaugă bucăți aleatorii în față și le șterge pe cele din spate, fără erori. Complet: minim, plus Drum_Mix, plus test de șaizeci de secunde, plus cele două încercări din tabel: mai puține bucăți și ștergere mai rapidă.
 
 Primul pas. O bucată este un prefab de treizeci de metri, cu originea la începutul ei. Generatorul le pune la zero, treizeci, șaizeci, nouăzeci.
 
-Al doilea pas. Drum Gol. Un obiect gol cu drumul, două linii și două turnuri, ca niște copii cu poziții locale. Îl faci prefab și ștergi din scenă drumul vechi, decorul și tot ce ai pus la mână.
+Al doilea pas. Drum_Gol. Un obiect gol cu drumul, două linii și două turnuri, ca niște copii cu poziții locale. Îl faci prefab și ștergi din scenă ce există din listă: drumul vechi, decorul și tot ce ai pus la mână. Dacă un nume lipsește, treci mai departe.
 
-Al treilea pas. Drum Monede și Drum Obstacole. Copiezi Drum Gol în Project, deschizi copia cu dublu clic și tragi înăuntru liniile de monede sau obstacolele, la pozițiile din tabel. La Obstacole, primul rând blochează benzile zero și unu, iar al doilea blochează benzile unu și doi, deci mereu rămâne o bandă liberă.
+Al treilea pas. Drum_Monede și Drum_Obstacole. Copiezi Drum_Gol în Project, deschizi copia cu dublu clic și tragi înăuntru liniile de monede sau obstacolele, la pozițiile din tabel. La Drum_Obstacole, primul rând blochează benzile zero și unu, iar al doilea blochează benzile unu și doi, deci mereu rămâne o bandă liberă. Bara se poate ocoli pe banda liberă.
 
-Al patrulea pas, partea Complet. Drum Mix. Regula de aur: între două rânduri de obstacole, cel puțin paisprezece metri. La viteza maximă, o săritură durează opt zecimi de secundă, adică doisprezece virgulă opt metri.
+Al patrulea pas, partea Complet. Drum_Mix. Regula de aur: între două rânduri de obstacole, cel puțin paisprezece metri. La viteza maximă, o săritură durează opt zecimi de secundă, adică doisprezece virgulă opt metri.
 
-Al cincilea pas. Scriptul Generator Drum. Are un tablou de segmente, o listă a celor active și numărul următoarei poziții. La început adaugă patru bucăți. Prima este mereu goală. Celelalte sunt alese la întâmplare cu Random punct Range, unde limita de sus nu se include, și sunt făcute cu Instantiate. La fiecare imagine verifică unde începe prima bucată. Când eroul a trecut de ea cu cincizeci de metri, o șterge cu Destroy și adaugă una nouă. În Inspector pui jucătorul și cele patru prefaburi.
+Al cincilea pas. Scriptul GeneratorDrum. Are un tablou de segmente, o listă a celor active și numărul următoarei poziții. La început adaugă patru bucăți. Prima este mereu goală. Celelalte sunt alese la întâmplare cu Random punct Range, unde limita de sus nu se include, și sunt făcute cu Instantiate. La fiecare imagine verifică unde începe prima bucată. Când eroul a trecut de ea cu cincizeci de metri, o șterge cu Destroy și adaugă una nouă. În Inspector pui Jucator și prefaburile Drum_Gol, Drum_Monede, Drum_Obstacole și, la Complet, Drum_Mix.
 
 Al șaselea pas. Teste. Joci șaizeci de secunde și verifici în Hierarchy ce bucăți ai întâlnit. Încerci mai puține bucăți în față și vezi dacă se vede sfârșitul, apoi revii.
 

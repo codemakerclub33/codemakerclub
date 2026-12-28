@@ -259,8 +259,8 @@ Salvat: `Alergator_Prenume`
 
 | | Ce trebuie |
 |--|------------|
-| **Minim („am reușit”)** | Moneda prefab, trigger, tag, se învârte · eroul o adună · **Monede** pe ecran · **0 erori** |
-| **Complet (ținta orei)** | Minim + **Scor** · textura clubului · 6 linii de monede |
+| **Minim („am reușit”)** | Moneda prefab, trigger, tag, se învârte · eroul o adună · **Monede** și **Scor** pe ecran · sloturile `Text Scor` și `Text Monede` pline · **0 erori** |
+| **Complet (ținta orei)** | Minim + textura clubului · 6 linii de monede |
 
 Dacă rămâi în urmă: salvează la **Minim**.  
 Cei rapizi: Complet, apoi Bonus.
@@ -272,12 +272,12 @@ Cei rapizi: Complet, apoi Bonus.
 - [ ] `JocManager` · `AdaugaMoneda` · `OnTriggerEnter` pentru `Moneda`  
 
 ### Pasul 3 — Ecranul *(Minim)*
-- [ ] Canvas · `TextMonede` · slot conectat · fără erori roșii  
+- [ ] Canvas · `TextScor` · `TextMonede` · cele trei sloturi conectate · fără erori roșii  
 
-**→ Minim când:** aduni 3 monede și pe ecran apare **Monede: 3**.
+**→ Minim când:** aduni 3 monede și pe ecran apar **Monede: 3** și **Scor**.
 
-### Pasul 4 — Scor și drum *(Complet)*
-- [ ] `TextScor` · textura clubului · 6 linii · salvat  
+### Pasul 4 — Textură și drum *(Complet)*
+- [ ] textura clubului · 6 linii · salvat  
 
 **Gata Complet când:** dacă aduni toate cele 30 de monede, scorul de pe ecran e mai mare decât dacă nu aduni niciuna.
 
@@ -286,11 +286,11 @@ Cei rapizi: Complet, apoi Bonus.
 ## Bonus ★★★ — Provocare: Moneda specială
 *Doar dacă ai terminat Complet.*
 
-- [ ] Duplici prefabul `Moneda` → `Moneda_Mare` (scale `1.0, 0.05, 1.0`, culoare roșie)  
-- [ ] Tag `MonedaMare`  
-- [ ] În `JocManager` adaugi `public void AdaugaMonedaMare()` care adună `5` monede  
-- [ ] În `OnTriggerEnter` adaugi un al treilea `if`  
-- [ ] Pui 3 monede mari pe drum, în locuri greu de atins
+- [ ] Duplici prefabul `Moneda` → `Moneda_Bonus` (scale `1.0, 0.05, 1.0`, culoare roșie)  
+- [ ] Tag `MonedaBonus`  
+- [ ] În `JocManager` adaugi `public void AdaugaMonedaBonus()` care adună `5` monede  
+- [ ] În `OnTriggerEnter` adaugi un al treilea `if` pentru `MonedaBonus`  
+- [ ] Pui 3 monede bonus pe drum, în locuri greu de atins
 
 ---
 

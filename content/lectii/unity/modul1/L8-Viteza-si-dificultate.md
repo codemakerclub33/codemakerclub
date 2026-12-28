@@ -118,6 +118,15 @@ Play: viteza apare pe ecran și crește de la `8` la `16`.
 - [ ] Textul arată numere întregi, fără zecimale  
 - [ ] Textul se oprește la `16`  
 
+### 3b) Tagul `MonedaBonus` *(Minim)*
+L10 folosește tagul `MonedaBonus`. Creează-l acum, chiar dacă nu faci moneda bonus.
+
+1. În Inspector, la orice obiect: **Tag → Add Tag…** → **+** → scrii `MonedaBonus` → **Save**  
+2. Nu trebuie să pui tagul pe un obiect acum. Moneda bonus rămâne opțională, la finalul lecției  
+
+**Încearcă tu — tagul (2 min)**  
+- [ ] În lista de taguri apare `MonedaBonus`  
+
 ### 4) Camera care se deschide — *Complet*
 Când mergi repede, camera „deschide” imaginea, cu un câmp vizual mai larg. Înlocuiește tot `CameraUrmareste.cs` cu:
 
@@ -226,7 +235,7 @@ Salvat: `Alergator_Prenume`
 
 | | Ce trebuie |
 |--|------------|
-| **Minim („am reușit”)** | `acceleratie` și `vitezaMax` · viteza crește și se oprește la `16` · viteza pe ecran · **0 erori** |
+| **Minim („am reușit”)** | `acceleratie` și `vitezaMax` · viteza crește și se oprește la `16` · viteza pe ecran · tagul `MonedaBonus` creat · **0 erori** |
 | **Complet (ținta orei)** | Minim + camera care se deschide + două serii de câte 3 runde + un reglaj + alergarea până la viteza maximă + a treia serie cu valorile finale |
 
 Dacă rămâi în urmă: salvează la **Minim**.  
@@ -237,6 +246,7 @@ Cei rapizi: Complet, apoi Bonus.
 
 ### Pasul 2 — Ecranul *(Minim)*
 - [ ] `TextViteza` conectat · Console fără roșu  
+- [ ] Tagul `MonedaBonus` e creat în **Add Tag…**, chiar dacă nu faci moneda bonus  
 
 **→ Minim când:** pornești jocul, aștepți un minut și textul arată `16`.
 
@@ -255,7 +265,7 @@ După `20` de secunde de alergare apare o monedă bonus, în fața eroului. Dac�
 ### Moneda bonus
 1. În Project, selectezi prefabul `Moneda` și apeși **Ctrl+D** · numele **`Moneda_Bonus`**  
 2. Dublu-clic pe `Moneda_Bonus`. La `Disc`, material nou `Mat_MonedaBonus`, culoare albastră. Scale la `Disc`: `0.8, 0.05, 0.8`  
-3. Pe obiectul `Moneda_Bonus` (părintele): **Tag → Add Tag…** → `MonedaBonus`. Revii și alegi tagul `MonedaBonus`  
+3. Pe obiectul `Moneda_Bonus` (părintele): dacă tagul `MonedaBonus` nu e încă în listă, **Tag → Add Tag…** → `MonedaBonus`. Revii și alegi tagul `MonedaBonus`  
 4. Lași **Is Trigger** bifat și scriptul `Roteste` pe părinte  
 5. Nu lași nicio copie în scenă. Moneda apare doar din cod  
 
@@ -290,7 +300,7 @@ Adaugi variabilele:
         }
 ```
 
-Adaugi metoda și schimbi `CalculeazaScor`:
+Adaugi metoda (dacă `AdaugaMonedaBonus` există deja din bonusul L6, înlocuiește-i conținutul) și schimbi `CalculeazaScor`:
 
 ```csharp
     public void AdaugaMonedaBonus()

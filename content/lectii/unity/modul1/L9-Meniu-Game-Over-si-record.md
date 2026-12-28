@@ -180,7 +180,7 @@ public class JocManager : MonoBehaviour
             joc.JocTerminat();
 ```
 
-3. Din `Update()` șterge blocul cu tasta **R** (și `using UnityEngine.SceneManagement;` de sus, nu mai e nevoie de ea)  
+3. Din `Update()` șterge doar `if (Input.GetKeyDown(KeyCode.R)) { ... }`. Lași gravitația și `return`. Ștergi și `using UnityEngine.SceneManagement;` de sus, nu mai e nevoie de ea  
 
 Play: lovești un obstacol → apare **GAME OVER** cu scorul. Apeși **Joacă din nou** și începi de la zero.
 
@@ -190,7 +190,7 @@ Play: lovești un obstacol → apare **GAME OVER** cu scorul. Apeși **Joacă di
 - [ ] **Joacă din nou** reîncepe jocul  
 - [ ] Nu ai erori roșii  
 
-### 5) Panoul Start — Proiectul 2 *(Complet)*
+### 5) Panoul Start — Proiectul 2
 1. **UI → Panel** în Canvas · numele **`PanouStart`** · aceeași culoare ca la Game Over  
 2. Textele (centrate):
 
@@ -247,7 +247,7 @@ La `ButonStart`, în **On Click** pui **JocManager → Porneste()**. Conectezi �
 - [ ] La **START** panoul dispare și jocul merge  
 - [ ] Săgețile nu fac nimic cât timp meniul e pe ecran  
 
-### 6) Recordul salvat *(Complet)*
+### 6) Recordul salvat
 Recordul trebuie să rămână și după ce închizi jocul. Folosim **`PlayerPrefs`**.
 
 În `JocManager.Start()`, adaugă:
@@ -299,8 +299,8 @@ Salvat: `Alergator_Prenume`
 
 | | Ce trebuie |
 |--|------------|
-| **Minim („am reușit”)** | Panou **Game Over** cu scor și **Joacă din nou** · `JocTerminat` și `JoacaDinNou` · **0 erori** |
-| **Complet (ținta orei)** | Minim + panou **Start** + record salvat cu `PlayerPrefs` afișat pe ambele ecrane |
+| **Minim („am reușit”)** | Panou **Game Over** cu scor și **Joacă din nou** · panou **Start** · record salvat cu `PlayerPrefs` · `JocTerminat`, `JoacaDinNou` și `Porneste` · **0 erori** |
+| **Complet (ținta orei)** | Minim + aspect: culori, texte în ecran, butoane ușor de nimerit |
 
 Dacă rămâi în urmă: salvează la **Minim**.  
 Cei rapizi: Complet, apoi Bonus.
@@ -309,14 +309,17 @@ Cei rapizi: Complet, apoi Bonus.
 - [ ] `PanouGameOver` · sloturi · buton cu **On Click**  
 
 ### Pasul 2 — Lovitura *(Minim)*
-- [ ] `joc.JocTerminat()` în `Jucator` · tasta **R** scoasă  
+- [ ] `joc.JocTerminat()` în `Jucator` · doar `if`-ul tastei **R** scos  
 
-**→ Minim când:** lovești, vezi **GAME OVER**, apeși **Joacă din nou** și jocul reîncepe.
-
-### Pasul 3 — Start și record *(Complet)*
+### Pasul 3 — Start și record *(Minim)*
 - [ ] `PanouStart` · `Time.timeScale` · `PlayerPrefs`  
 
-**Gata Complet când:** închizi Unity, îl deschizi din nou, apeși Play și recordul tău e încă pe ecran.
+**→ Minim când:** apeși **START**, lovești, vezi **GAME OVER**, apeși **Joacă din nou**, iar recordul rămâne după Stop și Play.
+
+### Pasul 4 — Aspect *(Complet)*
+- [ ] Culori · texte în ecran · butoane ușor de nimerit · salvat  
+
+**Gata Complet când:** în Game, textele rămân în ecran la **16:9**, **16:10** și **Free Aspect**.
 
 ---
 

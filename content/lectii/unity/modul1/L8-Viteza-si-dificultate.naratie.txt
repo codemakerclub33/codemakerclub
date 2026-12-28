@@ -4,13 +4,13 @@ Azi jocul devine tot mai greu. Eroul accelerează, camera se deschide ca să se 
 
 Schița arată viteza în timp. Pornește de la opt și crește cu zero virgulă cincisprezece pe secundă până la șaisprezece. Durează cincizeci și trei de secunde.
 
-Obiectivul. Minim: accelerația și viteza maximă în Jucător, viteza crește singură și se oprește la maxim, textul de viteză apare pe ecran, fără erori. Complet: minim, plus camera care își mărește câmpul vizual cu viteza, plus două serii de câte trei runde pe calculatorul tău, plus un reglaj, plus o alergare până la viteza maximă, plus o a treia serie cu valorile finale.
+Obiectivul. Minim: accelerația și viteza maximă în Jucator, viteza crește singură și se oprește la maxim, textul de viteză apare pe ecran, tagul MonedaBonus este creat chiar dacă nu faci moneda bonus, fără erori. Complet: minim, plus camera care își mărește câmpul vizual cu viteza, plus două serii de câte trei runde pe calculatorul tău, plus un reglaj, plus o alergare până la viteza maximă, plus o a treia serie cu valorile finale.
 
 Primul pas. Calcule înainte de cod. Timpul până la maxim este viteza maximă minus viteza de start, împărțit la accelerație. Calculezi cu aplicația Calculator timpul pentru două rânduri noi.
 
 Al doilea pas. Accelerația. Două variabile publice. În Update, imediat după blocul pentru eroul căzut, viteza devine cel mai mic număr dintre viteza plus accelerația înmulțită cu Time punct deltaTime și viteza maximă. Cu Mathf punct Min, viteza nu trece de maxim. Urmărești valoarea în Inspector în timpul jocului.
 
-Al treilea pas. Viteza pe ecran. Duplici textul de monede, îl numești Text Viteza și adaugi în Joc Manager o variabilă și o linie care îl rescrie, cu viteza rotunjită la un număr întreg.
+Al treilea pas. Viteza pe ecran. Duplici textul de monede, îl numești TextViteza și adaugi în JocManager o variabilă și o linie care îl rescrie, cu viteza rotunjită la un număr întreg. Creezi și tagul MonedaBonus, chiar dacă nu faci moneda bonus.
 
 Al patrulea pas, partea Complet. Camera care se deschide. Procentul de viteză se calculează cu Mathf punct InverseLerp, apoi cu Mathf punct Lerp devine un câmp vizual între șaizeci și șaptezeci și cinci.
 
